@@ -2,13 +2,13 @@
 
 > **[English (README.md)](./README.md)** | **简体中文** · 在线多维筛选与实时目录：**[aiymao.com/zh/](https://aiymao.com/zh/?utm_source=github&utm_medium=referral&utm_campaign=awesome_readme_zh)**（[全部产品目录](https://aiymao.com/zh/products/?utm_source=github&utm_medium=referral&utm_campaign=awesome_readme_zh) · [条件筛选器](https://aiymao.com/zh/offers/?utm_source=github&utm_medium=referral&utm_campaign=awesome_readme_zh) · [免费 API 额度](https://aiymao.com/zh/api-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_readme_zh)）
 
-一份**只收录经官方定价页/开发者文档实测核验**的免费 AI 资源开源清单，当前涵盖 **1091 项在架免费大模型 API、AI 编程 IDE、Agent 云沙盒、学生教育包与初创扶持计划**，并附带 **[已失效 / 伪免费避坑墓碑榜（39 项）](./docs/expired-graveyard.md)**。
+一份**只收录经官方定价页/开发者文档实测核验**的免费 AI 资源开源清单，当前涵盖 **1094 项在架免费大模型 API、AI 编程 IDE、Agent 云沙盒、学生教育包与初创扶持计划**，并附带 **[已失效 / 伪免费避坑墓碑榜（39 项）](./docs/expired-graveyard.md)**。
 
 区别于市面上把“7 天绑卡自动扣费试用”、早已下线的历史活动甚至非 AI 软件混为一谈的采集站，本仓库所有条目均直接对照服务商官网原文核验：
 
-- **1027 项「官方条款已核验」**：官网定价或文档页明确载明具体免费额度、Token 数量或 RPM/RPD 速率上限。
-- **64 项「官方套餐已确认」**：已确认存在官方免费档或学生/创业计划，具体额度由控制台动态分配。
-- **363 项明确免绑卡**：确认注册与开通免费层无需绑定信用卡。
+- **1029 项「官方条款已核验」**：官网定价或文档页明确载明具体免费额度、Token 数量或 RPM/RPD 速率上限。
+- **65 项「官方套餐已确认」**：已确认存在官方免费档或学生/创业计划，具体额度由控制台动态分配。
+- **364 项明确免绑卡**：确认注册与开通免费层无需绑定信用卡。
 - **零商业推广排名**：按免卡优先、核验等级与名称排序，无任何付费排位。
 
 ---
@@ -25,11 +25,11 @@
 
 ## 目录导航
 
-- [大模型与多模态推理 API](#llm-api) (168)
-- [AI 编程 IDE、CLI 智能体与云端沙盒](#coding) (222)
+- [大模型与多模态推理 API](#llm-api) (169)
+- [AI 编程 IDE、CLI 智能体与云端沙盒](#coding) (223)
 - [AI 搜索、网页抓取、向量数据库与评测设施](#infra) (126)
 - [AI 图像、视频与视觉创作工具](#creative) (222)
-- [AI 语音合成（TTS）、转写（ASR）与音频工具](#voice) (103)
+- [AI 语音合成（TTS）、转写（ASR）与音频工具](#voice) (104)
 - [学生与高校教师免费 AI 及开发者权益](#student) (70)
 - [初创企业 AI 与云算力扶持计划](#startup) (180)
 - [已失效 / 改付费避坑墓碑榜](./docs/expired-graveyard.md) (39)
@@ -207,6 +207,7 @@
 | **[Zapier](https://zapier.com/pricing)** | 永久免费版含 100 次任务/月、Agents 400 次活动/月及 Chatbots；14 天 Pro 免卡试用；MCP 工具调用免费至 2027-01-05；非营利组织享付费… | 见官网 | 条款已核验 (`2026-11-26`) | [详情与步骤](https://aiymao.com/zh/products/zapier-nonprofit-grant/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[Zep](https://www.getzep.com/pricing)** | Agent Skills 免费至 2027-01-04；年付省 17% | 见官网 | 条款已核验 (`2026-11-29`) | [详情与步骤](https://aiymao.com/zh/products/zep-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[智谱 GLM 缓存存储限免](https://docs.bigmodel.cn/cn/guide/start/pricing)** | GLM-5.3 / GLM-5.3-Flash / GLM-5.2 / GLM-5.1 / GLM-5 / GLM-4.7 等模型的上下文缓存存储费（元/百万 Tokens/小时… | 见官网 | 条款已核验 (`2026-11-26`) | [详情与步骤](https://aiymao.com/zh/products/bigmodel-free-credits-2/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
+| **[Macaroon Network Evidence MCP](https://macaroonnetwork.com/bible-api)** | 通过 11 项免费只读 MCP 工具，为 AI 客户端检索带来源标注的圣经证据。 | 见官网 | 套餐已确认 (`2026-11-29`) | [详情与步骤](https://aiymao.com/zh/products/offer-3a820671cec5/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[Nous Portal](https://portal.nousresearch.com/)** | 提供开源模型免费推理选项与 Hermes Agent 工具网关接入支持。 | 见官网 | 套餐已确认 (`2026-11-16`) | [详情与步骤](https://aiymao.com/zh/products/nous-portal-free/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 ## <a id="coding"></a>AI 编程 IDE、CLI 智能体与云端沙盒
 
@@ -222,6 +223,7 @@
 | **[Bolt.new](https://bolt.new/pricing)** | 免费使用 Bolt AI 网站与应用构建器，每日 30 万、每月 100 万 tokens。 | 免绑卡 | 条款已核验 (`2026-11-25`) | [详情与步骤](https://aiymao.com/zh/products/bolt-new-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[Braintrust Starter](https://www.braintrust.dev/pricing)** | 0 美元 Starter 套餐含每月 10 美元内置模型额度，注册无需绑卡。 | 免绑卡 | 条款已核验 (`2026-11-20`) | [详情与步骤](https://aiymao.com/zh/products/braintrust-starter-monthly-model-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[Cactal](https://cactal.ai/pricing)** | 年付省 20% | 免绑卡 | 条款已核验 (`2026-11-29`) | [详情与步骤](https://aiymao.com/zh/products/cactal-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
+| **[CCode](https://ccode.si/docs/plans/free-plan)** | 每月获得 10 美元额度，可用于 7 个开放模型。 | 免绑卡 | 条款已核验 (`2026-11-29`) | [详情与步骤](https://aiymao.com/zh/products/ccode-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[Choicely](https://www.choicely.com/free-ai-app-builder)** | $0 永久免费（免信用卡、无到期日）：每日 25 Credits，每月最高 150 Credits，另加首次注册赠送 100 Credits。 | 免绑卡 | 条款已核验 (`2026-11-26`) | [详情与步骤](https://aiymao.com/zh/products/choicely-free-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[CloudByte AI](https://www.cloudbyte.ai/pricing)** | 提供 Free 档；付费档年付最高省 17%（免绑卡试用） | 免绑卡 | 条款已核验 (`2026-11-29`) | [详情与步骤](https://aiymao.com/zh/products/cloudbyte-ai-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[Cloudflare Workers Free Plan](https://developers.cloudflare.com/workers/platform/pricing/)** | 免费套餐 · 100,000 次请求（周期发放） | 免绑卡 | 条款已核验 (`2026-11-15`) | [详情与步骤](https://aiymao.com/zh/products/cloudflare-workers-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
@@ -845,6 +847,7 @@
 | **[ElevenLabs 黑五折扣](https://join.elevenlabs.io/bfcm)** | Creator 年付首年 US$99（立减 55%，合 US$8.25/月）；Pro 年付首年 US$445.50（新购或升级减 55%，Pro 月付转年付减 50%）。 | 见官网 | 条款已核验 (`2026-11-26`) | [详情与步骤](https://aiymao.com/zh/products/elevenlabs-deal-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[ElevenLabs ElevenCreative Starter](https://elevenlabs.io/pricing)** | ElevenCreative Starter 月付首月仅需 US$1（原常规月价 US$6）。 | 见官网 | 条款已核验 (`2026-11-26`) | [详情与步骤](https://aiymao.com/zh/products/elevenlabs-deal-2026-2/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[Fathom](https://www.fathom.ai/pricing)** | Free $0 永久免费（不限录制、转录与 AI 摘要）；付费年付省 25%+：Premium $16/月（月付 $20）、Team $15/月（月付 $19）、Business… | 见官网 | 条款已核验 (`2026-11-26`) | [详情与步骤](https://aiymao.com/zh/products/fathom-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
+| **[FineVoice](https://finevoice.ai/pricing)** | 以 $0.00 免费档使用文字转语音，每天可转换 1,000 个字符。 | 见官网 | 条款已核验 (`2026-11-29`) | [详情与步骤](https://aiymao.com/zh/products/finevoice-free-daily-tts/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[GenSong](https://gensong.ai/black-friday)** | Max 首年 $124.80（首日发放 12,000 积分）、Ultra 首年 $208.80（首日发放 24,000 积分），最高较常规价省 65%；月付不参与。 | 见官网 | 条款已核验 (`2026-11-26`) | [详情与步骤](https://aiymao.com/zh/products/gensong-black-friday-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[讯飞开放平台](https://www.xfyun.cn/beginner)** | 新手产品礼包（语音听写、合成、转写等八大 AI 服务百万级交互量免费领）+ 乐享会员（认证领最高价值 2,888 元）+ 用户成长礼包。 | 见官网 | 条款已核验 (`2026-11-26`) | [详情与步骤](https://aiymao.com/zh/products/xfyun-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[Kits AI](https://kits.ai/pricing)** | 年付最高 47% off；有免费档 | 见官网 | 条款已核验 (`2026-11-29`) | [详情与步骤](https://aiymao.com/zh/products/kits-ai-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |

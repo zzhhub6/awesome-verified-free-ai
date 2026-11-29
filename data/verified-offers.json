@@ -1240,6 +1240,30 @@
     "has_setup_steps": false
   },
   {
+    "slug": "ccode-free-plan",
+    "name": "CCode",
+    "name_zh": "CCode",
+    "provider": "CCode",
+    "section": "coding",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "coding"
+    ],
+    "audiences": [],
+    "benefit_en": "Get $10 in monthly credits for use across 7 open models.",
+    "benefit_zh": "每月获得 10 美元额度，可用于 7 个开放模型。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-11-29",
+    "official_url": "https://ccode.si/docs/plans/free-plan",
+    "details_url_en": "https://aiymao.com/products/ccode-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/ccode-free-plan/",
+    "models_count": 2,
+    "has_setup_steps": false
+  },
+  {
     "slug": "charasync-starter-credits",
     "name": "CharaSync Starter Credits",
     "name_zh": "CharaSync Starter Credits",
@@ -14896,6 +14920,30 @@
     "official_url": "https://accounts.filterpixel.com/pricing",
     "details_url_en": "https://aiymao.com/products/filterpixel-black-friday-2026/",
     "details_url_zh": "https://aiymao.com/zh/products/filterpixel-black-friday-2026/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "finevoice-free-daily-tts",
+    "name": "FineVoice",
+    "name_zh": "FineVoice",
+    "provider": "FineVoice",
+    "section": "voice",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "voice"
+    ],
+    "audiences": [],
+    "benefit_en": "Convert up to 1,000 text-to-speech characters per day on the $0.00 free tier.",
+    "benefit_zh": "以 $0.00 免费档使用文字转语音，每天可转换 1,000 个字符。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-11-29",
+    "official_url": "https://finevoice.ai/pricing",
+    "details_url_en": "https://aiymao.com/products/finevoice-free-daily-tts/",
+    "details_url_zh": "https://aiymao.com/zh/products/finevoice-free-daily-tts/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -28644,6 +28692,31 @@
     "official_url": "https://activity.huaweicloud.com/intl/en-us/free_packages/ME.html",
     "details_url_en": "https://aiymao.com/products/huawei-cloud-free-packages/",
     "details_url_zh": "https://aiymao.com/zh/products/huawei-cloud-free-packages/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "offer-3a820671cec5",
+    "name": "Macaroon Network Evidence MCP",
+    "name_zh": "Macaroon Network Evidence MCP",
+    "provider": "Macaroon Network",
+    "section": "llm_api",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "api",
+      "research"
+    ],
+    "audiences": [],
+    "benefit_en": "Retrieve source-labeled Bible evidence for AI clients through 11 free read-only MCP tools.",
+    "benefit_zh": "通过 11 项免费只读 MCP 工具，为 AI 客户端检索带来源标注的圣经证据。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_tier_checked",
+    "checked_at": "2026-11-29",
+    "official_url": "https://macaroonnetwork.com/bible-api",
+    "details_url_en": "https://aiymao.com/products/offer-3a820671cec5/",
+    "details_url_zh": "https://aiymao.com/zh/products/offer-3a820671cec5/",
     "models_count": 0,
     "has_setup_steps": false
   },

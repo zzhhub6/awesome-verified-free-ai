@@ -2,13 +2,13 @@
 
 > **English** | **[简体中文 (README_zh.md)](./README_zh.md)** · Live searchable directory & filter engine: **[aiymao.com](https://aiymao.com/?utm_source=github&utm_medium=referral&utm_campaign=awesome_readme_en)** · Agent-readable index: **[llms.txt](https://aiymao.com/llms.txt)**
 
-A strictly verified, continuously audited catalog of **1091 active free AI plans, LLM API tiers, coding assistants, student developer packs, and startup credit programs**—plus a **[Graveyard of 39 retired/false-free offers](./docs/expired-graveyard.md)** so developers stop wasting time on dead trials.
+A strictly verified, continuously audited catalog of **1094 active free AI plans, LLM API tiers, coding assistants, student developer packs, and startup credit programs**—plus a **[Graveyard of 39 retired/false-free offers](./docs/expired-graveyard.md)** so developers stop wasting time on dead trials.
 
 Unlike scraped directories that mix 7-day credit-card trials, expired 2023 promos, and non-AI tools, every single entry in this repository is checked directly against its provider's official pricing, documentation, or program page:
 
-- **1027 Official Terms Checked**: Exact free quota, rate limits, or credit amount verified on the official pricing/docs page.
-- **64 Official Tier Confirmed**: Official free or student/startup tier verified, where exact token/point caps are dynamic or assigned inside the developer console.
-- **363 No-Credit-Card Offers**: Explicitly verified to require **no payment card** at signup.
+- **1029 Official Terms Checked**: Exact free quota, rate limits, or credit amount verified on the official pricing/docs page.
+- **65 Official Tier Confirmed**: Official free or student/startup tier verified, where exact token/point caps are dynamic or assigned inside the developer console.
+- **364 No-Credit-Card Offers**: Explicitly verified to require **no payment card** at signup.
 - **Zero Affiliate / Paid Placement**: Ordered strictly by card requirement, verification tier, and name.
 
 ---
@@ -25,11 +25,11 @@ Unlike scraped directories that mix 7-day credit-card trials, expired 2023 promo
 
 ## Contents
 
-- [LLM & Multimodal Inference APIs](#llm-api) (168)
-- [AI Coding IDEs, CLI Agents & Cloud Sandboxes](#coding) (222)
+- [LLM & Multimodal Inference APIs](#llm-api) (169)
+- [AI Coding IDEs, CLI Agents & Cloud Sandboxes](#coding) (223)
 - [AI Search, Web Scraping, Vector DBs & Evals](#infra) (126)
 - [AI Image, Video & Creative Tools](#creative) (222)
-- [Voice, Speech (STT/TTS) & Audio AI](#voice) (103)
+- [Voice, Speech (STT/TTS) & Audio AI](#voice) (104)
 - [Student & Academic Free AI / Developer Packs](#student) (70)
 - [Startup AI & Cloud Credit Programs](#startup) (180)
 - [Expired & Discontinued Graveyard](./docs/expired-graveyard.md) (39)
@@ -208,6 +208,7 @@ Unlike scraped directories that mix 7-day credit-card trials, expired 2023 promo
 | **[Zapier](https://zapier.com/pricing)** | $0/mo Free forever (100 tasks/mo, Agents 400 activities/mo, Chatbots Free), 14-day no-card Professional… | Check console | Terms checked (`2026-11-26`) | [Details](https://aiymao.com/products/zapier-nonprofit-grant/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Zep](https://www.getzep.com/pricing)** | Zep Cloud offers Agent Skills free through January 4, 2027, plus 17% savings on annual billing. | Check console | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/products/zep-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Zhipu BigModel Context Cache](https://docs.bigmodel.cn/cn/guide/start/pricing)** | Context caching storage charges (CNY per 1M tokens/hour) are currently waived across GLM-5.3, GLM-5.3-Fl… | Check console | Terms checked (`2026-11-26`) | [Details](https://aiymao.com/products/bigmodel-free-credits-2/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
+| **[Macaroon Network Evidence MCP](https://macaroonnetwork.com/bible-api)** | Retrieve source-labeled Bible evidence for AI clients through 11 free read-only MCP tools. | Check console | Tier confirmed (`2026-11-29`) | [Details](https://aiymao.com/products/offer-3a820671cec5/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Nous Portal](https://portal.nousresearch.com/)** | Free open-model inference access and Tool Gateway integration for Hermes Agent. | Check console | Tier confirmed (`2026-11-16`) | [Details](https://aiymao.com/products/nous-portal-free/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 ## <a id="coding"></a>AI Coding IDEs, CLI Agents & Cloud Sandboxes
 
@@ -223,6 +224,7 @@ Unlike scraped directories that mix 7-day credit-card trials, expired 2023 promo
 | **[Bolt.new](https://bolt.new/pricing)** | Access to Bolt's AI website and app builder with 300K daily and 1M monthly tokens. | No | Terms checked (`2026-11-25`) | [Details](https://aiymao.com/products/bolt-new-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Braintrust Starter](https://www.braintrust.dev/pricing)** | The $0 Starter plan includes $10 in monthly model credit and requires no card to sign up. | No | Terms checked (`2026-11-20`) | [Details](https://aiymao.com/products/braintrust-starter-monthly-model-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Cactal](https://cactal.ai/pricing)** | Cactal offers a Free plan alongside 20% off annual billing savings on its official pricing page with no… | No | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/products/cactal-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
+| **[CCode](https://ccode.si/docs/plans/free-plan)** | Get $10 in monthly credits for use across 7 open models. | No | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/products/ccode-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Choicely](https://www.choicely.com/free-ai-app-builder)** | $0 forever with no credit card and no expiry: 25 credits/day up to 150 credits/month, plus 100 bonus cre… | No | Terms checked (`2026-11-26`) | [Details](https://aiymao.com/products/choicely-free-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[CloudByte AI](https://www.cloudbyte.ai/pricing)** | CloudByte AI offers a Free tier for AI observability plus card-free trial and up to 17% off annual billi… | No | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/products/cloudbyte-ai-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Cloudflare Workers Free Plan](https://developers.cloudflare.com/workers/platform/pricing/)** | Free tier: 100,000 requests recurring · no card, Nov 2026 | No | Terms checked (`2026-11-15`) | [Details](https://aiymao.com/products/cloudflare-workers-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
@@ -846,6 +848,7 @@ Unlike scraped directories that mix 7-day credit-card trials, expired 2023 promo
 | **[ElevenLabs Black Friday](https://join.elevenlabs.io/bfcm)** | Creator annual is $99 for year one (55% off, $8.25/mo equiv.); Pro annual is $445.50 for year one (55% o… | Check console | Terms checked (`2026-11-26`) | [Details](https://aiymao.com/products/elevenlabs-deal-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[ElevenLabs ElevenCreative Starter](https://elevenlabs.io/pricing)** | First month of ElevenCreative Starter monthly billing for $1 instead of the regular $6/month. | Check console | Terms checked (`2026-11-26`) | [Details](https://aiymao.com/products/elevenlabs-deal-2026-2/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Fathom](https://www.fathom.ai/pricing)** | Free $0 forever (unlimited recordings, transcriptions, and AI summaries); annual billing saves 25%+: Pre… | Check console | Terms checked (`2026-11-26`) | [Details](https://aiymao.com/products/fathom-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
+| **[FineVoice](https://finevoice.ai/pricing)** | Convert up to 1,000 text-to-speech characters per day on the $0.00 free tier. | Check console | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/products/finevoice-free-daily-tts/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[GenSong](https://gensong.ai/black-friday)** | Max first year $124.80 (12,000 credits delivered day one) and Ultra first year $208.80 (24,000 credits d… | Check console | Terms checked (`2026-11-26`) | [Details](https://aiymao.com/products/gensong-black-friday-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[iFlytek Open Platform](https://www.xfyun.cn/beginner)** | New-user pack with million-level free interactions across 8 AI services (ASR, TTS, transcription, etc.),… | Check console | Terms checked (`2026-11-26`) | [Details](https://aiymao.com/products/xfyun-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Kits AI](https://kits.ai/pricing)** | Kits AI offers a Free plan alongside 47% off annual billing savings on its official pricing page. | Check console | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/products/kits-ai-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
