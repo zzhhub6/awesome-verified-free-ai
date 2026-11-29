@@ -1271,6 +1271,30 @@
     "has_setup_steps": false
   },
   {
+    "slug": "classgamify-free-ai-activity-drafts",
+    "name": "ClassGamify",
+    "name_zh": "ClassGamify",
+    "provider": "ClassGamify",
+    "section": "infra",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "research"
+    ],
+    "audiences": [],
+    "benefit_en": "Generate 10 AI activity drafts per month for free with no credit card required.",
+    "benefit_zh": "每月可免费生成 10 份 AI 活动草稿，无需绑卡。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-11-30",
+    "official_url": "https://classgamify.com/",
+    "details_url_en": "https://aiymao.com/products/classgamify-free-ai-activity-drafts/",
+    "details_url_zh": "https://aiymao.com/zh/products/classgamify-free-ai-activity-drafts/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "claude-deal-2026",
     "name": "Claude Paid API Credits",
     "name_zh": "Claude Max/Ultra/Team API 额度",
@@ -9195,32 +9219,6 @@
     "has_setup_steps": false
   },
   {
-    "slug": "1devtool-black-friday-2026",
-    "name": "1DevTool",
-    "name_zh": "1DevTool",
-    "provider": "1DevTool",
-    "section": "coding",
-    "plan_type": "paid_discount",
-    "use_cases": [
-      "coding"
-    ],
-    "audiences": [
-      "developers"
-    ],
-    "benefit_en": "50% off 1DevTool Pro 1-device lifetime license at $14.50 one-time (was $29, includes 12 months of updates) with code BFDEALS50; 3-device ($59) and 5-device ($89) licenses and a $0 Free tier (1 project, 4 terminals, 5 AI diffs/day) are also listed.",
-    "benefit_zh": "使用优惠码 BFDEALS50 享 1DevTool Pro 单设备买断 5 折，一次性 14.50 美元（原价 29 美元，含 12 个月更新）；另有 3 设备 59 美元、5 设备 89 美元，以及永久免费档（1 个项目、4 个终端、每日 5 次 AI Diff）。",
-    "card_required": "unknown",
-    "payment_required": "yes",
-    "reset_bucket": "one_time",
-    "verification": "official_checked",
-    "checked_at": "2026-11-26",
-    "official_url": "https://1devtool.com/pricing",
-    "details_url_en": "https://aiymao.com/products/1devtool-black-friday-2026/",
-    "details_url_zh": "https://aiymao.com/zh/products/1devtool-black-friday-2026/",
-    "models_count": 0,
-    "has_setup_steps": false
-  },
-  {
     "slug": "60db-black-friday-2026",
     "name": "60db",
     "name_zh": "60db",
@@ -10436,34 +10434,6 @@
     "has_setup_steps": false
   },
   {
-    "slug": "arcads-black-friday-2026",
-    "name": "Arcads",
-    "name_zh": "Arcads",
-    "provider": "Arcads",
-    "section": "creative",
-    "plan_type": "paid_discount",
-    "use_cases": [
-      "video",
-      "image"
-    ],
-    "audiences": [
-      "creators",
-      "teams"
-    ],
-    "benefit_en": "Up to 50% off first-year annual plans vs. monthly: Starter Lite €300/$336 (36,000 credits), Starter €720/$792, Creator €1,320/$1,452 (+16k bonus), Pro €3,000/$3,300 (+48k), Scale €6,000/$6,600 (+96k), and Business €12,000/$13,200 (+192k), plus 30 days of free talking-actor videos (about 3–480) and 10–200 free images daily for a year.",
-    "benefit_zh": "年付首年对比月付最高省 50%：黑五限定 Starter Lite 300 欧元/336 美元（36,000 积分）；Starter 720 欧元/792 美元、Creator 1,320 欧元/1,452 美元（+16k 赠分）、Pro 3,000 欧元/3,300 美元（+48k）、Scale 6,000 欧元/6,600 美元（+96k）、Business 12,000 欧元/13,200 美元（+192k）；另赠首 30 天免费口播视频（约 3–480 个）及全年每日 10–200 张免费图。",
-    "card_required": "unknown",
-    "payment_required": "yes",
-    "reset_bucket": "one_time",
-    "verification": "official_checked",
-    "checked_at": "2026-11-26",
-    "official_url": "https://help.arcads.ai/en/articles/18529636-black-friday-2026-everything-about-the-offer",
-    "details_url_en": "https://aiymao.com/products/arcads-black-friday-2026/",
-    "details_url_zh": "https://aiymao.com/zh/products/arcads-black-friday-2026/",
-    "models_count": 0,
-    "has_setup_steps": false
-  },
-  {
     "slug": "arli-ai-free-api-tier",
     "name": "Arli AI",
     "name_zh": "Arli AI",
@@ -10750,33 +10720,6 @@
     "details_url_en": "https://aiymao.com/products/auphonic-deal-2026/",
     "details_url_zh": "https://aiymao.com/zh/products/auphonic-deal-2026/",
     "models_count": 0,
-    "has_setup_steps": false
-  },
-  {
-    "slug": "autoclaw-weekly-credits-20261123",
-    "name": "AutoClaw weekly credits (from Nov 23)",
-    "name_zh": "AutoClaw 每周积分（11 月 23 日起）",
-    "provider": "Z.ai",
-    "section": "coding",
-    "plan_type": "free_credits",
-    "use_cases": [
-      "coding",
-      "chat"
-    ],
-    "audiences": [
-      "developers"
-    ],
-    "benefit_en": "Claims open Nov 23. AutoClaw China offers 10,000 credits (100M tokens) and the international site offers 5,000 credits (50M tokens).",
-    "benefit_zh": "11 月 23 日起登录领取。中国站赠 10,000 积分（1 亿 Token），国际站赠 5,000 积分（5,000 万 Token）。",
-    "card_required": "unknown",
-    "payment_required": "no",
-    "reset_bucket": "one_time",
-    "verification": "official_checked",
-    "checked_at": "2026-11-22",
-    "official_url": "https://autoclaw.z.ai/en/blog/news/M11W4/",
-    "details_url_en": "https://aiymao.com/products/autoclaw-weekly-credits-20261123/",
-    "details_url_zh": "https://aiymao.com/zh/products/autoclaw-weekly-credits-20261123/",
-    "models_count": 3,
     "has_setup_steps": false
   },
   {
@@ -13257,36 +13200,6 @@
     "has_setup_steps": false
   },
   {
-    "slug": "datacamp-black-friday-2026",
-    "name": "DataCamp",
-    "name_zh": "DataCamp",
-    "provider": "DataCamp",
-    "section": "student",
-    "plan_type": "paid_discount",
-    "use_cases": [
-      "coding",
-      "research"
-    ],
-    "audiences": [
-      "students",
-      "developers",
-      "teams",
-      "general"
-    ],
-    "benefit_en": "60% off DataCamp Premium ($132/year vs $330) and Teams ($132/user for year one), covering 810+ interactive AI/Python/SQL courses, certifications, and the adaptive AI tutor.",
-    "benefit_zh": "Premium 个人年付由 $330 降至 $132/年（立减 60%），Teams 团队版首年同样 $132/人/年（原 $330），涵盖 810+ 实战课程、职业路径、行业认证、DataLab 与实时 AI 导师。",
-    "card_required": "unknown",
-    "payment_required": "yes",
-    "reset_bucket": "ongoing",
-    "verification": "official_checked",
-    "checked_at": "2026-11-28",
-    "official_url": "https://www.datacamp.com/promo/biggest-annual-sale-26",
-    "details_url_en": "https://aiymao.com/products/datacamp-black-friday-2026/",
-    "details_url_zh": "https://aiymao.com/zh/products/datacamp-black-friday-2026/",
-    "models_count": 0,
-    "has_setup_steps": false
-  },
-  {
     "slug": "datalab-startup-credits",
     "name": "Datalab",
     "name_zh": "Datalab",
@@ -13609,6 +13522,30 @@
     "has_setup_steps": false
   },
   {
+    "slug": "dgrid-developer-grants",
+    "name": "DGrid",
+    "name_zh": "DGrid",
+    "provider": "DGrid",
+    "section": "startup",
+    "plan_type": "startup_credits",
+    "use_cases": [
+      "api"
+    ],
+    "audiences": [],
+    "benefit_en": "Receive $50 to $50,000 in grant credits to offset AI API inference costs.",
+    "benefit_zh": "获得 $50 至 $50,000 的积分资助，用于抵扣 AI API 推理费用。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-11-30",
+    "official_url": "https://dgrid.ai/grants",
+    "details_url_en": "https://aiymao.com/products/dgrid-developer-grants/",
+    "details_url_zh": "https://aiymao.com/zh/products/dgrid-developer-grants/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "diagramly-black-friday-2026",
     "name": "Diagramly",
     "name_zh": "Diagramly",
@@ -13919,30 +13856,6 @@
     "official_url": "https://durable.co/pricing",
     "details_url_en": "https://aiymao.com/products/durable-free-plan/",
     "details_url_zh": "https://aiymao.com/zh/products/durable-free-plan/",
-    "models_count": 0,
-    "has_setup_steps": false
-  },
-  {
-    "slug": "durable-black-friday-2026",
-    "name": "Durable (Black Friday)",
-    "name_zh": "Durable（黑五）",
-    "provider": "Durable",
-    "section": "coding",
-    "plan_type": "paid_discount",
-    "use_cases": [
-      "coding"
-    ],
-    "audiences": [],
-    "benefit_en": "New annual subscriptions get 40% off the first year. Launch costs $180/year and Grow $348/year. The discount is applied automatically.",
-    "benefit_zh": "首次订阅年付方案，首年省 40%。Launch 年付 $180，Grow 年付 $348，活动价自动计入。",
-    "card_required": "unknown",
-    "payment_required": "yes",
-    "reset_bucket": "none",
-    "verification": "official_checked",
-    "checked_at": "2026-11-29",
-    "official_url": "https://durable.com/black-friday",
-    "details_url_en": "https://aiymao.com/products/durable-black-friday-2026/",
-    "details_url_zh": "https://aiymao.com/zh/products/durable-black-friday-2026/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -14573,6 +14486,31 @@
     "details_url_en": "https://aiymao.com/products/explainpaper-free-plan/",
     "details_url_zh": "https://aiymao.com/zh/products/explainpaper-free-plan/",
     "models_count": 1,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "expose-ai-free-standard-scans",
+    "name": "Expose AI",
+    "name_zh": "Expose AI",
+    "provider": "Expose AI",
+    "section": "creative",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "image",
+      "video"
+    ],
+    "audiences": [],
+    "benefit_en": "Unlimited free Standard scans for images, videos, and GIFs, plus 3 initial Deep Scans and 1 per optional short ad, up to 3 extra per day.",
+    "benefit_zh": "不限次的免费标准扫描，覆盖图片、视频和 GIF。初始有 3 次免费深度扫描，自愿观看短广告可每次再获 1 次，每天最多额外获得 3 次。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-11-30",
+    "official_url": "https://expose.chinesepowered.com/",
+    "details_url_en": "https://aiymao.com/products/expose-ai-free-standard-scans/",
+    "details_url_zh": "https://aiymao.com/zh/products/expose-ai-free-standard-scans/",
+    "models_count": 2,
     "has_setup_steps": false
   },
   {
@@ -18117,31 +18055,6 @@
     "has_setup_steps": false
   },
   {
-    "slug": "learn-prompting-black-friday-2026",
-    "name": "Learn Prompting",
-    "name_zh": "Learn Prompting",
-    "provider": "Learn Prompting",
-    "section": "coding",
-    "plan_type": "paid_discount",
-    "use_cases": [
-      "coding",
-      "chat"
-    ],
-    "audiences": [],
-    "benefit_en": "Learn Prompting applies an automatic 30% Black Friday discount through Sunday, November 29, 2026.",
-    "benefit_zh": "黑五 30% off，自动生效",
-    "card_required": "yes",
-    "payment_required": "yes",
-    "reset_bucket": "none",
-    "verification": "official_checked",
-    "checked_at": "2026-11-29",
-    "official_url": "https://learnprompting.org/pricing",
-    "details_url_en": "https://aiymao.com/products/learn-prompting-black-friday-2026/",
-    "details_url_zh": "https://aiymao.com/zh/products/learn-prompting-black-friday-2026/",
-    "models_count": 0,
-    "has_setup_steps": false
-  },
-  {
     "slug": "leelo-black-friday-2026",
     "name": "Leelo",
     "name_zh": "Leelo",
@@ -18376,6 +18289,31 @@
     "details_url_en": "https://aiymao.com/products/liquid-ai-2-console-credit/",
     "details_url_zh": "https://aiymao.com/zh/products/liquid-ai-2-console-credit/",
     "models_count": 1,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "lissin-free-ai-audio-50-min-week",
+    "name": "Lissin",
+    "name_zh": "Lissin",
+    "provider": "Lissin",
+    "section": "voice",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "voice",
+      "research"
+    ],
+    "audiences": [],
+    "benefit_en": "Generate 50 minutes of AI audio free each week, with episodes up to 10 minutes long.",
+    "benefit_zh": "每周免费生成 50 分钟 AI 音频，每集最长 10 分钟。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-11-30",
+    "official_url": "https://lissin.com/",
+    "details_url_en": "https://aiymao.com/products/lissin-free-ai-audio-50-min-week/",
+    "details_url_zh": "https://aiymao.com/zh/products/lissin-free-ai-audio-50-min-week/",
+    "models_count": 0,
     "has_setup_steps": false
   },
   {
@@ -23752,34 +23690,6 @@
     "has_setup_steps": false
   },
   {
-    "slug": "scenario-black-friday-2026",
-    "name": "Scenario",
-    "name_zh": "Scenario",
-    "provider": "Scenario",
-    "section": "creative",
-    "plan_type": "paid_discount",
-    "use_cases": [
-      "image",
-      "video"
-    ],
-    "audiences": [
-      "creators",
-      "teams"
-    ],
-    "benefit_en": "Up to 60% off yearly subscriptions via Scenario's Black Friday banner, spanning Starter (1,500 credits/mo), Pro (5,000 credits/mo + custom model training), and Max (10,000 credits/mo).",
-    "benefit_zh": "官网黑五活动入口提供年付方案最高 60% 折扣，覆盖 Starter（1,500 月积分）、Pro（5,000 月积分，支持自定义模型训练）及 Max（10,000 月积分）等档位。",
-    "card_required": "unknown",
-    "payment_required": "yes",
-    "reset_bucket": "monthly",
-    "verification": "official_checked",
-    "checked_at": "2026-11-28",
-    "official_url": "https://www.scenario.com/pricing",
-    "details_url_en": "https://aiymao.com/products/scenario-black-friday-2026/",
-    "details_url_zh": "https://aiymao.com/zh/products/scenario-black-friday-2026/",
-    "models_count": 0,
-    "has_setup_steps": false
-  },
-  {
     "slug": "scifig-black-friday-2026",
     "name": "SciFig",
     "name_zh": "SciFig",
@@ -25223,34 +25133,6 @@
     "has_setup_steps": false
   },
   {
-    "slug": "superlist-black-friday-2026",
-    "name": "Superlist",
-    "name_zh": "Superlist",
-    "provider": "Superlist",
-    "section": "voice",
-    "plan_type": "paid_discount",
-    "use_cases": [
-      "voice",
-      "chat"
-    ],
-    "audiences": [
-      "general",
-      "teams"
-    ],
-    "benefit_en": "50% off your first year on any yearly plan with code SUPERFRIDAY2026: Basic is $29.50 (was $59) and Super is $99.50 (was $199).",
-    "benefit_zh": "结账输入优惠码 SUPERFRIDAY2026 享年付首年 50% 折扣：Basic 首年 29.50 美元（原价 59 美元），Super 首年 99.50 美元（原价 199 美元）。",
-    "card_required": "unknown",
-    "payment_required": "yes",
-    "reset_bucket": "one_time",
-    "verification": "official_checked",
-    "checked_at": "2026-11-26",
-    "official_url": "https://www.superlist.com/blackfriday2026",
-    "details_url_en": "https://aiymao.com/products/superlist-black-friday-2026/",
-    "details_url_zh": "https://aiymao.com/zh/products/superlist-black-friday-2026/",
-    "models_count": 0,
-    "has_setup_steps": false
-  },
-  {
     "slug": "supermaven-free-trial",
     "name": "Supermaven",
     "name_zh": "Supermaven",
@@ -25885,32 +25767,6 @@
     "details_url_en": "https://aiymao.com/products/topaz-labs-black-friday-2026/",
     "details_url_zh": "https://aiymao.com/zh/products/topaz-labs-black-friday-2026/",
     "models_count": 2,
-    "has_setup_steps": false
-  },
-  {
-    "slug": "trae-cn-invite-500-credits-nov-2026",
-    "name": "TRAE China referral",
-    "name_zh": "TRAE 国内版邀新活动",
-    "provider": "TRAE",
-    "section": "coding",
-    "plan_type": "free_credits",
-    "use_cases": [
-      "coding"
-    ],
-    "audiences": [
-      "developers"
-    ],
-    "benefit_en": "A first-time signup via the invite link and desktop login earn each person 500 credits. The inviter can earn up to 3,500.",
-    "benefit_zh": "经专属链接首次注册并登录桌面端，邀请双方各得 500 通用积分。邀请人活动累计最高 3,500 积分。",
-    "card_required": "unknown",
-    "payment_required": "no",
-    "reset_bucket": "one_time",
-    "verification": "official_checked",
-    "checked_at": "2026-11-20",
-    "official_url": "https://docs.trae.cn/ide_invite-new-users-to-earn-credits-for-traecode",
-    "details_url_en": "https://aiymao.com/products/trae-cn-invite-500-credits-nov-2026/",
-    "details_url_zh": "https://aiymao.com/zh/products/trae-cn-invite-500-credits-nov-2026/",
-    "models_count": 3,
     "has_setup_steps": false
   },
   {
@@ -26790,32 +26646,6 @@
     "official_url": "https://vibeview.io/",
     "details_url_en": "https://aiymao.com/products/vibeview-black-friday-2026/",
     "details_url_zh": "https://aiymao.com/zh/products/vibeview-black-friday-2026/",
-    "models_count": 0,
-    "has_setup_steps": false
-  },
-  {
-    "slug": "vid-ai-deal-2026",
-    "name": "Vid.AI",
-    "name_zh": "Vid.AI",
-    "provider": "VidAI LLC",
-    "section": "creative",
-    "plan_type": "paid_discount",
-    "use_cases": [
-      "video"
-    ],
-    "audiences": [
-      "creators"
-    ],
-    "benefit_en": "Apply code BLACKFRIDAY60 at checkout for 60% off the first month on monthly billing or 40% off the first year on annual billing.",
-    "benefit_zh": "结账使用优惠码 BLACKFRIDAY60，享月付首月减 60%（4 折）或年付首年减 40%（6 折）。",
-    "card_required": "unknown",
-    "payment_required": "yes",
-    "reset_bucket": "one_time",
-    "verification": "official_checked",
-    "checked_at": "2026-11-26",
-    "official_url": "https://vid.ai/pricing",
-    "details_url_en": "https://aiymao.com/products/vid-ai-deal-2026/",
-    "details_url_zh": "https://aiymao.com/zh/products/vid-ai-deal-2026/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -28617,6 +28447,30 @@
     "official_url": "https://zynaptiq.com/current-promotions/",
     "details_url_en": "https://aiymao.com/products/zynaptiq-black-friday-2026/",
     "details_url_zh": "https://aiymao.com/zh/products/zynaptiq-black-friday-2026/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "cinepixel-free-ai-image-prompt-generator",
+    "name": "CinePixel",
+    "name_zh": "CinePixel",
+    "provider": "CinePixel",
+    "section": "creative",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "image"
+    ],
+    "audiences": [],
+    "benefit_en": "Expand image ideas into prompts for free, with no account and zero credits used.",
+    "benefit_zh": "把图像构想扩写成提示词，免费使用，无需账号，消耗 0 积分。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_tier_checked",
+    "checked_at": "2026-11-30",
+    "official_url": "https://cinepixel.ai/prompt-generator",
+    "details_url_en": "https://aiymao.com/products/cinepixel-free-ai-image-prompt-generator/",
+    "details_url_zh": "https://aiymao.com/zh/products/cinepixel-free-ai-image-prompt-generator/",
     "models_count": 0,
     "has_setup_steps": false
   },
