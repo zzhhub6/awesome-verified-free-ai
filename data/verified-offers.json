@@ -6026,6 +6026,30 @@
     "has_setup_steps": false
   },
   {
+    "slug": "scoutcode-free-weekly-ai-credit",
+    "name": "Scout",
+    "name_zh": "Scout",
+    "provider": "Scout",
+    "section": "coding",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "coding"
+    ],
+    "audiences": [],
+    "benefit_en": "Sign in to Scout's desktop app through your browser to get $5 in free credit each week, capped at $1 in any 5 hours.",
+    "benefit_zh": "通过浏览器登录 Scout 桌面应用后，每周可获 $5 免费额度，任意 5 小时内最多使用 $1。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-11-29",
+    "official_url": "https://scoutcode.dev/",
+    "details_url_en": "https://aiymao.com/products/scoutcode-free-weekly-ai-credit/",
+    "details_url_zh": "https://aiymao.com/zh/products/scoutcode-free-weekly-ai-credit/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "scrapingbee-free-credits",
     "name": "ScrapingBee",
     "name_zh": "ScrapingBee",
@@ -14302,6 +14326,33 @@
     "has_setup_steps": false
   },
   {
+    "slug": "offer-458e79a47b96",
+    "name": "ElevenLabs",
+    "name_zh": "ElevenLabs",
+    "provider": "ElevenLabs",
+    "section": "creative",
+    "plan_type": "paid_discount",
+    "use_cases": [
+      "voice",
+      "image",
+      "video",
+      "api"
+    ],
+    "audiences": [],
+    "benefit_en": "Eligible Creator and Pro annual customers save up to 55% on the first year.",
+    "benefit_zh": "符合条件的 Creator 和 Pro 年付用户首年最高省 55%。",
+    "card_required": "unknown",
+    "payment_required": "yes",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-11-29",
+    "official_url": "https://elevenlabs.io/pricing",
+    "details_url_en": "https://aiymao.com/products/offer-458e79a47b96/",
+    "details_url_zh": "https://aiymao.com/zh/products/offer-458e79a47b96/",
+    "models_count": 2,
+    "has_setup_steps": false
+  },
+  {
     "slug": "elevenlabs-deal-2026",
     "name": "ElevenLabs Black Friday",
     "name_zh": "ElevenLabs 黑五折扣",
@@ -16008,6 +16059,30 @@
     "has_setup_steps": false
   },
   {
+    "slug": "offer-f47a1427615c",
+    "name": "Grammarly",
+    "name_zh": "Grammarly",
+    "provider": "Grammarly",
+    "section": "infra",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "chat"
+    ],
+    "audiences": [],
+    "benefit_en": "100 AI prompts per month at no cost.",
+    "benefit_zh": "每月免费使用 100 次 AI 提示。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-11-29",
+    "official_url": "https://support.grammarly.com/hc/en-us/articles/17776038294285-Error-message-You-re-out-of-prompts",
+    "details_url_en": "https://aiymao.com/products/offer-f47a1427615c/",
+    "details_url_zh": "https://aiymao.com/zh/products/offer-f47a1427615c/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "grammarly-pro-black-friday-2026",
     "name": "Grammarly Pro Black Friday",
     "name_zh": "Grammarly Pro 黑五活动",
@@ -17058,6 +17133,31 @@
     "details_url_en": "https://aiymao.com/products/interviewai-me-free-credits/",
     "details_url_zh": "https://aiymao.com/zh/products/interviewai-me-free-credits/",
     "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "offer-4331c0a9d7bd",
+    "name": "invideo AI",
+    "name_zh": "invideo AI",
+    "provider": "invideo",
+    "section": "creative",
+    "plan_type": "paid_discount",
+    "use_cases": [
+      "image",
+      "video"
+    ],
+    "audiences": [],
+    "benefit_en": "50% off annual plans, with 30 days of unlimited image generation on all annual plans.",
+    "benefit_zh": "年付套餐五折，所有年付套餐均适用 30 天不限量图片生成权益。",
+    "card_required": "unknown",
+    "payment_required": "yes",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-11-29",
+    "official_url": "https://invideo.io/pricing/",
+    "details_url_en": "https://aiymao.com/products/offer-4331c0a9d7bd/",
+    "details_url_zh": "https://aiymao.com/zh/products/offer-4331c0a9d7bd/",
+    "models_count": 2,
     "has_setup_steps": false
   },
   {

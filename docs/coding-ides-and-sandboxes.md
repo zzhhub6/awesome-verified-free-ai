@@ -1,4 +1,4 @@
-# Free AI Coding Tools, IDEs, CLI Agents & Cloud Sandboxes (319 Verified)
+# Free AI Coding Tools, IDEs, CLI Agents & Cloud Sandboxes (320 Verified)
 
 > Back to **[Main README](../README.md)** · **[简体中文](../README_zh.md)** · Full comparison guide: **[Free AI Coding Tools, IDEs & Cloud Sandboxes (aiymao.com)](https://aiymao.com/guides/free-ai-coding-tools-ides-guide/)** ([中文指南](https://aiymao.com/zh/guides/free-ai-coding-tools-ides-guide/))
 
@@ -127,6 +127,7 @@ Verified free tiers across AI code editors, VS Code / JetBrains extensions, term
 | **[Respan](https://respan.ai/pricing)** | Respan offers a Free plan alongside 50% off annual billing savings on its official pricing page with no… | No | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/products/respan-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Rosebud](https://rosebud.ai/pricing)** | Rosebud provides a Free tier with 10,000 credits with no credit card required. | No | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/products/rosebud-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[RouterPlex](https://routerplex.com/)** | One-time $1 free credit after email verification and creating a setup key (no card, never expires), $0 p… | No | Terms checked (`2026-11-26`) | [Details](https://aiymao.com/products/routerplex-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
+| **[Scout](https://scoutcode.dev/)** | Sign in to Scout's desktop app through your browser to get $5 in free credit each week, capped at $1 in… | No | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/products/scoutcode-free-weekly-ai-credit/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[SenseChat Raccoon](https://www.xiaohuanxiong.com/pricing)** | Permanently ¥0 free plan granting 300 credits/day (resets 00:00 daily, standard model) plus up to 12,000… | No | Terms checked (`2026-11-22`) | [Details](https://aiymao.com/products/raccoon-code-free/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Sentry for Startups](https://sentry.io/for/startups/apply)** | Startup program: $5,000 · no card, Nov 2026 | No | Terms checked (`2026-11-15`) | [Details](https://aiymao.com/products/sentry-for-startups/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Serper 2,500 Free Google Search Queries](https://serper.dev/)** | Free credits: 2,500 requests · no card, Nov 2026 | No | Terms checked (`2026-11-15`) | [Details](https://aiymao.com/products/serper-free-queries/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
