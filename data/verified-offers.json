@@ -8268,6 +8268,31 @@
     "has_setup_steps": false
   },
   {
+    "slug": "capcut-free-plan",
+    "name": "CapCut",
+    "name_zh": "CapCut",
+    "provider": "CapCut",
+    "section": "creative",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "video",
+      "voice"
+    ],
+    "audiences": [],
+    "benefit_en": "Use AI video background removal, automatic captions, and English text-to-speech online for free.",
+    "benefit_zh": "免费在线使用 AI 视频去背景、自动字幕和英文文字转语音。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_tier_checked",
+    "checked_at": "2026-11-29",
+    "official_url": "https://www.capcut.com/",
+    "details_url_en": "https://aiymao.com/products/capcut-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/capcut-free-plan/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "chatgpt-free",
     "name": "ChatGPT Free Plan",
     "name_zh": "ChatGPT Free Plan",
@@ -14069,6 +14094,30 @@
     "has_setup_steps": false
   },
   {
+    "slug": "durable-black-friday-2026",
+    "name": "Durable (Black Friday)",
+    "name_zh": "Durable（黑五）",
+    "provider": "Durable",
+    "section": "coding",
+    "plan_type": "paid_discount",
+    "use_cases": [
+      "coding"
+    ],
+    "audiences": [],
+    "benefit_en": "New annual subscriptions get 40% off the first year. Launch costs $180/year and Grow $348/year. The discount is applied automatically.",
+    "benefit_zh": "首次订阅年付方案，首年省 40%。Launch 年付 $180，Grow 年付 $348，活动价自动计入。",
+    "card_required": "unknown",
+    "payment_required": "yes",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-11-29",
+    "official_url": "https://durable.com/black-friday",
+    "details_url_en": "https://aiymao.com/products/durable-black-friday-2026/",
+    "details_url_zh": "https://aiymao.com/zh/products/durable-black-friday-2026/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "dzine-black-friday-2026",
     "name": "Dzine",
     "name_zh": "Dzine",
@@ -17161,6 +17210,30 @@
     "official_url": "https://www.jogg.ai/black-friday/",
     "details_url_en": "https://aiymao.com/products/joggai-black-friday-2026/",
     "details_url_zh": "https://aiymao.com/zh/products/joggai-black-friday-2026/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "jolene-free-monthly-credits",
+    "name": "Jolene.pro",
+    "name_zh": "Jolene.pro",
+    "provider": "Jolene.pro",
+    "section": "infra",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "chat"
+    ],
+    "audiences": [],
+    "benefit_en": "Get 2,000 free credits per month for workbook analysis with no payment required.",
+    "benefit_zh": "每月获得 2,000 免费积分，用于工作簿分析，无需付款。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-11-29",
+    "official_url": "https://jolene.pro/",
+    "details_url_en": "https://aiymao.com/products/jolene-free-monthly-credits/",
+    "details_url_zh": "https://aiymao.com/zh/products/jolene-free-monthly-credits/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -20971,6 +21044,30 @@
     "official_url": "https://pangram.com/pricing",
     "details_url_en": "https://aiymao.com/products/pangram-free-trial/",
     "details_url_zh": "https://aiymao.com/zh/products/pangram-free-trial/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "paperform-black-friday-2026",
+    "name": "Paperform",
+    "name_zh": "Paperform",
+    "provider": "Paperform",
+    "section": "coding",
+    "plan_type": "paid_discount",
+    "use_cases": [
+      "coding"
+    ],
+    "audiences": [],
+    "benefit_en": "Use PFBF26 for 50% off the first 12 months of Pro or Business. Both include AI workflow credits. Extra credits and add-ons are excluded.",
+    "benefit_zh": "使用 PFBF26，Pro 或 Business 前 12 个月享半价。两档均含 AI 工作流积分，加购积分及附加项不参与。",
+    "card_required": "unknown",
+    "payment_required": "yes",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-11-29",
+    "official_url": "https://paperform.com/black-friday/",
+    "details_url_en": "https://aiymao.com/products/paperform-black-friday-2026/",
+    "details_url_zh": "https://aiymao.com/zh/products/paperform-black-friday-2026/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -26877,6 +26974,30 @@
     "has_setup_steps": false
   },
   {
+    "slug": "voksha-black-friday-2026",
+    "name": "Voksha",
+    "name_zh": "Voksha",
+    "provider": "Voksha",
+    "section": "voice",
+    "plan_type": "paid_discount",
+    "use_cases": [
+      "voice"
+    ],
+    "audiences": [],
+    "benefit_en": "Use FESTIVE30 for 30% off the first three months of Voksha Premium, an AI receptionist plan with appointment booking.",
+    "benefit_zh": "使用优惠码 FESTIVE30，Voksha Premium 前三个月享 7 折。该 AI 电话接待方案包含预约功能。",
+    "card_required": "unknown",
+    "payment_required": "yes",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-11-29",
+    "official_url": "https://voksha.com/black-friday/",
+    "details_url_en": "https://aiymao.com/products/voksha-black-friday-2026/",
+    "details_url_zh": "https://aiymao.com/zh/products/voksha-black-friday-2026/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "volcengine-ark-double-11-2026",
     "name": "Volcengine Ark 11.11",
     "name_zh": "火山方舟双十一活动",
@@ -28527,6 +28648,30 @@
     "official_url": "https://docs.digitalocean.com/products/paperspace/pricing/",
     "details_url_en": "https://aiymao.com/products/paperspace-gradient-free-tier/",
     "details_url_zh": "https://aiymao.com/zh/products/paperspace-gradient-free-tier/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "offer-509d361eafeb",
+    "name": "Photoroom",
+    "name_zh": "Photoroom",
+    "provider": "Photoroom",
+    "section": "creative",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "image"
+    ],
+    "audiences": [],
+    "benefit_en": "Free access to some image editing features, with limited AI credits and exports.",
+    "benefit_zh": "免费使用部分图像编辑功能，包含有限的 AI 积分和导出额度。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_tier_checked",
+    "checked_at": "2026-11-29",
+    "official_url": "https://help.photoroom.com/en/articles/6976012-what-are-photoroom-s-plans",
+    "details_url_en": "https://aiymao.com/products/offer-509d361eafeb/",
+    "details_url_zh": "https://aiymao.com/zh/products/offer-509d361eafeb/",
     "models_count": 0,
     "has_setup_steps": false
   },
