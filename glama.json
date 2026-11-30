@@ -1,0 +1,6 @@
+{
+  "$schema": "https://glama.ai/mcp/schemas/server.json",
+  "maintainers": ["zzhhub6"],
+  "name": "aiymao",
+  "description": "Search verified free AI plans, LLM API credits, and official deals in English and Simplified Chinese."
+}

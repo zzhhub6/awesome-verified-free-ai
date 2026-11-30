@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.zzhhub6/aiymao",
+  "title": "aiymao — Verified Free AI Tiers & LLM API Credits",
+  "version": "1.0.0",
+  "description": "Search verified free AI plans, LLM API credits, and official deals in English and Chinese.",
+  "repository": {
+    "url": "https://github.com/zzhhub6/awesome-verified-free-ai",
+    "source": "github"
+  },
+  "websiteUrl": "https://aiymao.com/developers/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://aiymao.com/mcp"
+    }
+  ]
+}
