@@ -13,6 +13,44 @@ Unlike scraped directories that mix 7-day credit-card trials, expired 2023 promo
 
 ---
 
+## Remote MCP Server & Public REST API v1 (CC BY 4.0)
+
+Connect any AI coding agent or application directly to live verified offers (read-only, no API key required) via **Streamable HTTP MCP** (`https://aiymao.com/mcp`) or **REST API v1** (`https://aiymao.com/api/v1/openapi.json`).
+
+**Claude Code** (one-line install):
+
+```bash
+claude mcp add --transport http aiymao https://aiymao.com/mcp
+```
+
+**Cursor (`.cursor/mcp.json`) & Generic MCP Clients**:
+
+```json
+{
+  "mcpServers": {
+    "aiymao": {
+      "url": "https://aiymao.com/mcp"
+    }
+  }
+}
+```
+
+**6 Read-Only MCP Tools**:
+- `search_ai_offers` — Filter active verified offers by keyword, `use_case`, `plan_type`, `card_required`, `region` (`CN` / `GLOBAL`), `model`, and `locale` (`en` / `zh`).
+- `get_offer_detail` — Fetch full verified terms, limits, official quotes, and source links for one `slug`.
+- `find_model_offers` — Reverse-lookup free tiers and verified discounts for a specific model (e.g. `deepseek`, `claude`, `glm`, `gemini`, `flux`).
+- `check_is_free_or_discounted` — Quick verdict on whether a brand or model currently offers a free tier or verified discount.
+- `list_expiring_deals` — List verified promos and deals expiring within the next N days.
+- `list_recent_changes` — Inspect newly added offers and recently expired/retired listings.
+
+**Public REST API v1, Markdown Mirrors & Attribution**:
+- **REST API v1 & OpenAPI 3.1**: [`https://aiymao.com/api/v1/openapi.json`](https://aiymao.com/api/v1/openapi.json) (`/api/v1/offers`, `/api/v1/models/{model}`, `/api/v1/check`, `/api/v1/deadlines`, `/api/v1/changes`; supports `ETag` / `304` & CORS).
+- **Developer Docs**: [English (`aiymao.com/developers/`)](https://aiymao.com/developers/) · [简体中文 (`aiymao.com/zh/developers/`)](https://aiymao.com/zh/developers/).
+- **Agent Indexes & `.md` Mirrors**: [`/llms.txt`](https://aiymao.com/llms.txt), [`/llms-full.txt`](https://aiymao.com/llms-full.txt), clean Markdown mirrors on any product/guide page (`/products/<slug>.md`, `/zh/products/<slug>.md`), and bulk JSON snapshots (`/data/offers.json`, `/data/free-api.json`, `/data/models.json`).
+- **License & Attribution (CC BY 4.0)**: Public API, MCP outputs, `.md` mirrors, and `/data/*.json` datasets are licensed under **[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)**. Free to reuse and integrate with attribution to `aiymao.com` (please cite `aiymao_url` alongside `official_url`, and preserve `upstream_attribution` for `aifree.dev`-originated records).
+
+---
+
 ## Focused Guides & Open Datasets
 
 - **[No-Credit-Card Free AI & LLM APIs](./docs/no-card-ai-apis.md)** — Direct comparison of free inference endpoints requiring zero billing setup (web version: [Free AI API Credits Without a Credit Card](https://aiymao.com/guides/free-ai-api-credits-no-card/?utm_source=github&utm_medium=referral&utm_campaign=awesome_guide_en)).

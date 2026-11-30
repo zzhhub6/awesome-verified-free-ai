@@ -13,6 +13,44 @@
 
 ---
 
+## Remote MCP Server & Public REST API v1（CC BY 4.0）
+
+支持主流 AI Agent 与开发客户端免 Key 直连实时核验数据（只读、支持 `ETag` / CORS 与中英双语），提供 **Streamable HTTP MCP**（`https://aiymao.com/mcp`）与公开 **REST API v1**（`https://aiymao.com/api/v1/openapi.json`）：
+
+**Claude Code 一行安装**：
+
+```bash
+claude mcp add --transport http aiymao https://aiymao.com/mcp
+```
+
+**Cursor（`.cursor/mcp.json`）与通用 MCP 客户端配置**：
+
+```json
+{
+  "mcpServers": {
+    "aiymao": {
+      "url": "https://aiymao.com/mcp"
+    }
+  }
+}
+```
+
+**6 个只读 MCP 工具**：
+- `search_ai_offers` — 按关键词、用途、套餐类型、免绑卡、地区（`CN` / `GLOBAL`）、模型与语言（`zh` / `en`）精准检索在架方案。
+- `get_offer_detail` — 按 `slug` 获取单条完整核验条款、限制说明与官方原文出处。
+- `find_model_offers` — 按模型名（如 `deepseek`、`claude`、`glm`、`gemini`、`flux`）反查所有免费与折扣渠道。
+- `check_is_free_or_discounted` — 快速判断某品牌或模型当前是否有免费档或官方限时折扣。
+- `list_expiring_deals` — 列出未来 N 天内即将截止的限时优惠与活动。
+- `list_recent_changes` — 查看近期最新上架与已确认过期下架的变更流。
+
+**公开 REST API v1、`.md` 镜像与署名规范**：
+- **REST API v1 与 OpenAPI 3.1**：[`https://aiymao.com/api/v1/openapi.json`](https://aiymao.com/api/v1/openapi.json)（提供 `/api/v1/offers`、`/api/v1/models/{model}`、`/api/v1/check`、`/api/v1/deadlines`、`/api/v1/changes`，无需鉴权）。
+- **开发者文档页**：[中文文档 (`aiymao.com/zh/developers/`)](https://aiymao.com/zh/developers/) · [English Docs (`aiymao.com/developers/`)](https://aiymao.com/developers/)。
+- **Agent 索引与 `.md` 镜像**：[`/llms.txt`](https://aiymao.com/llms.txt)、[`/llms-full.txt`](https://aiymao.com/llms-full.txt)，任意产品/指南 URL 末尾加 `.md` 直出干净 Markdown（如 `/products/<slug>.md`、`/zh/products/<slug>.md`），以及静态包 `/data/offers.json`、`/data/free-api.json`、`/data/models.json`。
+- **CC BY 4.0 署名说明**：公开 API、MCP 响应、`.md` 镜像与 `/data/*.json` 数据集均采用 **[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)** 协议开放，可自由复用与商业集成，使用时请保留 `aiymao.com` 来源链接（建议同时保留 `aiymao_url` 与 `official_url`；带有 `upstream_attribution` 的历史导入条目需一并保留原 `aifree.dev` 署名）。
+
+---
+
 ## 专题实操指南与开放数据集
 
 - **[免信用卡免费 AI 与大模型 API 对比表](./docs/no-card-ai-apis.md)**（网页完整版：[免信用卡免费 AI API 额度对比指南](https://aiymao.com/zh/guides/free-ai-api-credits-no-card/?utm_source=github&utm_medium=referral&utm_campaign=awesome_guide_zh)）
