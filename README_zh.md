@@ -2,13 +2,13 @@
 
 > **[English (README.md)](./README.md)** | **简体中文** · 在线多维筛选与实时目录：**[aiymao.com/zh/](https://aiymao.com/zh/?utm_source=github&utm_medium=referral&utm_campaign=awesome_readme_zh)**（[全部产品目录](https://aiymao.com/zh/products/?utm_source=github&utm_medium=referral&utm_campaign=awesome_readme_zh) · [条件筛选器](https://aiymao.com/zh/offers/?utm_source=github&utm_medium=referral&utm_campaign=awesome_readme_zh) · [免费 API 额度](https://aiymao.com/zh/api-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_readme_zh)）
 
-一份**只收录经官方定价页/开发者文档实测核验**的免费 AI 资源开源清单，当前涵盖 **1091 项在架免费大模型 API、AI 编程 IDE、Agent 云沙盒、学生教育包与初创扶持计划**，并附带 **[已失效 / 伪免费避坑墓碑榜（49 项）](./docs/expired-graveyard.md)**。
+一份**只收录经官方定价页/开发者文档实测核验**的免费 AI 资源开源清单，当前涵盖 **1091 项在架免费大模型 API、AI 编程 IDE、Agent 云沙盒、学生教育包与初创扶持计划**，并附带 **[已失效 / 伪免费避坑墓碑榜（50 项）](./docs/expired-graveyard.md)**。
 
 区别于市面上把“7 天绑卡自动扣费试用”、早已下线的历史活动甚至非 AI 软件混为一谈的采集站，本仓库所有条目均直接对照服务商官网原文核验：
 
 - **1025 项「官方条款已核验」**：官网定价或文档页明确载明具体免费额度、Token 数量或 RPM/RPD 速率上限。
 - **66 项「官方套餐已确认」**：已确认存在官方免费档或学生/创业计划，具体额度由控制台动态分配。
-- **351 项明确免绑卡**：确认注册与开通免费层无需绑定信用卡。
+- **352 项明确免绑卡**：确认注册与开通免费层无需绑定信用卡。
 - **零商业推广排名**：按免卡优先、核验等级与名称排序，无任何付费排位。
 
 ---
@@ -26,13 +26,13 @@
 ## 目录导航
 
 - [大模型与多模态推理 API](#llm-api) (170)
-- [AI 编程 IDE、CLI 智能体与云端沙盒](#coding) (219)
+- [AI 编程 IDE、CLI 智能体与云端沙盒](#coding) (220)
 - [AI 搜索、网页抓取、向量数据库与评测设施](#infra) (128)
-- [AI 图像、视频与视觉创作工具](#creative) (219)
+- [AI 图像、视频与视觉创作工具](#creative) (218)
 - [AI 语音合成（TTS）、转写（ASR）与音频工具](#voice) (105)
 - [学生与高校教师免费 AI 及开发者权益](#student) (69)
 - [初创企业 AI 与云算力扶持计划](#startup) (181)
-- [已失效 / 改付费避坑墓碑榜](./docs/expired-graveyard.md) (49)
+- [已失效 / 改付费避坑墓碑榜](./docs/expired-graveyard.md) (50)
 
 ---
 
@@ -220,6 +220,7 @@
 | **[AtomGit](https://atomcode.atomgit.com/docs/zh/login.html)** | AtomGit CodingPlan 现分为 Lite（30 天，限量 1000 人/日）、Pro 体验版（7 天，每日 10:00 限量 100 人）和 Pro（30 天，需合… | 免绑卡 | 条款已核验 (`2026-11-22`) | [详情与步骤](https://aiymao.com/zh/products/atomgit-codingplan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[Barrion](https://barrion.io/pricing)** | Free 档 €0/月（免绑卡，可免费被动安全扫描）；年付省 20% | 免绑卡 | 条款已核验 (`2026-11-29`) | [详情与步骤](https://aiymao.com/zh/products/barrion-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[Bolt.new](https://bolt.new/pricing)** | 免费使用 Bolt AI 网站与应用构建器，每日 30 万、每月 100 万 tokens。 | 免绑卡 | 条款已核验 (`2026-11-25`) | [详情与步骤](https://aiymao.com/zh/products/bolt-new-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
+| **[BotPool Create](https://www.botpool.ai/create)** | 每月获得 150 点 AI 额度，可在免费的 BotPool 子域名上发布 1 个网站，包含托管、SSL、表单和 SEO 功能。 | 免绑卡 | 条款已核验 (`2026-11-30`) | [详情与步骤](https://aiymao.com/zh/products/botpool-free-ai-website-builder/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[Braintrust Starter](https://www.braintrust.dev/pricing)** | 0 美元 Starter 套餐含每月 10 美元内置模型额度，注册无需绑卡。 | 免绑卡 | 条款已核验 (`2026-11-20`) | [详情与步骤](https://aiymao.com/zh/products/braintrust-starter-monthly-model-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[Cactal](https://cactal.ai/pricing)** | 永久 $0/月免绑卡，支持在 Cactal 域名下构建和发布不限量网站。 | 免绑卡 | 条款已核验 (`2026-11-29`) | [详情与步骤](https://aiymao.com/zh/products/cactal-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[CCode](https://ccode.si/docs/plans/free-plan)** | 每月获得 10 美元额度，可用于 7 个开放模型。 | 免绑卡 | 条款已核验 (`2026-11-29`) | [详情与步骤](https://aiymao.com/zh/products/ccode-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
@@ -685,7 +686,6 @@
 | **[KinLab](https://kinlab.ai/pricing)** | 年付最高省 15% | 需绑卡 | 条款已核验 (`2026-11-29`) | [详情与步骤](https://aiymao.com/zh/products/kinlab-deal-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[Kittl](https://www.kittl.com/blogs/black-friday-2026-our-biggest-deal-yet/)** | 结账输入优惠码 BF2026 开通 Kittl Max 套餐享 50% 折扣（5 折）；官方活动博客未直接列明原价与折后美元金额，以结账页显示为准。 | 见官网 | 条款已核验 (`2026-11-26`) | [详情与步骤](https://aiymao.com/zh/products/kittl-black-friday-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[Kosmik](https://kosmik.app/pricing)** | 1 周免费试用 | 见官网 | 条款已核验 (`2026-11-29`) | [详情与步骤](https://aiymao.com/zh/products/kosmik-free-trial/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
-| **[Kuca](https://kuca.ai/black-friday)** | Kuca 黑五期间使用 KUCABF26，首月、首年或一次性积分包的符合条件首笔付款享 7 折。仅限 Stripe 结账。 | 见官网 | 条款已核验 (`2026-11-23`) | [详情与步骤](https://aiymao.com/zh/products/kuca-black-friday-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[KuvStudio](https://kuvstudio.com/black-friday)** | 年付原省 50%，用码 BLACKFRIDAY 再减 20% 并赠假日积分：Pro $11.60/月（$139.20/年，+10,000 积分）、Max $31.60/月（$37… | 见官网 | 条款已核验 (`2026-11-26`) | [详情与步骤](https://aiymao.com/zh/products/kuvstudio-black-friday-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[LassoCut](https://www.lassocut.com/pricing/)** | 首个积分包结账自动减 30%（积分在账户有效期内永不过期）：100 积分 $6.30（原 $9）、1,000 积分 $27.30（原 $39）、10,000 积分 $174.30… | 见官网 | 条款已核验 (`2026-11-26`) | [详情与步骤](https://aiymao.com/zh/products/lassocut-deal-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[Lidnight](https://lidnight.app)** | 免费档 $0 | 见官网 | 条款已核验 (`2026-11-29`) | [详情与步骤](https://aiymao.com/zh/products/lidnight-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |

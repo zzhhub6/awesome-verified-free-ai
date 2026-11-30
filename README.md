@@ -2,13 +2,13 @@
 
 > **English** | **[简体中文 (README_zh.md)](./README_zh.md)** · Live searchable directory & filter engine: **[aiymao.com](https://aiymao.com/?utm_source=github&utm_medium=referral&utm_campaign=awesome_readme_en)** · Agent-readable index: **[llms.txt](https://aiymao.com/llms.txt)**
 
-A strictly verified, continuously audited catalog of **1091 active free AI plans, LLM API tiers, coding assistants, student developer packs, and startup credit programs**—plus a **[Graveyard of 49 retired/false-free offers](./docs/expired-graveyard.md)** so developers stop wasting time on dead trials.
+A strictly verified, continuously audited catalog of **1091 active free AI plans, LLM API tiers, coding assistants, student developer packs, and startup credit programs**—plus a **[Graveyard of 50 retired/false-free offers](./docs/expired-graveyard.md)** so developers stop wasting time on dead trials.
 
 Unlike scraped directories that mix 7-day credit-card trials, expired 2023 promos, and non-AI tools, every single entry in this repository is checked directly against its provider's official pricing, documentation, or program page:
 
 - **1025 Official Terms Checked**: Exact free quota, rate limits, or credit amount verified on the official pricing/docs page.
 - **66 Official Tier Confirmed**: Official free or student/startup tier verified, where exact token/point caps are dynamic or assigned inside the developer console.
-- **351 No-Credit-Card Offers**: Explicitly verified to require **no payment card** at signup.
+- **352 No-Credit-Card Offers**: Explicitly verified to require **no payment card** at signup.
 - **Zero Affiliate / Paid Placement**: Ordered strictly by card requirement, verification tier, and name.
 
 ---
@@ -26,13 +26,13 @@ Unlike scraped directories that mix 7-day credit-card trials, expired 2023 promo
 ## Contents
 
 - [LLM & Multimodal Inference APIs](#llm-api) (170)
-- [AI Coding IDEs, CLI Agents & Cloud Sandboxes](#coding) (219)
+- [AI Coding IDEs, CLI Agents & Cloud Sandboxes](#coding) (220)
 - [AI Search, Web Scraping, Vector DBs & Evals](#infra) (128)
-- [AI Image, Video & Creative Tools](#creative) (219)
+- [AI Image, Video & Creative Tools](#creative) (218)
 - [Voice, Speech (STT/TTS) & Audio AI](#voice) (105)
 - [Student & Academic Free AI / Developer Packs](#student) (69)
 - [Startup AI & Cloud Credit Programs](#startup) (181)
-- [Expired & Discontinued Graveyard](./docs/expired-graveyard.md) (49)
+- [Expired & Discontinued Graveyard](./docs/expired-graveyard.md) (50)
 - [Contributing & Verification Rules](./CONTRIBUTING.md)
 
 ---
@@ -221,6 +221,7 @@ Unlike scraped directories that mix 7-day credit-card trials, expired 2023 promo
 | **[AtomGit](https://atomcode.atomgit.com/docs/zh/login.html)** | AtomGit CodingPlan offers Lite (30d, 1,000/day cap), Pro Trial (7d, 100/day at 10:00), and Pro (30d, PR… | No | Terms checked (`2026-11-22`) | [Details](https://aiymao.com/products/atomgit-codingplan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Barrion](https://barrion.io/pricing)** | Barrion offers a Free plan alongside 20% off annual billing savings on its official pricing page with no… | No | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/products/barrion-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Bolt.new](https://bolt.new/pricing)** | Access to Bolt's AI website and app builder with 300K daily and 1M monthly tokens. | No | Terms checked (`2026-11-25`) | [Details](https://aiymao.com/products/bolt-new-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
+| **[BotPool Create](https://www.botpool.ai/create)** | Get 150 AI credits per month and publish one website on a free BotPool subdomain with hosting, SSL, form… | No | Terms checked (`2026-11-30`) | [Details](https://aiymao.com/products/botpool-free-ai-website-builder/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Braintrust Starter](https://www.braintrust.dev/pricing)** | The $0 Starter plan includes $10 in monthly model credit and requires no card to sign up. | No | Terms checked (`2026-11-20`) | [Details](https://aiymao.com/products/braintrust-starter-monthly-model-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Cactal](https://cactal.ai/pricing)** | $0/month free forever with no credit card required; unlimited websites on a Cactal domain. | No | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/products/cactal-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[CCode](https://ccode.si/docs/plans/free-plan)** | Get $10 in monthly credits for use across 7 open models. | No | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/products/ccode-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
@@ -686,7 +687,6 @@ Unlike scraped directories that mix 7-day credit-card trials, expired 2023 promo
 | **[KinLab](https://kinlab.ai/pricing)** | KinLab offers 15% off on annual billing as listed on its official pricing page. | Yes | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/products/kinlab-deal-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Kittl](https://www.kittl.com/blogs/black-friday-2026-our-biggest-deal-yet/)** | 50% off Kittl Max plans with checkout code BF2026; exact dollar totals are displayed at checkout rather… | Check console | Terms checked (`2026-11-26`) | [Details](https://aiymao.com/products/kittl-black-friday-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Kosmik](https://kosmik.app/pricing)** | Kosmik offers a 1-week free trial on its official pricing page. | Check console | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/products/kosmik-free-trial/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
-| **[Kuca](https://kuca.ai/black-friday)** | Use KUCABF26 for 30% off the eligible first month, first year, or one credit-pack purchase at Stripe che… | Check console | Terms checked (`2026-11-23`) | [Details](https://aiymao.com/products/kuca-black-friday-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[KuvStudio](https://kuvstudio.com/black-friday)** | Extra 20% off annual plans (60% total savings) with code BLACKFRIDAY plus bonus credits: Pro $11.60/mo (… | Check console | Terms checked (`2026-11-26`) | [Details](https://aiymao.com/products/kuvstudio-black-friday-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[LassoCut](https://www.lassocut.com/pricing/)** | 30% off your first credit pack auto-applied at checkout (credits never expire while account is active):… | Check console | Terms checked (`2026-11-26`) | [Details](https://aiymao.com/products/lassocut-deal-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Lidnight](https://lidnight.app)** | Lidnight publishes a $0 Free plan on its official pricing page. | Check console | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/products/lidnight-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |

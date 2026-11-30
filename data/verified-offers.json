@@ -901,6 +901,31 @@
     "has_setup_steps": false
   },
   {
+    "slug": "botpool-free-ai-website-builder",
+    "name": "BotPool Create",
+    "name_zh": "BotPool Create",
+    "provider": "BotPool",
+    "section": "coding",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "coding",
+      "chat"
+    ],
+    "audiences": [],
+    "benefit_en": "Get 150 AI credits per month and publish one website on a free BotPool subdomain with hosting, SSL, forms, and SEO features.",
+    "benefit_zh": "每月获得 150 点 AI 额度，可在免费的 BotPool 子域名上发布 1 个网站，包含托管、SSL、表单和 SEO 功能。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-11-30",
+    "official_url": "https://www.botpool.ai/create",
+    "details_url_en": "https://aiymao.com/products/botpool-free-ai-website-builder/",
+    "details_url_zh": "https://aiymao.com/zh/products/botpool-free-ai-website-builder/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "braintrust-starter-monthly-model-credits",
     "name": "Braintrust Starter",
     "name_zh": "Braintrust Starter",
@@ -17776,33 +17801,6 @@
     "official_url": "https://kuberns.com/pricing",
     "details_url_en": "https://aiymao.com/products/kuberns-free-trial/",
     "details_url_zh": "https://aiymao.com/zh/products/kuberns-free-trial/",
-    "models_count": 0,
-    "has_setup_steps": false
-  },
-  {
-    "slug": "kuca-black-friday-2026",
-    "name": "Kuca",
-    "name_zh": "Kuca",
-    "provider": "Kuca",
-    "section": "creative",
-    "plan_type": "paid_discount",
-    "use_cases": [
-      "video",
-      "image"
-    ],
-    "audiences": [
-      "creators"
-    ],
-    "benefit_en": "Use KUCABF26 for 30% off the eligible first month, first year, or one credit-pack purchase at Stripe checkout.",
-    "benefit_zh": "Kuca 黑五期间使用 KUCABF26，首月、首年或一次性积分包的符合条件首笔付款享 7 折。仅限 Stripe 结账。",
-    "card_required": "unknown",
-    "payment_required": "yes",
-    "reset_bucket": "none",
-    "verification": "official_checked",
-    "checked_at": "2026-11-23",
-    "official_url": "https://kuca.ai/black-friday",
-    "details_url_en": "https://aiymao.com/products/kuca-black-friday-2026/",
-    "details_url_zh": "https://aiymao.com/zh/products/kuca-black-friday-2026/",
     "models_count": 0,
     "has_setup_steps": false
   },
