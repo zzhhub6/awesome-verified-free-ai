@@ -7,9 +7,9 @@
     "section": "startup",
     "plan_type": "permanent_free_tier",
     "use_cases": [
+      "coding",
       "api",
-      "chat",
-      "coding"
+      "chat"
     ],
     "audiences": [
       "developers",
@@ -62,9 +62,9 @@
     "section": "creative",
     "plan_type": "permanent_free_tier",
     "use_cases": [
+      "image",
       "coding",
       "api",
-      "image",
       "video"
     ],
     "audiences": [
@@ -220,6 +220,7 @@
     "section": "startup",
     "plan_type": "startup_credits",
     "use_cases": [
+      "cloud",
       "coding"
     ],
     "audiences": [
@@ -480,9 +481,9 @@
     "section": "startup",
     "plan_type": "permanent_free_tier",
     "use_cases": [
+      "coding",
       "api",
-      "research",
-      "coding"
+      "research"
     ],
     "audiences": [
       "developers",
@@ -538,6 +539,7 @@
     "section": "student",
     "plan_type": "student_access",
     "use_cases": [
+      "cloud",
       "coding"
     ],
     "audiences": [
@@ -590,6 +592,7 @@
     "section": "llm_api",
     "plan_type": "permanent_free_tier",
     "use_cases": [
+      "cloud",
       "coding",
       "api"
     ],
@@ -642,6 +645,7 @@
     "section": "startup",
     "plan_type": "startup_credits",
     "use_cases": [
+      "video",
       "coding"
     ],
     "audiences": [
@@ -694,8 +698,10 @@
     "section": "student",
     "plan_type": "student_access",
     "use_cases": [
+      "cloud",
+      "api",
       "coding",
-      "api"
+      "research"
     ],
     "audiences": [
       "students",
@@ -801,6 +807,7 @@
     "section": "startup",
     "plan_type": "startup_credits",
     "use_cases": [
+      "cloud",
       "api"
     ],
     "audiences": [
@@ -933,6 +940,7 @@
     "section": "coding",
     "plan_type": "permanent_free_tier",
     "use_cases": [
+      "cloud",
       "coding",
       "research"
     ],
@@ -984,6 +992,7 @@
     "section": "infra",
     "plan_type": "permanent_free_tier",
     "use_cases": [
+      "coding",
       "api",
       "research"
     ],
@@ -1093,8 +1102,8 @@
     "section": "coding",
     "plan_type": "permanent_free_tier",
     "use_cases": [
-      "coding",
-      "image"
+      "image",
+      "coding"
     ],
     "audiences": [],
     "benefit_en": "$0/month free forever with no credit card required; unlimited websites on a Cactal domain.",
@@ -1327,8 +1336,8 @@
     "section": "llm_api",
     "plan_type": "free_credits",
     "use_cases": [
-      "api",
-      "coding"
+      "coding",
+      "api"
     ],
     "audiences": [
       "developers",
@@ -1409,6 +1418,7 @@
     "section": "student",
     "plan_type": "student_access",
     "use_cases": [
+      "cloud",
       "coding"
     ],
     "audiences": [
@@ -1436,6 +1446,7 @@
     "section": "startup",
     "plan_type": "startup_credits",
     "use_cases": [
+      "cloud",
       "coding"
     ],
     "audiences": [
@@ -1489,6 +1500,7 @@
     "section": "startup",
     "plan_type": "free_trial",
     "use_cases": [
+      "coding",
       "chat",
       "research"
     ],
@@ -1517,6 +1529,7 @@
     "section": "coding",
     "plan_type": "permanent_free_tier",
     "use_cases": [
+      "cloud",
       "coding"
     ],
     "audiences": [],
@@ -1568,6 +1581,7 @@
     "section": "coding",
     "plan_type": "permanent_free_tier",
     "use_cases": [
+      "cloud",
       "coding"
     ],
     "audiences": [
@@ -1668,6 +1682,7 @@
     "section": "llm_api",
     "plan_type": "permanent_free_tier",
     "use_cases": [
+      "research",
       "chat",
       "api"
     ],
@@ -1817,6 +1832,7 @@
     "section": "startup",
     "plan_type": "startup_credits",
     "use_cases": [
+      "cloud",
       "coding",
       "api"
     ],
@@ -1844,6 +1860,7 @@
     "section": "startup",
     "plan_type": "startup_credits",
     "use_cases": [
+      "cloud",
       "coding",
       "api"
     ],
@@ -1871,6 +1888,7 @@
     "section": "startup",
     "plan_type": "free_credits",
     "use_cases": [
+      "cloud",
       "coding"
     ],
     "audiences": [
@@ -1897,6 +1915,7 @@
     "section": "startup",
     "plan_type": "startup_credits",
     "use_cases": [
+      "cloud",
       "coding",
       "api"
     ],
@@ -2028,6 +2047,7 @@
     "section": "coding",
     "plan_type": "permanent_free_tier",
     "use_cases": [
+      "cloud",
       "coding"
     ],
     "audiences": [
@@ -2219,8 +2239,8 @@
     "section": "creative",
     "plan_type": "permanent_free_tier",
     "use_cases": [
-      "image",
-      "video"
+      "video",
+      "image"
     ],
     "audiences": [
       "creators",
@@ -2247,6 +2267,7 @@
     "section": "startup",
     "plan_type": "free_api_limits",
     "use_cases": [
+      "cloud",
       "coding",
       "api"
     ],
@@ -2274,8 +2295,8 @@
     "section": "coding",
     "plan_type": "permanent_free_tier",
     "use_cases": [
-      "image",
-      "coding"
+      "coding",
+      "image"
     ],
     "audiences": [
       "creators",
@@ -2350,6 +2371,33 @@
     "has_setup_steps": false
   },
   {
+    "slug": "essayace-free-daily-essay-grade",
+    "name": "EssayAce Free Daily Essay Grade",
+    "name_zh": "EssayAce Free Daily Essay Grade",
+    "provider": "EssayAce",
+    "section": "student",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "chat"
+    ],
+    "audiences": [
+      "students",
+      "educators"
+    ],
+    "benefit_en": "1 free AI college essay grade daily · no signup, no card",
+    "benefit_zh": "免费套餐（已核验官方条款）",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "daily",
+    "verification": "official_amount_checked",
+    "checked_at": "2026-11-30",
+    "official_url": "https://college-essay-grader.com/",
+    "details_url_en": "https://aiymao.com/products/essayace-free-daily-essay-grade/",
+    "details_url_zh": "https://aiymao.com/zh/products/essayace-free-daily-essay-grade/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "exa-free-credits",
     "name": "Exa Free Credits",
     "name_zh": "Exa Free Credits",
@@ -2357,6 +2405,7 @@
     "section": "infra",
     "plan_type": "free_api_limits",
     "use_cases": [
+      "research",
       "coding",
       "api"
     ],
@@ -2461,6 +2510,7 @@
     "section": "student",
     "plan_type": "student_access",
     "use_cases": [
+      "coding",
       "api",
       "research"
     ],
@@ -2516,8 +2566,8 @@
     "section": "startup",
     "plan_type": "startup_credits",
     "use_cases": [
-      "coding",
-      "api"
+      "api",
+      "coding"
     ],
     "audiences": [
       "startups"
@@ -2654,6 +2704,7 @@
     "section": "llm_api",
     "plan_type": "free_credits",
     "use_cases": [
+      "coding",
       "api",
       "research"
     ],
@@ -2729,6 +2780,7 @@
     "section": "student",
     "plan_type": "student_access",
     "use_cases": [
+      "research",
       "coding"
     ],
     "audiences": [
@@ -2773,6 +2825,32 @@
     "has_setup_steps": false
   },
   {
+    "slug": "gonka-broker-free-tier",
+    "name": "Gonka Broker Free Monthly Tier",
+    "name_zh": "Gonka Broker Free Monthly Tier",
+    "provider": "Gonka Broker",
+    "section": "llm_api",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "api"
+    ],
+    "audiences": [
+      "developers"
+    ],
+    "benefit_en": "1M+ free tokens every month across catalog open models · no card",
+    "benefit_zh": "免费套餐（已核验官方条款）",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "monthly",
+    "verification": "official_amount_checked",
+    "checked_at": "2026-11-30",
+    "official_url": "https://gonkabroker.com/free-llm-api/",
+    "details_url_en": "https://aiymao.com/products/gonka-broker-free-tier/",
+    "details_url_zh": "https://aiymao.com/zh/products/gonka-broker-free-tier/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "google-cloud-ai-startup-program",
     "name": "Google Cloud AI Startup Program",
     "name_zh": "Google Cloud AI Startup Program",
@@ -2780,6 +2858,7 @@
     "section": "startup",
     "plan_type": "startup_credits",
     "use_cases": [
+      "cloud",
       "coding",
       "api"
     ],
@@ -2832,8 +2911,8 @@
     "section": "voice",
     "plan_type": "free_api_limits",
     "use_cases": [
-      "coding",
       "api",
+      "coding",
       "voice"
     ],
     "audiences": [
@@ -2911,6 +2990,7 @@
     "section": "infra",
     "plan_type": "permanent_free_tier",
     "use_cases": [
+      "research",
       "chat"
     ],
     "audiences": [],
@@ -3108,6 +3188,34 @@
     "has_setup_steps": false
   },
   {
+    "slug": "humanize-ink-free-ai-humanizer",
+    "name": "Humanize Ink Free AI Humanizer",
+    "name_zh": "Humanize Ink Free AI Humanizer",
+    "provider": "Humanize Ink",
+    "section": "student",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "research",
+      "chat"
+    ],
+    "audiences": [
+      "everyone",
+      "students"
+    ],
+    "benefit_en": "Free AI text humanizer: 3 tries/hour & 10/day · no signup, no card",
+    "benefit_zh": "完全免费（已核验官方条款）",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "daily",
+    "verification": "official_amount_checked",
+    "checked_at": "2026-11-30",
+    "official_url": "https://humanizeink.com/",
+    "details_url_en": "https://aiymao.com/products/humanize-ink-free-ai-humanizer/",
+    "details_url_zh": "https://aiymao.com/zh/products/humanize-ink-free-ai-humanizer/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "ibm-watsonx-ai-lite-plan",
     "name": "IBM",
     "name_zh": "IBM",
@@ -3115,8 +3223,8 @@
     "section": "llm_api",
     "plan_type": "free_api_limits",
     "use_cases": [
-      "coding",
-      "api"
+      "api",
+      "coding"
     ],
     "audiences": [
       "developers"
@@ -3220,8 +3328,8 @@
     "section": "llm_api",
     "plan_type": "free_api_limits",
     "use_cases": [
-      "coding",
-      "api"
+      "api",
+      "coding"
     ],
     "audiences": [
       "developers"
@@ -3300,8 +3408,8 @@
     "section": "creative",
     "plan_type": "free_credits",
     "use_cases": [
-      "voice",
-      "video"
+      "video",
+      "voice"
     ],
     "audiences": [],
     "benefit_en": "Interviews.chat provides 30 free credits according to its official pricing page with no credit card required.",
@@ -3474,6 +3582,7 @@
     "section": "startup",
     "plan_type": "permanent_free_tier",
     "use_cases": [
+      "cloud",
       "coding"
     ],
     "audiences": [
@@ -3551,8 +3660,8 @@
     "section": "coding",
     "plan_type": "permanent_free_tier",
     "use_cases": [
-      "coding",
-      "image"
+      "image",
+      "coding"
     ],
     "audiences": [
       "developers",
@@ -3606,8 +3715,8 @@
     "section": "coding",
     "plan_type": "permanent_free_tier",
     "use_cases": [
-      "coding",
-      "image"
+      "image",
+      "coding"
     ],
     "audiences": [
       "creators",
@@ -3634,6 +3743,7 @@
     "section": "llm_api",
     "plan_type": "permanent_free_tier",
     "use_cases": [
+      "cloud",
       "coding",
       "api",
       "research"
@@ -3659,7 +3769,9 @@
     "provider": "LangChain",
     "section": "startup",
     "plan_type": "startup_credits",
-    "use_cases": [],
+    "use_cases": [
+      "cloud"
+    ],
     "audiences": [
       "startups"
     ],
@@ -3684,8 +3796,8 @@
     "section": "coding",
     "plan_type": "permanent_free_tier",
     "use_cases": [
-      "coding",
-      "image"
+      "image",
+      "coding"
     ],
     "audiences": [
       "developers",
@@ -3712,8 +3824,8 @@
     "section": "creative",
     "plan_type": "permanent_free_tier",
     "use_cases": [
-      "video",
-      "image"
+      "image",
+      "video"
     ],
     "audiences": [
       "creators"
@@ -3739,6 +3851,7 @@
     "section": "startup",
     "plan_type": "free_credits",
     "use_cases": [
+      "cloud",
       "coding"
     ],
     "audiences": [
@@ -3870,8 +3983,8 @@
     "section": "creative",
     "plan_type": "permanent_free_tier",
     "use_cases": [
-      "image",
-      "research"
+      "research",
+      "image"
     ],
     "audiences": [],
     "benefit_en": "$0 Free plan (no card needed) with 30 one-time AI credits and 5 PDFs/Docs to Mind Map.",
@@ -3892,9 +4005,10 @@
     "name": "MathGPTPro",
     "name_zh": "MathGPTPro",
     "provider": "MathGPTPro",
-    "section": "infra",
+    "section": "creative",
     "plan_type": "permanent_free_tier",
     "use_cases": [
+      "video",
       "research"
     ],
     "audiences": [],
@@ -3940,9 +4054,10 @@
     "name": "MegaNova AI",
     "name_zh": "MegaNova AI",
     "provider": "MegaNova AI",
-    "section": "llm_api",
+    "section": "voice",
     "plan_type": "free_api_limits",
     "use_cases": [
+      "voice",
       "api",
       "chat"
     ],
@@ -4048,9 +4163,9 @@
     "section": "creative",
     "plan_type": "permanent_free_tier",
     "use_cases": [
+      "image",
       "coding",
-      "api",
-      "image"
+      "api"
     ],
     "audiences": [
       "creators",
@@ -4103,8 +4218,8 @@
     "section": "llm_api",
     "plan_type": "free_api_limits",
     "use_cases": [
-      "api",
-      "coding"
+      "coding",
+      "api"
     ],
     "audiences": [
       "developers"
@@ -4206,6 +4321,7 @@
     "section": "coding",
     "plan_type": "permanent_free_tier",
     "use_cases": [
+      "cloud",
       "coding"
     ],
     "audiences": [
@@ -4232,8 +4348,8 @@
     "section": "startup",
     "plan_type": "free_credits",
     "use_cases": [
-      "chat",
-      "voice"
+      "voice",
+      "chat"
     ],
     "audiences": [
       "startups",
@@ -4260,8 +4376,8 @@
     "section": "llm_api",
     "plan_type": "free_trial",
     "use_cases": [
-      "api",
-      "coding"
+      "coding",
+      "api"
     ],
     "audiences": [
       "developers",
@@ -4288,6 +4404,7 @@
     "section": "student",
     "plan_type": "student_access",
     "use_cases": [
+      "cloud",
       "coding"
     ],
     "audiences": [
@@ -4340,6 +4457,7 @@
     "section": "coding",
     "plan_type": "permanent_free_tier",
     "use_cases": [
+      "cloud",
       "coding"
     ],
     "audiences": [
@@ -4366,6 +4484,7 @@
     "section": "startup",
     "plan_type": "startup_credits",
     "use_cases": [
+      "cloud",
       "coding"
     ],
     "audiences": [
@@ -4392,6 +4511,7 @@
     "section": "startup",
     "plan_type": "permanent_free_tier",
     "use_cases": [
+      "cloud",
       "coding"
     ],
     "audiences": [
@@ -4446,6 +4566,7 @@
     "section": "startup",
     "plan_type": "startup_credits",
     "use_cases": [
+      "research",
       "coding"
     ],
     "audiences": [
@@ -4522,6 +4643,7 @@
     "section": "startup",
     "plan_type": "free_credits",
     "use_cases": [
+      "cloud",
       "coding"
     ],
     "audiences": [
@@ -4548,6 +4670,7 @@
     "section": "voice",
     "plan_type": "paid_discount",
     "use_cases": [
+      "research",
       "voice",
       "chat"
     ],
@@ -4702,7 +4825,9 @@
     "provider": "Oracle",
     "section": "student",
     "plan_type": "student_access",
-    "use_cases": [],
+    "use_cases": [
+      "cloud"
+    ],
     "audiences": [
       "startups",
       "students"
@@ -4754,6 +4879,7 @@
     "section": "coding",
     "plan_type": "permanent_free_tier",
     "use_cases": [
+      "cloud",
       "coding"
     ],
     "audiences": [
@@ -4780,6 +4906,7 @@
     "section": "coding",
     "plan_type": "free_trial",
     "use_cases": [
+      "research",
       "coding"
     ],
     "audiences": [],
@@ -4829,8 +4956,8 @@
     "section": "startup",
     "plan_type": "startup_credits",
     "use_cases": [
-      "api",
-      "research"
+      "research",
+      "api"
     ],
     "audiences": [
       "startups",
@@ -4911,8 +5038,8 @@
     "section": "creative",
     "plan_type": "free_credits",
     "use_cases": [
-      "api",
       "video",
+      "api",
       "image"
     ],
     "audiences": [
@@ -4967,6 +5094,7 @@
     "section": "infra",
     "plan_type": "permanent_free_tier",
     "use_cases": [
+      "cloud",
       "coding",
       "api"
     ],
@@ -5018,8 +5146,8 @@
     "section": "startup",
     "plan_type": "permanent_free_tier",
     "use_cases": [
-      "api",
-      "coding"
+      "coding",
+      "api"
     ],
     "audiences": [
       "developers",
@@ -5154,6 +5282,7 @@
     "section": "infra",
     "plan_type": "free_trial",
     "use_cases": [
+      "research",
       "chat"
     ],
     "audiences": [],
@@ -5222,6 +5351,32 @@
     "has_setup_steps": false
   },
   {
+    "slug": "qiniu-conatus-free",
+    "name": "Qiniu Cloud Conatus Free",
+    "name_zh": "Qiniu Cloud Conatus Free",
+    "provider": "Qiniu Cloud",
+    "section": "llm_api",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "api"
+    ],
+    "audiences": [
+      "developers"
+    ],
+    "benefit_en": "100M free tokens/day (1B/day w/ >100 CNY top-up) through Dec 31, 2026",
+    "benefit_zh": "免费套餐（已核验官方条款）",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "daily",
+    "verification": "official_amount_checked",
+    "checked_at": "2026-11-30",
+    "official_url": "https://www.qiniu.com/ai/free-models/conatus-2026",
+    "details_url_en": "https://aiymao.com/products/qiniu-conatus-free/",
+    "details_url_zh": "https://aiymao.com/zh/products/qiniu-conatus-free/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "qodo-free-trial",
     "name": "Qodo",
     "name_zh": "Qodo",
@@ -5282,6 +5437,7 @@
     "section": "startup",
     "plan_type": "free_credits",
     "use_cases": [
+      "cloud",
       "coding"
     ],
     "audiences": [
@@ -5388,8 +5544,8 @@
     "section": "coding",
     "plan_type": "permanent_free_tier",
     "use_cases": [
-      "coding",
-      "research"
+      "research",
+      "coding"
     ],
     "audiences": [
       "developers",
@@ -5405,6 +5561,33 @@
     "official_url": "https://reezn.io/",
     "details_url_en": "https://aiymao.com/products/reezn-free-plan/",
     "details_url_zh": "https://aiymao.com/zh/products/reezn-free-plan/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "regolo-core-models-free-trial",
+    "name": "Regolo.ai Free Trial",
+    "name_zh": "Regolo.ai Free Trial",
+    "provider": "Regolo.ai",
+    "section": "llm_api",
+    "plan_type": "free_trial",
+    "use_cases": [
+      "api"
+    ],
+    "audiences": [
+      "developers",
+      "researchers"
+    ],
+    "benefit_en": "30-day free trial (1M tokens/day across Core Models) · no card",
+    "benefit_zh": "免费试用（已核验官方条款）",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_amount_checked",
+    "checked_at": "2026-11-30",
+    "official_url": "https://regolo.ai/pricing/",
+    "details_url_en": "https://aiymao.com/products/regolo-core-models-free-trial/",
+    "details_url_zh": "https://aiymao.com/zh/products/regolo-core-models-free-trial/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -5471,6 +5654,7 @@
     "section": "startup",
     "plan_type": "startup_credits",
     "use_cases": [
+      "cloud",
       "api"
     ],
     "audiences": [
@@ -5602,7 +5786,9 @@
     "provider": "RunPod",
     "section": "startup",
     "plan_type": "startup_credits",
-    "use_cases": [],
+    "use_cases": [
+      "cloud"
+    ],
     "audiences": [
       "startups"
     ],
@@ -5683,8 +5869,8 @@
     "section": "infra",
     "plan_type": "permanent_free_tier",
     "use_cases": [
-      "chat",
-      "research"
+      "research",
+      "chat"
     ],
     "audiences": [
       "creators",
@@ -5735,8 +5921,8 @@
     "section": "voice",
     "plan_type": "free_api_limits",
     "use_cases": [
-      "voice",
-      "api"
+      "api",
+      "voice"
     ],
     "audiences": [
       "creators"
@@ -5762,6 +5948,7 @@
     "section": "voice",
     "plan_type": "free_api_limits",
     "use_cases": [
+      "cloud",
       "voice",
       "api"
     ],
@@ -5779,6 +5966,33 @@
     "details_url_en": "https://aiymao.com/products/scaleway-generative-apis-free-tier/",
     "details_url_zh": "https://aiymao.com/zh/products/scaleway-generative-apis-free-tier/",
     "models_count": 5,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "scnet-maas-new-user-tokens",
+    "name": "SCNet MaaS New-User Token Pack",
+    "name_zh": "SCNet MaaS New-User Token Pack",
+    "provider": "SCNet",
+    "section": "llm_api",
+    "plan_type": "free_api_limits",
+    "use_cases": [
+      "api"
+    ],
+    "audiences": [
+      "developers",
+      "researchers"
+    ],
+    "benefit_en": "10M free GLM-5.3-Flash tokens for new users through Dec 31, 2026",
+    "benefit_zh": "赠送额度（已核验官方条款）",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_amount_checked",
+    "checked_at": "2026-11-30",
+    "official_url": "https://www.scnet.cn/home/subject/maas/index.html",
+    "details_url_en": "https://aiymao.com/products/scnet-maas-new-user-tokens/",
+    "details_url_zh": "https://aiymao.com/zh/products/scnet-maas-new-user-tokens/",
+    "models_count": 0,
     "has_setup_steps": false
   },
   {
@@ -5813,6 +6027,7 @@
     "section": "llm_api",
     "plan_type": "free_credits",
     "use_cases": [
+      "coding",
       "api",
       "research"
     ],
@@ -5840,8 +6055,8 @@
     "section": "creative",
     "plan_type": "permanent_free_tier",
     "use_cases": [
-      "voice",
-      "video"
+      "video",
+      "voice"
     ],
     "audiences": [],
     "benefit_en": "Scribbl publishes a $0 Free plan on its official pricing page with no credit card required.",
@@ -5854,6 +6069,33 @@
     "official_url": "https://scribbl.co/pricing",
     "details_url_en": "https://aiymao.com/products/scribbl-free-plan/",
     "details_url_zh": "https://aiymao.com/zh/products/scribbl-free-plan/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "searchapi-free-requests",
+    "name": "SearchApi Free Requests",
+    "name_zh": "SearchApi Free Requests",
+    "provider": "SearchApi",
+    "section": "infra",
+    "plan_type": "free_api_limits",
+    "use_cases": [
+      "coding",
+      "api"
+    ],
+    "audiences": [
+      "developers"
+    ],
+    "benefit_en": "100 free SERP & web search API requests on signup · no card",
+    "benefit_zh": "赠送额度（已核验官方条款）",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_amount_checked",
+    "checked_at": "2026-11-30",
+    "official_url": "https://www.searchapi.io/",
+    "details_url_en": "https://aiymao.com/products/searchapi-free-requests/",
+    "details_url_zh": "https://aiymao.com/zh/products/searchapi-free-requests/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -5892,6 +6134,7 @@
     "section": "coding",
     "plan_type": "permanent_free_tier",
     "use_cases": [
+      "research",
       "coding"
     ],
     "audiences": [],
@@ -5941,6 +6184,7 @@
     "section": "startup",
     "plan_type": "startup_credits",
     "use_cases": [
+      "cloud",
       "coding"
     ],
     "audiences": [
@@ -6226,8 +6470,8 @@
     "section": "creative",
     "plan_type": "free_api_limits",
     "use_cases": [
-      "voice",
       "api",
+      "voice",
       "image"
     ],
     "audiences": [
@@ -6305,6 +6549,7 @@
     "section": "infra",
     "plan_type": "free_trial",
     "use_cases": [
+      "research",
       "chat"
     ],
     "audiences": [],
@@ -6355,6 +6600,7 @@
     "section": "coding",
     "plan_type": "permanent_free_tier",
     "use_cases": [
+      "cloud",
       "coding"
     ],
     "audiences": [
@@ -6408,8 +6654,8 @@
     "section": "creative",
     "plan_type": "paid_discount",
     "use_cases": [
-      "voice",
-      "video"
+      "video",
+      "voice"
     ],
     "audiences": [],
     "benefit_en": "Synthesys saves 30% on annual subscriptions and offers 50% off credit top-up packs for active subscribers.",
@@ -6433,8 +6679,8 @@
     "section": "coding",
     "plan_type": "permanent_free_tier",
     "use_cases": [
-      "coding",
-      "chat"
+      "chat",
+      "coding"
     ],
     "audiences": [
       "creators",
@@ -6488,6 +6734,7 @@
     "section": "infra",
     "plan_type": "free_api_limits",
     "use_cases": [
+      "research",
       "coding",
       "api"
     ],
@@ -6515,6 +6762,7 @@
     "section": "student",
     "plan_type": "student_access",
     "use_cases": [
+      "research",
       "api"
     ],
     "audiences": [
@@ -6541,8 +6789,8 @@
     "section": "coding",
     "plan_type": "free_trial",
     "use_cases": [
-      "coding",
-      "image"
+      "image",
+      "coding"
     ],
     "audiences": [],
     "benefit_en": "TeleportHQ offers a 7-day free trial on its official pricing page with no credit card required.",
@@ -6593,6 +6841,7 @@
     "section": "student",
     "plan_type": "student_access",
     "use_cases": [
+      "cloud",
       "coding",
       "api"
     ],
@@ -6744,9 +6993,10 @@
     "name": "Tripo AI",
     "name_zh": "Tripo AI",
     "provider": "Tripo AI",
-    "section": "llm_api",
+    "section": "creative",
     "plan_type": "free_api_limits",
     "use_cases": [
+      "image",
       "api"
     ],
     "audiences": [
@@ -6798,6 +7048,7 @@
     "section": "coding",
     "plan_type": "permanent_free_tier",
     "use_cases": [
+      "cloud",
       "coding"
     ],
     "audiences": [
@@ -6948,8 +7199,8 @@
     "section": "infra",
     "plan_type": "free_credits",
     "use_cases": [
-      "api",
-      "research"
+      "research",
+      "api"
     ],
     "audiences": [
       "developers"
@@ -7029,6 +7280,7 @@
     "section": "coding",
     "plan_type": "permanent_free_tier",
     "use_cases": [
+      "cloud",
       "coding"
     ],
     "audiences": [
@@ -7055,8 +7307,8 @@
     "section": "llm_api",
     "plan_type": "free_api_limits",
     "use_cases": [
-      "api",
-      "research"
+      "research",
+      "api"
     ],
     "audiences": [
       "developers"
@@ -7188,6 +7440,7 @@
     "section": "creative",
     "plan_type": "permanent_free_tier",
     "use_cases": [
+      "chat",
       "image",
       "api"
     ],
@@ -7215,6 +7468,7 @@
     "section": "startup",
     "plan_type": "startup_credits",
     "use_cases": [
+      "cloud",
       "coding"
     ],
     "audiences": [
@@ -7309,6 +7563,32 @@
     "has_setup_steps": false
   },
   {
+    "slug": "vmodel-api-free-signup-credit",
+    "name": "VModel API Free Signup Credit",
+    "name_zh": "VModel API Free Signup Credit",
+    "provider": "VModel",
+    "section": "llm_api",
+    "plan_type": "free_api_limits",
+    "use_cases": [
+      "api"
+    ],
+    "audiences": [
+      "developers"
+    ],
+    "benefit_en": "$10 free signup credit across image, video & text APIs · no card",
+    "benefit_zh": "赠送额度（已核验官方条款）",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_amount_checked",
+    "checked_at": "2026-11-30",
+    "official_url": "https://vmodel.ai/docs/api/pricing.html",
+    "details_url_en": "https://aiymao.com/products/vmodel-api-free-signup-credit/",
+    "details_url_zh": "https://aiymao.com/zh/products/vmodel-api-free-signup-credit/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "vocal-separator-free-daily",
     "name": "Vocal Separator Free Daily Jobs",
     "name_zh": "Vocal Separator Free Daily Jobs",
@@ -7370,6 +7650,7 @@
     "section": "llm_api",
     "plan_type": "free_api_limits",
     "use_cases": [
+      "cloud",
       "api"
     ],
     "audiences": [
@@ -7386,6 +7667,34 @@
     "details_url_en": "https://aiymao.com/products/voyage-ai-free-embedding-tokens/",
     "details_url_zh": "https://aiymao.com/zh/products/voyage-ai-free-embedding-tokens/",
     "models_count": 6,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "voysum-free-transcription",
+    "name": "Voysum Free Transcription",
+    "name_zh": "Voysum Free Transcription",
+    "provider": "Voysum",
+    "section": "student",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "voice"
+    ],
+    "audiences": [
+      "creators",
+      "students",
+      "everyone"
+    ],
+    "benefit_en": "120 free AI transcription minutes/month (files up to 100 MB) · no card",
+    "benefit_zh": "免费套餐（已核验官方条款）",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "monthly",
+    "verification": "official_amount_checked",
+    "checked_at": "2026-11-30",
+    "official_url": "https://voysum.com/",
+    "details_url_en": "https://aiymao.com/products/voysum-free-transcription/",
+    "details_url_zh": "https://aiymao.com/zh/products/voysum-free-transcription/",
+    "models_count": 0,
     "has_setup_steps": false
   },
   {
@@ -7422,8 +7731,8 @@
     "section": "coding",
     "plan_type": "permanent_free_tier",
     "use_cases": [
-      "coding",
-      "image"
+      "image",
+      "coding"
     ],
     "audiences": [],
     "benefit_en": "We.Inc publishes a $0 Free plan on its official pricing page with no credit card required.",
@@ -7447,9 +7756,9 @@
     "section": "student",
     "plan_type": "student_access",
     "use_cases": [
+      "video",
       "api",
       "image",
-      "video",
       "voice"
     ],
     "audiences": [
@@ -7633,7 +7942,9 @@
     "provider": "Yandex Cloud",
     "section": "startup",
     "plan_type": "startup_credits",
-    "use_cases": [],
+    "use_cases": [
+      "cloud"
+    ],
     "audiences": [
       "startups"
     ],
@@ -7683,11 +7994,10 @@
     "section": "creative",
     "plan_type": "free_api_limits",
     "use_cases": [
-      "coding",
       "api",
+      "coding",
       "voice",
-      "image",
-      "video"
+      "image"
     ],
     "audiences": [
       "creators"
@@ -7702,6 +8012,34 @@
     "official_url": "https://www.yepapi.com/",
     "details_url_en": "https://aiymao.com/products/yepapi-free-credit/",
     "details_url_zh": "https://aiymao.com/zh/products/yepapi-free-credit/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "youcom-api-free-signup-credits",
+    "name": "You.com API Free Signup Credits",
+    "name_zh": "You.com API Free Signup Credits",
+    "provider": "You.com",
+    "section": "startup",
+    "plan_type": "free_api_limits",
+    "use_cases": [
+      "chat",
+      "api"
+    ],
+    "audiences": [
+      "developers",
+      "startups"
+    ],
+    "benefit_en": "$100 free search & research API credits on signup · no card",
+    "benefit_zh": "赠送额度（已核验官方条款）",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_amount_checked",
+    "checked_at": "2026-11-30",
+    "official_url": "https://you.com/startup-grant",
+    "details_url_en": "https://aiymao.com/products/youcom-api-free-signup-credits/",
+    "details_url_zh": "https://aiymao.com/zh/products/youcom-api-free-signup-credits/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -7765,6 +8103,7 @@
     "section": "infra",
     "plan_type": "permanent_free_tier",
     "use_cases": [
+      "coding",
       "api",
       "research"
     ],
@@ -7843,6 +8182,7 @@
     "section": "coding",
     "plan_type": "permanent_free_tier",
     "use_cases": [
+      "cloud",
       "coding"
     ],
     "audiences": [
@@ -7869,6 +8209,7 @@
     "section": "startup",
     "plan_type": "permanent_free_tier",
     "use_cases": [
+      "cloud",
       "api",
       "coding"
     ],
@@ -7897,8 +8238,8 @@
     "section": "creative",
     "plan_type": "permanent_free_tier",
     "use_cases": [
-      "chat",
       "image",
+      "chat",
       "video",
       "voice"
     ],
@@ -7954,6 +8295,7 @@
     "section": "student",
     "plan_type": "permanent_free_tier",
     "use_cases": [
+      "research",
       "coding"
     ],
     "audiences": [
@@ -7980,7 +8322,9 @@
     "provider": "Anthropic",
     "section": "student",
     "plan_type": "permanent_free_tier",
-    "use_cases": [],
+    "use_cases": [
+      "research"
+    ],
     "audiences": [
       "students",
       "developers",
@@ -8006,7 +8350,9 @@
     "provider": "Auth0",
     "section": "startup",
     "plan_type": "startup_credits",
-    "use_cases": [],
+    "use_cases": [
+      "cloud"
+    ],
     "audiences": [
       "startups"
     ],
@@ -8056,6 +8402,7 @@
     "section": "coding",
     "plan_type": "permanent_free_tier",
     "use_cases": [
+      "chat",
       "coding",
       "image"
     ],
@@ -8161,6 +8508,7 @@
     "section": "llm_api",
     "plan_type": "permanent_free_tier",
     "use_cases": [
+      "coding",
       "api"
     ],
     "audiences": [
@@ -8176,6 +8524,34 @@
     "official_url": "https://docs.coze.cn/cozespace_coze_billing_overview",
     "details_url_en": "https://aiymao.com/products/coze-free-plan/",
     "details_url_zh": "https://aiymao.com/zh/products/coze-free-plan/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "cto-new-free-plan",
+    "name": "cto.new Free Plan",
+    "name_zh": "cto.new Free Plan",
+    "provider": "cto.new",
+    "section": "startup",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "chat"
+    ],
+    "audiences": [
+      "developers",
+      "startups",
+      "everyone"
+    ],
+    "benefit_en": "Free forever AI coding & agent platform with MCP integrations · no card",
+    "benefit_zh": "免费套餐（已核验官方条款）",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_tier_checked",
+    "checked_at": "2026-11-30",
+    "official_url": "https://cto.new/pricing",
+    "details_url_en": "https://aiymao.com/products/cto-new-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/cto-new-free-plan/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -8267,6 +8643,7 @@
     "section": "student",
     "plan_type": "student_access",
     "use_cases": [
+      "image",
       "coding"
     ],
     "audiences": [
@@ -8372,7 +8749,9 @@
     "provider": "GitHub",
     "section": "startup",
     "plan_type": "free_credits",
-    "use_cases": [],
+    "use_cases": [
+      "cloud"
+    ],
     "audiences": [
       "startups"
     ],
@@ -8396,7 +8775,9 @@
     "provider": "HOSTKEY",
     "section": "startup",
     "plan_type": "startup_credits",
-    "use_cases": [],
+    "use_cases": [
+      "cloud"
+    ],
     "audiences": [
       "startups"
     ],
@@ -8446,7 +8827,9 @@
     "provider": "Microsoft",
     "section": "student",
     "plan_type": "student_access",
-    "use_cases": [],
+    "use_cases": [
+      "research"
+    ],
     "audiences": [
       "students"
     ],
@@ -8498,6 +8881,7 @@
     "section": "startup",
     "plan_type": "startup_credits",
     "use_cases": [
+      "cloud",
       "coding",
       "api"
     ],
@@ -8524,7 +8908,9 @@
     "provider": "Nebius",
     "section": "student",
     "plan_type": "student_access",
-    "use_cases": [],
+    "use_cases": [
+      "cloud"
+    ],
     "audiences": [
       "startups",
       "students"
@@ -8549,7 +8935,9 @@
     "provider": "Notion",
     "section": "student",
     "plan_type": "student_access",
-    "use_cases": [],
+    "use_cases": [
+      "research"
+    ],
     "audiences": [
       "students"
     ],
@@ -8565,6 +8953,32 @@
     "details_url_zh": "https://aiymao.com/zh/products/notion-education-plan/",
     "models_count": 0,
     "has_setup_steps": true
+  },
+  {
+    "slug": "nscale-serverless-free-credit",
+    "name": "Nscale Serverless Inference Free Credit",
+    "name_zh": "Nscale Serverless Inference Free Credit",
+    "provider": "Nscale",
+    "section": "llm_api",
+    "plan_type": "free_api_limits",
+    "use_cases": [
+      "api"
+    ],
+    "audiences": [
+      "developers"
+    ],
+    "benefit_en": "Starter free credit on Nscale Serverless Inference · card only to scale",
+    "benefit_zh": "赠送额度（已核验官方条款）",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_tier_checked",
+    "checked_at": "2026-11-30",
+    "official_url": "https://www.nscale.com/blog/introducing-nscale-serverless-inference-scalable-ai-without-infrastructure-hassles",
+    "details_url_en": "https://aiymao.com/products/nscale-serverless-free-credit/",
+    "details_url_zh": "https://aiymao.com/zh/products/nscale-serverless-free-credit/",
+    "models_count": 0,
+    "has_setup_steps": false
   },
   {
     "slug": "nvidia-inception",
@@ -8600,6 +9014,7 @@
     "section": "llm_api",
     "plan_type": "permanent_free_tier",
     "use_cases": [
+      "chat",
       "api",
       "coding"
     ],
@@ -8652,7 +9067,9 @@
     "provider": "OpenSEO",
     "section": "startup",
     "plan_type": "permanent_free_tier",
-    "use_cases": [],
+    "use_cases": [
+      "research"
+    ],
     "audiences": [
       "developers",
       "startups"
@@ -8677,7 +9094,9 @@
     "provider": "OVHcloud",
     "section": "startup",
     "plan_type": "startup_credits",
-    "use_cases": [],
+    "use_cases": [
+      "cloud"
+    ],
     "audiences": [
       "startups"
     ],
@@ -8702,6 +9121,7 @@
     "section": "startup",
     "plan_type": "startup_credits",
     "use_cases": [
+      "cloud",
       "coding",
       "api"
     ],
@@ -8756,6 +9176,7 @@
     "section": "coding",
     "plan_type": "permanent_free_tier",
     "use_cases": [
+      "cloud",
       "coding"
     ],
     "audiences": [
@@ -8775,6 +9196,32 @@
     "has_setup_steps": true
   },
   {
+    "slug": "random-topic-generator-free-ai-topics",
+    "name": "Random Topic Generator Free AI Topics",
+    "name_zh": "Random Topic Generator Free AI Topics",
+    "provider": "Random Topic Generator",
+    "section": "infra",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "chat"
+    ],
+    "audiences": [
+      "everyone"
+    ],
+    "benefit_en": "Free speaking topic generator & timer · unlimited AI topics with free login",
+    "benefit_zh": "免费套餐（已核验官方条款）",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_tier_checked",
+    "checked_at": "2026-11-30",
+    "official_url": "https://randomtopicgenerator.net/",
+    "details_url_en": "https://aiymao.com/products/random-topic-generator-free-ai-topics/",
+    "details_url_zh": "https://aiymao.com/zh/products/random-topic-generator-free-ai-topics/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "replicate-try-for-free",
     "name": "Replicate Try for Free",
     "name_zh": "Replicate Try for Free",
@@ -8782,8 +9229,8 @@
     "section": "creative",
     "plan_type": "permanent_free_tier",
     "use_cases": [
-      "voice",
       "api",
+      "voice",
       "image",
       "video"
     ],
@@ -8890,6 +9337,7 @@
     "section": "startup",
     "plan_type": "startup_credits",
     "use_cases": [
+      "cloud",
       "api"
     ],
     "audiences": [
@@ -8916,6 +9364,7 @@
     "section": "startup",
     "plan_type": "startup_credits",
     "use_cases": [
+      "research",
       "api"
     ],
     "audiences": [
@@ -8941,7 +9390,9 @@
     "provider": "Tencent Cloud",
     "section": "startup",
     "plan_type": "permanent_free_tier",
-    "use_cases": [],
+    "use_cases": [
+      "cloud"
+    ],
     "audiences": [
       "startups"
     ],
@@ -9071,7 +9522,9 @@
     "provider": "Verda",
     "section": "startup",
     "plan_type": "free_credits",
-    "use_cases": [],
+    "use_cases": [
+      "cloud"
+    ],
     "audiences": [
       "startups"
     ],
@@ -9123,6 +9576,7 @@
     "section": "student",
     "plan_type": "permanent_free_tier",
     "use_cases": [
+      "image",
       "coding"
     ],
     "audiences": [
@@ -9174,6 +9628,7 @@
     "section": "coding",
     "plan_type": "permanent_free_tier",
     "use_cases": [
+      "cloud",
       "coding"
     ],
     "audiences": [
@@ -9200,6 +9655,7 @@
     "section": "coding",
     "plan_type": "permanent_free_tier",
     "use_cases": [
+      "cloud",
       "coding"
     ],
     "audiences": [
@@ -9331,8 +9787,8 @@
     "section": "startup",
     "plan_type": "paid_discount",
     "use_cases": [
-      "image",
-      "research"
+      "research",
+      "image"
     ],
     "audiences": [
       "startups",
@@ -9360,6 +9816,7 @@
     "section": "startup",
     "plan_type": "paid_discount",
     "use_cases": [
+      "research",
       "image",
       "video"
     ],
@@ -9389,6 +9846,7 @@
     "section": "startup",
     "plan_type": "paid_discount",
     "use_cases": [
+      "research",
       "image",
       "video"
     ],
@@ -9473,8 +9931,8 @@
     "section": "llm_api",
     "plan_type": "permanent_free_tier",
     "use_cases": [
-      "coding",
-      "api"
+      "api",
+      "coding"
     ],
     "audiences": [],
     "benefit_en": "Agenta provides a Free tier with 75 credits.",
@@ -9546,6 +10004,7 @@
     "section": "coding",
     "plan_type": "permanent_free_tier",
     "use_cases": [
+      "research",
       "coding"
     ],
     "audiences": [],
@@ -9699,8 +10158,8 @@
     "section": "coding",
     "plan_type": "permanent_free_tier",
     "use_cases": [
-      "image",
       "video",
+      "image",
       "coding"
     ],
     "audiences": [],
@@ -9910,7 +10369,9 @@
     "provider": "Akamai",
     "section": "startup",
     "plan_type": "free_credits",
-    "use_cases": [],
+    "use_cases": [
+      "cloud"
+    ],
     "audiences": [
       "startups"
     ],
@@ -9935,6 +10396,7 @@
     "section": "infra",
     "plan_type": "paid_discount",
     "use_cases": [
+      "research",
       "chat"
     ],
     "audiences": [
@@ -9962,6 +10424,7 @@
     "section": "startup",
     "plan_type": "free_trial",
     "use_cases": [
+      "cloud",
       "api"
     ],
     "audiences": [
@@ -9988,8 +10451,9 @@
     "section": "student",
     "plan_type": "student_access",
     "use_cases": [
-      "coding",
-      "api"
+      "cloud",
+      "api",
+      "coding"
     ],
     "audiences": [
       "students",
@@ -10043,8 +10507,9 @@
     "section": "llm_api",
     "plan_type": "free_trial",
     "use_cases": [
-      "coding",
-      "api"
+      "cloud",
+      "api",
+      "coding"
     ],
     "audiences": [],
     "benefit_en": "Alibaba Cloud China offers free trials across 170+ cloud and AI products, with selected services free for up to 180 days.",
@@ -10228,8 +10693,8 @@
     "section": "llm_api",
     "plan_type": "free_credits",
     "use_cases": [
-      "coding",
-      "api"
+      "api",
+      "coding"
     ],
     "audiences": [
       "developers"
@@ -10255,6 +10720,7 @@
     "section": "startup",
     "plan_type": "startup_credits",
     "use_cases": [
+      "cloud",
       "api",
       "research"
     ],
@@ -10309,8 +10775,8 @@
     "section": "infra",
     "plan_type": "paid_discount",
     "use_cases": [
-      "chat",
-      "research"
+      "research",
+      "chat"
     ],
     "audiences": [
       "creators",
@@ -10391,8 +10857,8 @@
     "section": "llm_api",
     "plan_type": "permanent_free_tier",
     "use_cases": [
-      "coding",
-      "api"
+      "api",
+      "coding"
     ],
     "audiences": [
       "developers"
@@ -10486,6 +10952,33 @@
     "has_setup_steps": false
   },
   {
+    "slug": "articul8-bivia-free-tokens",
+    "name": "Articul8 Bivia 1B Free Tokens",
+    "name_zh": "Articul8 Bivia 1B Free Tokens",
+    "provider": "Articul8",
+    "section": "startup",
+    "plan_type": "free_api_limits",
+    "use_cases": [
+      "api"
+    ],
+    "audiences": [
+      "developers",
+      "startups"
+    ],
+    "benefit_en": "1 billion free tokens for first 10,000 early adopters · no subscription",
+    "benefit_zh": "赠送额度（已核验官方条款）",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_amount_checked",
+    "checked_at": "2026-11-30",
+    "official_url": "https://articul8.ai/bivia",
+    "details_url_en": "https://aiymao.com/products/articul8-bivia-free-tokens/",
+    "details_url_zh": "https://aiymao.com/zh/products/articul8-bivia-free-tokens/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "asana-student-offer",
     "name": "Asana for Education",
     "name_zh": "Asana for Education",
@@ -10520,7 +11013,9 @@
     "provider": "Asana",
     "section": "student",
     "plan_type": "student_access",
-    "use_cases": [],
+    "use_cases": [
+      "research"
+    ],
     "audiences": [
       "students"
     ],
@@ -10601,8 +11096,8 @@
     "section": "coding",
     "plan_type": "paid_discount",
     "use_cases": [
-      "chat",
-      "coding"
+      "coding",
+      "chat"
     ],
     "audiences": [
       "developers",
@@ -10779,6 +11274,7 @@
     "section": "startup",
     "plan_type": "startup_credits",
     "use_cases": [
+      "cloud",
       "api"
     ],
     "audiences": [
@@ -10805,6 +11301,7 @@
     "section": "startup",
     "plan_type": "free_credits",
     "use_cases": [
+      "cloud",
       "api",
       "coding"
     ],
@@ -10860,6 +11357,7 @@
     "section": "creative",
     "plan_type": "free_api_limits",
     "use_cases": [
+      "research",
       "image",
       "api",
       "coding"
@@ -10913,6 +11411,7 @@
     "section": "student",
     "plan_type": "permanent_free_tier",
     "use_cases": [
+      "cloud",
       "coding",
       "research"
     ],
@@ -11070,6 +11569,7 @@
     "section": "llm_api",
     "plan_type": "paid_discount",
     "use_cases": [
+      "cloud",
       "coding",
       "api"
     ],
@@ -11148,8 +11648,8 @@
     "section": "llm_api",
     "plan_type": "paid_discount",
     "use_cases": [
-      "coding",
-      "api"
+      "api",
+      "coding"
     ],
     "audiences": [
       "developers"
@@ -11258,8 +11758,8 @@
     "section": "creative",
     "plan_type": "paid_discount",
     "use_cases": [
-      "video",
-      "image"
+      "image",
+      "video"
     ],
     "audiences": [
       "creators",
@@ -11314,6 +11814,7 @@
     "section": "startup",
     "plan_type": "startup_credits",
     "use_cases": [
+      "cloud",
       "api",
       "coding"
     ],
@@ -11342,6 +11843,7 @@
     "section": "infra",
     "plan_type": "free_api_limits",
     "use_cases": [
+      "research",
       "coding",
       "api"
     ],
@@ -11369,8 +11871,8 @@
     "section": "creative",
     "plan_type": "paid_discount",
     "use_cases": [
-      "image",
-      "research"
+      "research",
+      "image"
     ],
     "audiences": [],
     "benefit_en": "Save 30% with an annual plan.",
@@ -11394,8 +11896,8 @@
     "section": "coding",
     "plan_type": "paid_discount",
     "use_cases": [
-      "coding",
-      "research"
+      "research",
+      "coding"
     ],
     "audiences": [],
     "benefit_en": "Brilliant offers 30% off annual Individual plans during its Black Friday promotion.",
@@ -11419,6 +11921,7 @@
     "section": "creative",
     "plan_type": "permanent_free_tier",
     "use_cases": [
+      "research",
       "image"
     ],
     "audiences": [],
@@ -11468,8 +11971,8 @@
     "section": "coding",
     "plan_type": "paid_discount",
     "use_cases": [
-      "coding",
-      "image"
+      "image",
+      "coding"
     ],
     "audiences": [],
     "benefit_en": "Butternut offers 25% off on annual billing as listed on its official pricing page.",
@@ -11493,8 +11996,8 @@
     "section": "creative",
     "plan_type": "free_api_limits",
     "use_cases": [
-      "voice",
       "api",
+      "voice",
       "image",
       "video"
     ],
@@ -11790,8 +12293,8 @@
     "section": "student",
     "plan_type": "free_credits",
     "use_cases": [
-      "research",
-      "chat"
+      "chat",
+      "research"
     ],
     "audiences": [
       "students",
@@ -11818,9 +12321,9 @@
     "section": "llm_api",
     "plan_type": "free_credits",
     "use_cases": [
+      "chat",
       "api",
-      "coding",
-      "chat"
+      "coding"
     ],
     "audiences": [
       "developers",
@@ -11871,8 +12374,8 @@
     "section": "infra",
     "plan_type": "permanent_free_tier",
     "use_cases": [
-      "research",
-      "chat"
+      "chat",
+      "research"
     ],
     "audiences": [],
     "benefit_en": "ChatPDF publishes a $0 Free plan on its official pricing page.",
@@ -11924,6 +12427,7 @@
     "section": "llm_api",
     "plan_type": "free_api_limits",
     "use_cases": [
+      "cloud",
       "coding",
       "api"
     ],
@@ -11977,7 +12481,9 @@
     "provider": "Civo",
     "section": "startup",
     "plan_type": "free_credits",
-    "use_cases": [],
+    "use_cases": [
+      "cloud"
+    ],
     "audiences": [
       "startups"
     ],
@@ -12029,8 +12535,8 @@
     "section": "coding",
     "plan_type": "free_credits",
     "use_cases": [
-      "coding",
       "chat",
+      "coding",
       "research"
     ],
     "audiences": [
@@ -12085,9 +12591,9 @@
     "section": "startup",
     "plan_type": "startup_credits",
     "use_cases": [
+      "chat",
       "coding",
-      "api",
-      "chat"
+      "api"
     ],
     "audiences": [],
     "benefit_en": "Eligible startups joining Anthropic's Claude for Startups program can access up to $45,000 in partner discounts and credits.",
@@ -12197,8 +12703,8 @@
     "section": "llm_api",
     "plan_type": "free_credits",
     "use_cases": [
-      "coding",
-      "api"
+      "api",
+      "coding"
     ],
     "audiences": [
       "teams",
@@ -12225,9 +12731,9 @@
     "section": "llm_api",
     "plan_type": "paid_discount",
     "use_cases": [
+      "api",
       "coding",
-      "chat",
-      "api"
+      "chat"
     ],
     "audiences": [
       "developers",
@@ -12306,8 +12812,8 @@
     "section": "coding",
     "plan_type": "paid_discount",
     "use_cases": [
-      "video",
       "voice",
+      "video",
       "coding"
     ],
     "audiences": [
@@ -12516,6 +13022,7 @@
     "section": "student",
     "plan_type": "student_access",
     "use_cases": [
+      "chat",
       "coding"
     ],
     "audiences": [
@@ -12569,6 +13076,7 @@
     "section": "llm_api",
     "plan_type": "permanent_free_tier",
     "use_cases": [
+      "chat",
       "api",
       "coding"
     ],
@@ -12700,6 +13208,7 @@
     "section": "llm_api",
     "plan_type": "paid_discount",
     "use_cases": [
+      "cloud",
       "coding",
       "api"
     ],
@@ -12753,8 +13262,8 @@
     "section": "infra",
     "plan_type": "paid_discount",
     "use_cases": [
-      "chat",
-      "research"
+      "research",
+      "chat"
     ],
     "audiences": [
       "creators",
@@ -12781,8 +13290,8 @@
     "section": "llm_api",
     "plan_type": "paid_discount",
     "use_cases": [
-      "api",
-      "coding"
+      "coding",
+      "api"
     ],
     "audiences": [
       "developers",
@@ -12809,6 +13318,7 @@
     "section": "startup",
     "plan_type": "startup_credits",
     "use_cases": [
+      "cloud",
       "coding"
     ],
     "audiences": [
@@ -12835,8 +13345,8 @@
     "section": "coding",
     "plan_type": "free_trial",
     "use_cases": [
-      "coding",
-      "research"
+      "research",
+      "coding"
     ],
     "audiences": [],
     "benefit_en": "Coursera Plus offers a 7-day free trial for new users plus a limited-time 40% annual discount through November 30, 2026.",
@@ -12860,8 +13370,8 @@
     "section": "infra",
     "plan_type": "paid_discount",
     "use_cases": [
-      "chat",
-      "research"
+      "research",
+      "chat"
     ],
     "audiences": [
       "creators",
@@ -13022,8 +13532,8 @@
     "section": "llm_api",
     "plan_type": "free_api_limits",
     "use_cases": [
-      "api",
-      "coding"
+      "coding",
+      "api"
     ],
     "audiences": [
       "developers",
@@ -13105,6 +13615,7 @@
     "section": "infra",
     "plan_type": "free_trial",
     "use_cases": [
+      "research",
       "chat"
     ],
     "audiences": [],
@@ -13142,6 +13653,32 @@
     "official_url": "https://www.dabblewriter.com/pricing",
     "details_url_en": "https://aiymao.com/products/dabble-black-friday-2026/",
     "details_url_zh": "https://aiymao.com/zh/products/dabble-black-friday-2026/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "dahl-inference-free-tokens",
+    "name": "Dahl Inference 100M Free Tokens",
+    "name_zh": "Dahl Inference 100M Free Tokens",
+    "provider": "Dahl Inference",
+    "section": "llm_api",
+    "plan_type": "free_api_limits",
+    "use_cases": [
+      "api"
+    ],
+    "audiences": [
+      "developers"
+    ],
+    "benefit_en": "First 100M tokens free on OpenAI-compatible open-model API",
+    "benefit_zh": "赠送额度（已核验官方条款）",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_amount_checked",
+    "checked_at": "2026-11-30",
+    "official_url": "https://inference.dahl.global/",
+    "details_url_en": "https://aiymao.com/products/dahl-inference-free-tokens/",
+    "details_url_zh": "https://aiymao.com/zh/products/dahl-inference-free-tokens/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -13232,8 +13769,8 @@
     "section": "startup",
     "plan_type": "paid_discount",
     "use_cases": [
-      "api",
-      "research"
+      "research",
+      "api"
     ],
     "audiences": [
       "startups",
@@ -13253,6 +13790,32 @@
     "has_setup_steps": false
   },
   {
+    "slug": "deapi-free-signup-credits",
+    "name": "deAPI Free Signup Credits",
+    "name_zh": "deAPI Free Signup Credits",
+    "provider": "deAPI",
+    "section": "llm_api",
+    "plan_type": "free_api_limits",
+    "use_cases": [
+      "api"
+    ],
+    "audiences": [
+      "developers"
+    ],
+    "benefit_en": "$5 free API credits across 100+ multimodal models · card verification required",
+    "benefit_zh": "赠送额度（已核验官方条款）",
+    "card_required": "yes",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_amount_checked",
+    "checked_at": "2026-11-30",
+    "official_url": "https://deapi.ai/",
+    "details_url_en": "https://aiymao.com/products/deapi-free-signup-credits/",
+    "details_url_zh": "https://aiymao.com/zh/products/deapi-free-signup-credits/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "decktopus-ai-black-friday-2026",
     "name": "Decktopus AI",
     "name_zh": "Decktopus AI",
@@ -13260,6 +13823,7 @@
     "section": "creative",
     "plan_type": "paid_discount",
     "use_cases": [
+      "research",
       "image",
       "chat"
     ],
@@ -13317,8 +13881,8 @@
     "section": "llm_api",
     "plan_type": "paid_discount",
     "use_cases": [
-      "coding",
-      "api"
+      "api",
+      "coding"
     ],
     "audiences": [],
     "benefit_en": "DeepInfra offers a limited-time 51% discount on selected models including DeepSeek-V4.1-Flash-1017 (card or prepay required).",
@@ -13342,6 +13906,7 @@
     "section": "voice",
     "plan_type": "free_trial",
     "use_cases": [
+      "research",
       "voice",
       "api",
       "chat"
@@ -13422,8 +13987,8 @@
     "section": "llm_api",
     "plan_type": "paid_discount",
     "use_cases": [
-      "coding",
       "api",
+      "coding",
       "chat"
     ],
     "audiences": [],
@@ -13463,6 +14028,30 @@
     "details_url_en": "https://aiymao.com/products/deepseek-voice-api-deal-2026/",
     "details_url_zh": "https://aiymao.com/zh/products/deepseek-voice-api-deal-2026/",
     "models_count": 2,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "descript-bonus-ai-credits",
+    "name": "Descript",
+    "name_zh": "Descript",
+    "provider": "Descript",
+    "section": "creative",
+    "plan_type": "paid_discount",
+    "use_cases": [
+      "video"
+    ],
+    "audiences": [],
+    "benefit_en": "Annual Creator includes 1,000 bonus AI credits and annual Business includes 1,500. Bonus credits last 12 months.",
+    "benefit_zh": "Creator 年付额外赠送 1,000 AI 积分，Business 年付额外赠送 1,500 AI 积分。赠送积分有效期为 12 个月。",
+    "card_required": "yes",
+    "payment_required": "yes",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-11-30",
+    "official_url": "https://www.descript.com/pricing",
+    "details_url_en": "https://aiymao.com/products/descript-bonus-ai-credits/",
+    "details_url_zh": "https://aiymao.com/zh/products/descript-bonus-ai-credits/",
+    "models_count": 0,
     "has_setup_steps": false
   },
   {
@@ -13631,8 +14220,8 @@
     "section": "llm_api",
     "plan_type": "permanent_free_tier",
     "use_cases": [
-      "api",
-      "coding"
+      "coding",
+      "api"
     ],
     "audiences": [
       "developers",
@@ -13659,8 +14248,8 @@
     "section": "llm_api",
     "plan_type": "paid_discount",
     "use_cases": [
-      "api",
-      "coding"
+      "coding",
+      "api"
     ],
     "audiences": [
       "developers",
@@ -13764,8 +14353,8 @@
     "section": "creative",
     "plan_type": "paid_discount",
     "use_cases": [
-      "video",
-      "image"
+      "image",
+      "video"
     ],
     "audiences": [
       "creators"
@@ -13840,6 +14429,7 @@
     "section": "infra",
     "plan_type": "paid_discount",
     "use_cases": [
+      "research",
       "chat"
     ],
     "audiences": [
@@ -13892,8 +14482,8 @@
     "section": "creative",
     "plan_type": "paid_discount",
     "use_cases": [
-      "image",
-      "video"
+      "video",
+      "image"
     ],
     "audiences": [
       "creators"
@@ -13919,6 +14509,7 @@
     "section": "startup",
     "plan_type": "startup_credits",
     "use_cases": [
+      "cloud",
       "coding",
       "api"
     ],
@@ -13971,6 +14562,7 @@
     "section": "infra",
     "plan_type": "paid_discount",
     "use_cases": [
+      "research",
       "chat"
     ],
     "audiences": [],
@@ -14258,8 +14850,8 @@
     "section": "student",
     "plan_type": "paid_discount",
     "use_cases": [
-      "chat",
       "voice",
+      "chat",
       "coding"
     ],
     "audiences": [
@@ -14288,8 +14880,8 @@
     "section": "student",
     "plan_type": "paid_discount",
     "use_cases": [
-      "chat",
-      "voice"
+      "voice",
+      "chat"
     ],
     "audiences": [
       "general",
@@ -14316,8 +14908,8 @@
     "section": "llm_api",
     "plan_type": "free_trial",
     "use_cases": [
-      "coding",
-      "api"
+      "api",
+      "coding"
     ],
     "audiences": [],
     "benefit_en": "EvalShip offers a 7-day free trial on its official pricing page.",
@@ -14392,8 +14984,8 @@
     "section": "coding",
     "plan_type": "paid_discount",
     "use_cases": [
-      "coding",
-      "research"
+      "research",
+      "coding"
     ],
     "audiences": [],
     "benefit_en": "Excelmatic offers 17% off on annual billing as listed on its official pricing page.",
@@ -14417,6 +15009,7 @@
     "section": "startup",
     "plan_type": "free_credits",
     "use_cases": [
+      "cloud",
       "coding"
     ],
     "audiences": [
@@ -14443,6 +15036,7 @@
     "section": "startup",
     "plan_type": "paid_discount",
     "use_cases": [
+      "research",
       "chat",
       "api"
     ],
@@ -14698,8 +15292,8 @@
     "section": "llm_api",
     "plan_type": "paid_discount",
     "use_cases": [
-      "coding",
-      "api"
+      "api",
+      "coding"
     ],
     "audiences": [],
     "benefit_en": "Fireworks AI discounts batch/async jobs by 50% on input and output tokens and offers 50% off Spot/best-effort inference.",
@@ -14829,8 +15423,8 @@
     "section": "coding",
     "plan_type": "paid_discount",
     "use_cases": [
-      "chat",
       "coding",
+      "chat",
       "image",
       "video"
     ],
@@ -14939,6 +15533,7 @@
     "section": "llm_api",
     "plan_type": "permanent_free_tier",
     "use_cases": [
+      "cloud",
       "coding",
       "api"
     ],
@@ -15127,6 +15722,7 @@
     "section": "infra",
     "plan_type": "paid_discount",
     "use_cases": [
+      "research",
       "chat"
     ],
     "audiences": [],
@@ -15229,8 +15825,8 @@
     "section": "creative",
     "plan_type": "paid_discount",
     "use_cases": [
-      "image",
       "video",
+      "image",
       "voice",
       "api"
     ],
@@ -15339,8 +15935,8 @@
     "section": "llm_api",
     "plan_type": "paid_discount",
     "use_cases": [
-      "api",
-      "coding"
+      "coding",
+      "api"
     ],
     "audiences": [
       "developers",
@@ -15367,9 +15963,9 @@
     "section": "creative",
     "plan_type": "paid_discount",
     "use_cases": [
+      "video",
       "research",
-      "api",
-      "video"
+      "api"
     ],
     "audiences": [
       "developers",
@@ -15476,6 +16072,7 @@
     "section": "infra",
     "plan_type": "paid_discount",
     "use_cases": [
+      "research",
       "chat"
     ],
     "audiences": [
@@ -15607,10 +16204,10 @@
     "section": "coding",
     "plan_type": "paid_discount",
     "use_cases": [
+      "cloud",
       "chat",
       "coding",
-      "image",
-      "video"
+      "image"
     ],
     "audiences": [
       "general",
@@ -15635,9 +16232,10 @@
     "name": "Google AI Pro",
     "name_zh": "Google AI Pro",
     "provider": "Google",
-    "section": "infra",
+    "section": "creative",
     "plan_type": "paid_discount",
     "use_cases": [
+      "image",
       "chat"
     ],
     "audiences": [
@@ -15664,6 +16262,7 @@
     "section": "llm_api",
     "plan_type": "free_credits",
     "use_cases": [
+      "cloud",
       "api",
       "coding",
       "chat"
@@ -15693,6 +16292,7 @@
     "section": "startup",
     "plan_type": "free_trial",
     "use_cases": [
+      "cloud",
       "coding",
       "api"
     ],
@@ -15777,8 +16377,8 @@
     "section": "creative",
     "plan_type": "paid_discount",
     "use_cases": [
-      "image",
-      "video"
+      "video",
+      "image"
     ],
     "audiences": [
       "creators"
@@ -15855,6 +16455,7 @@
     "section": "infra",
     "plan_type": "permanent_free_tier",
     "use_cases": [
+      "research",
       "chat"
     ],
     "audiences": [],
@@ -15879,8 +16480,8 @@
     "section": "infra",
     "plan_type": "paid_discount",
     "use_cases": [
-      "chat",
-      "research"
+      "research",
+      "chat"
     ],
     "audiences": [
       "everyone",
@@ -15907,8 +16508,8 @@
     "section": "startup",
     "plan_type": "startup_credits",
     "use_cases": [
-      "chat",
-      "voice"
+      "voice",
+      "chat"
     ],
     "audiences": [
       "startups",
@@ -16038,6 +16639,7 @@
     "section": "startup",
     "plan_type": "startup_credits",
     "use_cases": [
+      "cloud",
       "api",
       "coding"
     ],
@@ -16094,6 +16696,7 @@
     "section": "infra",
     "plan_type": "permanent_free_tier",
     "use_cases": [
+      "cloud",
       "coding",
       "api"
     ],
@@ -16199,8 +16802,8 @@
     "section": "startup",
     "plan_type": "paid_discount",
     "use_cases": [
-      "chat",
-      "voice"
+      "voice",
+      "chat"
     ],
     "audiences": [
       "teams",
@@ -16227,8 +16830,8 @@
     "section": "creative",
     "plan_type": "paid_discount",
     "use_cases": [
-      "api",
       "image",
+      "api",
       "video",
       "voice"
     ],
@@ -16366,6 +16969,7 @@
     "section": "startup",
     "plan_type": "paid_discount",
     "use_cases": [
+      "cloud",
       "coding",
       "image"
     ],
@@ -16422,6 +17026,7 @@
     "section": "infra",
     "plan_type": "paid_discount",
     "use_cases": [
+      "research",
       "chat"
     ],
     "audiences": [
@@ -16576,9 +17181,9 @@
     "section": "llm_api",
     "plan_type": "free_credits",
     "use_cases": [
+      "api",
       "chat",
-      "coding",
-      "api"
+      "coding"
     ],
     "audiences": [
       "developers",
@@ -16715,8 +17320,8 @@
     "section": "creative",
     "plan_type": "paid_discount",
     "use_cases": [
-      "image",
-      "video"
+      "video",
+      "image"
     ],
     "audiences": [
       "creators"
@@ -16742,8 +17347,8 @@
     "section": "infra",
     "plan_type": "permanent_free_tier",
     "use_cases": [
-      "chat",
-      "research"
+      "research",
+      "chat"
     ],
     "audiences": [],
     "benefit_en": "Immersive Translate is free to use with higher daily quotas upon signup, and Pro provides up to 50M monthly tokens.",
@@ -16767,9 +17372,9 @@
     "section": "startup",
     "plan_type": "free_credits",
     "use_cases": [
+      "coding",
       "api",
-      "research",
-      "coding"
+      "research"
     ],
     "audiences": [
       "developers",
@@ -16959,7 +17564,9 @@
     "provider": "IONOS",
     "section": "startup",
     "plan_type": "free_trial",
-    "use_cases": [],
+    "use_cases": [
+      "cloud"
+    ],
     "audiences": [
       "startups"
     ],
@@ -16984,6 +17591,7 @@
     "section": "infra",
     "plan_type": "paid_discount",
     "use_cases": [
+      "research",
       "chat"
     ],
     "audiences": [],
@@ -17008,6 +17616,7 @@
     "section": "creative",
     "plan_type": "free_trial",
     "use_cases": [
+      "research",
       "chat",
       "image"
     ],
@@ -17270,8 +17879,8 @@
     "section": "infra",
     "plan_type": "paid_discount",
     "use_cases": [
-      "chat",
-      "research"
+      "research",
+      "chat"
     ],
     "audiences": [
       "everyone",
@@ -17323,8 +17932,8 @@
     "section": "creative",
     "plan_type": "paid_discount",
     "use_cases": [
-      "image",
-      "video"
+      "video",
+      "image"
     ],
     "audiences": [],
     "benefit_en": "Keyla offers 42% off as listed on its official pricing page.",
@@ -17400,8 +18009,8 @@
     "section": "coding",
     "plan_type": "permanent_free_tier",
     "use_cases": [
-      "coding",
-      "api"
+      "api",
+      "coding"
     ],
     "audiences": [
       "developers"
@@ -17451,6 +18060,7 @@
     "section": "llm_api",
     "plan_type": "free_api_limits",
     "use_cases": [
+      "chat",
       "api",
       "research"
     ],
@@ -17734,6 +18344,7 @@
     "section": "startup",
     "plan_type": "permanent_free_tier",
     "use_cases": [
+      "cloud",
       "coding"
     ],
     "audiences": [
@@ -17749,6 +18360,31 @@
     "official_url": "https://www.koyeb.com/docs/faqs/pricing",
     "details_url_en": "https://aiymao.com/products/koyeb-free-tier/",
     "details_url_zh": "https://aiymao.com/zh/products/koyeb-free-tier/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "krisp-free-api-credits",
+    "name": "Krisp",
+    "name_zh": "Krisp",
+    "provider": "Krisp",
+    "section": "voice",
+    "plan_type": "free_credits",
+    "use_cases": [
+      "api",
+      "voice"
+    ],
+    "audiences": [],
+    "benefit_en": "Every new account gets USD $30 in free API credits, valid for 12 months, for Voice Isolation and Voice Translation.",
+    "benefit_zh": "每个新账号免费获得 30 美元 API 额度，有效期为 12 个月，可用于语音隔离和语音翻译 API。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-11-30",
+    "official_url": "https://krisp.ai/pricing/",
+    "details_url_en": "https://aiymao.com/products/krisp-free-api-credits/",
+    "details_url_zh": "https://aiymao.com/zh/products/krisp-free-api-credits/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -17812,8 +18448,8 @@
     "section": "creative",
     "plan_type": "paid_discount",
     "use_cases": [
-      "image",
-      "video"
+      "video",
+      "image"
     ],
     "audiences": [
       "creators",
@@ -17894,7 +18530,9 @@
     "provider": "Lambda",
     "section": "student",
     "plan_type": "student_access",
-    "use_cases": [],
+    "use_cases": [
+      "cloud"
+    ],
     "audiences": [
       "startups",
       "students"
@@ -17946,6 +18584,7 @@
     "section": "llm_api",
     "plan_type": "paid_discount",
     "use_cases": [
+      "research",
       "chat",
       "api"
     ],
@@ -18003,6 +18642,7 @@
     "section": "llm_api",
     "plan_type": "paid_discount",
     "use_cases": [
+      "research",
       "coding",
       "api"
     ],
@@ -18188,8 +18828,8 @@
     "section": "startup",
     "plan_type": "startup_credits",
     "use_cases": [
-      "api",
-      "research"
+      "research",
+      "api"
     ],
     "audiences": [
       "startups",
@@ -18216,6 +18856,7 @@
     "section": "infra",
     "plan_type": "paid_discount",
     "use_cases": [
+      "research",
       "chat"
     ],
     "audiences": [
@@ -18243,8 +18884,8 @@
     "section": "startup",
     "plan_type": "free_credits",
     "use_cases": [
-      "api",
-      "research"
+      "research",
+      "api"
     ],
     "audiences": [
       "developers",
@@ -18322,6 +18963,7 @@
     "section": "startup",
     "plan_type": "startup_credits",
     "use_cases": [
+      "cloud",
       "voice",
       "video",
       "api"
@@ -18405,9 +19047,9 @@
     "section": "coding",
     "plan_type": "permanent_free_tier",
     "use_cases": [
+      "voice",
       "chat",
-      "coding",
-      "voice"
+      "coding"
     ],
     "audiences": [
       "developers",
@@ -18456,9 +19098,10 @@
     "name": "LogicBalls",
     "name_zh": "LogicBalls",
     "provider": "LogicBalls",
-    "section": "infra",
+    "section": "creative",
     "plan_type": "paid_discount",
     "use_cases": [
+      "image",
       "chat",
       "research"
     ],
@@ -18723,6 +19366,7 @@
     "section": "infra",
     "plan_type": "paid_discount",
     "use_cases": [
+      "research",
       "chat"
     ],
     "audiences": [],
@@ -18829,6 +19473,7 @@
     "section": "llm_api",
     "plan_type": "free_credits",
     "use_cases": [
+      "coding",
       "api"
     ],
     "audiences": [
@@ -18912,6 +19557,7 @@
     "section": "infra",
     "plan_type": "permanent_free_tier",
     "use_cases": [
+      "research",
       "chat"
     ],
     "audiences": [],
@@ -19120,8 +19766,8 @@
     "section": "voice",
     "plan_type": "paid_discount",
     "use_cases": [
-      "voice",
-      "chat"
+      "chat",
+      "voice"
     ],
     "audiences": [
       "teams",
@@ -19333,8 +19979,8 @@
     "section": "coding",
     "plan_type": "paid_discount",
     "use_cases": [
-      "coding",
-      "voice"
+      "voice",
+      "coding"
     ],
     "audiences": [
       "developers",
@@ -19443,6 +20089,7 @@
     "section": "llm_api",
     "plan_type": "free_credits",
     "use_cases": [
+      "cloud",
       "coding",
       "api"
     ],
@@ -19468,8 +20115,8 @@
     "section": "student",
     "plan_type": "paid_discount",
     "use_cases": [
-      "chat",
-      "voice"
+      "voice",
+      "chat"
     ],
     "audiences": [
       "students",
@@ -19594,9 +20241,10 @@
     "name": "MiniMax Open Platform",
     "name_zh": "MiniMax 开放平台",
     "provider": "MiniMax",
-    "section": "llm_api",
+    "section": "creative",
     "plan_type": "paid_discount",
     "use_cases": [
+      "image",
       "api",
       "chat"
     ],
@@ -19624,8 +20272,8 @@
     "section": "coding",
     "plan_type": "permanent_free_tier",
     "use_cases": [
-      "coding",
-      "research"
+      "research",
+      "coding"
     ],
     "audiences": [
       "developers",
@@ -19677,6 +20325,7 @@
     "section": "coding",
     "plan_type": "permanent_free_tier",
     "use_cases": [
+      "research",
       "image",
       "coding"
     ],
@@ -19702,9 +20351,9 @@
     "section": "student",
     "plan_type": "student_access",
     "use_cases": [
+      "chat",
       "coding",
-      "api",
-      "chat"
+      "api"
     ],
     "audiences": [
       "students"
@@ -19730,6 +20379,7 @@
     "section": "llm_api",
     "plan_type": "free_credits",
     "use_cases": [
+      "cloud",
       "api",
       "coding"
     ],
@@ -19837,6 +20487,7 @@
     "section": "student",
     "plan_type": "student_access",
     "use_cases": [
+      "cloud",
       "coding",
       "api"
     ],
@@ -19854,6 +20505,34 @@
     "official_url": "https://www.mongodb.com/students",
     "details_url_en": "https://aiymao.com/products/mongodb-student-offer/",
     "details_url_zh": "https://aiymao.com/zh/products/mongodb-student-offer/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "morph-startup-credits",
+    "name": "Morph Startup Credits",
+    "name_zh": "Morph Startup Credits",
+    "provider": "Morph",
+    "section": "startup",
+    "plan_type": "startup_credits",
+    "use_cases": [
+      "api",
+      "coding"
+    ],
+    "audiences": [
+      "startups",
+      "developers"
+    ],
+    "benefit_en": "Up to $1,000 in Morph API credits for early-stage startups",
+    "benefit_zh": "初创企业计划（已核验官方条款）",
+    "card_required": "yes",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_amount_checked",
+    "checked_at": "2026-11-30",
+    "official_url": "https://www.morphllm.com/startups",
+    "details_url_en": "https://aiymao.com/products/morph-startup-credits/",
+    "details_url_zh": "https://aiymao.com/zh/products/morph-startup-credits/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -19891,8 +20570,8 @@
     "section": "creative",
     "plan_type": "paid_discount",
     "use_cases": [
-      "api",
-      "image"
+      "image",
+      "api"
     ],
     "audiences": [
       "developers",
@@ -20183,6 +20862,7 @@
     "section": "startup",
     "plan_type": "startup_credits",
     "use_cases": [
+      "cloud",
       "api",
       "coding"
     ],
@@ -20211,6 +20891,7 @@
     "section": "startup",
     "plan_type": "startup_credits",
     "use_cases": [
+      "cloud",
       "coding",
       "api"
     ],
@@ -20238,8 +20919,8 @@
     "section": "creative",
     "plan_type": "paid_discount",
     "use_cases": [
-      "chat",
-      "image"
+      "image",
+      "chat"
     ],
     "audiences": [
       "creators",
@@ -20294,6 +20975,7 @@
     "section": "student",
     "plan_type": "student_access",
     "use_cases": [
+      "cloud",
       "coding"
     ],
     "audiences": [
@@ -20321,8 +21003,8 @@
     "section": "creative",
     "plan_type": "paid_discount",
     "use_cases": [
-      "image",
-      "video"
+      "video",
+      "image"
     ],
     "audiences": [
       "creators"
@@ -20376,6 +21058,7 @@
     "section": "startup",
     "plan_type": "permanent_free_tier",
     "use_cases": [
+      "cloud",
       "coding"
     ],
     "audiences": [
@@ -20594,8 +21277,8 @@
     "section": "llm_api",
     "plan_type": "paid_discount",
     "use_cases": [
-      "api",
-      "coding"
+      "coding",
+      "api"
     ],
     "audiences": [
       "developers"
@@ -20673,7 +21356,9 @@
     "provider": "Oracle",
     "section": "startup",
     "plan_type": "free_trial",
-    "use_cases": [],
+    "use_cases": [
+      "cloud"
+    ],
     "audiences": [
       "startups"
     ],
@@ -20862,6 +21547,7 @@
     "section": "llm_api",
     "plan_type": "free_api_limits",
     "use_cases": [
+      "cloud",
       "api"
     ],
     "audiences": [
@@ -20912,6 +21598,7 @@
     "section": "coding",
     "plan_type": "paid_discount",
     "use_cases": [
+      "cloud",
       "coding"
     ],
     "audiences": [],
@@ -21119,6 +21806,7 @@
     "section": "startup",
     "plan_type": "startup_credits",
     "use_cases": [
+      "cloud",
       "api",
       "coding"
     ],
@@ -21277,6 +21965,7 @@
     "section": "creative",
     "plan_type": "paid_discount",
     "use_cases": [
+      "video",
       "image"
     ],
     "audiences": [],
@@ -21529,30 +22218,6 @@
     "has_setup_steps": false
   },
   {
-    "slug": "poppy-ai-black-friday-2026",
-    "name": "Poppy AI",
-    "name_zh": "Poppy AI",
-    "provider": "Poppy AI",
-    "section": "infra",
-    "plan_type": "paid_discount",
-    "use_cases": [
-      "chat"
-    ],
-    "audiences": [],
-    "benefit_en": "Save 50% ($1,500) on Creator for Life in the Black Friday sale. Pay once for lifetime access with usage that refills monthly.",
-    "benefit_zh": "黑五期间，Creator 终身方案五折，立减 1,500 美元。一次付费，使用额度每月刷新。",
-    "card_required": "unknown",
-    "payment_required": "yes",
-    "reset_bucket": "none",
-    "verification": "official_checked",
-    "checked_at": "2026-11-29",
-    "official_url": "https://getpoppy.ai/black-friday",
-    "details_url_en": "https://aiymao.com/products/poppy-ai-black-friday-2026/",
-    "details_url_zh": "https://aiymao.com/zh/products/poppy-ai-black-friday-2026/",
-    "models_count": 0,
-    "has_setup_steps": false
-  },
-  {
     "slug": "posthog-startup-program",
     "name": "PostHog Startup Program",
     "name_zh": "PostHog Startup Program",
@@ -21560,6 +22225,7 @@
     "section": "startup",
     "plan_type": "startup_credits",
     "use_cases": [
+      "cloud",
       "coding",
       "api"
     ],
@@ -21643,8 +22309,8 @@
     "section": "creative",
     "plan_type": "paid_discount",
     "use_cases": [
-      "api",
       "image",
+      "api",
       "video"
     ],
     "audiences": [
@@ -21672,6 +22338,7 @@
     "section": "llm_api",
     "plan_type": "paid_discount",
     "use_cases": [
+      "cloud",
       "coding",
       "api"
     ],
@@ -21697,6 +22364,7 @@
     "section": "student",
     "plan_type": "permanent_free_tier",
     "use_cases": [
+      "research",
       "chat",
       "image"
     ],
@@ -21725,6 +22393,7 @@
     "section": "startup",
     "plan_type": "paid_discount",
     "use_cases": [
+      "research",
       "video",
       "image"
     ],
@@ -21938,6 +22607,7 @@
     "section": "infra",
     "plan_type": "paid_discount",
     "use_cases": [
+      "research",
       "chat"
     ],
     "audiences": [
@@ -21988,8 +22658,8 @@
     "section": "infra",
     "plan_type": "paid_discount",
     "use_cases": [
-      "chat",
-      "research"
+      "research",
+      "chat"
     ],
     "audiences": [
       "creators",
@@ -22408,6 +23078,7 @@
     "section": "startup",
     "plan_type": "paid_discount",
     "use_cases": [
+      "chat",
       "research"
     ],
     "audiences": [
@@ -22459,8 +23130,8 @@
     "section": "creative",
     "plan_type": "paid_discount",
     "use_cases": [
-      "voice",
-      "video"
+      "video",
+      "voice"
     ],
     "audiences": [],
     "benefit_en": "Rask AI offers a 7-day free trial plus Black November annual savings up to 33% on AI video translation and dubbing.",
@@ -22484,8 +23155,8 @@
     "section": "coding",
     "plan_type": "paid_discount",
     "use_cases": [
-      "chat",
-      "coding"
+      "coding",
+      "chat"
     ],
     "audiences": [
       "developers",
@@ -22513,6 +23184,7 @@
     "section": "startup",
     "plan_type": "paid_discount",
     "use_cases": [
+      "research",
       "chat"
     ],
     "audiences": [
@@ -22540,8 +23212,8 @@
     "section": "creative",
     "plan_type": "paid_discount",
     "use_cases": [
-      "image",
-      "video"
+      "video",
+      "image"
     ],
     "audiences": [
       "creators",
@@ -22645,8 +23317,8 @@
     "section": "llm_api",
     "plan_type": "free_credits",
     "use_cases": [
-      "api",
-      "research"
+      "research",
+      "api"
     ],
     "audiences": [
       "developers",
@@ -22673,6 +23345,7 @@
     "section": "infra",
     "plan_type": "paid_discount",
     "use_cases": [
+      "research",
       "chat"
     ],
     "audiences": [
@@ -22896,8 +23569,8 @@
     "section": "llm_api",
     "plan_type": "paid_discount",
     "use_cases": [
-      "coding",
-      "api"
+      "api",
+      "coding"
     ],
     "audiences": [],
     "benefit_en": "1,000+ models at a 0% fee, up to 50% off with credits.",
@@ -23025,6 +23698,7 @@
     "section": "infra",
     "plan_type": "paid_discount",
     "use_cases": [
+      "research",
       "chat"
     ],
     "audiences": [],
@@ -23049,6 +23723,7 @@
     "section": "infra",
     "plan_type": "paid_discount",
     "use_cases": [
+      "research",
       "chat"
     ],
     "audiences": [],
@@ -23126,6 +23801,7 @@
     "section": "startup",
     "plan_type": "startup_credits",
     "use_cases": [
+      "cloud",
       "image",
       "video",
       "api"
@@ -23179,9 +23855,9 @@
     "section": "startup",
     "plan_type": "startup_credits",
     "use_cases": [
+      "voice",
       "image",
-      "video",
-      "voice"
+      "video"
     ],
     "audiences": [
       "startups",
@@ -23208,10 +23884,10 @@
     "section": "coding",
     "plan_type": "paid_discount",
     "use_cases": [
+      "video",
       "chat",
       "coding",
-      "image",
-      "video"
+      "image"
     ],
     "audiences": [
       "creators",
@@ -23499,6 +24175,7 @@
     "section": "startup",
     "plan_type": "startup_credits",
     "use_cases": [
+      "research",
       "api",
       "coding"
     ],
@@ -23527,6 +24204,7 @@
     "section": "infra",
     "plan_type": "permanent_free_tier",
     "use_cases": [
+      "chat",
       "api",
       "coding"
     ],
@@ -23554,9 +24232,9 @@
     "section": "voice",
     "plan_type": "free_api_limits",
     "use_cases": [
+      "voice",
       "api",
-      "chat",
-      "voice"
+      "chat"
     ],
     "audiences": [
       "developers",
@@ -23583,8 +24261,8 @@
     "section": "startup",
     "plan_type": "paid_discount",
     "use_cases": [
-      "chat",
-      "research"
+      "research",
+      "chat"
     ],
     "audiences": [
       "teams",
@@ -23611,8 +24289,8 @@
     "section": "infra",
     "plan_type": "paid_discount",
     "use_cases": [
-      "chat",
-      "research"
+      "research",
+      "chat"
     ],
     "audiences": [
       "general",
@@ -23772,9 +24450,9 @@
     "section": "coding",
     "plan_type": "paid_discount",
     "use_cases": [
+      "voice",
       "research",
-      "coding",
-      "voice"
+      "coding"
     ],
     "audiences": [
       "developers",
@@ -23802,6 +24480,7 @@
     "section": "creative",
     "plan_type": "paid_discount",
     "use_cases": [
+      "research",
       "image",
       "chat"
     ],
@@ -23913,8 +24592,8 @@
     "section": "creative",
     "plan_type": "paid_discount",
     "use_cases": [
-      "image",
-      "video"
+      "video",
+      "image"
     ],
     "audiences": [
       "creators"
@@ -24129,8 +24808,8 @@
     "section": "startup",
     "plan_type": "paid_discount",
     "use_cases": [
-      "chat",
-      "research"
+      "research",
+      "chat"
     ],
     "audiences": [
       "creators",
@@ -24257,8 +24936,8 @@
     "section": "creative",
     "plan_type": "free_api_limits",
     "use_cases": [
-      "api",
       "image",
+      "api",
       "voice"
     ],
     "audiences": [
@@ -24313,8 +24992,8 @@
     "section": "llm_api",
     "plan_type": "paid_discount",
     "use_cases": [
-      "coding",
-      "api"
+      "api",
+      "coding"
     ],
     "audiences": [],
     "benefit_en": "SiliconFlow China cuts API inference rates by 50% between 02:00 and 08:00 Beijing time (e.g., CNY 2.00 down to CNY 1.00).",
@@ -24365,8 +25044,8 @@
     "section": "creative",
     "plan_type": "paid_discount",
     "use_cases": [
-      "api",
-      "video"
+      "video",
+      "api"
     ],
     "audiences": [
       "developers",
@@ -24521,6 +25200,7 @@
     "section": "creative",
     "plan_type": "permanent_free_tier",
     "use_cases": [
+      "research",
       "image",
       "chat"
     ],
@@ -24546,6 +25226,7 @@
     "section": "startup",
     "plan_type": "paid_discount",
     "use_cases": [
+      "research",
       "chat",
       "api"
     ],
@@ -24574,8 +25255,8 @@
     "section": "llm_api",
     "plan_type": "free_api_limits",
     "use_cases": [
-      "coding",
-      "api"
+      "api",
+      "coding"
     ],
     "audiences": [
       "developers"
@@ -24601,8 +25282,8 @@
     "section": "startup",
     "plan_type": "paid_discount",
     "use_cases": [
-      "chat",
-      "research"
+      "research",
+      "chat"
     ],
     "audiences": [
       "teams",
@@ -24805,8 +25486,8 @@
     "section": "creative",
     "plan_type": "paid_discount",
     "use_cases": [
-      "api",
       "image",
+      "api",
       "video",
       "voice"
     ],
@@ -24891,6 +25572,7 @@
     "section": "startup",
     "plan_type": "paid_discount",
     "use_cases": [
+      "coding",
       "chat",
       "image"
     ],
@@ -24920,6 +25602,7 @@
     "section": "infra",
     "plan_type": "permanent_free_tier",
     "use_cases": [
+      "research",
       "chat"
     ],
     "audiences": [
@@ -24973,8 +25656,8 @@
     "section": "startup",
     "plan_type": "paid_discount",
     "use_cases": [
-      "chat",
-      "image"
+      "image",
+      "chat"
     ],
     "audiences": [
       "teams",
@@ -25083,8 +25766,8 @@
     "section": "infra",
     "plan_type": "paid_discount",
     "use_cases": [
-      "chat",
-      "research"
+      "research",
+      "chat"
     ],
     "audiences": [
       "creators",
@@ -25111,6 +25794,7 @@
     "section": "infra",
     "plan_type": "paid_discount",
     "use_cases": [
+      "research",
       "chat"
     ],
     "audiences": [
@@ -25271,8 +25955,8 @@
     "section": "student",
     "plan_type": "paid_discount",
     "use_cases": [
-      "chat",
-      "research"
+      "research",
+      "chat"
     ],
     "audiences": [
       "students",
@@ -25351,6 +26035,7 @@
     "section": "infra",
     "plan_type": "free_trial",
     "use_cases": [
+      "research",
       "chat"
     ],
     "audiences": [],
@@ -25400,8 +26085,8 @@
     "section": "startup",
     "plan_type": "startup_credits",
     "use_cases": [
-      "api",
-      "research"
+      "research",
+      "api"
     ],
     "audiences": [
       "startups",
@@ -25503,6 +26188,7 @@
     "section": "llm_api",
     "plan_type": "free_credits",
     "use_cases": [
+      "cloud",
       "api"
     ],
     "audiences": [
@@ -25557,6 +26243,7 @@
     "section": "creative",
     "plan_type": "paid_discount",
     "use_cases": [
+      "research",
       "image",
       "video"
     ],
@@ -25669,6 +26356,7 @@
     "section": "student",
     "plan_type": "student_access",
     "use_cases": [
+      "research",
       "api",
       "coding"
     ],
@@ -25829,8 +26517,8 @@
     "section": "coding",
     "plan_type": "paid_discount",
     "use_cases": [
-      "chat",
-      "coding"
+      "coding",
+      "chat"
     ],
     "audiences": [
       "developers",
@@ -25944,6 +26632,7 @@
     "section": "llm_api",
     "plan_type": "free_credits",
     "use_cases": [
+      "cloud",
       "api"
     ],
     "audiences": [
@@ -26105,8 +26794,8 @@
     "section": "llm_api",
     "plan_type": "permanent_free_tier",
     "use_cases": [
-      "api",
-      "research"
+      "research",
+      "api"
     ],
     "audiences": [
       "developers"
@@ -26132,6 +26821,7 @@
     "section": "startup",
     "plan_type": "free_trial",
     "use_cases": [
+      "cloud",
       "coding"
     ],
     "audiences": [
@@ -26231,8 +26921,8 @@
     "section": "student",
     "plan_type": "free_credits",
     "use_cases": [
-      "api",
-      "research"
+      "research",
+      "api"
     ],
     "audiences": [
       "developers",
@@ -26337,6 +27027,7 @@
     "section": "llm_api",
     "plan_type": "paid_discount",
     "use_cases": [
+      "cloud",
       "coding",
       "api"
     ],
@@ -26390,8 +27081,8 @@
     "section": "coding",
     "plan_type": "free_trial",
     "use_cases": [
-      "coding",
-      "api"
+      "api",
+      "coding"
     ],
     "audiences": [
       "developers"
@@ -26469,8 +27160,8 @@
     "section": "infra",
     "plan_type": "paid_discount",
     "use_cases": [
-      "chat",
-      "research"
+      "research",
+      "chat"
     ],
     "audiences": [
       "creators",
@@ -26521,8 +27212,8 @@
     "section": "infra",
     "plan_type": "free_trial",
     "use_cases": [
-      "api",
-      "research"
+      "research",
+      "api"
     ],
     "audiences": [
       "developers"
@@ -26603,6 +27294,7 @@
     "section": "coding",
     "plan_type": "paid_discount",
     "use_cases": [
+      "cloud",
       "coding"
     ],
     "audiences": [],
@@ -26708,9 +27400,10 @@
     "name": "VidFlux",
     "name_zh": "VidFlux",
     "provider": "VidFlux",
-    "section": "creative",
+    "section": "coding",
     "plan_type": "paid_discount",
     "use_cases": [
+      "coding",
       "video",
       "image"
     ],
@@ -26789,8 +27482,8 @@
     "section": "creative",
     "plan_type": "free_api_limits",
     "use_cases": [
-      "api",
-      "image"
+      "image",
+      "api"
     ],
     "audiences": [
       "developers"
@@ -27055,8 +27748,8 @@
     "section": "llm_api",
     "plan_type": "paid_discount",
     "use_cases": [
-      "coding",
-      "api"
+      "api",
+      "coding"
     ],
     "audiences": [
       "developers"
@@ -27163,8 +27856,8 @@
     "section": "llm_api",
     "plan_type": "paid_discount",
     "use_cases": [
-      "coding",
-      "api"
+      "api",
+      "coding"
     ],
     "audiences": [],
     "benefit_en": "Volcengine Ark low-priority online inference cuts input and output token rates to roughly 50% of standard online rates.",
@@ -27188,8 +27881,8 @@
     "section": "llm_api",
     "plan_type": "free_credits",
     "use_cases": [
-      "coding",
-      "api"
+      "api",
+      "coding"
     ],
     "audiences": [],
     "benefit_en": "First-time Volcengine Ark Managed Agents activation grants 30 free Agent runtime hours and 500 web_search calls, valid for 2 years.",
@@ -27268,8 +27961,8 @@
     "section": "infra",
     "plan_type": "free_api_limits",
     "use_cases": [
-      "coding",
       "api",
+      "coding",
       "research"
     ],
     "audiences": [],
@@ -27318,6 +28011,7 @@
     "section": "startup",
     "plan_type": "permanent_free_tier",
     "use_cases": [
+      "cloud",
       "api",
       "coding"
     ],
@@ -27345,6 +28039,7 @@
     "section": "startup",
     "plan_type": "free_credits",
     "use_cases": [
+      "cloud",
       "coding"
     ],
     "audiences": [
@@ -27425,6 +28120,7 @@
     "section": "llm_api",
     "plan_type": "permanent_free_tier",
     "use_cases": [
+      "cloud",
       "coding",
       "api",
       "research"
@@ -27479,6 +28175,7 @@
     "section": "creative",
     "plan_type": "paid_discount",
     "use_cases": [
+      "research",
       "image"
     ],
     "audiences": [],
@@ -27608,8 +28305,8 @@
     "section": "coding",
     "plan_type": "paid_discount",
     "use_cases": [
-      "coding",
-      "chat"
+      "chat",
+      "coding"
     ],
     "audiences": [
       "general",
@@ -27772,8 +28469,8 @@
     "section": "infra",
     "plan_type": "paid_discount",
     "use_cases": [
-      "chat",
-      "research"
+      "research",
+      "chat"
     ],
     "audiences": [
       "creators",
@@ -27855,8 +28552,8 @@
     "section": "infra",
     "plan_type": "free_trial",
     "use_cases": [
-      "chat",
-      "research"
+      "research",
+      "chat"
     ],
     "audiences": [],
     "benefit_en": "Writesonic offers a 7-day free trial on its official pricing page, plus 20% off on eligible billing.",
@@ -28016,8 +28713,8 @@
     "section": "creative",
     "plan_type": "paid_discount",
     "use_cases": [
-      "image",
-      "video"
+      "video",
+      "image"
     ],
     "audiences": [
       "creators"
@@ -28097,6 +28794,7 @@
     "section": "llm_api",
     "plan_type": "permanent_free_tier",
     "use_cases": [
+      "coding",
       "api",
       "chat"
     ],
@@ -28318,8 +29016,8 @@
     "section": "startup",
     "plan_type": "paid_discount",
     "use_cases": [
-      "coding",
-      "image"
+      "image",
+      "coding"
     ],
     "audiences": [
       "creators",
@@ -28347,8 +29045,8 @@
     "section": "startup",
     "plan_type": "startup_credits",
     "use_cases": [
-      "api",
-      "voice"
+      "voice",
+      "api"
     ],
     "audiences": [
       "startups",
@@ -28480,6 +29178,7 @@
     "section": "coding",
     "plan_type": "permanent_free_tier",
     "use_cases": [
+      "chat",
       "coding"
     ],
     "audiences": [],
@@ -28545,6 +29244,32 @@
     "has_setup_steps": false
   },
   {
+    "slug": "devin-swe-2-flash-free",
+    "name": "Devin SWE-2 Flash Free Through Nov 30",
+    "name_zh": "Devin SWE-2 Flash Free Through Nov 30",
+    "provider": "Devin",
+    "section": "coding",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "coding"
+    ],
+    "audiences": [
+      "developers"
+    ],
+    "benefit_en": "SWE-2 Flash coding model free in Devin Desktop & CLI through Nov 30",
+    "benefit_zh": "免费套餐（已核验官方条款）",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_tier_checked",
+    "checked_at": "2026-11-30",
+    "official_url": "https://cognition.com/blog/swe-2-flash",
+    "details_url_en": "https://aiymao.com/products/devin-swe-2-flash-free/",
+    "details_url_zh": "https://aiymao.com/zh/products/devin-swe-2-flash-free/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "dgrid-free-api-models",
     "name": "DGrid AI",
     "name_zh": "DGrid AI",
@@ -28601,7 +29326,9 @@
     "provider": "Huawei Cloud",
     "section": "startup",
     "plan_type": "free_trial",
-    "use_cases": [],
+    "use_cases": [
+      "cloud"
+    ],
     "audiences": [
       "startups"
     ],
@@ -28619,6 +29346,32 @@
     "has_setup_steps": false
   },
   {
+    "slug": "krafton-raon-1-mini-free-preview",
+    "name": "KRAFTON Raon-1 mini Free Preview",
+    "name_zh": "KRAFTON Raon-1 mini Free Preview",
+    "provider": "KRAFTON",
+    "section": "llm_api",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "api"
+    ],
+    "audiences": [
+      "developers"
+    ],
+    "benefit_en": "Limited-time free Raon-1 preview API & no-signup web demo",
+    "benefit_zh": "免费套餐（已核验官方条款）",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_tier_checked",
+    "checked_at": "2026-11-30",
+    "official_url": "https://raon-mini.krafton.ai/en",
+    "details_url_en": "https://aiymao.com/products/krafton-raon-1-mini-free-preview/",
+    "details_url_zh": "https://aiymao.com/zh/products/krafton-raon-1-mini-free-preview/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "modal-startup-program",
     "name": "Modal for Startups",
     "name_zh": "Modal for Startups",
@@ -28626,6 +29379,7 @@
     "section": "startup",
     "plan_type": "startup_credits",
     "use_cases": [
+      "cloud",
       "api"
     ],
     "audiences": [
@@ -28652,8 +29406,8 @@
     "section": "llm_api",
     "plan_type": "free_api_limits",
     "use_cases": [
-      "api",
-      "research"
+      "research",
+      "api"
     ],
     "audiences": [],
     "benefit_en": "Free open-model inference access and Tool Gateway integration for Hermes Agent.",
@@ -28704,6 +29458,7 @@
     "section": "startup",
     "plan_type": "permanent_free_tier",
     "use_cases": [
+      "cloud",
       "coding"
     ],
     "audiences": [
@@ -28754,6 +29509,7 @@
     "section": "startup",
     "plan_type": "free_credits",
     "use_cases": [
+      "cloud",
       "coding"
     ],
     "audiences": [
