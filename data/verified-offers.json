@@ -18477,35 +18477,6 @@
     "has_setup_steps": false
   },
   {
-    "slug": "magnific-freepik-black-friday-2026",
-    "name": "Magnific (formerly Freepik) Black Friday",
-    "name_zh": "Magnific (原 Freepik) 黑五促销",
-    "provider": "Magnific",
-    "section": "creative",
-    "plan_type": "paid_discount",
-    "use_cases": [
-      "image",
-      "video",
-      "voice"
-    ],
-    "audiences": [
-      "creators",
-      "developers"
-    ],
-    "benefit_en": "Save up to 62%-63% on annual creative AI plans ($87 yr 1 Premium), earn up to 125K gift credits, and get 40% off Business.",
-    "benefit_zh": "个人年付最高省 62%–63%（Premium 首年 $87，Plus/Pro 送 5 万–12.5 万积分），Business 3 席起省 40%。",
-    "card_required": "unknown",
-    "payment_required": "yes",
-    "reset_bucket": "one_time",
-    "verification": "official_checked",
-    "checked_at": "2026-11-25",
-    "official_url": "https://www.magnific.com/pricing",
-    "details_url_en": "https://aiymao.com/products/magnific-freepik-black-friday-2026/",
-    "details_url_zh": "https://aiymao.com/zh/products/magnific-freepik-black-friday-2026/",
-    "models_count": 3,
-    "has_setup_steps": false
-  },
-  {
     "slug": "make-free-plan",
     "name": "Make",
     "name_zh": "Make",

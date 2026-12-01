@@ -2,11 +2,11 @@
 
 > **English** | **[简体中文 (README_zh.md)](./README_zh.md)** · Live searchable directory & filter engine: **[aiymao.com](https://aiymao.com/?utm_source=github&utm_medium=referral&utm_campaign=awesome_readme_en)** · Agent-readable index: **[llms.txt](https://aiymao.com/llms.txt)**
 
-A strictly verified, continuously audited catalog of **1034 active free AI plans, LLM API tiers, coding assistants, student developer packs, and startup credit programs**—plus a **[Graveyard of 133 retired/false-free offers](./docs/expired-graveyard.md)** so developers stop wasting time on dead trials.
+A strictly verified, continuously audited catalog of **1033 active free AI plans, LLM API tiers, coding assistants, student developer packs, and startup credit programs**—plus a **[Graveyard of 134 retired/false-free offers](./docs/expired-graveyard.md)** so developers stop wasting time on dead trials.
 
 Unlike scraped directories that mix 7-day credit-card trials, expired 2023 promos, and non-AI tools, every single entry in this repository is checked directly against its provider's official pricing, documentation, or program page:
 
-- **962 Official Terms Checked**: Exact free quota, rate limits, or credit amount verified on the official pricing/docs page.
+- **961 Official Terms Checked**: Exact free quota, rate limits, or credit amount verified on the official pricing/docs page.
 - **72 Official Tier Confirmed**: Official free or student/startup tier verified, where exact token/point caps are dynamic or assigned inside the developer console.
 - **362 No-Credit-Card Offers**: Explicitly verified to require **no payment card** at signup.
 - **Zero Affiliate / Paid Placement**: Ordered strictly by card requirement, verification tier, and name.
@@ -66,11 +66,11 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 - [LLM & Multimodal Inference APIs](#llm-api) (171)
 - [AI Coding IDEs, CLI Agents & Cloud Sandboxes](#coding) (215)
 - [AI Search, Web Scraping, Vector DBs & Evals](#infra) (120)
-- [AI Image, Video & Creative Tools](#creative) (195)
+- [AI Image, Video & Creative Tools](#creative) (194)
 - [Voice, Speech (STT/TTS) & Audio AI](#voice) (93)
 - [Student & Academic Free AI / Developer Packs](#student) (68)
 - [Startup AI & Cloud Credit Programs](#startup) (172)
-- [Expired & Discontinued Graveyard](./docs/expired-graveyard.md) (133)
+- [Expired & Discontinued Graveyard](./docs/expired-graveyard.md) (134)
 - [Contributing & Verification Rules](./CONTRIBUTING.md)
 
 ---
@@ -712,7 +712,6 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 | **[Loom](https://loom.com/pricing)** | $0 Starter plan includes 25 videos, 5-minute screen recordings, unlimited meeting length, and transcript… | Check console | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/products/loom-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Luma Dream Machine](https://lumalabs.ai/dream-machine)** | Luma Dream Machine offers 20% off on annual billing as listed on its official pricing page. | Yes | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/products/luma-dream-machine-deal-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Magnific](https://www.magnific.com/ai/docs/plans-and-pricing)** | Limited daily access to basic AI tools, with up to 20 AI image generations listed in the official docs. | Check console | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/products/magnific-freepik-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
-| **[Magnific (formerly Freepik) Black Friday](https://www.magnific.com/pricing)** | Save up to 62%-63% on annual creative AI plans ($87 yr 1 Premium), earn up to 125K gift credits, and get… | Check console | Terms checked (`2026-11-25`) | [Details](https://aiymao.com/products/magnific-freepik-black-friday-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[MakeUGC](https://makeugc.ai/pricing-65-off)** | $1 24-hour trial (100 credits), then 65% off annual plans: Starter $21/mo ($252/yr, 6,000 credits), Grow… | Yes | Terms checked (`2026-11-26`) | [Details](https://aiymao.com/products/makeugc-black-friday-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Media.io](https://www.wondershare.com/sales-promotion.html)** | 50% off Media.io Premium at $13.99/mo (reg. $27.99/mo), including 600 credits every month and unlimited… | Check console | Terms checked (`2026-11-26`) | [Details](https://aiymao.com/products/media-io-black-friday-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Melies](https://melies.co/pricing)** | Melies offers 22% off on annual billing as listed on its official pricing page. | Yes | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/products/melies-deal-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |

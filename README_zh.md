@@ -2,11 +2,11 @@
 
 > **[English (README.md)](./README.md)** | **简体中文** · 在线多维筛选与实时目录：**[aiymao.com/zh/](https://aiymao.com/zh/?utm_source=github&utm_medium=referral&utm_campaign=awesome_readme_zh)**（[全部产品目录](https://aiymao.com/zh/products/?utm_source=github&utm_medium=referral&utm_campaign=awesome_readme_zh) · [条件筛选器](https://aiymao.com/zh/offers/?utm_source=github&utm_medium=referral&utm_campaign=awesome_readme_zh) · [免费 API 额度](https://aiymao.com/zh/api-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_readme_zh)）
 
-一份**只收录经官方定价页/开发者文档实测核验**的免费 AI 资源开源清单，当前涵盖 **1034 项在架免费大模型 API、AI 编程 IDE、Agent 云沙盒、学生教育包与初创扶持计划**，并附带 **[已失效 / 伪免费避坑墓碑榜（133 项）](./docs/expired-graveyard.md)**。
+一份**只收录经官方定价页/开发者文档实测核验**的免费 AI 资源开源清单，当前涵盖 **1033 项在架免费大模型 API、AI 编程 IDE、Agent 云沙盒、学生教育包与初创扶持计划**，并附带 **[已失效 / 伪免费避坑墓碑榜（134 项）](./docs/expired-graveyard.md)**。
 
 区别于市面上把“7 天绑卡自动扣费试用”、早已下线的历史活动甚至非 AI 软件混为一谈的采集站，本仓库所有条目均直接对照服务商官网原文核验：
 
-- **962 项「官方条款已核验」**：官网定价或文档页明确载明具体免费额度、Token 数量或 RPM/RPD 速率上限。
+- **961 项「官方条款已核验」**：官网定价或文档页明确载明具体免费额度、Token 数量或 RPM/RPD 速率上限。
 - **72 项「官方套餐已确认」**：已确认存在官方免费档或学生/创业计划，具体额度由控制台动态分配。
 - **362 项明确免绑卡**：确认注册与开通免费层无需绑定信用卡。
 - **零商业推广排名**：按免卡优先、核验等级与名称排序，无任何付费排位。
@@ -66,11 +66,11 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 - [大模型与多模态推理 API](#llm-api) (171)
 - [AI 编程 IDE、CLI 智能体与云端沙盒](#coding) (215)
 - [AI 搜索、网页抓取、向量数据库与评测设施](#infra) (120)
-- [AI 图像、视频与视觉创作工具](#creative) (195)
+- [AI 图像、视频与视觉创作工具](#creative) (194)
 - [AI 语音合成（TTS）、转写（ASR）与音频工具](#voice) (93)
 - [学生与高校教师免费 AI 及开发者权益](#student) (68)
 - [初创企业 AI 与云算力扶持计划](#startup) (172)
-- [已失效 / 改付费避坑墓碑榜](./docs/expired-graveyard.md) (133)
+- [已失效 / 改付费避坑墓碑榜](./docs/expired-graveyard.md) (134)
 
 ---
 
@@ -711,7 +711,6 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 | **[Loom](https://loom.com/pricing)** | $0 Starter 免费档含 25 个视频额度、最长 5 分钟录屏、不限会议时长与转录。 | 见官网 | 条款已核验 (`2026-11-29`) | [详情与步骤](https://aiymao.com/zh/products/loom-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[Luma Dream Machine](https://lumalabs.ai/dream-machine)** | 年付最高省 20% | 需绑卡 | 条款已核验 (`2026-11-29`) | [详情与步骤](https://aiymao.com/zh/products/luma-dream-machine-deal-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[Magnific](https://www.magnific.com/ai/docs/plans-and-pricing)** | 每天限量使用基础 AI 工具，官方列出最多 20 次 AI 图像生成。 | 见官网 | 条款已核验 (`2026-11-29`) | [详情与步骤](https://aiymao.com/zh/products/magnific-freepik-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
-| **[Magnific (原 Freepik) 黑五促销](https://www.magnific.com/pricing)** | 个人年付最高省 62%–63%（Premium 首年 $87，Plus/Pro 送 5 万–12.5 万积分），Business 3 席起省 40%。 | 见官网 | 条款已核验 (`2026-11-25`) | [详情与步骤](https://aiymao.com/zh/products/magnific-freepik-black-friday-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[MakeUGC](https://makeugc.ai/pricing-65-off)** | $1 试用 24 小时（含 100 积分），年付 65% Off：Starter $21/月（$252/年，6,000 积分）、Growth $28/月（$336/年，12,00… | 需绑卡 | 条款已核验 (`2026-11-26`) | [详情与步骤](https://aiymao.com/zh/products/makeugc-black-friday-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[Media.io](https://www.wondershare.com/sales-promotion.html)** | Media.io Premium 订阅 50% OFF，折合 $13.99/月（原价 $27.99/月），含每月 600 Credits 及部分 AI 模型无限生成权限。 | 见官网 | 条款已核验 (`2026-11-26`) | [详情与步骤](https://aiymao.com/zh/products/media-io-black-friday-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[Melies](https://melies.co/pricing)** | 最高省 22% | 需绑卡 | 条款已核验 (`2026-11-29`) | [详情与步骤](https://aiymao.com/zh/products/melies-deal-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
