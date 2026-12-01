@@ -2,11 +2,11 @@
 
 > **[English (README.md)](./README.md)** | **简体中文** · 在线多维筛选与实时目录：**[aiymao.com/zh/](https://aiymao.com/zh/?utm_source=github&utm_medium=referral&utm_campaign=awesome_readme_zh)**（[全部产品目录](https://aiymao.com/zh/products/?utm_source=github&utm_medium=referral&utm_campaign=awesome_readme_zh) · [条件筛选器](https://aiymao.com/zh/offers/?utm_source=github&utm_medium=referral&utm_campaign=awesome_readme_zh) · [免费 API 额度](https://aiymao.com/zh/api-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_readme_zh)）
 
-一份**只收录经官方定价页/开发者文档实测核验**的免费 AI 资源开源清单，当前涵盖 **1035 项在架免费大模型 API、AI 编程 IDE、Agent 云沙盒、学生教育包与初创扶持计划**，并附带 **[已失效 / 伪免费避坑墓碑榜（132 项）](./docs/expired-graveyard.md)**。
+一份**只收录经官方定价页/开发者文档实测核验**的免费 AI 资源开源清单，当前涵盖 **1034 项在架免费大模型 API、AI 编程 IDE、Agent 云沙盒、学生教育包与初创扶持计划**，并附带 **[已失效 / 伪免费避坑墓碑榜（133 项）](./docs/expired-graveyard.md)**。
 
 区别于市面上把“7 天绑卡自动扣费试用”、早已下线的历史活动甚至非 AI 软件混为一谈的采集站，本仓库所有条目均直接对照服务商官网原文核验：
 
-- **963 项「官方条款已核验」**：官网定价或文档页明确载明具体免费额度、Token 数量或 RPM/RPD 速率上限。
+- **962 项「官方条款已核验」**：官网定价或文档页明确载明具体免费额度、Token 数量或 RPM/RPD 速率上限。
 - **72 项「官方套餐已确认」**：已确认存在官方免费档或学生/创业计划，具体额度由控制台动态分配。
 - **362 项明确免绑卡**：确认注册与开通免费层无需绑定信用卡。
 - **零商业推广排名**：按免卡优先、核验等级与名称排序，无任何付费排位。
@@ -67,10 +67,10 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 - [AI 编程 IDE、CLI 智能体与云端沙盒](#coding) (215)
 - [AI 搜索、网页抓取、向量数据库与评测设施](#infra) (120)
 - [AI 图像、视频与视觉创作工具](#creative) (195)
-- [AI 语音合成（TTS）、转写（ASR）与音频工具](#voice) (94)
+- [AI 语音合成（TTS）、转写（ASR）与音频工具](#voice) (93)
 - [学生与高校教师免费 AI 及开发者权益](#student) (68)
 - [初创企业 AI 与云算力扶持计划](#startup) (172)
-- [已失效 / 改付费避坑墓碑榜](./docs/expired-graveyard.md) (132)
+- [已失效 / 改付费避坑墓碑榜](./docs/expired-graveyard.md) (133)
 
 ---
 
@@ -874,7 +874,6 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 | **[SOUNDRAW](https://soundraw.io/)** | SOUNDRAW AI 音乐生成器黑五最高省 65%。 | 见官网 | 条款已核验 (`2026-11-29`) | [详情与步骤](https://aiymao.com/zh/products/soundraw-black-friday-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[Speechify](https://speechify.com/pricing/)** | $0 免费档支持最高 1.5 倍速、10 种基础合成人声及跨设备文本转语音。 | 见官网 | 条款已核验 (`2026-11-29`) | [详情与步骤](https://aiymao.com/zh/products/speechify-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[Steinberg SpectraLayers 13](https://www.steinberg.net/promotion/)** | SpectraLayers 13（Pro / Elements 新购、更新、升级、跨级许可）直降 50%，并免费赠送全新 HALion 乐器 Chromaspheres（同活动涵… | 见官网 | 条款已核验 (`2026-11-26`) | [详情与步骤](https://aiymao.com/zh/products/steinberg-spectralayers-13-student-offer/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
-| **[Suno 黑五活动](https://suno.com/pricing)** | Suno 年付订阅套餐（Pro / Premier / Platinum）黑五限时额外再减 30%。 | 见官网 | 条款已核验 (`2026-11-25`) | [详情与步骤](https://aiymao.com/zh/products/suno-black-friday-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[T-Scriptor](https://t-scriptor.app/)** | 长期免费，不限次数录音和本机转录，每月约 6–7 次讲座摘要。 | 见官网 | 条款已核验 (`2026-11-29`) | [详情与步骤](https://aiymao.com/zh/products/t-scriptor-free-ai-notes/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[TranscribeX](https://www.transcribex.io/)** | 在官方 Gumroad 结账页输入 BLACKFRIDAY2026，Pro 终身买断版立减 30%（由 $39 降至 $27.30）；基础离线转录功能本身永久免费。 | 见官网 | 条款已核验 (`2026-11-28`) | [详情与步骤](https://aiymao.com/zh/products/transcribex-black-friday-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[Transync AI](https://www.transyncai.com/black-friday/)** | Personal Premium 首年 US$69.99（原 US$89.99，减 US$20）；100 小时时长卡 US$49.99/张（原 US$69.99，每账号限 5 张… | 见官网 | 条款已核验 (`2026-11-26`) | [详情与步骤](https://aiymao.com/zh/products/transync-ai-black-friday-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |

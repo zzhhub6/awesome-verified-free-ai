@@ -2,11 +2,11 @@
 
 > **English** | **[简体中文 (README_zh.md)](./README_zh.md)** · Live searchable directory & filter engine: **[aiymao.com](https://aiymao.com/?utm_source=github&utm_medium=referral&utm_campaign=awesome_readme_en)** · Agent-readable index: **[llms.txt](https://aiymao.com/llms.txt)**
 
-A strictly verified, continuously audited catalog of **1035 active free AI plans, LLM API tiers, coding assistants, student developer packs, and startup credit programs**—plus a **[Graveyard of 132 retired/false-free offers](./docs/expired-graveyard.md)** so developers stop wasting time on dead trials.
+A strictly verified, continuously audited catalog of **1034 active free AI plans, LLM API tiers, coding assistants, student developer packs, and startup credit programs**—plus a **[Graveyard of 133 retired/false-free offers](./docs/expired-graveyard.md)** so developers stop wasting time on dead trials.
 
 Unlike scraped directories that mix 7-day credit-card trials, expired 2023 promos, and non-AI tools, every single entry in this repository is checked directly against its provider's official pricing, documentation, or program page:
 
-- **963 Official Terms Checked**: Exact free quota, rate limits, or credit amount verified on the official pricing/docs page.
+- **962 Official Terms Checked**: Exact free quota, rate limits, or credit amount verified on the official pricing/docs page.
 - **72 Official Tier Confirmed**: Official free or student/startup tier verified, where exact token/point caps are dynamic or assigned inside the developer console.
 - **362 No-Credit-Card Offers**: Explicitly verified to require **no payment card** at signup.
 - **Zero Affiliate / Paid Placement**: Ordered strictly by card requirement, verification tier, and name.
@@ -67,10 +67,10 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 - [AI Coding IDEs, CLI Agents & Cloud Sandboxes](#coding) (215)
 - [AI Search, Web Scraping, Vector DBs & Evals](#infra) (120)
 - [AI Image, Video & Creative Tools](#creative) (195)
-- [Voice, Speech (STT/TTS) & Audio AI](#voice) (94)
+- [Voice, Speech (STT/TTS) & Audio AI](#voice) (93)
 - [Student & Academic Free AI / Developer Packs](#student) (68)
 - [Startup AI & Cloud Credit Programs](#startup) (172)
-- [Expired & Discontinued Graveyard](./docs/expired-graveyard.md) (132)
+- [Expired & Discontinued Graveyard](./docs/expired-graveyard.md) (133)
 - [Contributing & Verification Rules](./CONTRIBUTING.md)
 
 ---
@@ -875,7 +875,6 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 | **[SOUNDRAW](https://soundraw.io/)** | Save up to 65% on SOUNDRAW’s AI music generator during its Black Friday sale. | Check console | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/products/soundraw-black-friday-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Speechify](https://speechify.com/pricing/)** | Free plan includes 10 standard voices, listening speeds up to 1.5x, and text-to-speech features. | Check console | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/products/speechify-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Steinberg SpectraLayers 13](https://www.steinberg.net/promotion/)** | 50% off new licenses, updates, upgrades, and crossgrades for SpectraLayers 13 (Pro and Elements) plus th… | Check console | Terms checked (`2026-11-26`) | [Details](https://aiymao.com/products/steinberg-spectralayers-13-student-offer/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
-| **[Suno Black Friday](https://suno.com/pricing)** | Extra 30% off Suno annual subscriptions (Pro, Premier, Platinum) during the Black Friday Sale. | Check console | Terms checked (`2026-11-25`) | [Details](https://aiymao.com/products/suno-black-friday-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[T-Scriptor](https://t-scriptor.app/)** | $0 forever with unlimited recording and on-device transcription, plus around 6–7 lecture summaries per m… | Check console | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/products/t-scriptor-free-ai-notes/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[TranscribeX](https://www.transcribex.io/)** | Use code BLACKFRIDAY2026 on Gumroad for 30% off the Pro lifetime license ($27.30 vs $39 one-time), along… | Check console | Terms checked (`2026-11-28`) | [Details](https://aiymao.com/products/transcribex-black-friday-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Transync AI](https://www.transyncai.com/black-friday/)** | Personal Premium year 1 US$69.99 (reg. US$89.99, save US$20); 100-hour time cards US$49.99 each (reg. US… | Check console | Terms checked (`2026-11-26`) | [Details](https://aiymao.com/products/transync-ai-black-friday-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |

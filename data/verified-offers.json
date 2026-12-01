@@ -23933,33 +23933,6 @@
     "has_setup_steps": false
   },
   {
-    "slug": "suno-black-friday-2026",
-    "name": "Suno Black Friday",
-    "name_zh": "Suno 黑五活动",
-    "provider": "Suno",
-    "section": "voice",
-    "plan_type": "paid_discount",
-    "use_cases": [
-      "voice"
-    ],
-    "audiences": [
-      "creators",
-      "everyone"
-    ],
-    "benefit_en": "Extra 30% off Suno annual subscriptions (Pro, Premier, Platinum) during the Black Friday Sale.",
-    "benefit_zh": "Suno 年付订阅套餐（Pro / Premier / Platinum）黑五限时额外再减 30%。",
-    "card_required": "unknown",
-    "payment_required": "yes",
-    "reset_bucket": "monthly",
-    "verification": "official_checked",
-    "checked_at": "2026-11-25",
-    "official_url": "https://suno.com/pricing",
-    "details_url_en": "https://aiymao.com/products/suno-black-friday-2026/",
-    "details_url_zh": "https://aiymao.com/zh/products/suno-black-friday-2026/",
-    "models_count": 1,
-    "has_setup_steps": false
-  },
-  {
     "slug": "supayatta-black-friday-2026",
     "name": "SupaYatta",
     "name_zh": "SupaYatta",
