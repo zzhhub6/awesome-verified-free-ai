@@ -11400,32 +11400,6 @@
     "has_setup_steps": false
   },
   {
-    "slug": "bemusic-black-friday-2026",
-    "name": "BeMusic",
-    "name_zh": "BeMusic",
-    "provider": "BeMusic",
-    "section": "voice",
-    "plan_type": "paid_discount",
-    "use_cases": [
-      "voice"
-    ],
-    "audiences": [
-      "creators"
-    ],
-    "benefit_en": "40% off your first year (e.g., $7.20/mo billed $86.40 vs $144/yr) or 30% off your first month across all plans, applied automatically with no code needed.",
-    "benefit_zh": "全方案无需优惠码自动立减：年付首年减 40%（如折合 $7.20/月、首年 $86.40 原 $144），月付首月减 30%；覆盖 AI 写词作曲、人声翻唱、音轨分离与音乐视频生成。",
-    "card_required": "unknown",
-    "payment_required": "yes",
-    "reset_bucket": "monthly",
-    "verification": "official_checked",
-    "checked_at": "2026-11-28",
-    "official_url": "https://bemusic.ai/black-friday",
-    "details_url_en": "https://aiymao.com/products/bemusic-black-friday-2026/",
-    "details_url_zh": "https://aiymao.com/zh/products/bemusic-black-friday-2026/",
-    "models_count": 1,
-    "has_setup_steps": false
-  },
-  {
     "slug": "bigmodel-glm-5-3-flash-half-off",
     "name": "BigModel GLM-5.3-Flash Promo",
     "name_zh": "智谱 GLM-5.3-Flash 促销",
@@ -13546,30 +13520,6 @@
     "has_setup_steps": false
   },
   {
-    "slug": "descript-bonus-ai-credits",
-    "name": "Descript Cyber Monday",
-    "name_zh": "Descript 网一年付",
-    "provider": "Descript",
-    "section": "creative",
-    "plan_type": "paid_discount",
-    "use_cases": [
-      "video"
-    ],
-    "audiences": [],
-    "benefit_en": "Annual Creator includes 1,000 bonus AI credits and annual Business includes 1,500. Bonus credits last 12 months.",
-    "benefit_zh": "Creator 年付额外赠送 1,000 AI 积分，Business 年付额外赠送 1,500 AI 积分。赠送积分有效期为 12 个月。",
-    "card_required": "yes",
-    "payment_required": "yes",
-    "reset_bucket": "none",
-    "verification": "official_checked",
-    "checked_at": "2026-11-30",
-    "official_url": "https://www.descript.com/pricing",
-    "details_url_en": "https://aiymao.com/products/descript-bonus-ai-credits/",
-    "details_url_zh": "https://aiymao.com/zh/products/descript-bonus-ai-credits/",
-    "models_count": 0,
-    "has_setup_steps": false
-  },
-  {
     "slug": "devintern-deal-2026",
     "name": "DevIntern",
     "name_zh": "DevIntern",
@@ -13800,33 +13750,6 @@
     "details_url_en": "https://aiymao.com/products/doforu-free-plan/",
     "details_url_zh": "https://aiymao.com/zh/products/doforu-free-plan/",
     "models_count": 0,
-    "has_setup_steps": false
-  },
-  {
-    "slug": "domoai-black-friday-2026",
-    "name": "DomoAI",
-    "name_zh": "DomoAI",
-    "provider": "DomoAI",
-    "section": "creative",
-    "plan_type": "paid_discount",
-    "use_cases": [
-      "image",
-      "video"
-    ],
-    "audiences": [
-      "creators"
-    ],
-    "benefit_en": "Code BLACKFRIDAY26 takes an extra 10% off your first monthly or annual bill (up to 37% off vs 12 monthly payments on annual plans), covering AI video stylization, image generation, and DomoAI MCP.",
-    "benefit_zh": "2026 年 11 月 25 日至 30 日使用优惠码 BLACKFRIDAY26，月付首月减 10%，年付在常规年付优惠基础上再减 10%（较连续 12 个月月付最高省 37%），覆盖 InkoAI Agent、视频风格化及 MCP 接入。",
-    "card_required": "unknown",
-    "payment_required": "yes",
-    "reset_bucket": "monthly",
-    "verification": "official_checked",
-    "checked_at": "2026-11-28",
-    "official_url": "https://www.domoai.app/zh-Hant/blog/domoai-black-friday-sale-2026",
-    "details_url_en": "https://aiymao.com/products/domoai-black-friday-2026/",
-    "details_url_zh": "https://aiymao.com/zh/products/domoai-black-friday-2026/",
-    "models_count": 4,
     "has_setup_steps": false
   },
   {
@@ -15086,35 +15009,6 @@
     "has_setup_steps": false
   },
   {
-    "slug": "framer-black-friday-2026",
-    "name": "Framer",
-    "name_zh": "Framer",
-    "provider": "Framer",
-    "section": "coding",
-    "plan_type": "paid_discount",
-    "use_cases": [
-      "coding",
-      "image"
-    ],
-    "audiences": [
-      "creators",
-      "developers",
-      "teams"
-    ],
-    "benefit_en": "Apply code BLACKFRIDAY26 on a yearly Framer Pro plan for 50% off year one plus 2,000 bonus Agent credits automatically granted, alongside 30% off Framer Store.",
-    "benefit_zh": "订购 Framer Pro 年付并结账使用优惠码 BLACKFRIDAY26，享首年 50% 折扣并自动获赠 2,000 AI Agent 积分；Framer Store 全场另享 30% 折扣。",
-    "card_required": "unknown",
-    "payment_required": "yes",
-    "reset_bucket": "one_time",
-    "verification": "official_checked",
-    "checked_at": "2026-11-28",
-    "official_url": "https://www.framer.com/black-friday",
-    "details_url_en": "https://aiymao.com/products/framer-black-friday-2026/",
-    "details_url_zh": "https://aiymao.com/zh/products/framer-black-friday-2026/",
-    "models_count": 0,
-    "has_setup_steps": false
-  },
-  {
     "slug": "freeaiapikey-free-credits",
     "name": "FreeAIapikey",
     "name_zh": "FreeAIapikey",
@@ -15484,34 +15378,6 @@
     "official_url": "https://github.com/enterprise/startups",
     "details_url_en": "https://aiymao.com/products/github-for-startups/",
     "details_url_zh": "https://aiymao.com/zh/products/github-for-startups/",
-    "models_count": 0,
-    "has_setup_steps": false
-  },
-  {
-    "slug": "glifa-black-friday-2026",
-    "name": "Glifa",
-    "name_zh": "Glifa",
-    "provider": "Glifa",
-    "section": "infra",
-    "plan_type": "paid_discount",
-    "use_cases": [
-      "research",
-      "chat"
-    ],
-    "audiences": [
-      "creators",
-      "general"
-    ],
-    "benefit_en": "One-time Black Friday purchase at $9.99 (lowest price prior was $14.99) for macOS 15+ (Apple Silicon) and Windows 10/11, with explicit user-confirmed AI edits.",
-    "benefit_zh": "黑五一次性买断仅 $9.99（官网注明此前最低价为 $14.99），免优惠码；提供 Mac（macOS 15+ Apple Silicon）与 Windows 10/11 下载入口，所有 AI 改写需用户点击 Replace 确认后才生效。",
-    "card_required": "unknown",
-    "payment_required": "yes",
-    "reset_bucket": "one_time",
-    "verification": "official_checked",
-    "checked_at": "2026-11-28",
-    "official_url": "https://glifa.app/en/",
-    "details_url_en": "https://aiymao.com/products/glifa-black-friday-2026/",
-    "details_url_zh": "https://aiymao.com/zh/products/glifa-black-friday-2026/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -16186,36 +16052,6 @@
     "details_url_en": "https://aiymao.com/products/heygen-free-plan/",
     "details_url_zh": "https://aiymao.com/zh/products/heygen-free-plan/",
     "models_count": 3,
-    "has_setup_steps": false
-  },
-  {
-    "slug": "hiapi-black-friday-2026",
-    "name": "HiAPI Black Friday",
-    "name_zh": "HiAPI 黑五活动",
-    "provider": "HiAPI",
-    "section": "creative",
-    "plan_type": "paid_discount",
-    "use_cases": [
-      "image",
-      "api",
-      "video",
-      "voice"
-    ],
-    "audiences": [
-      "developers",
-      "creators"
-    ],
-    "benefit_en": "Up to 10% top-up bonus, up to 20% media spend-back, 10M daily free DeepSeek V4.1 Flash tokens for topped-up accounts, plus 200 free signup credits.",
-    "benefit_zh": "黑五单笔充值最高赠 10%、图音视频消费最高返 20%、已充值账号每日免费 10M DeepSeek V4.1 Flash Tokens，另新注册赠 200 积分。",
-    "card_required": "unknown",
-    "payment_required": "yes",
-    "reset_bucket": "daily",
-    "verification": "official_checked",
-    "checked_at": "2026-11-25",
-    "official_url": "https://hiapi.ai/en/promotions/black-friday-2026",
-    "details_url_en": "https://aiymao.com/products/hiapi-black-friday-2026/",
-    "details_url_zh": "https://aiymao.com/zh/products/hiapi-black-friday-2026/",
-    "models_count": 4,
     "has_setup_steps": false
   },
   {
@@ -18713,34 +18549,6 @@
     "has_setup_steps": false
   },
   {
-    "slug": "meetgeek-black-friday-2026",
-    "name": "MeetGeek",
-    "name_zh": "MeetGeek",
-    "provider": "MeetGeek",
-    "section": "voice",
-    "plan_type": "paid_discount",
-    "use_cases": [
-      "chat",
-      "voice"
-    ],
-    "audiences": [
-      "teams",
-      "general"
-    ],
-    "benefit_en": "Code BLACKFRIDAY2026 takes 30% off new monthly or annual Pro and Business subscriptions for a full 12 months, alongside a no-card free tier and API/MCP support for Claude & ChatGPT.",
-    "benefit_zh": "新订 Pro（常规年付 $15/月起、月付 $15.99）或 Business（常规月付 $27/人）输入 BLACKFRIDAY2026 享前 12 个月 30% 折扣，支持月付和年付；另设免绑卡免费基础档，并支持 Claude/ChatGPT MCP 接口。",
-    "card_required": "unknown",
-    "payment_required": "yes",
-    "reset_bucket": "monthly",
-    "verification": "official_checked",
-    "checked_at": "2026-11-28",
-    "official_url": "https://meetgeek.ai/pricing",
-    "details_url_en": "https://aiymao.com/products/meetgeek-black-friday-2026/",
-    "details_url_zh": "https://aiymao.com/zh/products/meetgeek-black-friday-2026/",
-    "models_count": 0,
-    "has_setup_steps": false
-  },
-  {
     "slug": "meetingdebrief-black-friday-2026",
     "name": "MeetingDebrief",
     "name_zh": "MeetingDebrief",
@@ -19676,33 +19484,6 @@
     "has_setup_steps": false
   },
   {
-    "slug": "nanovoice-black-friday-2026",
-    "name": "NanoVoice",
-    "name_zh": "NanoVoice",
-    "provider": "NanoApps",
-    "section": "voice",
-    "plan_type": "paid_discount",
-    "use_cases": [
-      "voice"
-    ],
-    "audiences": [
-      "general",
-      "developers"
-    ],
-    "benefit_en": "50% off Lifetime upgrade at $2.49 one-time (was $4.99, BFVOICE2026 auto-applied), adding local Whisper models and meeting mode alongside free Apple Speech dictation.",
-    "benefit_zh": "终身买断升级仅 $2.49（原 $4.99，5 折），优惠码 BFVOICE2026 自动应用，解锁本地 Whisper 模型、会议模式与自定义模板；Apple Speech 基础听写永久免费免注册。",
-    "card_required": "unknown",
-    "payment_required": "yes",
-    "reset_bucket": "one_time",
-    "verification": "official_checked",
-    "checked_at": "2026-11-28",
-    "official_url": "https://www.getnano.dev/voice",
-    "details_url_en": "https://aiymao.com/products/nanovoice-black-friday-2026/",
-    "details_url_zh": "https://aiymao.com/zh/products/nanovoice-black-friday-2026/",
-    "models_count": 1,
-    "has_setup_steps": false
-  },
-  {
     "slug": "napkin-free-plan",
     "name": "Napkin",
     "name_zh": "Napkin",
@@ -20481,30 +20262,6 @@
     "official_url": "https://pangram.com/pricing",
     "details_url_en": "https://aiymao.com/products/pangram-free-trial/",
     "details_url_zh": "https://aiymao.com/zh/products/pangram-free-trial/",
-    "models_count": 0,
-    "has_setup_steps": false
-  },
-  {
-    "slug": "paperform-black-friday-2026",
-    "name": "Paperform",
-    "name_zh": "Paperform",
-    "provider": "Paperform",
-    "section": "coding",
-    "plan_type": "paid_discount",
-    "use_cases": [
-      "coding"
-    ],
-    "audiences": [],
-    "benefit_en": "Use PFBF26 for 50% off the first 12 months of Pro or Business. Both include AI workflow credits. Extra credits and add-ons are excluded.",
-    "benefit_zh": "使用 PFBF26，Pro 或 Business 前 12 个月享半价。两档均含 AI 工作流积分，加购积分及附加项不参与。",
-    "card_required": "unknown",
-    "payment_required": "yes",
-    "reset_bucket": "none",
-    "verification": "official_checked",
-    "checked_at": "2026-11-29",
-    "official_url": "https://paperform.com/black-friday/",
-    "details_url_en": "https://aiymao.com/products/paperform-black-friday-2026/",
-    "details_url_zh": "https://aiymao.com/zh/products/paperform-black-friday-2026/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -25663,30 +25420,6 @@
     "official_url": "https://voicestudio.sh",
     "details_url_en": "https://aiymao.com/products/voicestudio-free-trial/",
     "details_url_zh": "https://aiymao.com/zh/products/voicestudio-free-trial/",
-    "models_count": 0,
-    "has_setup_steps": false
-  },
-  {
-    "slug": "voksha-black-friday-2026",
-    "name": "Voksha",
-    "name_zh": "Voksha",
-    "provider": "Voksha",
-    "section": "voice",
-    "plan_type": "paid_discount",
-    "use_cases": [
-      "voice"
-    ],
-    "audiences": [],
-    "benefit_en": "Use FESTIVE30 for 30% off the first three months of Voksha Premium, an AI receptionist plan with appointment booking.",
-    "benefit_zh": "使用优惠码 FESTIVE30，Voksha Premium 前三个月享 7 折。该 AI 电话接待方案包含预约功能。",
-    "card_required": "unknown",
-    "payment_required": "yes",
-    "reset_bucket": "none",
-    "verification": "official_checked",
-    "checked_at": "2026-11-29",
-    "official_url": "https://voksha.com/black-friday/",
-    "details_url_en": "https://aiymao.com/products/voksha-black-friday-2026/",
-    "details_url_zh": "https://aiymao.com/zh/products/voksha-black-friday-2026/",
     "models_count": 0,
     "has_setup_steps": false
   },
