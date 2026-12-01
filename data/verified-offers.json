@@ -18374,34 +18374,6 @@
     "has_setup_steps": false
   },
   {
-    "slug": "macaly-black-friday-2026",
-    "name": "Macaly",
-    "name_zh": "Macaly",
-    "provider": "Macaly",
-    "section": "startup",
-    "plan_type": "paid_discount",
-    "use_cases": [
-      "coding"
-    ],
-    "audiences": [
-      "developers",
-      "creators",
-      "startups"
-    ],
-    "benefit_en": "First-time paid workspaces receive 2x credits in month one across Starter ($10/mo, 2M vs 1M), Pro ($30/mo), Max ($90/mo), and Royal ($180/mo), with a $0/mo Free plan also available.",
-    "benefit_zh": "从未付费的工作区在黑五期间升级 Starter（$10/月）、Pro（$30/月）、Max（$90/月）或 Royal（$180/月），首月积分直接翻倍（如 Starter 首月由 100 万升至 200 万积分），无需优惠码；另设 $0/月免费档。",
-    "card_required": "unknown",
-    "payment_required": "yes",
-    "reset_bucket": "monthly",
-    "verification": "official_checked",
-    "checked_at": "2026-11-28",
-    "official_url": "https://www.macaly.com/pricing",
-    "details_url_en": "https://aiymao.com/products/macaly-black-friday-2026/",
-    "details_url_zh": "https://aiymao.com/zh/products/macaly-black-friday-2026/",
-    "models_count": 0,
-    "has_setup_steps": false
-  },
-  {
     "slug": "magic-patterns-free-plan",
     "name": "Magic Patterns",
     "name_zh": "Magic Patterns",
@@ -20170,33 +20142,6 @@
     "has_setup_steps": false
   },
   {
-    "slug": "openmodel-black-friday-2026",
-    "name": "OpenModel Black Friday",
-    "name_zh": "OpenModel 黑五充值活动",
-    "provider": "OpenModel",
-    "section": "llm_api",
-    "plan_type": "paid_discount",
-    "use_cases": [
-      "coding",
-      "api"
-    ],
-    "audiences": [
-      "developers"
-    ],
-    "benefit_en": "Earn 10% to 20% extra API credits on single top-up orders of $50 or more before Nov 30, 2026 (23:59 UTC).",
-    "benefit_zh": "黑五期间单笔充值满 $50 起按档赠送 10%–20% 额外 API 额度。",
-    "card_required": "unknown",
-    "payment_required": "yes",
-    "reset_bucket": "one_time",
-    "verification": "official_checked",
-    "checked_at": "2026-11-25",
-    "official_url": "https://www.openmodel.ai/campaigns/black-friday-2026",
-    "details_url_en": "https://aiymao.com/products/openmodel-black-friday-2026/",
-    "details_url_zh": "https://aiymao.com/zh/products/openmodel-black-friday-2026/",
-    "models_count": 2,
-    "has_setup_steps": false
-  },
-  {
     "slug": "openrouter-free-models",
     "name": "OpenRouter",
     "name_zh": "OpenRouter",
@@ -20779,33 +20724,6 @@
     "has_setup_steps": false
   },
   {
-    "slug": "piclumen-black-friday-2026",
-    "name": "PicLumen",
-    "name_zh": "PicLumen",
-    "provider": "PicLumen",
-    "section": "creative",
-    "plan_type": "paid_discount",
-    "use_cases": [
-      "image",
-      "video"
-    ],
-    "audiences": [
-      "creators"
-    ],
-    "benefit_en": "Copy the Black Friday coupon directly from PicLumen's official promo page for 30% off eligible subscription plans across Seedance, GPT Image, and Nano Banana models.",
-    "benefit_zh": "在官方活动页一键复制当页黑五优惠码，结账即可享指定订阅套餐（Lite/标准/专业/菁英）立减 30%，支持 Seedance 2.5、GPT Image、Nano Banana 等多模型画布创作。",
-    "card_required": "unknown",
-    "payment_required": "yes",
-    "reset_bucket": "monthly",
-    "verification": "official_checked",
-    "checked_at": "2026-11-28",
-    "official_url": "https://www.piclumen.com/zh/black-friday/",
-    "details_url_en": "https://aiymao.com/products/piclumen-black-friday-2026/",
-    "details_url_zh": "https://aiymao.com/zh/products/piclumen-black-friday-2026/",
-    "models_count": 3,
-    "has_setup_steps": false
-  },
-  {
     "slug": "pika-black-friday-2026",
     "name": "Pika",
     "name_zh": "Pika",
@@ -21114,35 +21032,6 @@
     "details_url_en": "https://aiymao.com/products/powtoon-black-friday-2026/",
     "details_url_zh": "https://aiymao.com/zh/products/powtoon-black-friday-2026/",
     "models_count": 1,
-    "has_setup_steps": false
-  },
-  {
-    "slug": "poyo-black-friday-2026",
-    "name": "PoYo",
-    "name_zh": "PoYo",
-    "provider": "PoYo",
-    "section": "creative",
-    "plan_type": "paid_discount",
-    "use_cases": [
-      "image",
-      "api",
-      "video"
-    ],
-    "audiences": [
-      "developers",
-      "creators"
-    ],
-    "benefit_en": "One API key for 100+ models: Nano Banana 2 from $0.020/image (was $0.060), Nano Banana Pro from $0.030/image (was $0.070), and Wan 3 from $0.025/sec (was $0.050), with non-expiring credits.",
-    "benefit_zh": "一个 API 密钥调用 100+ 图像、视频与文本模型：黑五期间 Nano Banana 2 降至 $0.020/张（原 $0.060）、Nano Banana Pro $0.030/张（原 $0.070）、Wan 3 480p 降至 $0.025/秒（原 $0.050），充值积分永不过期。",
-    "card_required": "unknown",
-    "payment_required": "yes",
-    "reset_bucket": "one_time",
-    "verification": "official_checked",
-    "checked_at": "2026-11-28",
-    "official_url": "https://poyo.ai/zh/black-friday",
-    "details_url_en": "https://aiymao.com/products/poyo-black-friday-2026/",
-    "details_url_zh": "https://aiymao.com/zh/products/poyo-black-friday-2026/",
-    "models_count": 3,
     "has_setup_steps": false
   },
   {
@@ -21802,34 +21691,6 @@
     "official_url": "https://rankfender.com/en/black-friday/",
     "details_url_en": "https://aiymao.com/products/rankfender-black-friday-2026/",
     "details_url_zh": "https://aiymao.com/zh/products/rankfender-black-friday-2026/",
-    "models_count": 0,
-    "has_setup_steps": false
-  },
-  {
-    "slug": "rankscale-black-friday-2026",
-    "name": "Rankscale",
-    "name_zh": "Rankscale",
-    "provider": "Rankscale AI",
-    "section": "startup",
-    "plan_type": "paid_discount",
-    "use_cases": [
-      "chat",
-      "research"
-    ],
-    "audiences": [
-      "teams",
-      "startups"
-    ],
-    "benefit_en": "Use code RANKNOV26 for 50% off your first 2 months across every tier (from Pro at $99/mo regular up to Enterprise at $780/mo).",
-    "benefit_zh": "结账输入 RANKNOV26，所有方案（Pro 常规 $99/月起至 Enterprise $780/月）前 2 个月立减 50%，并支持免费试用体验。",
-    "card_required": "unknown",
-    "payment_required": "yes",
-    "reset_bucket": "monthly",
-    "verification": "official_checked",
-    "checked_at": "2026-11-28",
-    "official_url": "https://rankscale.ai/",
-    "details_url_en": "https://aiymao.com/products/rankscale-black-friday-2026/",
-    "details_url_zh": "https://aiymao.com/zh/products/rankscale-black-friday-2026/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -25810,34 +25671,6 @@
     "has_setup_steps": false
   },
   {
-    "slug": "vogoo-ai-black-friday-2026",
-    "name": "Vogoo AI",
-    "name_zh": "Vogoo AI",
-    "provider": "Vogoo AI",
-    "section": "creative",
-    "plan_type": "paid_discount",
-    "use_cases": [
-      "video",
-      "image"
-    ],
-    "audiences": [
-      "creators",
-      "teams"
-    ],
-    "benefit_en": "Automatic savings up to 60% off yearly plans (from $228/yr, $420/yr, and $780/yr vs 12 monthly bills), including commercial license and 12-month credit validity.",
-    "benefit_zh": "黑五年付折扣自动计入无需填码，页面所示年付档位折后 $228/年（$19/月）、$420/年（$35/月）、$780/年（$65/月）起，积分有效期 12 个月且含商业授权。",
-    "card_required": "unknown",
-    "payment_required": "yes",
-    "reset_bucket": "ongoing",
-    "verification": "official_checked",
-    "checked_at": "2026-11-28",
-    "official_url": "https://mcp.vogoo.ai/black-friday",
-    "details_url_en": "https://aiymao.com/products/vogoo-ai-black-friday-2026/",
-    "details_url_zh": "https://aiymao.com/zh/products/vogoo-ai-black-friday-2026/",
-    "models_count": 0,
-    "has_setup_steps": false
-  },
-  {
     "slug": "voiceink-black-friday-2026",
     "name": "VoiceInk",
     "name_zh": "VoiceInk",
@@ -26988,34 +26821,6 @@
     "has_setup_steps": false
   },
   {
-    "slug": "zerorank-black-friday-2026",
-    "name": "ZeroRank",
-    "name_zh": "ZeroRank",
-    "provider": "ZeroRank",
-    "section": "startup",
-    "plan_type": "paid_discount",
-    "use_cases": [
-      "research",
-      "api"
-    ],
-    "audiences": [
-      "teams",
-      "startups"
-    ],
-    "benefit_en": "Auto-applied savings: 45% off your first year vs monthly billing (from $49/mo billed $588 vs $89/mo regular), or 28% off your first 3 monthly payments.",
-    "benefit_zh": "免码自动应用：年付首年较月付省 45%（入门档 $49/月即 $588/首年，原月付 $89/月；高阶档 $109/月与 $274/月）；不想年付亦可选月付前 3 个月减 28%。",
-    "card_required": "unknown",
-    "payment_required": "yes",
-    "reset_bucket": "monthly",
-    "verification": "official_checked",
-    "checked_at": "2026-11-28",
-    "official_url": "https://zerorank.ai/pricing",
-    "details_url_en": "https://aiymao.com/products/zerorank-black-friday-2026/",
-    "details_url_zh": "https://aiymao.com/zh/products/zerorank-black-friday-2026/",
-    "models_count": 0,
-    "has_setup_steps": false
-  },
-  {
     "slug": "autoclaw-deal-2026",
     "name": "Zhipu AutoClaw",
     "name_zh": "智谱 AutoClaw",
@@ -27353,6 +27158,31 @@
     "official_url": "https://docs.x.ai/grok/faq",
     "details_url_en": "https://aiymao.com/products/grok-free-plan/",
     "details_url_zh": "https://aiymao.com/zh/products/grok-free-plan/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "xai-grok-free-plan",
+    "name": "Grok",
+    "name_zh": "Grok",
+    "provider": "SpaceX Super Intelligence LLC",
+    "section": "coding",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "chat",
+      "coding"
+    ],
+    "audiences": [],
+    "benefit_en": "$0/month with limited Grok Chat and Grok Build coding-agent requests.",
+    "benefit_zh": "每月 $0，含有限的 Grok Chat 和 Grok Build 编程代理请求。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_tier_checked",
+    "checked_at": "2026-12-01",
+    "official_url": "https://grok.com/pricing",
+    "details_url_en": "https://aiymao.com/products/xai-grok-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/xai-grok-free-plan/",
     "models_count": 0,
     "has_setup_steps": false
   },

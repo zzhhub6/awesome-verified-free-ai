@@ -1,4 +1,4 @@
-# Free AI Coding Tools, IDEs, CLI Agents & Cloud Sandboxes (319 Verified)
+# Free AI Coding Tools, IDEs, CLI Agents & Cloud Sandboxes (320 Verified)
 
 > Back to **[Main README](../README.md)** · **[简体中文](../README_zh.md)** · Full comparison guide: **[Free AI Coding Tools, IDEs & Cloud Sandboxes (aiymao.com)](https://aiymao.com/guides/free-ai-coding-tools-ides-guide/)** ([中文指南](https://aiymao.com/zh/guides/free-ai-coding-tools-ides-guide/))
 
@@ -323,5 +323,6 @@ Verified free tiers across AI code editors, VS Code / JetBrains extensions, term
 | **[Codex](https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan)** | Access Codex at no cost with a ChatGPT Free account, subject to plan usage limits. | Check console | Tier confirmed (`2026-11-29`) | [Details](https://aiymao.com/products/chatgpt-free-codex/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Command Code](https://commandcode.ai/pricing)** | Free code generation and debugging on Glyph Cluster and Inkling 2 Small models. | Check console | Tier confirmed (`2026-11-16`) | [Details](https://aiymao.com/products/command-code-free/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Cursor](https://cursor.com/pricing)** | A limited free plan available to individuals. | Check console | Tier confirmed (`2026-11-06`) | [Details](https://aiymao.com/products/cursor-free/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
+| **[Grok](https://grok.com/pricing)** | $0/month with limited Grok Chat and Grok Build coding-agent requests. | Check console | Tier confirmed (`2026-12-01`) | [Details](https://aiymao.com/products/xai-grok-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[OpenCode Zen Free Models](https://opencode.ai/docs/zen/)** | Free tier: official tier confirmed (coding & developer tools) · card required, Nov 2026 | Yes | Tier confirmed (`2026-11-15`) | [Details](https://aiymao.com/products/opencode-zen-free-models/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Trae](https://www.trae.ai/pricing)** | Free access to Auto mode coding and code autocomplete. | Check console | Tier confirmed (`2026-11-16`) | [Details](https://aiymao.com/products/trae-free/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
