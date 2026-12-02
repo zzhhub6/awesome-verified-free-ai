@@ -2,13 +2,13 @@
 
 > **[English (README.md)](./README.md)** | **简体中文** · 在线多维筛选与实时目录：**[aiymao.com/zh/](https://aiymao.com/zh/?utm_source=github&utm_medium=referral&utm_campaign=awesome_readme_zh)**（[全部产品目录](https://aiymao.com/zh/products/?utm_source=github&utm_medium=referral&utm_campaign=awesome_readme_zh) · [条件筛选器](https://aiymao.com/zh/offers/?utm_source=github&utm_medium=referral&utm_campaign=awesome_readme_zh) · [免费 API 额度](https://aiymao.com/zh/api-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_readme_zh)）
 
-一份**只收录经官方定价页/开发者文档实测核验**的免费 AI 资源开源清单，当前涵盖 **1097 项在架免费大模型 API、AI 编程 IDE、Agent 云沙盒、学生教育包与初创扶持计划**，并附带 **[已失效 / 伪免费避坑墓碑榜（204 项）](./docs/expired-graveyard.md)**。
+一份**只收录经官方定价页/开发者文档实测核验**的免费 AI 资源开源清单，当前涵盖 **1098 项在架免费大模型 API、AI 编程 IDE、Agent 云沙盒、学生教育包与初创扶持计划**，并附带 **[已失效 / 伪免费避坑墓碑榜（204 项）](./docs/expired-graveyard.md)**。
 
 区别于市面上把“7 天绑卡自动扣费试用”、早已下线的历史活动甚至非 AI 软件混为一谈的采集站，本仓库所有条目均直接对照服务商官网原文核验：
 
-- **1015 项「官方条款已核验」**：官网定价或文档页明确载明具体免费额度、Token 数量或 RPM/RPD 速率上限。
+- **1016 项「官方条款已核验」**：官网定价或文档页明确载明具体免费额度、Token 数量或 RPM/RPD 速率上限。
 - **82 项「官方套餐已确认」**：已确认存在官方免费档或学生/创业计划，具体额度由控制台动态分配。
-- **430 项明确免绑卡**：确认注册与开通免费层无需绑定信用卡。
+- **431 项明确免绑卡**：确认注册与开通免费层无需绑定信用卡。
 - **零商业推广排名**：按免卡优先、核验等级与名称排序，无任何付费排位。
 
 ---
@@ -64,7 +64,7 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 ## 目录导航
 
 - [大模型与多模态推理 API](#llm-api) (171)
-- [AI 编程 IDE、CLI 智能体与云端沙盒](#coding) (204)
+- [AI 编程 IDE、CLI 智能体与云端沙盒](#coding) (205)
 - [AI 搜索、网页抓取、向量数据库与评测设施](#infra) (151)
 - [AI 图像、视频与视觉创作工具](#creative) (254)
 - [AI 语音合成（TTS）、转写（ASR）与音频工具](#voice) (83)
@@ -298,6 +298,7 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 | **[Pinthread](https://pinthread.dev/pricing)** | 免费档 $0/月 | 免绑卡 | 条款已核验 (`2026-11-29`) | [详情与步骤](https://aiymao.com/zh/products/pinthread-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[PR Quorum](https://prquorum.com/)** | Free（$0）永久免费：每月 50 次审查、2 个仓库、3 评审员面板、每次最多 3 条行内评论；开源仓库绑定自有 OpenRouter Key 不限审查次数。 | 免绑卡 | 条款已核验 (`2026-11-26`) | [详情与步骤](https://aiymao.com/zh/products/pr-quorum-open-source-grant/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[Prismix](https://prismix.dev/pricing)** | 免费档含阅读、互动与 5 个告警 | 免绑卡 | 条款已核验 (`2026-11-29`) | [详情与步骤](https://aiymao.com/zh/products/prismix-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
+| **[Qoder Developer Pass Ultra](https://qoder.com/open-source-activity)** | 新用户及当前无活跃付费订阅的个人账号直接获发 1 个月 Qoder Ultra（含 20,000 Credits，价值 $200）；当前在个人付费订阅周期内的账号获发 20,00… | 免绑卡 | 条款已核验 (`2026-12-02`) | [详情与步骤](https://aiymao.com/zh/products/qoder-developer-pass-ultra-free-month/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[Qodo](https://www.qodo.ai/pricing/)** | 14 天免费试用；credit 单价 $0.015，团队池化 | 免绑卡 | 条款已核验 (`2026-11-29`) | [详情与步骤](https://aiymao.com/zh/products/qodo-free-trial/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[Reezn](https://reezn.io/)** | Free 永久免费（免信用卡、无试用倒计时、BYOK）：包含完整 AI 分析/蓝图起草、评审门禁与审批工作流，支持最多 3 席位、1 个项目、每月 10 个功能规划。 | 免绑卡 | 条款已核验 (`2026-11-26`) | [详情与步骤](https://aiymao.com/zh/products/reezn-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[Rosebud](https://rosebud.ai/pricing)** | 免费档 10,000 credits，免绑卡 | 免绑卡 | 条款已核验 (`2026-11-29`) | [详情与步骤](https://aiymao.com/zh/products/rosebud-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |

@@ -6372,6 +6372,32 @@
     "has_setup_steps": false
   },
   {
+    "slug": "qoder-developer-pass-ultra-free-month",
+    "name": "Qoder Developer Pass Ultra",
+    "name_zh": "Qoder Developer Pass Ultra",
+    "provider": "Qoder",
+    "section": "coding",
+    "plan_type": "free_credits",
+    "use_cases": [
+      "coding"
+    ],
+    "audiences": [
+      "developers"
+    ],
+    "benefit_en": "New users and personal accounts without an active paid subscription receive 1 month of Qoder Ultra (20,000 Credits, $200 value); active personal paid subscribers receive a 20,000 Add-on Credits pack valid for 3 months.",
+    "benefit_zh": "新用户及当前无活跃付费订阅的个人账号直接获发 1 个月 Qoder Ultra（含 20,000 Credits，价值 $200）；当前在个人付费订阅周期内的账号获发 20,000 Credits 叠加资源包（3 个月有效）。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "one_time",
+    "verification": "official_checked",
+    "checked_at": "2026-12-02",
+    "official_url": "https://qoder.com/open-source-activity",
+    "details_url_en": "https://aiymao.com/products/qoder-developer-pass-ultra-free-month/",
+    "details_url_zh": "https://aiymao.com/zh/products/qoder-developer-pass-ultra-free-month/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "qodo-free-trial",
     "name": "Qodo",
     "name_zh": "Qodo",

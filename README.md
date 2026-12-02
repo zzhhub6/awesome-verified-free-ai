@@ -2,13 +2,13 @@
 
 > **English** | **[简体中文 (README_zh.md)](./README_zh.md)** · Live searchable directory & filter engine: **[aiymao.com](https://aiymao.com/?utm_source=github&utm_medium=referral&utm_campaign=awesome_readme_en)** · Agent-readable index: **[llms.txt](https://aiymao.com/llms.txt)**
 
-A strictly verified, continuously audited catalog of **1097 active free AI plans, LLM API tiers, coding assistants, student developer packs, and startup credit programs**—plus a **[Graveyard of 204 retired/false-free offers](./docs/expired-graveyard.md)** so developers stop wasting time on dead trials.
+A strictly verified, continuously audited catalog of **1098 active free AI plans, LLM API tiers, coding assistants, student developer packs, and startup credit programs**—plus a **[Graveyard of 204 retired/false-free offers](./docs/expired-graveyard.md)** so developers stop wasting time on dead trials.
 
 Unlike scraped directories that mix 7-day credit-card trials, expired 2023 promos, and non-AI tools, every single entry in this repository is checked directly against its provider's official pricing, documentation, or program page:
 
-- **1015 Official Terms Checked**: Exact free quota, rate limits, or credit amount verified on the official pricing/docs page.
+- **1016 Official Terms Checked**: Exact free quota, rate limits, or credit amount verified on the official pricing/docs page.
 - **82 Official Tier Confirmed**: Official free or student/startup tier verified, where exact token/point caps are dynamic or assigned inside the developer console.
-- **430 No-Credit-Card Offers**: Explicitly verified to require **no payment card** at signup.
+- **431 No-Credit-Card Offers**: Explicitly verified to require **no payment card** at signup.
 - **Zero Affiliate / Paid Placement**: Ordered strictly by card requirement, verification tier, and name.
 
 ---
@@ -64,7 +64,7 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 ## Contents
 
 - [LLM & Multimodal Inference APIs](#llm-api) (171)
-- [AI Coding IDEs, CLI Agents & Cloud Sandboxes](#coding) (204)
+- [AI Coding IDEs, CLI Agents & Cloud Sandboxes](#coding) (205)
 - [AI Search, Web Scraping, Vector DBs & Evals](#infra) (151)
 - [AI Image, Video & Creative Tools](#creative) (254)
 - [Voice, Speech (STT/TTS) & Audio AI](#voice) (83)
@@ -299,6 +299,7 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 | **[Pinthread](https://pinthread.dev/pricing)** | Pinthread publishes a $0 Free plan on its official pricing page with no credit card required. | No | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/products/pinthread-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[PR Quorum](https://prquorum.com/)** | Permanent $0 Free plan: 50 PR reviews/month across 2 repos, 3-reviewer panel, up to 3 inline comments pe… | No | Terms checked (`2026-11-26`) | [Details](https://aiymao.com/products/pr-quorum-open-source-grant/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Prismix](https://prismix.dev/pricing)** | Prismix publishes a $0 Free plan on its official pricing page with no credit card required. | No | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/products/prismix-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
+| **[Qoder Developer Pass Ultra](https://qoder.com/open-source-activity)** | New users and personal accounts without an active paid subscription receive 1 month of Qoder Ultra (20,0… | No | Terms checked (`2026-12-02`) | [Details](https://aiymao.com/products/qoder-developer-pass-ultra-free-month/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Qodo](https://www.qodo.ai/pricing/)** | Qodo offers a 14-day free trial on its official pricing page with no credit card required. | No | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/products/qodo-free-trial/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Reezn](https://reezn.io/)** | Free forever (no card, no trial clock, BYOK): full AI-drafted analysis/blueprint, review gate, and appro… | No | Terms checked (`2026-11-26`) | [Details](https://aiymao.com/products/reezn-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Rosebud](https://rosebud.ai/pricing)** | Rosebud provides a Free tier with 10,000 credits with no credit card required. | No | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/products/rosebud-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
