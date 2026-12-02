@@ -961,6 +961,30 @@
     "has_setup_steps": false
   },
   {
+    "slug": "boords-free-ai-image-credits",
+    "name": "Boords",
+    "name_zh": "Boords",
+    "provider": "Boords",
+    "section": "creative",
+    "plan_type": "free_credits",
+    "use_cases": [
+      "image"
+    ],
+    "audiences": [],
+    "benefit_en": "The free plan includes a one-time grant of 8 sample AI image credits.",
+    "benefit_zh": "免费计划一次性提供 8 个 AI 图片试用积分。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-02",
+    "official_url": "https://boords.com/pricing",
+    "details_url_en": "https://aiymao.com/products/boords-free-ai-image-credits/",
+    "details_url_zh": "https://aiymao.com/zh/products/boords-free-ai-image-credits/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "botpool-free-ai-website-builder",
     "name": "BotPool Create",
     "name_zh": "BotPool Create",
@@ -2363,6 +2387,32 @@
     "official_url": "https://e2b.dev/pricing",
     "details_url_en": "https://aiymao.com/products/e2b-free-credits/",
     "details_url_zh": "https://aiymao.com/zh/products/e2b-free-credits/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "easy-peasy-ai-free-plan",
+    "name": "Easy-Peasy.AI",
+    "name_zh": "Easy-Peasy.AI",
+    "provider": "Easy-Peasy.AI",
+    "section": "creative",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "research",
+      "image",
+      "video"
+    ],
+    "audiences": [],
+    "benefit_en": "$0 forever with 2,000 words and 3 shared image and video credits per month, plus 1 AI agent.",
+    "benefit_zh": "$0 永久免费，每月提供 2,000 个词和 3 个图像与视频共用积分，并提供 1 个 AI 智能体。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-02",
+    "official_url": "https://easy-peasy.ai/",
+    "details_url_en": "https://aiymao.com/products/easy-peasy-ai-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/easy-peasy-ai-free-plan/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -4709,6 +4759,30 @@
     "has_setup_steps": false
   },
   {
+    "slug": "neolemon-free-credits",
+    "name": "Neolemon",
+    "name_zh": "Neolemon",
+    "provider": "Neolemon",
+    "section": "creative",
+    "plan_type": "free_credits",
+    "use_cases": [
+      "image"
+    ],
+    "audiences": [],
+    "benefit_en": "New users get 20 free signup credits to try AI illustration for children's storybooks. The homepage lists 5 free illustrations.",
+    "benefit_zh": "新用户注册可获 20 个免费积分，体验 AI 儿童故事书配图。官网列出 5 张免费插画额度。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-02",
+    "official_url": "https://www.neolemon.com/",
+    "details_url_en": "https://aiymao.com/products/neolemon-free-credits/",
+    "details_url_zh": "https://aiymao.com/zh/products/neolemon-free-credits/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "neon-free-plan",
     "name": "Neon Free Plan",
     "name_zh": "Neon Free Plan",
@@ -6874,6 +6948,30 @@
     "details_url_en": "https://aiymao.com/products/standard-compute-free-credits/",
     "details_url_zh": "https://aiymao.com/zh/products/standard-compute-free-credits/",
     "models_count": 6,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "strut-free-plan",
+    "name": "Strut",
+    "name_zh": "Strut",
+    "provider": "Strut",
+    "section": "infra",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "research"
+    ],
+    "audiences": [],
+    "benefit_en": "20,000 AI tokens to start, plus 2,000 each day you return, up to 80,000 in total.",
+    "benefit_zh": "初始 20,000 AI Token，每天回访可领取 2,000 个，累计最多 80,000 个。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-02",
+    "official_url": "https://strut.so/",
+    "details_url_en": "https://aiymao.com/products/strut-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/strut-free-plan/",
+    "models_count": 0,
     "has_setup_steps": false
   },
   {
@@ -9125,6 +9223,31 @@
     "official_url": "https://gladia.io/pricing",
     "details_url_en": "https://aiymao.com/products/gladia-free-credits/",
     "details_url_zh": "https://aiymao.com/zh/products/gladia-free-credits/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "google-flow-music-free-plan",
+    "name": "Google Flow Music",
+    "name_zh": "Google Flow Music",
+    "provider": "Google",
+    "section": "creative",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "voice",
+      "video"
+    ],
+    "audiences": [],
+    "benefit_en": "$0 per month, daily credit top-ups and up to two concurrent generations for full-length songs and AI music videos.",
+    "benefit_zh": "每月 0 美元，每日补充积分，最多同时运行 2 个生成任务，可生成完整歌曲和 AI 音乐视频。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_tier_checked",
+    "checked_at": "2026-12-02",
+    "official_url": "https://www.flowmusic.app/pricing?plan=monthly",
+    "details_url_en": "https://aiymao.com/products/google-flow-music-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/google-flow-music-free-plan/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -17268,6 +17391,31 @@
     "has_setup_steps": false
   },
   {
+    "slug": "julius-free-daily-credits",
+    "name": "Julius",
+    "name_zh": "Julius",
+    "provider": "Julius",
+    "section": "infra",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "research",
+      "chat"
+    ],
+    "audiences": [],
+    "benefit_en": "Free users can claim daily refresh credits. Eligible new accounts receive 75 welcome credits and the first 25 daily credits, totaling 100 credits.",
+    "benefit_zh": "免费用户每天可领取刷新额度。符合条件的新账号获得 75 点欢迎额度和首批 25 点每日额度，合计 100 点。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-02",
+    "official_url": "https://julius.ai/changelog",
+    "details_url_en": "https://aiymao.com/products/julius-free-daily-credits/",
+    "details_url_zh": "https://aiymao.com/zh/products/julius-free-daily-credits/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "kanbanmcp-free-plan",
     "name": "KanbanMCP",
     "name_zh": "KanbanMCP",
@@ -19796,6 +19944,30 @@
     "official_url": "https://www.mokkup.ai/",
     "details_url_en": "https://aiymao.com/products/mokkup-ai-black-friday-2026/",
     "details_url_zh": "https://aiymao.com/zh/products/mokkup-ai-black-friday-2026/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "molypix-free-plan",
+    "name": "MolyPix.AI",
+    "name_zh": "MolyPix.AI",
+    "provider": "MolyPix.AI",
+    "section": "creative",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "image"
+    ],
+    "audiences": [],
+    "benefit_en": "The $0 Free plan provides 6 AI design credits per day.",
+    "benefit_zh": "$0 的免费方案每天提供 6 点 AI 设计额度。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-02",
+    "official_url": "https://molypix.ai/pricing",
+    "details_url_en": "https://aiymao.com/products/molypix-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/molypix-free-plan/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -22400,6 +22572,30 @@
     "details_url_en": "https://aiymao.com/products/runable-black-friday-2026/",
     "details_url_zh": "https://aiymao.com/zh/products/runable-black-friday-2026/",
     "models_count": 4,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "runcell-free-plan",
+    "name": "Runcell",
+    "name_zh": "Runcell",
+    "provider": "Runcell",
+    "section": "coding",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "coding"
+    ],
+    "audiences": [],
+    "benefit_en": "Use Runcell's Jupyter AI assistant for free with 20 credits per month, limited AI execution credits, and limited access to large language models.",
+    "benefit_zh": "免费使用 Runcell 的 Jupyter AI 助手，每月有 20 点额度，AI 执行额度和大语言模型访问均有限。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-02",
+    "official_url": "https://www.runcell.dev/pricing",
+    "details_url_en": "https://aiymao.com/products/runcell-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/runcell-free-plan/",
+    "models_count": 0,
     "has_setup_steps": false
   },
   {
@@ -27051,6 +27247,30 @@
     "official_url": "https://docs.dgrid.ai/ai-gateway/free-models-router",
     "details_url_en": "https://aiymao.com/products/dgrid-free-api-models/",
     "details_url_zh": "https://aiymao.com/zh/products/dgrid-free-api-models/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "flowstep-free-plan",
+    "name": "Flowstep",
+    "name_zh": "Flowstep",
+    "provider": "Flowstep",
+    "section": "creative",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "image"
+    ],
+    "audiences": [],
+    "benefit_en": "US$0 per month with limited design prompts, multi-screen features, and projects.",
+    "benefit_zh": "每月 0 美元，提供限量设计提示、多屏设计和项目。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_tier_checked",
+    "checked_at": "2026-12-02",
+    "official_url": "https://flowstep.ai/pricing",
+    "details_url_en": "https://aiymao.com/products/flowstep-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/flowstep-free-plan/",
     "models_count": 0,
     "has_setup_steps": false
   },
