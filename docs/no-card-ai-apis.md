@@ -1,4 +1,4 @@
-# Free AI & LLM APIs Without a Credit Card (91 Verified)
+# Free AI & LLM APIs Without a Credit Card (92 Verified)
 
 > Back to **[Main README](../README.md)** · **[简体中文](../README_zh.md)** · Full interactive guide: **[Free AI API Credits & Tiers Without a Credit Card (aiymao.com)](https://aiymao.com/guides/free-ai-api-credits-no-card/)** ([中文指南](https://aiymao.com/zh/guides/free-ai-api-credits-no-card/))
 
@@ -32,6 +32,7 @@ Every API provider listed below has been checked against its official documentat
 | **[ElevenLabs Free Plan](https://elevenlabs.io/pricing)** | Free tier: 10,000 credits recurring · no card, Nov 2026 | No | Terms checked (`2026-11-15`) | [Details](https://aiymao.com/products/elevenlabs-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Exa Free Credits](https://exa.ai/pricing)** | Free credits: $20 · no card, Nov 2026 | No | Terms checked (`2026-11-15`) | [Details](https://aiymao.com/products/exa-free-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Firecrawl Free Plan](https://www.firecrawl.dev/pricing)** | Free credits: 1,000 credits recurring · no card, Nov 2026 | No | Terms checked (`2026-11-15`) | [Details](https://aiymao.com/products/firecrawl-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
+| **[Fulcra](https://fulcradynamics.com/)** | Get 5 GB of shared storage and 7 days of insights for $0, with shared context and messaging for AI agent… | No | Terms checked (`2026-12-02`) | [Details](https://aiymao.com/products/fulcra-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[GetXAPI](https://www.getxapi.com/twitter-free-api)** | $0.10 free credits at signup with no credit card (~100 API calls or ~2,000 tweets at $0.001/call); pay-a… | No | Terms checked (`2026-11-26`) | [Details](https://aiymao.com/products/getxapi-free-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Gonka Broker Free Monthly Tier](https://gonkabroker.com/free-llm-api/)** | 1M+ free tokens every month across catalog open models · no card | No | Terms checked (`2026-11-30`) | [Details](https://aiymao.com/products/gonka-broker-free-tier/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Google Gemini API Free Tier](https://aistudio.google.com/docs/pricing)** | Selected Gemini API models include free input and output within usage limits. Gemini 2.5 Pro has been re… | No | Terms checked (`2026-11-22`) | [Details](https://aiymao.com/products/google-gemini-developer-api-free-tier/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |

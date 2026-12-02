@@ -1704,6 +1704,30 @@
     "has_setup_steps": false
   },
   {
+    "slug": "cockatoo-free-transcription",
+    "name": "Cockatoo",
+    "name_zh": "Cockatoo",
+    "provider": "Cockatoo",
+    "section": "voice",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "voice"
+    ],
+    "audiences": [],
+    "benefit_en": "$0 for unlimited full-length audio and video transcription in V4-Flash with no daily limit. Includes 36 languages and weekly V4-Pro previews.",
+    "benefit_zh": "$0 使用 V4-Flash 不限次数转录完整录音和视频，无每日上限。支持 36 种语言，每周提供 V4-Pro 预览。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-02",
+    "official_url": "https://www.cockatoo.com/",
+    "details_url_en": "https://aiymao.com/products/cockatoo-free-transcription/",
+    "details_url_zh": "https://aiymao.com/zh/products/cockatoo-free-transcription/",
+    "models_count": 2,
+    "has_setup_steps": false
+  },
+  {
     "slug": "codacy-free-trial",
     "name": "Codacy",
     "name_zh": "Codacy",
@@ -2897,6 +2921,33 @@
     "has_setup_steps": false
   },
   {
+    "slug": "fulcra-free-plan",
+    "name": "Fulcra",
+    "name_zh": "Fulcra",
+    "provider": "Fulcra Dynamics",
+    "section": "llm_api",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "cloud",
+      "api",
+      "chat",
+      "coding"
+    ],
+    "audiences": [],
+    "benefit_en": "Get 5 GB of shared storage and 7 days of insights for $0, with shared context and messaging for AI agent coordination.",
+    "benefit_zh": "$0 使用 5 GB 共享存储和 7 天洞察记录，支持 AI 智能体共享上下文和通过消息协作。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-02",
+    "official_url": "https://fulcradynamics.com/",
+    "details_url_en": "https://aiymao.com/products/fulcra-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/fulcra-free-plan/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "futuro-ai-free-plan",
     "name": "Futuro AI",
     "name_zh": "Futuro AI",
@@ -3207,6 +3258,31 @@
     "details_url_en": "https://aiymao.com/products/google-vids-free-ai-video/",
     "details_url_zh": "https://aiymao.com/zh/products/google-vids-free-ai-video/",
     "models_count": 1,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "gosearch-free-plan",
+    "name": "GoSearch",
+    "name_zh": "GoSearch",
+    "provider": "GoSearch",
+    "section": "infra",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "research",
+      "chat"
+    ],
+    "audiences": [],
+    "benefit_en": "Search personal data with 3 GoAI queries per day at $0 per user per month, with no credit card required.",
+    "benefit_zh": "每位用户每月 $0，每天可用 3 次 GoAI 查询搜索个人数据，无需信用卡。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-02",
+    "official_url": "https://www.gosearch.ai/product/pricing",
+    "details_url_en": "https://aiymao.com/products/gosearch-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/gosearch-free-plan/",
+    "models_count": 0,
     "has_setup_steps": false
   },
   {
@@ -4003,6 +4079,30 @@
     "official_url": "https://kite.new/pricing",
     "details_url_en": "https://aiymao.com/products/kite-free-plan/",
     "details_url_zh": "https://aiymao.com/zh/products/kite-free-plan/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "knowbase-free-plan",
+    "name": "Knowbase.ai",
+    "name_zh": "Knowbase.ai",
+    "provider": "Knowbase.ai",
+    "section": "infra",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "chat"
+    ],
+    "audiences": [],
+    "benefit_en": "Free access to 1 AI assistant with 25 queries, 50 MB of storage and 10 file uploads.",
+    "benefit_zh": "免费使用 1 个 AI 助手，包含 25 次查询、50 MB 存储和 10 次文件上传。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-02",
+    "official_url": "https://knowbase.ai/pricing/",
+    "details_url_en": "https://aiymao.com/products/knowbase-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/knowbase-free-plan/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -7031,6 +7131,30 @@
     "has_setup_steps": false
   },
   {
+    "slug": "smart-clerk-free-plan",
+    "name": "Smart Clerk",
+    "name_zh": "Smart Clerk",
+    "provider": "Smart Clerk",
+    "section": "infra",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "research"
+    ],
+    "audiences": [],
+    "benefit_en": "Use 1 bank account and process 20 invoices per month for free, with access to AI transaction categorization.",
+    "benefit_zh": "免费使用 1 个银行账户，每月可处理 20 张发票，并可使用 AI 交易分类。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-02",
+    "official_url": "https://smartclerk.ai/",
+    "details_url_en": "https://aiymao.com/products/smart-clerk-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/smart-clerk-free-plan/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "smarttaxreceipt-free-credits",
     "name": "SmartTaxReceipt",
     "name_zh": "SmartTaxReceipt",
@@ -8094,6 +8218,30 @@
     "details_url_en": "https://aiymao.com/products/unisound-u2-decision-free/",
     "details_url_zh": "https://aiymao.com/zh/products/unisound-u2-decision-free/",
     "models_count": 1,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "uplup-free-plan",
+    "name": "Uplup",
+    "name_zh": "Uplup",
+    "provider": "Uplup",
+    "section": "infra",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "research"
+    ],
+    "audiences": [],
+    "benefit_en": "Send 10 Ask Uplup messages and collect 10 responses per month, plus use one free AI build to draft a quiz.",
+    "benefit_zh": "每月可发送 10 条 Ask Uplup 消息并收集 10 份答卷，另可免费使用 AI 生成 1 次测验初稿。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-02",
+    "official_url": "https://uplup.com/",
+    "details_url_en": "https://aiymao.com/products/uplup-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/uplup-free-plan/",
+    "models_count": 0,
     "has_setup_steps": false
   },
   {
@@ -9428,6 +9576,30 @@
     "official_url": "https://cto.new/pricing",
     "details_url_en": "https://aiymao.com/products/cto-new-free-plan/",
     "details_url_zh": "https://aiymao.com/zh/products/cto-new-free-plan/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "dart-free-plan",
+    "name": "Dart",
+    "name_zh": "Dart",
+    "provider": "Dart",
+    "section": "infra",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "research"
+    ],
+    "audiences": [],
+    "benefit_en": "$0 per teammate per month for up to four teammates, with AI agents for project management and unlimited tasks and docs.",
+    "benefit_zh": "每位成员每月 $0，团队最多 4 人，包含项目管理用的 AI 智能体以及不限数量的任务和文档。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_tier_checked",
+    "checked_at": "2026-12-02",
+    "official_url": "https://www.dartai.com/pricing",
+    "details_url_en": "https://aiymao.com/products/dart-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/dart-free-plan/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -12070,6 +12242,30 @@
     "official_url": "https://auphonic.com/pricing",
     "details_url_en": "https://aiymao.com/products/auphonic-deal-2026/",
     "details_url_zh": "https://aiymao.com/zh/products/auphonic-deal-2026/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "automateed-free-book-preview",
+    "name": "Automateed",
+    "name_zh": "Automateed",
+    "provider": "Automateed",
+    "section": "infra",
+    "plan_type": "free_trial",
+    "use_cases": [
+      "research"
+    ],
+    "audiences": [],
+    "benefit_en": "Generate a first nonfiction ebook preview for free with a custom outline of up to 50 sections.",
+    "benefit_zh": "免费生成首个非虚构电子书预览，自定义大纲最多 50 节。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-02",
+    "official_url": "https://www.automateed.com/help/getting-started/create-free-book-preview",
+    "details_url_en": "https://aiymao.com/products/automateed-free-book-preview/",
+    "details_url_zh": "https://aiymao.com/zh/products/automateed-free-book-preview/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -22442,6 +22638,30 @@
     "official_url": "https://recast.studio/pricing",
     "details_url_en": "https://aiymao.com/products/recast-free-trial/",
     "details_url_zh": "https://aiymao.com/zh/products/recast-free-trial/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "reclaim-lite-free-plan",
+    "name": "Reclaim",
+    "name_zh": "Reclaim",
+    "provider": "Reclaim",
+    "section": "infra",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "research"
+    ],
+    "audiences": [],
+    "benefit_en": "Free basic calendar scheduling with 5 AI agents and limited integrations.",
+    "benefit_zh": "免费使用基础日历排程功能，包含 5 个 AI 代理，集成功能有限。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-02",
+    "official_url": "https://reclaim.ai/pricing",
+    "details_url_en": "https://aiymao.com/products/reclaim-lite-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/reclaim-lite-free-plan/",
     "models_count": 0,
     "has_setup_steps": false
   },
