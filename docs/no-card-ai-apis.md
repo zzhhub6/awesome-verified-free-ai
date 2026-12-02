@@ -1,4 +1,4 @@
-# Free AI & LLM APIs Without a Credit Card (94 Verified)
+# Free AI & LLM APIs Without a Credit Card (95 Verified)
 
 > Back to **[Main README](../README.md)** · **[简体中文](../README_zh.md)** · Full interactive guide: **[Free AI API Credits & Tiers Without a Credit Card (aiymao.com)](https://aiymao.com/guides/free-ai-api-credits-no-card/)** ([中文指南](https://aiymao.com/zh/guides/free-ai-api-credits-no-card/))
 
@@ -74,6 +74,7 @@ Every API provider listed below has been checked against its official documentat
 | **[SiliconFlow Free Credits and Free Models](https://siliconflow.com/pricing)** | Free credits: $1 · no card, Nov 2026 | No | Terms checked (`2026-11-15`) | [Details](https://aiymao.com/products/siliconflow-free-inference-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Speechara](https://speechara.ai/pricing)** | Speechara publishes free starter credits on its official pricing page with no credit card required. | No | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/products/speechara-free-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Speechmatics $100 Free Credit](https://speechmatics.com/pricing)** | Free credits: $100 · no card, Nov 2026 | No | Terms checked (`2026-11-15`) | [Details](https://aiymao.com/products/speechmatics-free-credit/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
+| **[SPIRITT](https://spiritt.ai/)** | Up to 8 free credits a day for real work, with no card needed. | No | Terms checked (`2026-12-02`) | [Details](https://aiymao.com/products/spiritt-free-daily-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Standard Compute](https://standardcompute.com/)** | $0.25 free trial credit with no credit card required to test directly in your own coding agent; monthly… | No | Terms checked (`2026-11-26`) | [Details](https://aiymao.com/products/standard-compute-free-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Tabstack](https://docs.tabstack.ai/pricing)** | Tabstack gives new accounts 10,000 free API credits with no card required. Extracting a page as Markdown… | No | Terms checked (`2026-11-23`) | [Details](https://aiymao.com/products/tabstack-free-api-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Tavily Free Researcher Plan](https://www.tavily.com/pricing)** | Free credits: 1,000 credits recurring · no card, Nov 2026 | No | Terms checked (`2026-11-15`) | [Details](https://aiymao.com/products/tavily-free-researcher-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
