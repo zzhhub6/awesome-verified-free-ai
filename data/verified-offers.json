@@ -22262,31 +22262,6 @@
     "has_setup_steps": false
   },
   {
-    "slug": "rightblogger-black-friday-2026",
-    "name": "RightBlogger",
-    "name_zh": "RightBlogger",
-    "provider": "RightBlogger",
-    "section": "infra",
-    "plan_type": "paid_discount",
-    "use_cases": [
-      "research",
-      "chat"
-    ],
-    "audiences": [],
-    "benefit_en": "Get 50% off any annual plan with unlimited AI writing. Keep 50% off every year you renew.",
-    "benefit_zh": "任一年付方案享五折，包含不限字数的 AI 写作，每年续订继续享五折。",
-    "card_required": "unknown",
-    "payment_required": "yes",
-    "reset_bucket": "none",
-    "verification": "official_checked",
-    "checked_at": "2026-11-29",
-    "official_url": "https://rightblogger.com/",
-    "details_url_en": "https://aiymao.com/products/rightblogger-black-friday-2026/",
-    "details_url_zh": "https://aiymao.com/zh/products/rightblogger-black-friday-2026/",
-    "models_count": 0,
-    "has_setup_steps": false
-  },
-  {
     "slug": "rightnow-ai-startup-credits",
     "name": "RightNow AI",
     "name_zh": "RightNow AI",

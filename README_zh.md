@@ -2,11 +2,11 @@
 
 > **[English (README.md)](./README.md)** | **简体中文** · 在线多维筛选与实时目录：**[aiymao.com/zh/](https://aiymao.com/zh/?utm_source=github&utm_medium=referral&utm_campaign=awesome_readme_zh)**（[全部产品目录](https://aiymao.com/zh/products/?utm_source=github&utm_medium=referral&utm_campaign=awesome_readme_zh) · [条件筛选器](https://aiymao.com/zh/offers/?utm_source=github&utm_medium=referral&utm_campaign=awesome_readme_zh) · [免费 API 额度](https://aiymao.com/zh/api-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_readme_zh)）
 
-一份**只收录经官方定价页/开发者文档实测核验**的免费 AI 资源开源清单，当前涵盖 **1036 项在架免费大模型 API、AI 编程 IDE、Agent 云沙盒、学生教育包与初创扶持计划**，并附带 **[已失效 / 伪免费避坑墓碑榜（199 项）](./docs/expired-graveyard.md)**。
+一份**只收录经官方定价页/开发者文档实测核验**的免费 AI 资源开源清单，当前涵盖 **1035 项在架免费大模型 API、AI 编程 IDE、Agent 云沙盒、学生教育包与初创扶持计划**，并附带 **[已失效 / 伪免费避坑墓碑榜（200 项）](./docs/expired-graveyard.md)**。
 
 区别于市面上把“7 天绑卡自动扣费试用”、早已下线的历史活动甚至非 AI 软件混为一谈的采集站，本仓库所有条目均直接对照服务商官网原文核验：
 
-- **963 项「官方条款已核验」**：官网定价或文档页明确载明具体免费额度、Token 数量或 RPM/RPD 速率上限。
+- **962 项「官方条款已核验」**：官网定价或文档页明确载明具体免费额度、Token 数量或 RPM/RPD 速率上限。
 - **73 项「官方套餐已确认」**：已确认存在官方免费档或学生/创业计划，具体额度由控制台动态分配。
 - **382 项明确免绑卡**：确认注册与开通免费层无需绑定信用卡。
 - **零商业推广排名**：按免卡优先、核验等级与名称排序，无任何付费排位。
@@ -65,12 +65,12 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 
 - [大模型与多模态推理 API](#llm-api) (169)
 - [AI 编程 IDE、CLI 智能体与云端沙盒](#coding) (202)
-- [AI 搜索、网页抓取、向量数据库与评测设施](#infra) (115)
+- [AI 搜索、网页抓取、向量数据库与评测设施](#infra) (114)
 - [AI 图像、视频与视觉创作工具](#creative) (235)
 - [AI 语音合成（TTS）、转写（ASR）与音频工具](#voice) (81)
 - [学生与高校教师免费 AI 及开发者权益](#student) (67)
 - [初创企业 AI 与云算力扶持计划](#startup) (167)
-- [已失效 / 改付费避坑墓碑榜](./docs/expired-graveyard.md) (199)
+- [已失效 / 改付费避坑墓碑榜](./docs/expired-graveyard.md) (200)
 
 ---
 
@@ -547,7 +547,6 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 | **[Rember](https://rember.com)** | 免费档每月 30 条 AI 卡片 | 见官网 | 条款已核验 (`2026-11-29`) | [详情与步骤](https://aiymao.com/zh/products/rember-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[Remio](https://remio.ai/pricing)** | 黑五年付 30% off | 需绑卡 | 条款已核验 (`2026-11-29`) | [详情与步骤](https://aiymao.com/zh/products/remio-black-friday-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[RewriteBar](https://rewritebar.com/black-friday)** | Standard 和 Pro 买断许可证及额外设备均享五折，RewriteBar Gateway 首年也享五折。结账时自动应用优惠码 BF2026。 | 见官网 | 条款已核验 (`2026-11-29`) | [详情与步骤](https://aiymao.com/zh/products/rewritebar-black-friday-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
-| **[RightBlogger](https://rightblogger.com/)** | 任一年付方案享五折，包含不限字数的 AI 写作，每年续订继续享五折。 | 见官网 | 条款已核验 (`2026-11-29`) | [详情与步骤](https://aiymao.com/zh/products/rightblogger-black-friday-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[Saga](https://saga.so/pricing)** | 非营利与慈善机构 50% 折扣 | 需绑卡 | 条款已核验 (`2026-11-29`) | [详情与步骤](https://aiymao.com/zh/products/saga-deal-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[Sail Research](https://www.sailresearch.com/)** | Sail Research 首页确认：绑定支付方式后，每账户每月可获 $5 免费推理额度，可用于 Kimi K3.1 Pro、DeepSeek V4 Pro 等开源模型 API… | 需绑卡 | 条款已核验 (`2026-11-22`) | [详情与步骤](https://aiymao.com/zh/products/sail-research-free-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[Saner.AI](https://www.saner.ai/blogs/best-black-friday-ai-deals)** | 优惠码 BF26STANDARDMONTHLY 享 Standard 月付前 2 个月减 50%；优惠码 BF26STANDARDYEARLY 享 Standard 年付减 30… | 见官网 | 条款已核验 (`2026-11-26`) | [详情与步骤](https://aiymao.com/zh/products/saner-ai-black-friday-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |

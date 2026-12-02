@@ -2,11 +2,11 @@
 
 > **English** | **[简体中文 (README_zh.md)](./README_zh.md)** · Live searchable directory & filter engine: **[aiymao.com](https://aiymao.com/?utm_source=github&utm_medium=referral&utm_campaign=awesome_readme_en)** · Agent-readable index: **[llms.txt](https://aiymao.com/llms.txt)**
 
-A strictly verified, continuously audited catalog of **1036 active free AI plans, LLM API tiers, coding assistants, student developer packs, and startup credit programs**—plus a **[Graveyard of 199 retired/false-free offers](./docs/expired-graveyard.md)** so developers stop wasting time on dead trials.
+A strictly verified, continuously audited catalog of **1035 active free AI plans, LLM API tiers, coding assistants, student developer packs, and startup credit programs**—plus a **[Graveyard of 200 retired/false-free offers](./docs/expired-graveyard.md)** so developers stop wasting time on dead trials.
 
 Unlike scraped directories that mix 7-day credit-card trials, expired 2023 promos, and non-AI tools, every single entry in this repository is checked directly against its provider's official pricing, documentation, or program page:
 
-- **963 Official Terms Checked**: Exact free quota, rate limits, or credit amount verified on the official pricing/docs page.
+- **962 Official Terms Checked**: Exact free quota, rate limits, or credit amount verified on the official pricing/docs page.
 - **73 Official Tier Confirmed**: Official free or student/startup tier verified, where exact token/point caps are dynamic or assigned inside the developer console.
 - **382 No-Credit-Card Offers**: Explicitly verified to require **no payment card** at signup.
 - **Zero Affiliate / Paid Placement**: Ordered strictly by card requirement, verification tier, and name.
@@ -65,12 +65,12 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 
 - [LLM & Multimodal Inference APIs](#llm-api) (169)
 - [AI Coding IDEs, CLI Agents & Cloud Sandboxes](#coding) (202)
-- [AI Search, Web Scraping, Vector DBs & Evals](#infra) (115)
+- [AI Search, Web Scraping, Vector DBs & Evals](#infra) (114)
 - [AI Image, Video & Creative Tools](#creative) (235)
 - [Voice, Speech (STT/TTS) & Audio AI](#voice) (81)
 - [Student & Academic Free AI / Developer Packs](#student) (67)
 - [Startup AI & Cloud Credit Programs](#startup) (167)
-- [Expired & Discontinued Graveyard](./docs/expired-graveyard.md) (199)
+- [Expired & Discontinued Graveyard](./docs/expired-graveyard.md) (200)
 - [Contributing & Verification Rules](./CONTRIBUTING.md)
 
 ---
@@ -548,7 +548,6 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 | **[Rember](https://rember.com)** | Rember publishes a $0 Free plan on its official pricing page. | Check console | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/products/rember-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Remio](https://remio.ai/pricing)** | Remio offers 30% off annual plans during its Black Friday Sale. | Yes | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/products/remio-black-friday-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[RewriteBar](https://rewritebar.com/black-friday)** | 50% off one-time Standard and Pro licenses and extra devices, plus 50% off the first year of Gateway. Co… | Check console | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/products/rewritebar-black-friday-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
-| **[RightBlogger](https://rightblogger.com/)** | Get 50% off any annual plan with unlimited AI writing. Keep 50% off every year you renew. | Check console | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/products/rightblogger-black-friday-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Saga](https://saga.so/pricing)** | Saga offers 50% off as listed on its official pricing page. | Yes | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/products/saga-deal-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Sail Research](https://www.sailresearch.com/)** | Sail Research confirms $5 in free credits every month when you attach a payment method, usable for Kimi… | Yes | Terms checked (`2026-11-22`) | [Details](https://aiymao.com/products/sail-research-free-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Saner.AI](https://www.saner.ai/blogs/best-black-friday-ai-deals)** | Code BF26STANDARDMONTHLY takes 50% off Standard Monthly for 2 months; code BF26STANDARDYEARLY takes 30%… | Check console | Terms checked (`2026-11-26`) | [Details](https://aiymao.com/products/saner-ai-black-friday-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
