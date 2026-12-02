@@ -186,6 +186,32 @@
     "has_setup_steps": false
   },
   {
+    "slug": "aiphotogenie-free-ai-image",
+    "name": "AIPhotoGenie",
+    "name_zh": "AIPhotoGenie",
+    "provider": "AIPhotoGenie",
+    "section": "creative",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "image"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "A free account receives image credits daily without a card. The pricing page gives no fixed daily amount.",
+    "benefit_zh": "免费账号每日获赠生图积分，无需绑卡。定价页未列每日点数。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "daily",
+    "verification": "official_checked",
+    "checked_at": "2026-12-02",
+    "official_url": "https://aiphotogenie.com/pricing",
+    "details_url_en": "https://aiymao.com/products/aiphotogenie-free-ai-image/",
+    "details_url_zh": "https://aiymao.com/zh/products/aiphotogenie-free-ai-image/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "aisong-io-free-credits",
     "name": "AISong.io",
     "name_zh": "AISong.io",
@@ -210,6 +236,32 @@
     "details_url_en": "https://aiymao.com/products/aisong-io-free-credits/",
     "details_url_zh": "https://aiymao.com/zh/products/aisong-io-free-credits/",
     "models_count": 1,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "aivideofree-free-ai-video",
+    "name": "AIVideoFree",
+    "name_zh": "AIVideoFree",
+    "provider": "AIVideoFree",
+    "section": "creative",
+    "plan_type": "free_credits",
+    "use_cases": [
+      "video"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "New accounts in supported regions get 10–88 credits depending on country or region. No card is required and the credits can generate watermark-free videos. Check regional availability on the official site.",
+    "benefit_zh": "支持地区的新用户注册赠 10–88 积分，具体点数按国家或地区计算。免绑卡，可生成无水印视频。先在官网确认当地是否开放。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-02",
+    "official_url": "https://www.aivideofree.com/",
+    "details_url_en": "https://aiymao.com/products/aivideofree-free-ai-video/",
+    "details_url_zh": "https://aiymao.com/zh/products/aivideofree-free-ai-video/",
+    "models_count": 0,
     "has_setup_steps": false
   },
   {
@@ -1171,6 +1223,32 @@
     "official_url": "https://www.canva.com/canva-for-nonprofits/",
     "details_url_en": "https://aiymao.com/products/canva-for-nonprofits/",
     "details_url_zh": "https://aiymao.com/zh/products/canva-for-nonprofits/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "canvane-free-ai-video",
+    "name": "Canvane",
+    "name_zh": "Canvane",
+    "provider": "Canvane",
+    "section": "creative",
+    "plan_type": "free_credits",
+    "use_cases": [
+      "video"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "New accounts get 100 credits without a card. The vendor shows a five-second Seedance 1.0 Pro Fast example costing seven credits. Check the available models and prices in your account.",
+    "benefit_zh": "新账号 100 免费积分，免绑卡。官网展示 Seedance 1.0 Pro Fast 的 5 秒示例为 7 积分，其他模型以账号可用列表和报价为准。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-02",
+    "official_url": "https://canvane.com/",
+    "details_url_en": "https://aiymao.com/products/canvane-free-ai-video/",
+    "details_url_zh": "https://aiymao.com/zh/products/canvane-free-ai-video/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -2427,6 +2505,32 @@
     "has_setup_steps": false
   },
   {
+    "slug": "fabbo-free-ai-video",
+    "name": "Fabbo",
+    "name_zh": "Fabbo",
+    "provider": "Fabbo",
+    "section": "creative",
+    "plan_type": "free_credits",
+    "use_cases": [
+      "video"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "New accounts receive starter credits without a card. The vendor says the balance covers a trial of a low-cost video model but gives no fixed credit amount.",
+    "benefit_zh": "新账号获启动积分，免绑卡。官方称额度足够试用低成本视频模型，具体点数未公布。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-02",
+    "official_url": "https://fabbo.ai/",
+    "details_url_en": "https://aiymao.com/products/fabbo-free-ai-video/",
+    "details_url_zh": "https://aiymao.com/zh/products/fabbo-free-ai-video/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "fal-startup-program",
     "name": "fal Startup Program",
     "name_zh": "fal Startup Program",
@@ -2694,6 +2798,32 @@
     "official_url": "https://www.futurocorp.com/",
     "details_url_en": "https://aiymao.com/products/futuro-ai-free-plan/",
     "details_url_zh": "https://aiymao.com/zh/products/futuro-ai-free-plan/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "gen-image-free-ai-image",
+    "name": "Gen-Image",
+    "name_zh": "Gen-Image",
+    "provider": "Gen-Image",
+    "section": "creative",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "image"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "Free accounts receive image credits that refresh daily without a card. Use the free text-to-image entry point.",
+    "benefit_zh": "免费账户的生成积分每日刷新，无需绑卡。文生图有免费入口。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "daily",
+    "verification": "official_checked",
+    "checked_at": "2026-12-02",
+    "official_url": "https://gen-image.com/",
+    "details_url_en": "https://aiymao.com/products/gen-image-free-ai-image/",
+    "details_url_zh": "https://aiymao.com/zh/products/gen-image-free-ai-image/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -3295,6 +3425,32 @@
     "has_setup_steps": false
   },
   {
+    "slug": "imagineart-free-ai-image",
+    "name": "ImagineArt",
+    "name_zh": "ImagineArt",
+    "provider": "ImagineArt",
+    "section": "creative",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "image"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "The image generator page lists 100 daily credits without a card and offers multiple models.",
+    "benefit_zh": "官方生图页列出每日 100 积分、免绑卡，可覆盖多个模型。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "daily",
+    "verification": "official_checked",
+    "checked_at": "2026-12-02",
+    "official_url": "https://www.imagine.art/ai-image-generator",
+    "details_url_en": "https://aiymao.com/products/imagineart-free-ai-image/",
+    "details_url_zh": "https://aiymao.com/zh/products/imagineart-free-ai-image/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "inception-100m-free-tokens-mercury-2",
     "name": "Inception",
     "name_zh": "Inception",
@@ -3682,6 +3838,32 @@
     "has_setup_steps": false
   },
   {
+    "slug": "kreatorflow-free-ai-image",
+    "name": "KreatorFlow",
+    "name_zh": "KreatorFlow",
+    "provider": "KreatorFlow",
+    "section": "creative",
+    "plan_type": "free_credits",
+    "use_cases": [
+      "image"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "Signup gives 10 credits, and linking Discord adds 100. No card is required. At the listed Seedream 4.5 rate of two credits per image, the signup grant covers about five images.",
+    "benefit_zh": "注册赠 10 积分，绑定 Discord 另领 100 积分，免绑卡。Seedream 4.5 示例为每张 2 积分，注册赠送约够 5 张。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-02",
+    "official_url": "https://kreatorflow.ai/free-ai-image-generator",
+    "details_url_en": "https://aiymao.com/products/kreatorflow-free-ai-image/",
+    "details_url_zh": "https://aiymao.com/zh/products/kreatorflow-free-ai-image/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "landingsite-ai-free-plan",
     "name": "Landingsite.ai",
     "name_zh": "Landingsite.ai",
@@ -3920,6 +4102,32 @@
     "has_setup_steps": false
   },
   {
+    "slug": "mage-free-ai-image",
+    "name": "Mage",
+    "name_zh": "Mage",
+    "provider": "Mage",
+    "section": "creative",
+    "plan_type": "free_credits",
+    "use_cases": [
+      "image"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "The Chroma page lists 300 Gems for a new account without a card, enough for about eight images in its estimate.",
+    "benefit_zh": "Chroma 官方页确认新账号 300 Gems，约可生成 8 张，无需绑卡。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-02",
+    "official_url": "https://www.mage.space/models/chroma",
+    "details_url_en": "https://aiymao.com/products/mage-free-ai-image/",
+    "details_url_zh": "https://aiymao.com/zh/products/mage-free-ai-image/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "makeimg-free-credits",
     "name": "MakeImg",
     "name_zh": "MakeImg",
@@ -4124,6 +4332,32 @@
     "official_url": "https://microsoft.com/startup",
     "details_url_en": "https://aiymao.com/products/microsoft-for-startups/",
     "details_url_zh": "https://aiymao.com/zh/products/microsoft-for-startups/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "mind-forge-ai-free-ai-video",
+    "name": "Mind Forge AI",
+    "name_zh": "Mind Forge AI",
+    "provider": "Mind Forge AI",
+    "section": "creative",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "video"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "The vendor lists three requests per network per day and 100 per day sitewide, on UTC time. MiniMax H3 gives a standard-definition preview without sound. No account or card is required.",
+    "benefit_zh": "官网列每个网络每天可提交 3 次，全站每天共 100 次，以 UTC 计。MiniMax H3 输出标准清晰度无声预览，免注册免绑卡。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "daily",
+    "verification": "official_checked",
+    "checked_at": "2026-12-02",
+    "official_url": "https://mindforgeai.app/free-ai-video",
+    "details_url_en": "https://aiymao.com/products/mind-forge-ai-free-ai-video/",
+    "details_url_zh": "https://aiymao.com/zh/products/mind-forge-ai-free-ai-video/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -4368,6 +4602,32 @@
     "has_setup_steps": false
   },
   {
+    "slug": "moveframe-free-ai-video",
+    "name": "Moveframe",
+    "name_zh": "Moveframe",
+    "provider": "Moveframe",
+    "section": "creative",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "video"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "The first clip is watermark-free and requires no account or card. Some regions then get one watermarked five-second 480p clip daily, subject to remaining free slots.",
+    "benefit_zh": "首条免注册、免绑卡、无水印。部分地区之后每日还有 1 条 5 秒、480p 带水印视频，受免费池库存约束。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "daily",
+    "verification": "official_checked",
+    "checked_at": "2026-12-02",
+    "official_url": "https://moveframe.app/free-ai-video-generator/",
+    "details_url_en": "https://aiymao.com/products/moveframe-free-ai-video/",
+    "details_url_zh": "https://aiymao.com/zh/products/moveframe-free-ai-video/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "n8n-free-credits",
     "name": "n8n",
     "name_zh": "n8n",
@@ -4554,6 +4814,32 @@
     "official_url": "https://neume.io/",
     "details_url_en": "https://aiymao.com/products/neume-free-songs/",
     "details_url_zh": "https://aiymao.com/zh/products/neume-free-songs/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "ngini-free-ai-image",
+    "name": "ngini",
+    "name_zh": "ngini",
+    "provider": "ngini",
+    "section": "creative",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "image"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "Generate from text without an account or card. The tool page says free images are watermark-free. It gives no fixed daily quota.",
+    "benefit_zh": "免注册、免绑卡文生图，官网称免费图片无水印。固定日额度未公布。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "unknown",
+    "verification": "official_checked",
+    "checked_at": "2026-12-02",
+    "official_url": "https://ngini.com/en-us/free-ai-image-generator-no-signup",
+    "details_url_en": "https://aiymao.com/products/ngini-free-ai-image/",
+    "details_url_zh": "https://aiymao.com/zh/products/ngini-free-ai-image/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -4898,6 +5184,32 @@
     "has_setup_steps": false
   },
   {
+    "slug": "orylia-free-ai-image",
+    "name": "Orylia",
+    "name_zh": "Orylia",
+    "provider": "Orylia",
+    "section": "creative",
+    "plan_type": "free_credits",
+    "use_cases": [
+      "image"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "Guests can try Orylia's image model without a card. The official page lists a total of 200 free credits for Google or GitHub signup.",
+    "benefit_zh": "游客可免绑卡试用自家生图模型。用 Google 或 GitHub 注册，官网列出合计 200 免费积分。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-02",
+    "official_url": "https://orylia.ai/features/free-ai-generator",
+    "details_url_en": "https://aiymao.com/products/orylia-free-ai-image/",
+    "details_url_zh": "https://aiymao.com/zh/products/orylia-free-ai-image/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "overboard-free-trial",
     "name": "Overboard",
     "name_zh": "Overboard",
@@ -5163,6 +5475,32 @@
     "official_url": "https://pipedream.com/pricing",
     "details_url_en": "https://aiymao.com/products/pipedream-startup-credits/",
     "details_url_zh": "https://aiymao.com/zh/products/pipedream-startup-credits/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "pixai-free-ai-image",
+    "name": "PixAI",
+    "name_zh": "PixAI",
+    "provider": "PixAI",
+    "section": "creative",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "image"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "Free accounts receive 10,000 credits daily without a card. The number of images depends on the model and settings.",
+    "benefit_zh": "免费账号每日 10,000 积分，免绑卡，张数随模型及参数变化。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "daily",
+    "verification": "official_checked",
+    "checked_at": "2026-12-02",
+    "official_url": "https://pixai.art/en/sign-up",
+    "details_url_en": "https://aiymao.com/products/pixai-free-ai-image/",
+    "details_url_zh": "https://aiymao.com/zh/products/pixai-free-ai-image/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -5480,6 +5818,32 @@
     "has_setup_steps": false
   },
   {
+    "slug": "reelfo-free-ai-image",
+    "name": "Reelfo",
+    "name_zh": "Reelfo",
+    "provider": "Reelfo",
+    "section": "creative",
+    "plan_type": "free_credits",
+    "use_cases": [
+      "image"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "Google signup gives 100 credits once, and email-link signup gives 25. No card is required. At the listed GPT Image 2.5 example rate of six credits per image, that is about 16 or four images, respectively.",
+    "benefit_zh": "Google 注册一次送 100 积分，邮箱链接注册送 25 积分，免绑卡。GPT Image 2.5 示例每张 6 积分，可分别生成约 16 张或 4 张。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-02",
+    "official_url": "https://reelfo.com/en/products/free/free-ai-image-generator",
+    "details_url_en": "https://aiymao.com/products/reelfo-free-ai-image/",
+    "details_url_zh": "https://aiymao.com/zh/products/reelfo-free-ai-image/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "reezn-free-plan",
     "name": "Reezn",
     "name_zh": "Reezn",
@@ -5613,6 +5977,32 @@
     "official_url": "https://render.com/startups",
     "details_url_en": "https://aiymao.com/products/render-startup-program/",
     "details_url_zh": "https://aiymao.com/zh/products/render-startup-program/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "renderforest-free-ai-video",
+    "name": "Renderforest",
+    "name_zh": "Renderforest",
+    "provider": "Renderforest",
+    "section": "creative",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "video"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "The free plan offers watermarked HD video through Renderforest's own model without a card. Unlimited zero-credit Fast generation is a Pro and Business feature.",
+    "benefit_zh": "免费档可用 Renderforest 自家模型生成带水印 HD 视频，免绑卡。Fast 模式的 0 积分无限生成适用于 Pro 和 Business。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "unknown",
+    "verification": "official_checked",
+    "checked_at": "2026-12-02",
+    "official_url": "https://help.renderforest.com/support/solutions/articles/72000662238/",
+    "details_url_en": "https://aiymao.com/products/renderforest-free-ai-video/",
+    "details_url_zh": "https://aiymao.com/zh/products/renderforest-free-ai-video/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -6170,6 +6560,32 @@
     "official_url": "https://serper.dev/",
     "details_url_en": "https://aiymao.com/products/serper-free-queries/",
     "details_url_zh": "https://aiymao.com/zh/products/serper-free-queries/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "sesshu-free-ai-video",
+    "name": "Sesshu",
+    "name_zh": "Sesshu",
+    "provider": "Sesshu",
+    "section": "creative",
+    "plan_type": "free_credits",
+    "use_cases": [
+      "video"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "Signup gives 48 credits valid for 30 days without a card. The video page lists up to 60 credits weekly from check-ins. Downloads generated with free credits are watermarked.",
+    "benefit_zh": "官方指南确认注册 48 积分、30 天有效且免绑卡。产品视频页确认签到每周最多 60 积分，免费积分成片下载带水印。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "weekly",
+    "verification": "official_checked",
+    "checked_at": "2026-12-02",
+    "official_url": "https://sesshu.app/en/free/sites",
+    "details_url_en": "https://aiymao.com/products/sesshu-free-ai-video/",
+    "details_url_zh": "https://aiymao.com/zh/products/sesshu-free-ai-video/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -7135,6 +7551,32 @@
     "has_setup_steps": false
   },
   {
+    "slug": "twistavo-free-ai-video",
+    "name": "Twistavo",
+    "name_zh": "Twistavo",
+    "provider": "Twistavo",
+    "section": "creative",
+    "plan_type": "free_trial",
+    "use_cases": [
+      "video"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "Sign up without a card for one video up to five seconds at 720p or one image. The video option is subject to daily slot availability.",
+    "benefit_zh": "注册后可免费选做 1 条最长 5 秒、720p 的视频或 1 张图，免绑卡，视频受每日免费名额限制。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "unknown",
+    "verification": "official_checked",
+    "checked_at": "2026-12-02",
+    "official_url": "https://twistavo.com/pricing",
+    "details_url_en": "https://aiymao.com/products/twistavo-free-ai-video/",
+    "details_url_zh": "https://aiymao.com/zh/products/twistavo-free-ai-video/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "twitterapi-io-free-signup-credits",
     "name": "TwitterAPI.io",
     "name_zh": "TwitterAPI.io",
@@ -7506,6 +7948,32 @@
     "has_setup_steps": false
   },
   {
+    "slug": "vidmachine-free-ai-image",
+    "name": "VidMachine",
+    "name_zh": "VidMachine",
+    "provider": "VidMachine",
+    "section": "creative",
+    "plan_type": "free_credits",
+    "use_cases": [
+      "image"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "Sign up without a card for free image credits. Official tool pages show different grant sizes. Use the balance displayed in your account.",
+    "benefit_zh": "当前默认生图页写注册赠 50 积分，另有模型页写 100。可确认免绑卡注册后有免费生图积分，固定额度以账户显示为准。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-02",
+    "official_url": "https://vidmachine.ai/ai/image",
+    "details_url_en": "https://aiymao.com/products/vidmachine-free-ai-image/",
+    "details_url_zh": "https://aiymao.com/zh/products/vidmachine-free-ai-image/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "vmodel-api-free-signup-credit",
     "name": "VModel API Free Signup Credit",
     "name_zh": "VModel API Free Signup Credit",
@@ -7744,6 +8212,32 @@
     "details_url_en": "https://aiymao.com/products/workbuddy-free-plan/",
     "details_url_zh": "https://aiymao.com/zh/products/workbuddy-free-plan/",
     "models_count": 8,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "woxo-free-ai-video",
+    "name": "Woxo",
+    "name_zh": "Woxo",
+    "provider": "Woxo",
+    "section": "creative",
+    "plan_type": "free_credits",
+    "use_cases": [
+      "video"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "The homepage lists 50 free credits without a card. Turn an idea into a short video with visuals and voiceover.",
+    "benefit_zh": "官方首页列 50 免费积分，免绑卡，可把创意生成带画面和配音的短视频。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-02",
+    "official_url": "https://woxo.tech/",
+    "details_url_en": "https://aiymao.com/products/woxo-free-ai-video/",
+    "details_url_zh": "https://aiymao.com/zh/products/woxo-free-ai-video/",
+    "models_count": 0,
     "has_setup_steps": false
   },
   {
@@ -10008,6 +10502,32 @@
     "has_setup_steps": false
   },
   {
+    "slug": "ai-studios-free-ai-video",
+    "name": "AI Studios (DeepBrain AI)",
+    "name_zh": "AI Studios（DeepBrain AI）",
+    "provider": "AI Studios (DeepBrain AI)",
+    "section": "creative",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "video"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "The pricing FAQ lists a one-time grant of 12 credits for new users. The free plan also lists up to three watermarked 720p exports a month, each up to one minute.",
+    "benefit_zh": "定价页 FAQ 确认新用户一次性 12 积分，以及每月最多 3 条、每条最长 1 分钟的带水印免费导出。免费档导出为 720p。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "monthly",
+    "verification": "official_checked",
+    "checked_at": "2026-12-02",
+    "official_url": "https://www.aistudios.com/pricing",
+    "details_url_en": "https://aiymao.com/products/ai-studios-free-ai-video/",
+    "details_url_zh": "https://aiymao.com/zh/products/ai-studios-free-ai-video/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "ai-video-portraits-black-friday-2026",
     "name": "AI Video Portraits",
     "name_zh": "AI Video Portraits",
@@ -10111,6 +10631,32 @@
     "has_setup_steps": false
   },
   {
+    "slug": "aifree-video-free-ai-video",
+    "name": "AIFree Video",
+    "name_zh": "AIFree Video",
+    "provider": "AIFree Video",
+    "section": "creative",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "video"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "Use Wan 2.2 5B Fast for a text-to-video clip of about five seconds at 480p without an account. See the vendor's terms for image-to-video and skipping the free queue.",
+    "benefit_zh": "免注册可用 Wan 2.2 5B Fast 文生视频，输出约 5 秒、480p。图生视频和跳过免费队列的条件另按官网计费。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "unknown",
+    "verification": "official_checked",
+    "checked_at": "2026-12-02",
+    "official_url": "https://aifree.video/",
+    "details_url_en": "https://aiymao.com/products/aifree-video-free-ai-video/",
+    "details_url_zh": "https://aiymao.com/zh/products/aifree-video-free-ai-video/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "ainative-studio-free-credits",
     "name": "AINative Studio",
     "name_zh": "AINative Studio",
@@ -10164,6 +10710,32 @@
     "details_url_en": "https://aiymao.com/products/airvoz-free-plan/",
     "details_url_zh": "https://aiymao.com/zh/products/airvoz-free-plan/",
     "models_count": 1,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "aitubo-free-ai-image",
+    "name": "Aitubo",
+    "name_zh": "Aitubo",
+    "provider": "Aitubo",
+    "section": "creative",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "image"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "The free plan includes 50 tokens per month and access to non-Pro models.",
+    "benefit_zh": "官方 www 定价页确认免费档每月 50 Tokens，可用非 Pro 模型。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "monthly",
+    "verification": "official_checked",
+    "checked_at": "2026-12-02",
+    "official_url": "https://www.aitubo.ai/pricing/",
+    "details_url_en": "https://aiymao.com/products/aitubo-free-ai-image/",
+    "details_url_zh": "https://aiymao.com/zh/products/aitubo-free-ai-image/",
+    "models_count": 0,
     "has_setup_steps": false
   },
   {
@@ -10241,6 +10813,32 @@
     "official_url": "https://akiflow.com/",
     "details_url_en": "https://aiymao.com/products/akiflow-black-friday-2026/",
     "details_url_zh": "https://aiymao.com/zh/products/akiflow-black-friday-2026/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "akool-free-ai-video",
+    "name": "AKOOL",
+    "name_zh": "AKOOL",
+    "provider": "AKOOL",
+    "section": "creative",
+    "plan_type": "free_credits",
+    "use_cases": [
+      "video"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "New users receive 20 credits for AI video. Model, duration and resolution affect cost. Free clips are watermarked.",
+    "benefit_zh": "新用户 20 积分用于 AI 视频。模型、时长和清晰度影响消耗，免费成片有水印。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-02",
+    "official_url": "https://akool.com/apps/video-generator",
+    "details_url_en": "https://aiymao.com/products/akool-free-ai-video/",
+    "details_url_zh": "https://aiymao.com/zh/products/akool-free-ai-video/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -10404,33 +11002,6 @@
     "details_url_en": "https://aiymao.com/products/alibaba-model-studio-free-credits-2/",
     "details_url_zh": "https://aiymao.com/zh/products/alibaba-model-studio-free-credits-2/",
     "models_count": 2,
-    "has_setup_steps": false
-  },
-  {
-    "slug": "aloud-black-friday-2026",
-    "name": "Aloud",
-    "name_zh": "Aloud",
-    "provider": "Aloud",
-    "section": "voice",
-    "plan_type": "paid_discount",
-    "use_cases": [
-      "voice"
-    ],
-    "audiences": [
-      "general",
-      "creators"
-    ],
-    "benefit_en": "Use code BF30 to buy Aloud for $13.30 one-time instead of $19 (30% off), including offline Kokoro neural voices and optional BYOK cloud TTS keys.",
-    "benefit_zh": "结账输入优惠码 BF30，Aloud Mac 买断授权由 $19 降至 $13.30（立减 30%），一次性付费，内置本地离线 Kokoro 语音模型并支持自备云端配音密钥。",
-    "card_required": "unknown",
-    "payment_required": "yes",
-    "reset_bucket": "one_time",
-    "verification": "official_checked",
-    "checked_at": "2026-11-28",
-    "official_url": "https://aloudapp.app/black-friday/",
-    "details_url_en": "https://aiymao.com/products/aloud-black-friday-2026/",
-    "details_url_zh": "https://aiymao.com/zh/products/aloud-black-friday-2026/",
-    "models_count": 1,
     "has_setup_steps": false
   },
   {
@@ -11605,6 +12176,32 @@
     "has_setup_steps": false
   },
   {
+    "slug": "bylo-ai-free-ai-image",
+    "name": "Bylo.ai",
+    "name_zh": "Bylo.ai",
+    "provider": "Bylo.ai",
+    "section": "creative",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "image"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "The free plan includes five credits daily for text-to-image and image-to-image. Image count depends on the credit cost.",
+    "benefit_zh": "定价页已公开免费档每日 5 积分，支持文生图和图生图。实际生成张数按扣点计算。首页与定价页的免费商用口径不同，发布文案省略商用承诺。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "daily",
+    "verification": "official_checked",
+    "checked_at": "2026-12-02",
+    "official_url": "https://bylo.ai/pricing",
+    "details_url_en": "https://aiymao.com/products/bylo-ai-free-ai-image/",
+    "details_url_zh": "https://aiymao.com/zh/products/bylo-ai-free-ai-image/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "byteplus-free-trial",
     "name": "BytePlus ModelArk",
     "name_zh": "BytePlus ModelArk",
@@ -12006,6 +12603,58 @@
     "has_setup_steps": false
   },
   {
+    "slug": "cicadas-free-ai-video",
+    "name": "Cicadas",
+    "name_zh": "Cicadas",
+    "provider": "Cicadas",
+    "section": "creative",
+    "plan_type": "free_trial",
+    "use_cases": [
+      "video"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "New accounts get one watermarked five-second 480p trial, valid for seven days, on participating pages with free slots remaining.",
+    "benefit_zh": "新账号领 1 次 5 秒、480p、带水印试用，有效 7 天，限参与页面和当日剩余名额。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "unknown",
+    "verification": "official_checked",
+    "checked_at": "2026-12-02",
+    "official_url": "https://cicadas.ai/pricing",
+    "details_url_en": "https://aiymao.com/products/cicadas-free-ai-video/",
+    "details_url_zh": "https://aiymao.com/zh/products/cicadas-free-ai-video/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "cinel-ai-free-ai-image",
+    "name": "Cinel AI",
+    "name_zh": "Cinel AI",
+    "provider": "Cinel AI",
+    "section": "creative",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "image"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "FLUX.2 Klein 4B and Kolors are available through a zero-credit queue. The free FLUX route has an hourly fair-use limit. Signed-in daily allowances differ across official pages. Check the balance in your account.",
+    "benefit_zh": "FLUX.2 Klein 4B 和 Kolors 可走 0 积分队列，FLUX 免费入口有小时公平使用限制。登录后的每日赠送额度在官方页面上口径有差异，以账号余额为准。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "unknown",
+    "verification": "official_checked",
+    "checked_at": "2026-12-02",
+    "official_url": "https://cinel.ai/free-ai-text-to-image-generator?model=GPT+Image+2.6",
+    "details_url_en": "https://aiymao.com/products/cinel-ai-free-ai-image/",
+    "details_url_zh": "https://aiymao.com/zh/products/cinel-ai-free-ai-image/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "citation-rocket-black-friday-2026",
     "name": "Citation Rocket",
     "name_zh": "Citation Rocket",
@@ -12338,6 +12987,32 @@
     "has_setup_steps": false
   },
   {
+    "slug": "clipdrop-free-ai-image",
+    "name": "Clipdrop",
+    "name_zh": "Clipdrop",
+    "provider": "Clipdrop",
+    "section": "creative",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "image"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "The pricing table includes text-to-image on the free plan. It gives no fixed free generation count.",
+    "benefit_zh": "定价表将文生图列入免费档，未列固定免费次数。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "unknown",
+    "verification": "official_checked",
+    "checked_at": "2026-12-02",
+    "official_url": "https://clipdrop.co/pricing",
+    "details_url_en": "https://aiymao.com/products/clipdrop-free-ai-image/",
+    "details_url_zh": "https://aiymao.com/zh/products/clipdrop-free-ai-image/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "clipugc-deal-2026",
     "name": "ClipUGC",
     "name_zh": "ClipUGC",
@@ -12391,6 +13066,30 @@
     "official_url": "https://clipy.online/pricing",
     "details_url_en": "https://aiymao.com/products/clipy-black-friday-2026/",
     "details_url_zh": "https://aiymao.com/zh/products/clipy-black-friday-2026/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "cloudflare-ai-gateway-free-tier",
+    "name": "Cloudflare AI Gateway",
+    "name_zh": "Cloudflare AI Gateway",
+    "provider": "Cloudflare",
+    "section": "infra",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "api"
+    ],
+    "audiences": [],
+    "benefit_en": "Free dashboard analytics, caching, rate limiting, and DLP scanning on every plan. Workers Free accounts using legacy logs can store 100,000 logs total across all gateways.",
+    "benefit_zh": "所有套餐均可免费使用仪表盘分析、缓存、限流和 DLP 扫描。使用旧版日志的 Workers Free 账户在所有网关合计可存储 100,000 条日志。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-02",
+    "official_url": "https://developers.cloudflare.com/ai-gateway/reference/pricing/",
+    "details_url_en": "https://aiymao.com/products/cloudflare-ai-gateway-free-tier/",
+    "details_url_zh": "https://aiymao.com/zh/products/cloudflare-ai-gateway-free-tier/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -12794,6 +13493,32 @@
     "has_setup_steps": false
   },
   {
+    "slug": "craiyon-free-ai-image",
+    "name": "Craiyon",
+    "name_zh": "Craiyon",
+    "provider": "Craiyon",
+    "section": "creative",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "image"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "Try limited text-to-image generation without an account. Free images are watermarked and can be viewed by anyone with their link.",
+    "benefit_zh": "官网确认免注册可免费文生图，数量有限。免费图带水印，有链接即可查看。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "unknown",
+    "verification": "official_checked",
+    "checked_at": "2026-12-02",
+    "official_url": "https://www.craiyon.com/en",
+    "details_url_en": "https://aiymao.com/products/craiyon-free-ai-image/",
+    "details_url_zh": "https://aiymao.com/zh/products/craiyon-free-ai-image/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "crewai-free-plan",
     "name": "CrewAI",
     "name_zh": "CrewAI",
@@ -12925,6 +13650,32 @@
     "official_url": "https://cutfac.com/pricing",
     "details_url_en": "https://aiymao.com/products/cutfac-black-friday-2026/",
     "details_url_zh": "https://aiymao.com/zh/products/cutfac-black-friday-2026/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "cvy-ai-free-ai-image",
+    "name": "CVY.AI",
+    "name_zh": "CVY.AI",
+    "provider": "CVY.AI",
+    "section": "creative",
+    "plan_type": "free_credits",
+    "use_cases": [
+      "image"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "The first guest image is free and watermarked. Sign up free to download that same image without a watermark and receive five credits. Images start at two credits each.",
+    "benefit_zh": "游客首图免费并带水印。免费注册后可下载同一张无水印图，另得 5 积分，最低 2 积分一张。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-02",
+    "official_url": "https://cvy.ai/free-ai-image-generator",
+    "details_url_en": "https://aiymao.com/products/cvy-ai-free-ai-image/",
+    "details_url_zh": "https://aiymao.com/zh/products/cvy-ai-free-ai-image/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -13138,6 +13889,32 @@
     "has_setup_steps": false
   },
   {
+    "slug": "deep-dream-generator-free-ai-image",
+    "name": "Deep Dream Generator",
+    "name_zh": "Deep Dream Generator",
+    "provider": "Deep Dream Generator",
+    "section": "creative",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "image"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "The official FAQ says guests can start generating images. Free users have an Energy balance, with no fixed amount advertised.",
+    "benefit_zh": "官方 FAQ 确认可免注册开始生图，免费用户有 Energy，未承诺固定点数。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "unknown",
+    "verification": "official_checked",
+    "checked_at": "2026-12-02",
+    "official_url": "https://deepdreamgenerator.com/",
+    "details_url_en": "https://aiymao.com/products/deep-dream-generator-free-ai-image/",
+    "details_url_zh": "https://aiymao.com/zh/products/deep-dream-generator-free-ai-image/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "deepgram-startup-credits",
     "name": "Deepgram",
     "name_zh": "Deepgram",
@@ -13323,6 +14100,32 @@
     "has_setup_steps": false
   },
   {
+    "slug": "deevid-free-ai-video",
+    "name": "DeeVid",
+    "name_zh": "DeeVid",
+    "provider": "DeeVid",
+    "section": "creative",
+    "plan_type": "free_credits",
+    "use_cases": [
+      "video"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "The pricing FAQ lists 20 credits for new accounts, usable for text-to-video or image-to-video. The vendor estimates about four clips at low-cost settings. The actual cost depends on the model.",
+    "benefit_zh": "官方定价 FAQ 列新账号赠 20 积分，支持文生或图生视频。官网估算低积分规格约 4 条，实际按所选模型扣点。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-02",
+    "official_url": "https://deevid.ai/pricing",
+    "details_url_en": "https://aiymao.com/products/deevid-free-ai-video/",
+    "details_url_zh": "https://aiymao.com/zh/products/deevid-free-ai-video/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "devswarm-startup-credits",
     "name": "DevSwarm",
     "name_zh": "DevSwarm",
@@ -13373,6 +14176,32 @@
     "official_url": "https://devworkspacepro.com/#pricing",
     "details_url_en": "https://aiymao.com/products/devworkspace-pro-black-friday-2026/",
     "details_url_zh": "https://aiymao.com/zh/products/devworkspace-pro-black-friday-2026/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "dezgo-free-ai-image",
+    "name": "Dezgo",
+    "name_zh": "Dezgo",
+    "provider": "Dezgo",
+    "section": "creative",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "image"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "The free mode works without an account. The FAQ lists limits on rate, resolution and sampling steps.",
+    "benefit_zh": "官方 FAQ 确认免注册免费版，有限流、分辨率及采样步数限制。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "unknown",
+    "verification": "official_checked",
+    "checked_at": "2026-12-02",
+    "official_url": "https://dezgo.com/info/faq",
+    "details_url_en": "https://aiymao.com/products/dezgo-free-ai-image/",
+    "details_url_zh": "https://aiymao.com/zh/products/dezgo-free-ai-image/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -13732,6 +14561,32 @@
     "official_url": "https://ekhos.ai/pricing",
     "details_url_en": "https://aiymao.com/products/ekhos-free-plan/",
     "details_url_zh": "https://aiymao.com/zh/products/ekhos-free-plan/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "elai-free-ai-video",
+    "name": "Elai",
+    "name_zh": "Elai",
+    "provider": "Elai",
+    "section": "creative",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "video"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "The free plan includes one minute of avatar video and one seat. The pricing card gives no reset schedule.",
+    "benefit_zh": "定价表确认免费档含 1 分钟数字人视频、1 席位。免费卡片未说明重置周期。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "unknown",
+    "verification": "official_checked",
+    "checked_at": "2026-12-02",
+    "official_url": "https://elai.io/pricing/",
+    "details_url_en": "https://aiymao.com/products/elai-free-ai-video/",
+    "details_url_zh": "https://aiymao.com/zh/products/elai-free-ai-video/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -14307,6 +15162,58 @@
     "has_setup_steps": false
   },
   {
+    "slug": "flair-ai-free-ai-image",
+    "name": "Flair.ai",
+    "name_zh": "Flair.ai",
+    "provider": "Flair.ai",
+    "section": "creative",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "image"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "The free plan lists five generated images and one custom model for product photography. The pricing page gives no reset schedule for the five images.",
+    "benefit_zh": "免费档列 5 张生成图及 1 个自定义模型，适用于商品图工作流。定价页没有写明 5 张额度会周期重置。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "unknown",
+    "verification": "official_checked",
+    "checked_at": "2026-12-02",
+    "official_url": "https://flair.ai/pricing",
+    "details_url_en": "https://aiymao.com/products/flair-ai-free-ai-image/",
+    "details_url_zh": "https://aiymao.com/zh/products/flair-ai-free-ai-image/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "floatboat-free-ai-video",
+    "name": "Floatboat",
+    "name_zh": "Floatboat",
+    "provider": "Floatboat",
+    "section": "creative",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "video"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "Guests can generate one four-second watermarked 420p animation daily. A free account is required to download it.",
+    "benefit_zh": "免注册每日可生成 1 条 4 秒、420p 的带水印动画。下载时需免费登录。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "daily",
+    "verification": "official_checked",
+    "checked_at": "2026-12-02",
+    "official_url": "https://floatboat.ai/ai-video-generator/animation",
+    "details_url_en": "https://aiymao.com/products/floatboat-free-ai-video/",
+    "details_url_zh": "https://aiymao.com/zh/products/floatboat-free-ai-video/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "flowdeck-free-trial",
     "name": "FlowDeck",
     "name_zh": "FlowDeck",
@@ -14544,6 +15451,58 @@
     "has_setup_steps": false
   },
   {
+    "slug": "fotor-free-ai-image",
+    "name": "Fotor",
+    "name_zh": "Fotor",
+    "provider": "Fotor",
+    "section": "creative",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "image"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "The FAQ offers guest trials for text-to-image and image-to-image and describes daily free credits. It gives no fixed amount.",
+    "benefit_zh": "官方 FAQ 支持免注册试文生图、图生图，并提供每日免费积分，未给出固定点数。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "daily",
+    "verification": "official_checked",
+    "checked_at": "2026-12-02",
+    "official_url": "https://www.fotor.com/ai-image-generator/",
+    "details_url_en": "https://aiymao.com/products/fotor-free-ai-image/",
+    "details_url_zh": "https://aiymao.com/zh/products/fotor-free-ai-image/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "free-image-to-video-free-ai-video",
+    "name": "Free Image to Video",
+    "name_zh": "Free Image to Video",
+    "provider": "Free Image to Video",
+    "section": "creative",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "video"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "Guests get one free clip. The default MiniMax H3 clip is four seconds at 480p with sound. Sign in for further free H3 clips, subject to the wait conditions on the tool page.",
+    "benefit_zh": "游客首条免费，默认 MiniMax H3、4 秒、480p、带声音。登录后可继续生成免费 H3 片段，等候条件见官网。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "unknown",
+    "verification": "official_checked",
+    "checked_at": "2026-12-02",
+    "official_url": "https://freeimagetovideo.ai/",
+    "details_url_en": "https://aiymao.com/products/free-image-to-video-free-ai-video/",
+    "details_url_zh": "https://aiymao.com/zh/products/free-image-to-video-free-ai-video/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "freeaiapikey-free-credits",
     "name": "FreeAIapikey",
     "name_zh": "FreeAIapikey",
@@ -14568,6 +15527,32 @@
     "details_url_en": "https://aiymao.com/products/freeaiapikey-free-credits/",
     "details_url_zh": "https://aiymao.com/zh/products/freeaiapikey-free-credits/",
     "models_count": 1,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "freevideo-ai-free-ai-video",
+    "name": "FreeVideo AI",
+    "name_zh": "FreeVideo AI",
+    "provider": "FreeVideo AI",
+    "section": "creative",
+    "plan_type": "free_credits",
+    "use_cases": [
+      "video"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "Eligible new users who sign up with Google receive 60 credits valid for 30 days. Verified accounts can claim five more per UTC day, valid for seven days. A five-second H3 Standard text-to-video clip costs six credits and free output carries a corner mark. Check the displayed price for image-to-video and start/end-frame generation.",
+    "benefit_zh": "符合条件的新 Google 账号赠 60 积分，有效 30 天。验证账号每个 UTC 日签到另领 5 积分，签到积分有效 7 天。H3 Standard 的 5 秒文生视频为 6 积分，免费成片带角标。图生和首尾帧以各入口报价为准。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "daily",
+    "verification": "official_checked",
+    "checked_at": "2026-12-02",
+    "official_url": "https://freevideoai.app/",
+    "details_url_en": "https://aiymao.com/products/freevideo-ai-free-ai-video/",
+    "details_url_zh": "https://aiymao.com/zh/products/freevideo-ai-free-ai-video/",
+    "models_count": 0,
     "has_setup_steps": false
   },
   {
@@ -14962,6 +15947,32 @@
     "details_url_en": "https://aiymao.com/products/gocodeo-free-plan/",
     "details_url_zh": "https://aiymao.com/zh/products/gocodeo-free-plan/",
     "models_count": 5,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "goenhance-free-ai-video",
+    "name": "GoEnhance",
+    "name_zh": "GoEnhance",
+    "provider": "GoEnhance",
+    "section": "creative",
+    "plan_type": "free_credits",
+    "use_cases": [
+      "video"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "Signup gives a small token allowance that covers tools including video generation. Free output is for personal use only.",
+    "benefit_zh": "定价 FAQ 确认注册可得少量 Token，覆盖视频生成等工具，免费输出仅供个人使用。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-02",
+    "official_url": "https://www.goenhance.ai/pricing",
+    "details_url_en": "https://aiymao.com/products/goenhance-free-ai-video/",
+    "details_url_zh": "https://aiymao.com/zh/products/goenhance-free-ai-video/",
+    "models_count": 0,
     "has_setup_steps": false
   },
   {
@@ -16306,6 +17317,32 @@
     "has_setup_steps": false
   },
   {
+    "slug": "kavel-ai-free-ai-video",
+    "name": "Kavel AI",
+    "name_zh": "Kavel AI",
+    "provider": "Kavel AI",
+    "section": "creative",
+    "plan_type": "free_credits",
+    "use_cases": [
+      "video"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "Signing in grants 20 credits. Check-ins offer up to 100 more per week. A four-second 480p MiniMax H3 Fast clip costs 10 credits.",
+    "benefit_zh": "登录赠 20 积分，签到每周最多再领 100 积分。MiniMax H3 Fast 的 480p、4 秒档每条 10 积分。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "weekly",
+    "verification": "official_checked",
+    "checked_at": "2026-12-02",
+    "official_url": "https://www.kavel.ai/video?mode=image-to-video",
+    "details_url_en": "https://aiymao.com/products/kavel-ai-free-ai-video/",
+    "details_url_zh": "https://aiymao.com/zh/products/kavel-ai-free-ai-video/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "kdan-pdf-black-friday-2026",
     "name": "KDAN PDF",
     "name_zh": "KDAN PDF",
@@ -16699,6 +17736,58 @@
     "has_setup_steps": false
   },
   {
+    "slug": "kive-free-ai-image",
+    "name": "Kive",
+    "name_zh": "Kive",
+    "provider": "Kive",
+    "section": "creative",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "image"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "Email verification gives 40 credits once. The vendor shows a product image costing about 10 credits. After the grant runs out, one free image is available every 30 minutes.",
+    "benefit_zh": "验证邮箱后一次性赠 40 积分。官网以生成商品图约 10 积分为例，积分用完后每 30 分钟可免费生成 1 张。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-02",
+    "official_url": "https://kive.ai/pricing",
+    "details_url_en": "https://aiymao.com/products/kive-free-ai-image/",
+    "details_url_zh": "https://aiymao.com/zh/products/kive-free-ai-image/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "klaket-free-ai-image",
+    "name": "Klaket",
+    "name_zh": "Klaket",
+    "provider": "Klaket",
+    "section": "creative",
+    "plan_type": "free_credits",
+    "use_cases": [
+      "image"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "New accounts receive 50 credits. The vendor shows a Qwen Image 3 run that used 38 credits for three images.",
+    "benefit_zh": "新账号 50 积分。官网示例用 Qwen Image 3 生成 3 张图共耗 38 积分。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-02",
+    "official_url": "https://klaket.io/en/ai/free-ai-image-generator",
+    "details_url_en": "https://aiymao.com/products/klaket-free-ai-image/",
+    "details_url_zh": "https://aiymao.com/zh/products/klaket-free-ai-image/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "kodus-free-plan",
     "name": "Kodus",
     "name_zh": "Kodus",
@@ -16795,6 +17884,32 @@
     "official_url": "https://www.koyeb.com/docs/faqs/pricing",
     "details_url_en": "https://aiymao.com/products/koyeb-free-tier/",
     "details_url_zh": "https://aiymao.com/zh/products/koyeb-free-tier/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "krikey-ai-free-ai-video",
+    "name": "Krikey AI",
+    "name_zh": "Krikey AI",
+    "provider": "Krikey AI",
+    "section": "creative",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "video"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "The free plan includes 20 credits for tools such as text-to-3D animation, avatar video and AI voice. Cost depends on the feature.",
+    "benefit_zh": "免费档 20 积分，支持文字生成 3D 动画、数字人视频或 AI 配音，按功能扣点。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "unknown",
+    "verification": "official_checked",
+    "checked_at": "2026-12-02",
+    "official_url": "https://www.krikey.ai/pricing",
+    "details_url_en": "https://aiymao.com/products/krikey-ai-free-ai-video/",
+    "details_url_zh": "https://aiymao.com/zh/products/krikey-ai-free-ai-video/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -17144,6 +18259,32 @@
     "official_url": "https://lidnight.app",
     "details_url_en": "https://aiymao.com/products/lidnight-free-plan/",
     "details_url_zh": "https://aiymao.com/zh/products/lidnight-free-plan/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "lightlyn-images-free-ai-image",
+    "name": "Lightlyn Images",
+    "name_zh": "Lightlyn Images",
+    "provider": "Lightlyn Images",
+    "section": "creative",
+    "plan_type": "free_credits",
+    "use_cases": [
+      "image"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "Signup gives 30 credits, and daily check-in adds three. An image costs about one to eight credits. Free credits expire after 30 days, and the credited amount can vary by account.",
+    "benefit_zh": "注册赠 30 积分，每日签到可再领 3 积分。每张约 1–8 积分，免费积分 30 天过期，部分账号实际到账可能有差异。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "daily",
+    "verification": "official_checked",
+    "checked_at": "2026-12-02",
+    "official_url": "https://image.lightlyn.com/?lang=en",
+    "details_url_en": "https://aiymao.com/products/lightlyn-images-free-ai-image/",
+    "details_url_zh": "https://aiymao.com/zh/products/lightlyn-images-free-ai-image/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -17498,6 +18639,32 @@
     "has_setup_steps": false
   },
   {
+    "slug": "loremotion-free-ai-video",
+    "name": "LoreMotion",
+    "name_zh": "LoreMotion",
+    "provider": "LoreMotion",
+    "section": "creative",
+    "plan_type": "free_trial",
+    "use_cases": [
+      "video"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "Guests can try one watermark-free 720p text-to-video or image-to-video clip. The vendor offers continued access to free models after signup, with ads during the wait.",
+    "benefit_zh": "游客可试 1 条 720p 无水印文生或图生视频。官网称免费注册后可继续使用免费模型，排队时有广告。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "unknown",
+    "verification": "official_checked",
+    "checked_at": "2026-12-02",
+    "official_url": "https://loremotion.com/",
+    "details_url_en": "https://aiymao.com/products/loremotion-free-ai-video/",
+    "details_url_zh": "https://aiymao.com/zh/products/loremotion-free-ai-video/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "luma-dream-machine-deal-2026",
     "name": "Luma Dream Machine",
     "name_zh": "Luma Dream Machine",
@@ -17547,6 +18714,32 @@
     "official_url": "https://luxor.ai/startups",
     "details_url_en": "https://aiymao.com/products/luxor-agent-cloud-startup-credits/",
     "details_url_zh": "https://aiymao.com/zh/products/luxor-agent-cloud-startup-credits/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "magic-hour-free-ai-video",
+    "name": "Magic Hour",
+    "name_zh": "Magic Hour",
+    "provider": "Magic Hour",
+    "section": "creative",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "video"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "The simplified guest text-to-video and image-to-video tools share three free requests per day with tools in the same group.",
+    "benefit_zh": "免注册的简版文生视频、图生视频，与同组工具共享每天 3 次免费生成请求。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "daily",
+    "verification": "official_checked",
+    "checked_at": "2026-12-02",
+    "official_url": "https://help.magichour.ai/en/articles/16063259-no-signup-product-and-tool-routes-current-daily-allowances",
+    "details_url_en": "https://aiymao.com/products/magic-hour-free-ai-video/",
+    "details_url_zh": "https://aiymao.com/zh/products/magic-hour-free-ai-video/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -18664,6 +19857,32 @@
     "has_setup_steps": false
   },
   {
+    "slug": "morph-studio-free-ai-video",
+    "name": "Morph Studio",
+    "name_zh": "Morph Studio",
+    "provider": "Morph Studio",
+    "section": "creative",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "video"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "The free plan includes 75 credits monthly. The model table gives enough for about one Wan 2.2 5B 720p clip. Higher-tier model choices are limited on the free plan.",
+    "benefit_zh": "免费档 75 积分/月。模型表列 Wan 2.2 5B 720p 可生成约 1 条，免费档的高阶模型选择有限。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "monthly",
+    "verification": "official_checked",
+    "checked_at": "2026-12-02",
+    "official_url": "https://www.morphstudio.com/pricing",
+    "details_url_en": "https://aiymao.com/products/morph-studio-free-ai-video/",
+    "details_url_zh": "https://aiymao.com/zh/products/morph-studio-free-ai-video/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "mubert-black-friday-2026",
     "name": "Mubert",
     "name_zh": "Mubert",
@@ -19548,6 +20767,32 @@
     "has_setup_steps": false
   },
   {
+    "slug": "perchance-free-ai-image",
+    "name": "Perchance",
+    "name_zh": "Perchance",
+    "provider": "Perchance",
+    "section": "creative",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "image"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "The text-to-image tool is free and works without an account. Enter a prompt and adjust the generation settings on the tool page.",
+    "benefit_zh": "平台文生图入口标题明确免费、免注册，提供提示词与生成设置。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "unknown",
+    "verification": "official_checked",
+    "checked_at": "2026-12-02",
+    "official_url": "https://perchance.org/ai-text-to-image-generator",
+    "details_url_en": "https://aiymao.com/products/perchance-free-ai-image/",
+    "details_url_zh": "https://aiymao.com/zh/products/perchance-free-ai-image/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "phala-startup-credits",
     "name": "Phala",
     "name_zh": "Phala",
@@ -19624,6 +20869,32 @@
     "official_url": "https://www.photoroom.com/pricing",
     "details_url_en": "https://aiymao.com/products/photoroom-deal-2026/",
     "details_url_zh": "https://aiymao.com/zh/products/photoroom-deal-2026/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "phygital-free-ai-image",
+    "name": "Phygital+",
+    "name_zh": "Phygital+",
+    "provider": "Phygital+",
+    "section": "creative",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "image"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "The free plan includes 500 credits weekly. The pricing page estimates about two image generations if the shared balance is used for images. The free plan excludes commercial use.",
+    "benefit_zh": "免费档 500 积分/周，定价页估算约 2 次图像生成，积分也可用于其他任务，免费档无商用授权。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "weekly",
+    "verification": "official_checked",
+    "checked_at": "2026-12-02",
+    "official_url": "https://phygital.plus/pricing/",
+    "details_url_en": "https://aiymao.com/products/phygital-free-ai-image/",
+    "details_url_zh": "https://aiymao.com/zh/products/phygital-free-ai-image/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -19729,6 +21000,32 @@
     "official_url": "https://www.pixelcut.ai/pricing",
     "details_url_en": "https://aiymao.com/products/pixelcut-free-credits/",
     "details_url_zh": "https://aiymao.com/zh/products/pixelcut-free-credits/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "pixlr-free-ai-image",
+    "name": "Pixlr",
+    "name_zh": "Pixlr",
+    "provider": "Pixlr",
+    "section": "creative",
+    "plan_type": "free_credits",
+    "use_cases": [
+      "image"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "The image generator lists 20 new-user credits for 20 trial images. It gives no reset schedule for this grant.",
+    "benefit_zh": "官方生图页列新用户 20 积分对应 20 张体验图，未说明这笔赠送会重置。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-02",
+    "official_url": "https://pixlr.com/image-generator/",
+    "details_url_en": "https://aiymao.com/products/pixlr-free-ai-image/",
+    "details_url_zh": "https://aiymao.com/zh/products/pixlr-free-ai-image/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -20492,6 +21789,32 @@
     "has_setup_steps": false
   },
   {
+    "slug": "raphael-ai-free-ai-video",
+    "name": "Raphael AI",
+    "name_zh": "Raphael AI",
+    "provider": "Raphael AI",
+    "section": "creative",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "video"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "Guests can try MiniMax H3 Turbo. The detailed FAQ lists up to 10 four-second 480p clips per 24 hours on the signed-in free plan.",
+    "benefit_zh": "游客可免注册试用 MiniMax H3 Turbo，登录免费档每 24 小时最多 10 条，4 秒、480p。以详细 FAQ 为准。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "daily",
+    "verification": "official_checked",
+    "checked_at": "2026-12-02",
+    "official_url": "https://raphael.app/ai-video-generator",
+    "details_url_en": "https://aiymao.com/products/raphael-ai-free-ai-video/",
+    "details_url_zh": "https://aiymao.com/zh/products/raphael-ai-free-ai-video/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "rapidnative-free-plan",
     "name": "RapidNative",
     "name_zh": "RapidNative",
@@ -20737,6 +22060,32 @@
     "official_url": "https://remusic.ai/pricing",
     "details_url_en": "https://aiymao.com/products/remusic-free-trial/",
     "details_url_zh": "https://aiymao.com/zh/products/remusic-free-trial/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "rendastic-free-ai-video",
+    "name": "Rendastic",
+    "name_zh": "Rendastic",
+    "provider": "Rendastic",
+    "section": "creative",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "video"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "Try text-to-video or image-to-video without an account. These tools share one free generation per day, subject to remaining daily slots.",
+    "benefit_zh": "免注册可试文生视频或图生视频，同组工具共享每日 1 次免费生成，受当日名额限制。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "daily",
+    "verification": "official_checked",
+    "checked_at": "2026-12-02",
+    "official_url": "https://rendastic.com/",
+    "details_url_en": "https://aiymao.com/products/rendastic-free-ai-video/",
+    "details_url_zh": "https://aiymao.com/zh/products/rendastic-free-ai-video/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -21645,6 +22994,32 @@
     "has_setup_steps": false
   },
   {
+    "slug": "seaart-free-ai-image",
+    "name": "SeaArt",
+    "name_zh": "SeaArt",
+    "provider": "SeaArt",
+    "section": "creative",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "image"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "The pricing FAQ lists 130 Stamina daily for free users and estimates about 21 image generations.",
+    "benefit_zh": "定价 FAQ 确认免费用户每日 130 Stamina，官网估算约 21 次生图。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "daily",
+    "verification": "official_checked",
+    "checked_at": "2026-12-02",
+    "official_url": "https://www.seaart.ai/mall?dotFrom=on_navigation_bar",
+    "details_url_en": "https://aiymao.com/products/seaart-free-ai-image/",
+    "details_url_zh": "https://aiymao.com/zh/products/seaart-free-ai-image/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "seadanse-black-friday-2026",
     "name": "Seadanse Black Friday",
     "name_zh": "Seadanse 黑五活动",
@@ -21829,6 +23204,32 @@
     "official_url": "https://sessionwatcher.com/",
     "details_url_en": "https://aiymao.com/products/sessionwatcher-black-friday-2026/",
     "details_url_zh": "https://aiymao.com/zh/products/sessionwatcher-black-friday-2026/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "sheencloud-free-ai-image",
+    "name": "SheenCloud",
+    "name_zh": "SheenCloud",
+    "provider": "SheenCloud",
+    "section": "creative",
+    "plan_type": "free_credits",
+    "use_cases": [
+      "image"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "Signup gives 1,000 credits. At the listed rate of 200 credits per text-to-image generation, that covers about five images.",
+    "benefit_zh": "注册赠 1,000 积分，文生图每张 200 积分。按公开费率折算约 5 张。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-02",
+    "official_url": "https://www.sheencloud.cn/pricing",
+    "details_url_en": "https://aiymao.com/products/sheencloud-free-ai-image/",
+    "details_url_zh": "https://aiymao.com/zh/products/sheencloud-free-ai-image/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -22484,6 +23885,32 @@
     "official_url": "https://www.squibler.io/",
     "details_url_en": "https://aiymao.com/products/squibler-ai-free-plan/",
     "details_url_zh": "https://aiymao.com/zh/products/squibler-ai-free-plan/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "starryai-free-ai-image",
+    "name": "StarryAI",
+    "name_zh": "StarryAI",
+    "provider": "StarryAI",
+    "section": "creative",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "image"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "Free users can view their Lumens balance and rewards. The poster generator page describes daily replenishment. Check the amount in your account and the cost for your settings.",
+    "benefit_zh": "官网确认免费账户可查看 Lumens 和奖励，生成成本随参数变化。官网海报工具页也说明有每日补充，额度按账户显示。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "daily",
+    "verification": "official_checked",
+    "checked_at": "2026-12-02",
+    "official_url": "https://starryai.com/",
+    "details_url_en": "https://aiymao.com/products/starryai-free-ai-image/",
+    "details_url_zh": "https://aiymao.com/zh/products/starryai-free-ai-image/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -23483,6 +24910,58 @@
     "has_setup_steps": false
   },
   {
+    "slug": "upsampler-free-ai-image",
+    "name": "Upsampler",
+    "name_zh": "Upsampler",
+    "provider": "Upsampler",
+    "section": "creative",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "image"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "Free guest generations are available daily. The text-to-image tool lists Z-Image Turbo and FLUX.2 Klein 4B. The free tools page gives no fixed image count.",
+    "benefit_zh": "免注册的每日免费生成，文生图页列出 Z-Image Turbo 和 FLUX.2 Klein 4B。免费固定张数未在工具总页披露。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "daily",
+    "verification": "official_checked",
+    "checked_at": "2026-12-02",
+    "official_url": "https://upsampler.com/free-tools",
+    "details_url_en": "https://aiymao.com/products/upsampler-free-ai-image/",
+    "details_url_zh": "https://aiymao.com/zh/products/upsampler-free-ai-image/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "upsizo-free-ai-video",
+    "name": "Upsizo",
+    "name_zh": "Upsizo",
+    "provider": "Upsizo",
+    "section": "creative",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "video"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "Try a five-second watermark-free clip from text or an image without an account. The vendor releases a small number of free slots every few hours.",
+    "benefit_zh": "无需注册，无水印的 5 秒文生或图生视频。官网称每隔数小时释放少量免费名额。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "unknown",
+    "verification": "official_checked",
+    "checked_at": "2026-12-02",
+    "official_url": "https://upsizo.com/ai-video-generator/",
+    "details_url_en": "https://aiymao.com/products/upsizo-free-ai-video/",
+    "details_url_zh": "https://aiymao.com/zh/products/upsizo-free-ai-video/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "uvilno-deal-2026",
     "name": "Uvilno",
     "name_zh": "Uvilno",
@@ -23771,6 +25250,32 @@
     "has_setup_steps": false
   },
   {
+    "slug": "veida-ai-free-ai-image",
+    "name": "Veida AI",
+    "name_zh": "Veida AI",
+    "provider": "Veida AI",
+    "section": "creative",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "image"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "Guests can generate one image. Signed-in users can use Veida's Image v1 for text-to-image and image-to-image at zero credits, with no daily image cap stated by the vendor.",
+    "benefit_zh": "游客可试 1 张，登录后自家 Image v1 文生图、图生图均为 0 积分，官网写明无每日张数上限。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "unknown",
+    "verification": "official_checked",
+    "checked_at": "2026-12-02",
+    "official_url": "https://veida.ai/image/free-image-to-image",
+    "details_url_en": "https://aiymao.com/products/veida-ai-free-ai-image/",
+    "details_url_zh": "https://aiymao.com/zh/products/veida-ai-free-ai-image/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "vellumup-free-trial",
     "name": "VellumUp",
     "name_zh": "VellumUp",
@@ -23930,6 +25435,32 @@
     "has_setup_steps": false
   },
   {
+    "slug": "videoweb-free-ai-video",
+    "name": "Videoweb",
+    "name_zh": "Videoweb",
+    "provider": "Videoweb",
+    "section": "creative",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "video"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "The dedicated text-to-video page offers a free short clip without signup. Check the individual tool pages for paid model options and the scope of site credits.",
+    "benefit_zh": "独立文生视频入口标明可免注册免费生成短片。模型付费入口及主站积分适用范围按各页显示。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "unknown",
+    "verification": "official_checked",
+    "checked_at": "2026-12-02",
+    "official_url": "https://videoweb.ai/free-text-to-video/",
+    "details_url_en": "https://aiymao.com/products/videoweb-free-ai-video/",
+    "details_url_zh": "https://aiymao.com/zh/products/videoweb-free-ai-video/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "vidflux-black-friday-2026",
     "name": "VidFlux",
     "name_zh": "VidFlux",
@@ -23955,6 +25486,58 @@
     "details_url_en": "https://aiymao.com/products/vidflux-black-friday-2026/",
     "details_url_zh": "https://aiymao.com/zh/products/vidflux-black-friday-2026/",
     "models_count": 7,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "vidnoz-ai-free-ai-video",
+    "name": "Vidnoz AI",
+    "name_zh": "Vidnoz AI",
+    "provider": "Vidnoz AI",
+    "section": "creative",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "video"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "The pricing FAQ lists a free AI avatar video plan. Check the duration shown for your output type and account.",
+    "benefit_zh": "官方定价 FAQ 确认有 AI 数字人视频免费档。按输出类型和账户展示的时长为准。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "unknown",
+    "verification": "official_checked",
+    "checked_at": "2026-12-02",
+    "official_url": "https://www.vidnoz.com/pricing.html",
+    "details_url_en": "https://aiymao.com/products/vidnoz-ai-free-ai-video/",
+    "details_url_zh": "https://aiymao.com/zh/products/vidnoz-ai-free-ai-video/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "viggle-free-ai-video",
+    "name": "Viggle",
+    "name_zh": "Viggle",
+    "provider": "Viggle",
+    "section": "creative",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "video"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "Free web credits refresh daily and can be used for watermarked Mix character motion videos. The public pricing page gives no daily amount. API pricing separately lists 100 new-user credits.",
+    "benefit_zh": "网页免费档积分每日刷新，可做带水印的 Mix 角色动作视频，公开定价页未列免费档点数。API 定价页另列新用户赠 100 积分。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "daily",
+    "verification": "official_checked",
+    "checked_at": "2026-12-02",
+    "official_url": "https://viggle.ai/pricing",
+    "details_url_en": "https://aiymao.com/products/viggle-free-ai-video/",
+    "details_url_zh": "https://aiymao.com/zh/products/viggle-free-ai-video/",
+    "models_count": 0,
     "has_setup_steps": false
   },
   {
@@ -24006,6 +25589,32 @@
     "details_url_en": "https://aiymao.com/products/vlm-run-gateway-free-credits/",
     "details_url_zh": "https://aiymao.com/zh/products/vlm-run-gateway-free-credits/",
     "models_count": 4,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "vmake-labs-free-ai-video",
+    "name": "Vmake Labs",
+    "name_zh": "Vmake Labs",
+    "provider": "Vmake Labs",
+    "section": "creative",
+    "plan_type": "free_credits",
+    "use_cases": [
+      "video"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "A free signup gives access to selected video generation tools. Allowances vary by tool and account. The Sora tool page mentions daily and signup credits, while the main pricing table lists paid-plan allowances.",
+    "benefit_zh": "免费注册可试用部分视频生成功能。Sora 工具页提到每日和注册积分，主定价表列出付费档额度。可用额度以所选入口和账号显示为准。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-02",
+    "official_url": "https://vmake.ai/",
+    "details_url_en": "https://aiymao.com/products/vmake-labs-free-ai-video/",
+    "details_url_zh": "https://aiymao.com/zh/products/vmake-labs-free-ai-video/",
+    "models_count": 0,
     "has_setup_steps": false
   },
   {
@@ -24427,6 +26036,32 @@
     "official_url": "https://www.vultr.com/coupons/",
     "details_url_en": "https://aiymao.com/products/vultr-free-trial-credits/",
     "details_url_zh": "https://aiymao.com/zh/products/vultr-free-trial-credits/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "waifu-labs-free-ai-image",
+    "name": "Waifu Labs",
+    "name_zh": "Waifu Labs",
+    "provider": "Waifu Labs",
+    "section": "creative",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "image"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "Create a free anime avatar by choosing preferences in four steps.",
+    "benefit_zh": "官方站确认可免费生成定制动漫头像，分四步选择偏好。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "unknown",
+    "verification": "official_checked",
+    "checked_at": "2026-12-02",
+    "official_url": "https://waifulabs.com/",
+    "details_url_en": "https://aiymao.com/products/waifu-labs-free-ai-image/",
+    "details_url_zh": "https://aiymao.com/zh/products/waifu-labs-free-ai-image/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -25019,6 +26654,32 @@
     "details_url_en": "https://aiymao.com/products/xshellz-free-plan/",
     "details_url_zh": "https://aiymao.com/zh/products/xshellz-free-plan/",
     "models_count": 2,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "yovid-free-ai-video",
+    "name": "Yovid",
+    "name_zh": "Yovid",
+    "provider": "Yovid",
+    "section": "creative",
+    "plan_type": "free_trial",
+    "use_cases": [
+      "video"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "Guests can try one four-second 480p Seedance 2.0 Mini clip. The preview is watermarked, and the offer is limited to one per device and excludes Android. Sign in to download a watermark-free copy.",
+    "benefit_zh": "游客可用 Seedance 2.0 Mini 试生成一次 4 秒、480p 视频，预览有水印，每台设备限一次，安卓除外。登录后可下载无水印版本。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "unknown",
+    "verification": "official_checked",
+    "checked_at": "2026-12-02",
+    "official_url": "https://yovid.ai/",
+    "details_url_en": "https://aiymao.com/products/yovid-free-ai-video/",
+    "details_url_zh": "https://aiymao.com/zh/products/yovid-free-ai-video/",
+    "models_count": 0,
     "has_setup_steps": false
   },
   {
