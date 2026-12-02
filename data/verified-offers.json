@@ -14307,35 +14307,6 @@
     "has_setup_steps": false
   },
   {
-    "slug": "fliki-black-friday-2026",
-    "name": "Fliki Black Friday",
-    "name_zh": "Fliki 黑五活动",
-    "provider": "Fliki",
-    "section": "creative",
-    "plan_type": "paid_discount",
-    "use_cases": [
-      "video",
-      "voice",
-      "api"
-    ],
-    "audiences": [
-      "creators",
-      "developers"
-    ],
-    "benefit_en": "Get 50% off annual Fliki Standard and Premium subscriptions through Dec 1, 2026 (23:59 UTC) with FLIKIBFCM50.",
-    "benefit_zh": "使用优惠码 FLIKIBFCM50 购买 Fliki 年付 Standard 或 Premium 方案立享 50% OFF。",
-    "card_required": "unknown",
-    "payment_required": "yes",
-    "reset_bucket": "monthly",
-    "verification": "official_checked",
-    "checked_at": "2026-11-25",
-    "official_url": "https://fliki.ai/pricing",
-    "details_url_en": "https://aiymao.com/products/fliki-black-friday-2026/",
-    "details_url_zh": "https://aiymao.com/zh/products/fliki-black-friday-2026/",
-    "models_count": 0,
-    "has_setup_steps": false
-  },
-  {
     "slug": "flowdeck-free-trial",
     "name": "FlowDeck",
     "name_zh": "FlowDeck",
@@ -20570,35 +20541,6 @@
     "has_setup_steps": false
   },
   {
-    "slug": "raycast-black-friday-2026",
-    "name": "Raycast",
-    "name_zh": "Raycast",
-    "provider": "Raycast",
-    "section": "coding",
-    "plan_type": "paid_discount",
-    "use_cases": [
-      "coding",
-      "chat"
-    ],
-    "audiences": [
-      "developers",
-      "general",
-      "teams"
-    ],
-    "benefit_en": "New annual subscribers save 30% on Individual Pro or Teams Pro with code BFPRO, and 15% on Individual Pro+ (with advanced AI models) with code BFPROPLUS.",
-    "benefit_zh": "新订年付方案享黑五码优惠：Individual Pro 与 Teams Pro 年付输入 BFPRO 减 30%（含 Raycast AI、云同步、无限剪贴板）；Individual Pro+ 年付输入 BFPROPLUS 减 15%（含高级多模型 AI 额度）。",
-    "card_required": "unknown",
-    "payment_required": "yes",
-    "reset_bucket": "monthly",
-    "verification": "official_checked",
-    "checked_at": "2026-11-28",
-    "official_url": "https://www.raycast.com/blog/black-friday-2026",
-    "details_url_en": "https://aiymao.com/products/raycast-black-friday-2026/",
-    "details_url_zh": "https://aiymao.com/zh/products/raycast-black-friday-2026/",
-    "models_count": 6,
-    "has_setup_steps": false
-  },
-  {
     "slug": "recall-free-plan",
     "name": "Recall",
     "name_zh": "Recall",
@@ -22097,34 +22039,6 @@
     "details_url_en": "https://aiymao.com/products/siliconflow-deal-2026-2/",
     "details_url_zh": "https://aiymao.com/zh/products/siliconflow-deal-2026-2/",
     "models_count": 6,
-    "has_setup_steps": false
-  },
-  {
-    "slug": "siray-ai-black-friday-2026",
-    "name": "Siray AI",
-    "name_zh": "Siray AI",
-    "provider": "Siray AI",
-    "section": "creative",
-    "plan_type": "paid_discount",
-    "use_cases": [
-      "video",
-      "api"
-    ],
-    "audiences": [
-      "developers",
-      "creators"
-    ],
-    "benefit_en": "40% off Wan 3 and Wan 3 Spicy API endpoints (5s 720p drops from $0.571 to $0.343), 30% off Prime Spicy endpoints, plus a 5% bonus on credit top-ups.",
-    "benefit_zh": "Wan 3 与 Wan 3 Spicy 端点调用费立减 40%（如 5 秒 720p 视频由 $0.571 降至 $0.343），Prime Spicy 端点减 30%；活动期间账户充值额外加赠 5% 额度。",
-    "card_required": "unknown",
-    "payment_required": "yes",
-    "reset_bucket": "one_time",
-    "verification": "official_checked",
-    "checked_at": "2026-11-28",
-    "official_url": "https://blog.siray.ai/siray-black-friday-2026-wan-3-discount/",
-    "details_url_en": "https://aiymao.com/products/siray-ai-black-friday-2026/",
-    "details_url_zh": "https://aiymao.com/zh/products/siray-ai-black-friday-2026/",
-    "models_count": 1,
     "has_setup_steps": false
   },
   {

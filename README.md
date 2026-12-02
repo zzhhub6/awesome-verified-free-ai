@@ -2,11 +2,11 @@
 
 > **English** | **[简体中文 (README_zh.md)](./README_zh.md)** · Live searchable directory & filter engine: **[aiymao.com](https://aiymao.com/?utm_source=github&utm_medium=referral&utm_campaign=awesome_readme_en)** · Agent-readable index: **[llms.txt](https://aiymao.com/llms.txt)**
 
-A strictly verified, continuously audited catalog of **975 active free AI plans, LLM API tiers, coding assistants, student developer packs, and startup credit programs**—plus a **[Graveyard of 195 retired/false-free offers](./docs/expired-graveyard.md)** so developers stop wasting time on dead trials.
+A strictly verified, continuously audited catalog of **972 active free AI plans, LLM API tiers, coding assistants, student developer packs, and startup credit programs**—plus a **[Graveyard of 198 retired/false-free offers](./docs/expired-graveyard.md)** so developers stop wasting time on dead trials.
 
 Unlike scraped directories that mix 7-day credit-card trials, expired 2023 promos, and non-AI tools, every single entry in this repository is checked directly against its provider's official pricing, documentation, or program page:
 
-- **902 Official Terms Checked**: Exact free quota, rate limits, or credit amount verified on the official pricing/docs page.
+- **899 Official Terms Checked**: Exact free quota, rate limits, or credit amount verified on the official pricing/docs page.
 - **73 Official Tier Confirmed**: Official free or student/startup tier verified, where exact token/point caps are dynamic or assigned inside the developer console.
 - **363 No-Credit-Card Offers**: Explicitly verified to require **no payment card** at signup.
 - **Zero Affiliate / Paid Placement**: Ordered strictly by card requirement, verification tier, and name.
@@ -64,13 +64,13 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 ## Contents
 
 - [LLM & Multimodal Inference APIs](#llm-api) (169)
-- [AI Coding IDEs, CLI Agents & Cloud Sandboxes](#coding) (203)
+- [AI Coding IDEs, CLI Agents & Cloud Sandboxes](#coding) (202)
 - [AI Search, Web Scraping, Vector DBs & Evals](#infra) (114)
-- [AI Image, Video & Creative Tools](#creative) (173)
+- [AI Image, Video & Creative Tools](#creative) (171)
 - [Voice, Speech (STT/TTS) & Audio AI](#voice) (82)
 - [Student & Academic Free AI / Developer Packs](#student) (67)
 - [Startup AI & Cloud Credit Programs](#startup) (167)
-- [Expired & Discontinued Graveyard](./docs/expired-graveyard.md) (195)
+- [Expired & Discontinued Graveyard](./docs/expired-graveyard.md) (198)
 - [Contributing & Verification Rules](./CONTRIBUTING.md)
 
 ---
@@ -419,7 +419,6 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 | **[Qoder Global Efficient Free](https://docs.qoder.com/zh/events/efficientunlimited)** | Efficient tier credit multiplier reduced from 0.3x to 0.0x on Qoder International so eligible calls cons… | Check console | Terms checked (`2026-11-26`) | [Details](https://aiymao.com/products/qoder-free-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Questflow](https://questflow.ai/pricing)** | Questflow offers 30% off on annual billing as listed on its official pricing page. | Yes | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/products/questflow-deal-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[RapidNative](https://rapidnative.com/pricing)** | Save 50% with yearly billing. | Check console | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/products/rapidnative-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
-| **[Raycast](https://www.raycast.com/blog/black-friday-2026)** | New annual subscribers save 30% on Individual Pro or Teams Pro with code BFPRO, and 15% on Individual Pr… | Check console | Terms checked (`2026-11-28`) | [Details](https://aiymao.com/products/raycast-black-friday-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Reflect](https://reflect.run/pricing)** | Reflect offers a 14-day free trial on its official pricing page. | Check console | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/products/reflect-free-trial/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Relume](https://www.relume.io/pricing)** | Relume offers a Free plan with 30 components plus a Brazil-only 40% Starter discount with code BRAZIL40. | Check console | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/products/relume-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Replit](https://replit.com/pricing)** | Replit offers a Free plan alongside 10% off annual billing savings on its official pricing page. | Check console | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/products/replit-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
@@ -652,7 +651,6 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 | **[FigureLabs](https://figurelabs.ai/pricing)** | $0 Free plan includes 150 one-time credits, 50 free credits reset daily, 1GB storage, and 1K HD image ex… | Check console | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/products/figurelabs-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[FilterPixel](https://accounts.filterpixel.com/pricing)** | Black Friday price of $90/year, down from $180/year, on the annual plan with unlimited basic AI photo cu… | Check console | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/products/filterpixel-black-friday-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Fireflies.ai](https://fireflies.ai/pricing)** | $0 Free forever plan with unlimited transcription, limited AI summaries, 400 mins storage/team, and 20 A… | Check console | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/products/fireflies-ai-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
-| **[Fliki Black Friday](https://fliki.ai/pricing)** | Get 50% off annual Fliki Standard and Premium subscriptions through Dec 1, 2026 (23:59 UTC) with FLIKIBF… | Check console | Terms checked (`2026-11-25`) | [Details](https://aiymao.com/products/fliki-black-friday-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[FlowDeck](https://flowdeck.studio/pricing)** | FlowDeck offers a 14-day free trial on its official pricing page. | Check console | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/products/flowdeck-free-trial/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Flux1.ai](https://flux1.ai/)** | Up to 65% off annual plans (starting at $11.90/mo billed yearly vs. $16.90/mo monthly for 300 credits/mo… | Check console | Terms checked (`2026-11-26`) | [Details](https://aiymao.com/products/flux1-ai-black-friday-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[FocuSee](https://focusee.ai/campaign/2026-blackfriday.htm)** | 30% off for a 2-person team-up (code FS26BF30) or 20% off solo (FS26BF20) on Standard ($59.99/yr reg.),… | Check console | Terms checked (`2026-11-26`) | [Details](https://aiymao.com/products/focusee-black-friday-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
@@ -718,7 +716,6 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 | **[SelfyzAI](https://www.wondershare.com/sales-promotion.html)** | SelfyzAI MAX Annual at $8.3/mo (68% off $25.99/mo), including unlimited SelfyzAI generation, 1,500 credi… | Check console | Terms checked (`2026-11-26`) | [Details](https://aiymao.com/products/selfyzai-black-friday-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Shotstack](https://shotstack.io/pricing)** | Shotstack provides a Free tier with 10 credits. | Check console | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/products/shotstack-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[SiliconFlow CN Free Models](https://www.siliconflow.cn/pricing)** | Free API inference on selected China-site models including GLM-Z1-9B-0414, Hunyuan-MT-7B, Xing4.0-29B, P… | Check console | Terms checked (`2026-11-26`) | [Details](https://aiymao.com/products/siliconflow-open-source-grant/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
-| **[Siray AI](https://blog.siray.ai/siray-black-friday-2026-wan-3-discount/)** | 40% off Wan 3 and Wan 3 Spicy API endpoints (5s 720p drops from $0.571 to $0.343), 30% off Prime Spicy e… | Check console | Terms checked (`2026-11-28`) | [Details](https://aiymao.com/products/siray-ai-black-friday-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[SlidesAI](https://www.slidesai.io/pricing)** | $0/month Basic plan includes 200 AI credits/month and 2,500-character input per presentation. | Check console | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/products/slidesai-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[SpicyAPI](https://spicyapi.ai/black-friday)** | Earn up to 15% back daily as promotional credit on qualifying top-up spend (capped at $1,000 per account… | Check console | Terms checked (`2026-11-28`) | [Details](https://aiymao.com/products/spicyapi-black-friday-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Spline](https://spline.design/pricing)** | 50% off new paid subscriptions covering the first 3 months (monthly billing) or the first full year (ann… | Check console | Terms checked (`2026-11-26`) | [Details](https://aiymao.com/products/spline-deal-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
