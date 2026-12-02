@@ -985,6 +985,30 @@
     "has_setup_steps": false
   },
   {
+    "slug": "blabla-pro-free-trial",
+    "name": "Blabla",
+    "name_zh": "Blabla",
+    "provider": "Blabla",
+    "section": "infra",
+    "plan_type": "free_trial",
+    "use_cases": [
+      "chat"
+    ],
+    "audiences": [],
+    "benefit_en": "Get 7 days of Pro for €0 with no card required and unlimited comment and message actions.",
+    "benefit_zh": "0 欧元试用 Pro 7 天，无需绑卡，评论和消息操作不限次数。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-02",
+    "official_url": "https://blabla.ai/pricing",
+    "details_url_en": "https://aiymao.com/products/blabla-pro-free-trial/",
+    "details_url_zh": "https://aiymao.com/zh/products/blabla-pro-free-trial/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "bolt-new-free-plan",
     "name": "Bolt.new",
     "name_zh": "Bolt.new",
@@ -5851,6 +5875,30 @@
     "has_setup_steps": false
   },
   {
+    "slug": "parsio-sandbox-free-plan",
+    "name": "Parsio",
+    "name_zh": "Parsio",
+    "provider": "Parsio",
+    "section": "infra",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "research"
+    ],
+    "audiences": [],
+    "benefit_en": "Get 30 free credits per month for template, AI OCR, AI, or GPT-powered parsing.",
+    "benefit_zh": "每月免费获得 30 个解析积分，用于模板、AI OCR、AI 或 GPT 驱动的解析。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-02",
+    "official_url": "https://parsio.io/pricing/",
+    "details_url_en": "https://aiymao.com/products/parsio-sandbox-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/parsio-sandbox-free-plan/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "party-free-credits",
     "name": "Party",
     "name_zh": "Party",
@@ -6455,6 +6503,30 @@
     "has_setup_steps": false
   },
   {
+    "slug": "redactable-free-trial",
+    "name": "Redactable",
+    "name_zh": "Redactable",
+    "provider": "Redactable",
+    "section": "infra",
+    "plan_type": "free_trial",
+    "use_cases": [
+      "research"
+    ],
+    "audiences": [],
+    "benefit_en": "Use AI auto-redaction on up to 3 documents for free. No credit card or payment is required to start.",
+    "benefit_zh": "免费使用 AI 自动脱敏处理最多 3 份文档，开始试用无需绑卡或付款。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-02",
+    "official_url": "https://www.redactable.com/pricing",
+    "details_url_en": "https://aiymao.com/products/redactable-free-trial/",
+    "details_url_zh": "https://aiymao.com/zh/products/redactable-free-trial/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "reelfo-free-ai-image",
     "name": "Reelfo",
     "name_zh": "Reelfo",
@@ -6587,6 +6659,30 @@
     "official_url": "https://remixthetrend.com/free-background-remover",
     "details_url_en": "https://aiymao.com/products/remix-the-trend-free-credits/",
     "details_url_zh": "https://aiymao.com/zh/products/remix-the-trend-free-credits/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "renamer-ai-free-plan",
+    "name": "Renamer.ai",
+    "name_zh": "Renamer.ai",
+    "provider": "Renamer.ai",
+    "section": "infra",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "research"
+    ],
+    "audiences": [],
+    "benefit_en": "Rename 25 files per month with AI for free, with batch renaming and Magic Folders automation.",
+    "benefit_zh": "每月可用 AI 免费重命名 25 个文件，支持批量重命名和 Magic Folders 自动化。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-02",
+    "official_url": "https://renamer.ai/",
+    "details_url_en": "https://aiymao.com/products/renamer-ai-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/renamer-ai-free-plan/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -7296,6 +7392,30 @@
     "official_url": "https://sesshu.app/en/free/sites",
     "details_url_en": "https://aiymao.com/products/sesshu-free-ai-video/",
     "details_url_zh": "https://aiymao.com/zh/products/sesshu-free-ai-video/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "shortmake-free-first-series",
+    "name": "ShortMake",
+    "name_zh": "ShortMake",
+    "provider": "ShortMake",
+    "section": "creative",
+    "plan_type": "free_trial",
+    "use_cases": [
+      "video"
+    ],
+    "audiences": [],
+    "benefit_en": "Create 1 AI video series for free with no credit card or payment required.",
+    "benefit_zh": "免费制作 1 个 AI 视频系列，无需绑卡或付款。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-02",
+    "official_url": "https://www.shortmake.com/ai-series-generator/pricing",
+    "details_url_en": "https://aiymao.com/products/shortmake-free-first-series/",
+    "details_url_zh": "https://aiymao.com/zh/products/shortmake-free-first-series/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -8885,6 +9005,32 @@
     "has_setup_steps": false
   },
   {
+    "slug": "voxel51-free-plan",
+    "name": "Voxel51",
+    "name_zh": "Voxel51",
+    "provider": "Voxel51",
+    "section": "creative",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "research",
+      "image",
+      "video"
+    ],
+    "audiences": [],
+    "benefit_en": "Each workspace includes 30,000 model inference requests and 30 compute hours per month, plus 20 GB of hosted storage, Voxel51 Agent, and SAM 2.",
+    "benefit_zh": "每个工作区每月享有 30,000 次模型推理请求和 30 小时计算额度，另含 20 GB 托管存储、Voxel51 Agent 和 SAM 2。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-02",
+    "official_url": "https://voxel51.com/get-started",
+    "details_url_en": "https://aiymao.com/products/voxel51-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/voxel51-free-plan/",
+    "models_count": 1,
+    "has_setup_steps": false
+  },
+  {
     "slug": "voyage-ai-free-embedding-tokens",
     "name": "Voyage AI Free Embedding and Reranking Tokens",
     "name_zh": "Voyage AI Free Embedding and Reranking Tokens",
@@ -10211,6 +10357,30 @@
     "has_setup_steps": false
   },
   {
+    "slug": "mailmaestro-free-plan",
+    "name": "MailMaestro",
+    "name_zh": "MailMaestro",
+    "provider": "MaestroLabs",
+    "section": "infra",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "research"
+    ],
+    "audiences": [],
+    "benefit_en": "AI help with a few emails each week in Outlook and Gmail at $0 per seat per month.",
+    "benefit_zh": "每席每月 $0，可在 Outlook 和 Gmail 中每周使用 AI 处理少量邮件。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_tier_checked",
+    "checked_at": "2026-12-02",
+    "official_url": "https://www.maestrolabs.com/mailmaestro-pricing",
+    "details_url_en": "https://aiymao.com/products/mailmaestro-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/mailmaestro-free-plan/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "microsoft-365-education",
     "name": "Microsoft 365 Education A1 free",
     "name_zh": "Microsoft 365 Education A1 free",
@@ -10742,6 +10912,31 @@
     "official_url": "https://www.shortcut.com/startups/",
     "details_url_en": "https://aiymao.com/products/shortcut-startup-program/",
     "details_url_zh": "https://aiymao.com/zh/products/shortcut-startup-program/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "slidespilot-free-plan",
+    "name": "SlidesPilot",
+    "name_zh": "SlidesPilot",
+    "provider": "SlidesPilot",
+    "section": "creative",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "research",
+      "image"
+    ],
+    "audiences": [],
+    "benefit_en": "Try AI presentation and image generation at zero cost after registering, with no credit card required.",
+    "benefit_zh": "注册后零费用体验 AI 演示文稿和图片生成，无需绑卡。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_tier_checked",
+    "checked_at": "2026-12-02",
+    "official_url": "https://help.slidespilot.com/plans-and-billing/subscribe-to-a-plan",
+    "details_url_en": "https://aiymao.com/products/slidespilot-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/slidespilot-free-plan/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -12202,6 +12397,31 @@
     "has_setup_steps": false
   },
   {
+    "slug": "apollo-ai-assistant-free-plan",
+    "name": "Apollo AI Assistant",
+    "name_zh": "Apollo AI Assistant",
+    "provider": "Apollo",
+    "section": "infra",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "research",
+      "chat"
+    ],
+    "audiences": [],
+    "benefit_en": "Use the AI Assistant for free with 5 chats per billing cycle and up to 10 messages per chat.",
+    "benefit_zh": "免费使用 AI 助手，每个账单周期可开启 5 次对话，每次最多发送 10 条消息。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-02",
+    "official_url": "https://knowledge.apollo.io/hc/en-us/articles/39359204112397-AI-Assistant-Overview",
+    "details_url_en": "https://aiymao.com/products/apollo-ai-assistant-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/apollo-ai-assistant-free-plan/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "app-builder-free-plan",
     "name": "App Builder",
     "name_zh": "App Builder",
@@ -13556,6 +13776,30 @@
     "has_setup_steps": false
   },
   {
+    "slug": "chatnode-free-plan",
+    "name": "ChatNode",
+    "name_zh": "ChatNode",
+    "provider": "ChatNode",
+    "section": "infra",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "chat"
+    ],
+    "audiences": [],
+    "benefit_en": "$0 forever with 35 credits per month, one chatbot using Gemini 2.0 Pro, and analytics.",
+    "benefit_zh": "长期 $0，每月 35 个额度，包含 1 个使用 Gemini 2.0 Pro 的聊天机器人及分析功能。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-02",
+    "official_url": "https://www.chatnode.ai/pricing",
+    "details_url_en": "https://aiymao.com/products/chatnode-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/chatnode-free-plan/",
+    "models_count": 1,
+    "has_setup_steps": false
+  },
+  {
     "slug": "chatpdf-free-plan",
     "name": "ChatPDF",
     "name_zh": "ChatPDF",
@@ -14300,6 +14544,30 @@
     "details_url_en": "https://aiymao.com/products/codex-student-100-credits/",
     "details_url_zh": "https://aiymao.com/zh/products/codex-student-100-credits/",
     "models_count": 2,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "cohesive-free-plan",
+    "name": "Cohesive",
+    "name_zh": "Cohesive",
+    "provider": "Cohesive",
+    "section": "infra",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "research"
+    ],
+    "audiences": [],
+    "benefit_en": "Free forever, with unlimited words and access to 200+ Cohesive templates.",
+    "benefit_zh": "永久免费，不限字数，可访问 200 多个 Cohesive 模板。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-02",
+    "official_url": "https://cohesive.so/pricing/",
+    "details_url_en": "https://aiymao.com/products/cohesive-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/cohesive-free-plan/",
+    "models_count": 0,
     "has_setup_steps": false
   },
   {
@@ -17892,6 +18160,30 @@
     "details_url_en": "https://aiymao.com/products/imgai-free-credits/",
     "details_url_zh": "https://aiymao.com/zh/products/imgai-free-credits/",
     "models_count": 7,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "immersive-fox-free-trial",
+    "name": "Immersive Fox",
+    "name_zh": "Immersive Fox",
+    "provider": "Immersive Fox",
+    "section": "creative",
+    "plan_type": "free_trial",
+    "use_cases": [
+      "video"
+    ],
+    "audiences": [],
+    "benefit_en": "Create 2 minutes of AI video for free.",
+    "benefit_zh": "免费制作 2 分钟 AI 视频。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-02",
+    "official_url": "https://www.immersive-fox.com/blog/best-ai-video-generator-10-top-picks-for-2026",
+    "details_url_en": "https://aiymao.com/products/immersive-fox-free-trial/",
+    "details_url_zh": "https://aiymao.com/zh/products/immersive-fox-free-trial/",
+    "models_count": 0,
     "has_setup_steps": false
   },
   {
