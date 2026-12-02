@@ -1,4 +1,4 @@
-# Free AI & LLM APIs Without a Credit Card (92 Verified)
+# Free AI & LLM APIs Without a Credit Card (93 Verified)
 
 > Back to **[Main README](../README.md)** · **[简体中文](../README_zh.md)** · Full interactive guide: **[Free AI API Credits & Tiers Without a Credit Card (aiymao.com)](https://aiymao.com/guides/free-ai-api-credits-no-card/)** ([中文指南](https://aiymao.com/zh/guides/free-ai-api-credits-no-card/))
 
@@ -9,6 +9,7 @@ Every API provider listed below has been checked against its official documentat
 | **[Agentik](https://agentik.cc/pricing)** | Agentik offers $2 in free credits on its official pricing page with no credit card required. | No | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/products/agentik-free-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[AI21 Labs Free Trial](https://docs.ai21.com/docs/usage-cost)** | Free credits: $10 · no card, Nov 2026 | No | Terms checked (`2026-11-15`) | [Details](https://aiymao.com/products/ai21-labs-free-trial/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Aion Labs](https://www.aionlabs.ai/pricing)** | Default Free Tier on signup (no card required) grants 20,000 tokens/day at 15 RPM and 20,000 TPM. | No | Terms checked (`2026-11-21`) | [Details](https://aiymao.com/products/aion-labs-free-api-tier/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
+| **[AirOps](https://www.airops.com/pricing)** | Each workspace gets 50,000 free credits to test workflows, plus a 14-day free trial. | No | Terms checked (`2026-12-02`) | [Details](https://aiymao.com/products/airops-free-workflow-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Amazon Polly Free Tier](https://aws.amazon.com/polly/pricing/)** | Free credits: $200 · no card, Nov 2026 | No | Terms checked (`2026-11-15`) | [Details](https://aiymao.com/products/amazon-polly-free-tier/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[AMD Radeon Cloud](https://amd-aim.github.io/radeon-cloud-docs/guides/token-factory/)** | China site Token Factory serves free OpenAI-compatible APIs (daily reset at 00:00 UTC+8) plus 100 starte… | No | Terms checked (`2026-11-22`) | [Details](https://aiymao.com/products/amd-radeon-cloud-free-apis/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[AnyAPI](https://anyapi.ai/terms-of-service)** | AnyAPI Free ($0/mo, no credit card) grants up to 100,000 anyTokens per calendar day per Section 9 of its… | No | Terms checked (`2026-11-22`) | [Details](https://aiymao.com/products/anyapi-free-tier/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |

@@ -132,6 +132,33 @@
     "has_setup_steps": false
   },
   {
+    "slug": "ai-magicx-free-plan",
+    "name": "AI Magicx",
+    "name_zh": "AI Magicx",
+    "provider": "AI Magicx",
+    "section": "creative",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "chat",
+      "image"
+    ],
+    "audiences": [
+      "general"
+    ],
+    "benefit_en": "A $0 plan with 20 everyday chats a day and 1 GB of storage, with no card needed.",
+    "benefit_zh": "免费方案 $0，每日 20 次日常对话与 1 GB 存储，无需信用卡。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "daily",
+    "verification": "official_checked",
+    "checked_at": "2026-12-02",
+    "official_url": "https://www.aimagicx.com/",
+    "details_url_en": "https://aiymao.com/products/ai-magicx-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/ai-magicx-free-plan/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "ai21-labs-free-trial",
     "name": "AI21 Labs Free Trial",
     "name_zh": "AI21 Labs Free Trial",
@@ -232,6 +259,33 @@
     "official_url": "https://aiphotogenie.com/pricing",
     "details_url_en": "https://aiymao.com/products/aiphotogenie-free-ai-image/",
     "details_url_zh": "https://aiymao.com/zh/products/aiphotogenie-free-ai-image/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "airops-free-workflow-credits",
+    "name": "AirOps",
+    "name_zh": "AirOps",
+    "provider": "AirOps",
+    "section": "llm_api",
+    "plan_type": "free_credits",
+    "use_cases": [
+      "research",
+      "api"
+    ],
+    "audiences": [
+      "developers"
+    ],
+    "benefit_en": "Each workspace gets 50,000 free credits to test workflows, plus a 14-day free trial.",
+    "benefit_zh": "每个工作区 50,000 免费积分，用于测试工作流；另含 14 天免费试用。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "one_time",
+    "verification": "official_checked",
+    "checked_at": "2026-12-02",
+    "official_url": "https://www.airops.com/pricing",
+    "details_url_en": "https://aiymao.com/products/airops-free-workflow-credits/",
+    "details_url_zh": "https://aiymao.com/zh/products/airops-free-workflow-credits/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -9163,6 +9217,33 @@
     "has_setup_steps": false
   },
   {
+    "slug": "weweb-free-plan",
+    "name": "WeWeb",
+    "name_zh": "WeWeb",
+    "provider": "WeWeb",
+    "section": "coding",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "coding",
+      "cloud"
+    ],
+    "audiences": [
+      "developers"
+    ],
+    "benefit_en": "The $0 plan goes live on WeWeb Cloud Free with 1,000 sessions in total and no credit card.",
+    "benefit_zh": "免费方案 $0 可上线 WeWeb Cloud Free，总计 1,000 次会话，无需信用卡。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "one_time",
+    "verification": "official_checked",
+    "checked_at": "2026-12-02",
+    "official_url": "https://pricing.weweb.io/",
+    "details_url_en": "https://aiymao.com/products/weweb-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/weweb-free-plan/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "wiro-student-200-api-credits",
     "name": "Wiro for Students",
     "name_zh": "Wiro 学生 API 额度",
@@ -11887,6 +11968,32 @@
     "has_setup_steps": false
   },
   {
+    "slug": "airmusic-free-credits",
+    "name": "AirMusic",
+    "name_zh": "AirMusic",
+    "provider": "AirMusic",
+    "section": "creative",
+    "plan_type": "free_credits",
+    "use_cases": [
+      "video"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "New users get 10 free credits, with 5 credits per generation and two songs per run.",
+    "benefit_zh": "新用户 10 个免费积分，每次生成扣 5 积分并产出 2 首歌曲。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "one_time",
+    "verification": "official_checked",
+    "checked_at": "2026-12-02",
+    "official_url": "https://airmusic.ai/",
+    "details_url_en": "https://aiymao.com/products/airmusic-free-credits/",
+    "details_url_zh": "https://aiymao.com/zh/products/airmusic-free-credits/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "airvoz-free-plan",
     "name": "Airvoz",
     "name_zh": "Airvoz",
@@ -12600,6 +12707,33 @@
     "official_url": "https://asana.com/industry/students",
     "details_url_en": "https://aiymao.com/products/asana-students/",
     "details_url_zh": "https://aiymao.com/zh/products/asana-students/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "ascn-free-plan-credits",
+    "name": "ASCN.AI",
+    "name_zh": "ASCN.AI",
+    "provider": "ASCN.AI",
+    "section": "llm_api",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "chat",
+      "api"
+    ],
+    "audiences": [
+      "general"
+    ],
+    "benefit_en": "A $0 plan with 500 credits a month and access to 3,000+ integrations and training material.",
+    "benefit_zh": "免费方案 $0/月，每月 500 积分，可访问 3,000+ 集成与教学材料。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "monthly",
+    "verification": "official_checked",
+    "checked_at": "2026-12-02",
+    "official_url": "https://ascn.ai/",
+    "details_url_en": "https://aiymao.com/products/ascn-free-plan-credits/",
+    "details_url_zh": "https://aiymao.com/zh/products/ascn-free-plan-credits/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -13667,6 +13801,32 @@
     "details_url_en": "https://aiymao.com/products/cerebras-inference-free-trial/",
     "details_url_zh": "https://aiymao.com/zh/products/cerebras-inference-free-trial/",
     "models_count": 2,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "cgdream-free-generations",
+    "name": "CGDream",
+    "name_zh": "CGDream",
+    "provider": "CGTrader / CGDream",
+    "section": "creative",
+    "plan_type": "free_credits",
+    "use_cases": [
+      "image"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "New users get 5 free generations to try text-to-image; this entry omits Flux Dev, Juggernaut and LoRA.",
+    "benefit_zh": "新用户 5 次免费生成，用于体验文生图；该入口不含 Flux Dev、Juggernaut 与 LoRA。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "one_time",
+    "verification": "official_checked",
+    "checked_at": "2026-12-02",
+    "official_url": "https://www.cgtrader.com/ai-image-generator",
+    "details_url_en": "https://aiymao.com/products/cgdream-free-generations/",
+    "details_url_zh": "https://aiymao.com/zh/products/cgdream-free-generations/",
+    "models_count": 0,
     "has_setup_steps": false
   },
   {
@@ -20682,6 +20842,32 @@
     "has_setup_steps": false
   },
   {
+    "slug": "mexty-free-credits",
+    "name": "Mexty",
+    "name_zh": "Mexty",
+    "provider": "Mexty",
+    "section": "infra",
+    "plan_type": "free_credits",
+    "use_cases": [
+      "chat"
+    ],
+    "audiences": [
+      "general"
+    ],
+    "benefit_en": "New users get 20 free credits for building interactive activities or courses.",
+    "benefit_zh": "新用户 20 个免费积分，可用于创建互动活动或课程。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "one_time",
+    "verification": "official_checked",
+    "checked_at": "2026-12-02",
+    "official_url": "https://mexty.ai/",
+    "details_url_en": "https://aiymao.com/products/mexty-free-credits/",
+    "details_url_zh": "https://aiymao.com/zh/products/mexty-free-credits/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "micronotch-black-friday-2026",
     "name": "MicroNotch",
     "name_zh": "MicroNotch",
@@ -26921,6 +27107,32 @@
     "has_setup_steps": false
   },
   {
+    "slug": "vidnix-free-credits",
+    "name": "Vidnix.AI",
+    "name_zh": "Vidnix.AI",
+    "provider": "Vidnix.AI",
+    "section": "creative",
+    "plan_type": "free_credits",
+    "use_cases": [
+      "video"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "New users get 50 free credits for text-to-video and image-to-video.",
+    "benefit_zh": "新用户 50 个免费积分，用于文生视频与图生视频。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "one_time",
+    "verification": "official_checked",
+    "checked_at": "2026-12-02",
+    "official_url": "https://vidnix.ai/",
+    "details_url_en": "https://aiymao.com/products/vidnix-free-credits/",
+    "details_url_zh": "https://aiymao.com/zh/products/vidnix-free-credits/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "vidnoz-ai-free-ai-video",
     "name": "Vidnoz AI",
     "name_zh": "Vidnoz AI",
@@ -28390,6 +28602,32 @@
     "has_setup_steps": false
   },
   {
+    "slug": "bitpart-free-developer-plan",
+    "name": "Bitpart AI",
+    "name_zh": "Bitpart AI",
+    "provider": "Bitpart AI",
+    "section": "coding",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "coding"
+    ],
+    "audiences": [
+      "developers"
+    ],
+    "benefit_en": "The runtime is free with no royalty, and the Developer plan is $0 for individual developers.",
+    "benefit_zh": "运行时免费、发行无版税，Developer 方案 $0 供个人开发者使用。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "unknown",
+    "verification": "official_tier_checked",
+    "checked_at": "2026-12-02",
+    "official_url": "https://www.bitpart.ai/pricing",
+    "details_url_en": "https://aiymao.com/products/bitpart-free-developer-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/bitpart-free-developer-plan/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "cinepixel-free-ai-image-prompt-generator",
     "name": "CinePixel",
     "name_zh": "CinePixel",
@@ -28662,6 +28900,60 @@
     "has_setup_steps": false
   },
   {
+    "slug": "lyzr-free-agent-builder",
+    "name": "Lyzr Agent Studio",
+    "name_zh": "Lyzr Agent Studio",
+    "provider": "Lyzr",
+    "section": "llm_api",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "coding",
+      "api"
+    ],
+    "audiences": [
+      "developers"
+    ],
+    "benefit_en": "Building and testing agents in Architect and Agent Studio is free forever with no time limit.",
+    "benefit_zh": "在 Architect 与 Agent Studio 中构建和测试 Agent 永久免费、无时间限制。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "unknown",
+    "verification": "official_tier_checked",
+    "checked_at": "2026-12-02",
+    "official_url": "https://www.lyzr.ai/pricing/",
+    "details_url_en": "https://aiymao.com/products/lyzr-free-agent-builder/",
+    "details_url_zh": "https://aiymao.com/zh/products/lyzr-free-agent-builder/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "marsx-free-startup-plan",
+    "name": "MarsX",
+    "name_zh": "MarsX",
+    "provider": "MarsX",
+    "section": "coding",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "coding",
+      "cloud"
+    ],
+    "audiences": [
+      "developers"
+    ],
+    "benefit_en": "A free plan for startups at MVP and full scale, with enterprise work quoted per project.",
+    "benefit_zh": "MVP 与全阶段初创可申请免费方案，企业方案为定制报价。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "unknown",
+    "verification": "official_tier_checked",
+    "checked_at": "2026-12-02",
+    "official_url": "https://marsx.dev/",
+    "details_url_en": "https://aiymao.com/products/marsx-free-startup-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/marsx-free-startup-plan/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "modal-startup-program",
     "name": "Modal for Startups",
     "name_zh": "Modal for Startups",
@@ -28812,6 +29104,33 @@
     "official_url": "https://help.photoroom.com/en/articles/6976012-what-are-photoroom-s-plans",
     "details_url_en": "https://aiymao.com/products/photoroom-free-plan/",
     "details_url_zh": "https://aiymao.com/zh/products/photoroom-free-plan/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "powabase-free-plan",
+    "name": "Powabase",
+    "name_zh": "Powabase",
+    "provider": "Powabase",
+    "section": "coding",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "coding",
+      "cloud"
+    ],
+    "audiences": [
+      "developers"
+    ],
+    "benefit_en": "A $0 plan with the full platform on pay-as-you-go rates, plus free noncommercial self-hosting.",
+    "benefit_zh": "免费方案 $0/月，完整平台按标准费率随用随付；非商业自托管免费。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "unknown",
+    "verification": "official_tier_checked",
+    "checked_at": "2026-12-02",
+    "official_url": "https://powabase.ai/",
+    "details_url_en": "https://aiymao.com/products/powabase-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/powabase-free-plan/",
     "models_count": 0,
     "has_setup_steps": false
   },
