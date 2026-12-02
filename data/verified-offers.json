@@ -1778,6 +1778,30 @@
     "has_setup_steps": false
   },
   {
+    "slug": "conch-free-plan",
+    "name": "Conch",
+    "name_zh": "Conch",
+    "provider": "Conch",
+    "section": "infra",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "research"
+    ],
+    "audiences": [],
+    "benefit_en": "$0 with no credit card required. Each week, the plan offers 500 words shared across rewriting, AI checks, and writing, plus three flashcard sets, three mind maps, two podcasts, and one study plan. Four writing styles are available.",
+    "benefit_zh": "$0，无需绑卡。每周共享 500 词用于文本润色、AI 检测和写作，并可生成 3 套闪卡、3 张思维导图、2 期播客和 1 份学习计划。提供 4 种写作风格。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-02",
+    "official_url": "https://www.getconch.ai/",
+    "details_url_en": "https://aiymao.com/products/conch-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/conch-free-plan/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "contentin-free-linkedin-agent",
     "name": "ContentIn for Agents",
     "name_zh": "ContentIn for Agents",
@@ -1899,6 +1923,30 @@
     "official_url": "https://costgoat.com",
     "details_url_en": "https://aiymao.com/products/costgoat-free-trial/",
     "details_url_zh": "https://aiymao.com/zh/products/costgoat-free-trial/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "coverdesignai-free-credits",
+    "name": "CoverDesignAI",
+    "name_zh": "CoverDesignAI",
+    "provider": "CoverDesignAI",
+    "section": "creative",
+    "plan_type": "free_trial",
+    "use_cases": [
+      "image"
+    ],
+    "audiences": [],
+    "benefit_en": "Try AI book cover design with 5 free starter credits. No card or payment is required.",
+    "benefit_zh": "用 5 个免费起始积分体验 AI 书封设计，无需绑卡或付费。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-02",
+    "official_url": "https://coverdesignai.com/",
+    "details_url_en": "https://aiymao.com/products/coverdesignai-free-credits/",
+    "details_url_zh": "https://aiymao.com/zh/products/coverdesignai-free-credits/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -4678,6 +4726,55 @@
     "has_setup_steps": false
   },
   {
+    "slug": "myessaywriter-ai-free-essay",
+    "name": "MyEssayWriter.ai",
+    "name_zh": "MyEssayWriter.ai",
+    "provider": "MyEssayWriter.ai",
+    "section": "infra",
+    "plan_type": "free_trial",
+    "use_cases": [
+      "research"
+    ],
+    "audiences": [],
+    "benefit_en": "Generate one free AI essay of up to 1,500 words with citations.",
+    "benefit_zh": "免费生成 1 篇最长 1,500 词的 AI 论文，包含引用。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-02",
+    "official_url": "https://www.myessaywriter.ai/",
+    "details_url_en": "https://aiymao.com/products/myessaywriter-ai-free-essay/",
+    "details_url_zh": "https://aiymao.com/zh/products/myessaywriter-ai-free-essay/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "mymemo-free-plan",
+    "name": "MyMemo",
+    "name_zh": "MyMemo",
+    "provider": "MyMemo",
+    "section": "infra",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "research",
+      "chat"
+    ],
+    "audiences": [],
+    "benefit_en": "$0 per month with 50 AI chat messages. No payment or credit card required.",
+    "benefit_zh": "每月 0 美元，包含 50 条 AI 聊天消息，无需付款或绑定信用卡。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-02",
+    "official_url": "https://www.mymemo.ai/",
+    "details_url_en": "https://aiymao.com/products/mymemo-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/mymemo-free-plan/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "n8n-free-credits",
     "name": "n8n",
     "name_zh": "n8n",
@@ -5127,6 +5224,31 @@
     "has_setup_steps": false
   },
   {
+    "slug": "openart-free-credits",
+    "name": "OpenArt",
+    "name_zh": "OpenArt",
+    "provider": "OpenArt",
+    "section": "creative",
+    "plan_type": "free_credits",
+    "use_cases": [
+      "image",
+      "video"
+    ],
+    "audiences": [],
+    "benefit_en": "New accounts receive 40 AI generation credits with no payment or card required.",
+    "benefit_zh": "新账号获得 40 个 AI 生成积分，无需付款或绑卡。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-02",
+    "official_url": "https://openart.ai/",
+    "details_url_en": "https://aiymao.com/products/openart-free-credits/",
+    "details_url_zh": "https://aiymao.com/zh/products/openart-free-credits/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "open-design-free-credits",
     "name": "OpenDesign",
     "name_zh": "OpenDesign",
@@ -5389,6 +5511,30 @@
     "has_setup_steps": false
   },
   {
+    "slug": "perfectessaywriter-free-plan",
+    "name": "PerfectEssayWriter.ai",
+    "name_zh": "PerfectEssayWriter.ai",
+    "provider": "PerfectEssayWriter.ai",
+    "section": "infra",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "research"
+    ],
+    "audiences": [],
+    "benefit_en": "Generate 5,000 English words and get 5 essay grading reports and 3 AI text checks each month.",
+    "benefit_zh": "每月可生成 5,000 个英文单词，并获得 5 份作文评分报告和 3 次 AI 文本检测。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-02",
+    "official_url": "https://www.perfectessaywriter.ai/pricing",
+    "details_url_en": "https://aiymao.com/products/perfectessaywriter-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/perfectessaywriter-free-plan/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "photoeditor-ai-free-credits",
     "name": "PhotoEditor.ai",
     "name_zh": "PhotoEditor.ai",
@@ -5602,6 +5748,31 @@
     "official_url": "https://pixelsniff.com/",
     "details_url_en": "https://aiymao.com/products/pixelsniff-free-ai-image-detector/",
     "details_url_zh": "https://aiymao.com/zh/products/pixelsniff-free-ai-image-detector/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "pixo-free-credits",
+    "name": "Pixo",
+    "name_zh": "Pixo",
+    "provider": "Pixo",
+    "section": "creative",
+    "plan_type": "free_credits",
+    "use_cases": [
+      "video",
+      "image"
+    ],
+    "audiences": [],
+    "benefit_en": "Get 200 credits on the $0 Free plan with no credit card required to start.",
+    "benefit_zh": "0 美元免费计划提供 200 积分，开始使用无需绑定信用卡。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-02",
+    "official_url": "https://pixo.video/pricing",
+    "details_url_en": "https://aiymao.com/products/pixo-free-credits/",
+    "details_url_zh": "https://aiymao.com/zh/products/pixo-free-credits/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -6660,6 +6831,30 @@
     "official_url": "https://sesshu.app/en/free/sites",
     "details_url_en": "https://aiymao.com/products/sesshu-free-ai-video/",
     "details_url_zh": "https://aiymao.com/zh/products/sesshu-free-ai-video/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "shorts-generator-ai-free-clipping-credits",
+    "name": "Shorts Generator AI",
+    "name_zh": "Shorts Generator AI",
+    "provider": "Shorts Generator AI",
+    "section": "creative",
+    "plan_type": "free_credits",
+    "use_cases": [
+      "video"
+    ],
+    "audiences": [],
+    "benefit_en": "New accounts can use signup credits to create captioned vertical clips and publish them to YouTube at $0.",
+    "benefit_zh": "新账号可用注册赠送积分生成带字幕的竖屏片段并发布到 YouTube，费用为 $0。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-02",
+    "official_url": "https://shortsgenerator.ai/",
+    "details_url_en": "https://aiymao.com/products/shorts-generator-ai-free-clipping-credits/",
+    "details_url_zh": "https://aiymao.com/zh/products/shorts-generator-ai-free-clipping-credits/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -8605,6 +8800,31 @@
     "has_setup_steps": false
   },
   {
+    "slug": "zenaion-free-credits",
+    "name": "ZenAion",
+    "name_zh": "ZenAion",
+    "provider": "ZenAion",
+    "section": "infra",
+    "plan_type": "free_trial",
+    "use_cases": [
+      "research",
+      "chat"
+    ],
+    "audiences": [],
+    "benefit_en": "Get 300 one-time credits to try the ZenAion AI assistant with no card or payment required.",
+    "benefit_zh": "一次性获得 300 积分体验 ZenAion AI 助手，无需绑卡或付款。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-02",
+    "official_url": "https://zenai.bot/pricing",
+    "details_url_en": "https://aiymao.com/products/zenaion-free-credits/",
+    "details_url_zh": "https://aiymao.com/zh/products/zenaion-free-credits/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "zenrows-free-plan",
     "name": "ZenRows",
     "name_zh": "ZenRows",
@@ -9404,6 +9624,32 @@
     "details_url_zh": "https://aiymao.com/zh/products/microsoft-365-education/",
     "models_count": 0,
     "has_setup_steps": true
+  },
+  {
+    "slug": "mindshub-free-plan",
+    "name": "MindsHub",
+    "name_zh": "MindsHub",
+    "provider": "MindsHub",
+    "section": "llm_api",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "api",
+      "coding",
+      "research"
+    ],
+    "audiences": [],
+    "benefit_en": "$0 per month with no card required. Use MindsHub Air in MindsHub Agents or through the API, and use Jev through the Decisions API. The free allowance resets and is subject to fair use.",
+    "benefit_zh": "每月 0 美元，无需绑卡。可在 MindsHub Agents 或通过 API 使用 MindsHub Air，并通过 Decisions API 使用 Jev。免费额度会重置，且受公平使用政策约束。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_tier_checked",
+    "checked_at": "2026-12-02",
+    "official_url": "https://mindshub.ai/",
+    "details_url_en": "https://aiymao.com/products/mindshub-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/mindshub-free-plan/",
+    "models_count": 2,
+    "has_setup_steps": false
   },
   {
     "slug": "mintlify-startup-program",
@@ -16754,33 +17000,6 @@
     "has_setup_steps": false
   },
   {
-    "slug": "hushgen-black-friday-2026",
-    "name": "Hushgen",
-    "name_zh": "Hushgen",
-    "provider": "Hushgen",
-    "section": "creative",
-    "plan_type": "paid_discount",
-    "use_cases": [
-      "video",
-      "image"
-    ],
-    "audiences": [
-      "creators"
-    ],
-    "benefit_en": "Hushgen offers 30% off the first year on every annual plan, with no code needed. Basic costs US$117.60 for year one and renews at US$168 per year.",
-    "benefit_zh": "Hushgen 所有年付档首年 7 折，无需输入优惠码。Basic 首年 117.60 美元，随后按 168 美元/年续费。",
-    "card_required": "unknown",
-    "payment_required": "yes",
-    "reset_bucket": "none",
-    "verification": "official_checked",
-    "checked_at": "2026-11-23",
-    "official_url": "https://hushgen.com/black-friday",
-    "details_url_en": "https://aiymao.com/products/hushgen-black-friday-2026/",
-    "details_url_zh": "https://aiymao.com/zh/products/hushgen-black-friday-2026/",
-    "models_count": 0,
-    "has_setup_steps": false
-  },
-  {
     "slug": "hyper3d-rodin-black-friday-2026",
     "name": "Hyper3D Rodin",
     "name_zh": "Hyper3D Rodin",
@@ -23792,32 +24011,6 @@
     "official_url": "https://snov.io/black-friday",
     "details_url_en": "https://aiymao.com/products/snov-io-black-friday-2026/",
     "details_url_zh": "https://aiymao.com/zh/products/snov-io-black-friday-2026/",
-    "models_count": 0,
-    "has_setup_steps": false
-  },
-  {
-    "slug": "soundora-black-friday-2026",
-    "name": "Soundora",
-    "name_zh": "Soundora",
-    "provider": "Soundora",
-    "section": "voice",
-    "plan_type": "paid_discount",
-    "use_cases": [
-      "voice"
-    ],
-    "audiences": [
-      "creators"
-    ],
-    "benefit_en": "Automatic checkout savings: 30% off first month or first year (Starter $10.49 vs $14.99/mo) plus 20% off one-time top-up credit packs.",
-    "benefit_zh": "结账自动减免无需优惠码：月付首月或年付首年减 30%（Starter 首月 $10.49 原 $14.99、年付 $83.92 原 $119.88），一次性充值积分包减 20%。",
-    "card_required": "unknown",
-    "payment_required": "yes",
-    "reset_bucket": "monthly",
-    "verification": "official_checked",
-    "checked_at": "2026-11-28",
-    "official_url": "https://soundora.net/black-friday",
-    "details_url_en": "https://aiymao.com/products/soundora-black-friday-2026/",
-    "details_url_zh": "https://aiymao.com/zh/products/soundora-black-friday-2026/",
     "models_count": 0,
     "has_setup_steps": false
   },
