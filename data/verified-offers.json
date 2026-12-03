@@ -3384,6 +3384,32 @@
     "has_setup_steps": false
   },
   {
+    "slug": "formula-foundry-free-plan",
+    "name": "Formula Foundry",
+    "name_zh": "Formula Foundry",
+    "provider": "Formula Foundry",
+    "section": "coding",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "coding"
+    ],
+    "audiences": [
+      "general"
+    ],
+    "benefit_en": "Free is $0 forever with 30 AI formula requests a month and no card.",
+    "benefit_zh": "Free 方案 $0 forever，含每月 30 次 AI 公式请求，免绑卡。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "monthly",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://formulafoundry.io/pricing",
+    "details_url_en": "https://aiymao.com/products/formula-foundry-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/formula-foundry-free-plan/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "frase-free-plan",
     "name": "Frase",
     "name_zh": "Frase",
@@ -4709,6 +4735,32 @@
     "has_setup_steps": false
   },
   {
+    "slug": "keywords-am-free-plan",
+    "name": "Keywords.am",
+    "name_zh": "Keywords.am",
+    "provider": "Keywords.am",
+    "section": "infra",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "research"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "Free is forever with 25 AI assists and 20 keyword lookups a month.",
+    "benefit_zh": "Free 永久免费，含每月 25 次 AI 文案与 20 次查词，免绑卡。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "monthly",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://keywords.am/pricing",
+    "details_url_en": "https://aiymao.com/products/keywords-am-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/keywords-am-free-plan/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "kimi-work-free",
     "name": "Kimi",
     "name_zh": "Kimi（月之暗面）",
@@ -4970,6 +5022,32 @@
     "official_url": "https://lastest.cloud/",
     "details_url_en": "https://aiymao.com/products/lastest-free-credits/",
     "details_url_zh": "https://aiymao.com/zh/products/lastest-free-credits/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "launchlemonade-free-plan",
+    "name": "LaunchLemonade",
+    "name_zh": "LaunchLemonade",
+    "provider": "LaunchLemonade",
+    "section": "infra",
+    "plan_type": "free_credits",
+    "use_cases": [
+      "chat"
+    ],
+    "audiences": [
+      "general"
+    ],
+    "benefit_en": "Free is $0 forever with 2,000 credits and every AI model.",
+    "benefit_zh": "Free 方案 $0，含 2,000 credits 与全部 AI 模型，免绑卡。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "one_time",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://launchlemonade.app/pricing",
+    "details_url_en": "https://aiymao.com/products/launchlemonade-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/launchlemonade-free-plan/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -5436,6 +5514,32 @@
     "has_setup_steps": false
   },
   {
+    "slug": "metodic-free-plan",
+    "name": "METODIC",
+    "name_zh": "METODIC",
+    "provider": "METODIC",
+    "section": "infra",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "chat"
+    ],
+    "audiences": [
+      "general"
+    ],
+    "benefit_en": "Free is forever with 15 welcome credits and 5 credits a month, no card.",
+    "benefit_zh": "Free 永久免费，含 15 个欢迎 credits 与每月 5 个，免绑卡。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "monthly",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://metodic.io/pricing",
+    "details_url_en": "https://aiymao.com/products/metodic-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/metodic-free-plan/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "microsoft-for-startups",
     "name": "Microsoft for Startups",
     "name_zh": "Microsoft for Startups",
@@ -5827,6 +5931,32 @@
     "has_setup_steps": false
   },
   {
+    "slug": "mystrika-free-plan",
+    "name": "Mystrika",
+    "name_zh": "Mystrika",
+    "provider": "Mystrika",
+    "section": "infra",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "chat"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "Free is forever with 500 prospects and no card.",
+    "benefit_zh": "Free 永久免费，含 500 个潜在客户，免绑卡。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "one_time",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://mystrika.com/pricing",
+    "details_url_en": "https://aiymao.com/products/mystrika-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/mystrika-free-plan/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "n8n-free-credits",
     "name": "n8n",
     "name_zh": "n8n",
@@ -6089,6 +6219,32 @@
     "official_url": "https://neume.io/",
     "details_url_en": "https://aiymao.com/products/neume-free-songs/",
     "details_url_zh": "https://aiymao.com/zh/products/neume-free-songs/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "nexalink-free-plan",
+    "name": "NexaLink",
+    "name_zh": "NexaLink",
+    "provider": "NexaLink",
+    "section": "infra",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "api"
+    ],
+    "audiences": [
+      "general"
+    ],
+    "benefit_en": "Free is $0 forever with 50 receipts and no card.",
+    "benefit_zh": "Free 方案 $0 forever，含 50 张收据识别，免绑卡。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "one_time",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://nexalink.co/pricing",
+    "details_url_en": "https://aiymao.com/products/nexalink-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/nexalink-free-plan/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -7114,6 +7270,32 @@
     "has_setup_steps": false
   },
   {
+    "slug": "presengage-free-plan",
+    "name": "PresEngage",
+    "name_zh": "PresEngage",
+    "provider": "PresEngage",
+    "section": "infra",
+    "plan_type": "free_credits",
+    "use_cases": [
+      "chat"
+    ],
+    "audiences": [
+      "general"
+    ],
+    "benefit_en": "The first talk is free plus 25 audience connections, no card needed.",
+    "benefit_zh": "首场演讲免费，另含 25 个观众连接额度，免绑卡。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "one_time",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://presengage.com/pricing",
+    "details_url_en": "https://aiymao.com/products/presengage-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/presengage-free-plan/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "prismix-free-plan",
     "name": "Prismix",
     "name_zh": "Prismix",
@@ -7264,6 +7446,32 @@
     "official_url": "https://docs.railway.com/reference/pricing",
     "details_url_en": "https://aiymao.com/products/railway-free-plan-and-trial-credits/",
     "details_url_zh": "https://aiymao.com/zh/products/railway-free-plan-and-trial-credits/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "ranktide-free-plan",
+    "name": "Ranktide",
+    "name_zh": "Ranktide",
+    "provider": "Ranktide",
+    "section": "infra",
+    "plan_type": "free_credits",
+    "use_cases": [
+      "research"
+    ],
+    "audiences": [
+      "general"
+    ],
+    "benefit_en": "Free includes 1,000 credits, one project and every tool, no card.",
+    "benefit_zh": "Free 含 1,000 credits、1 个项目与全部工具，免绑卡。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "one_time",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://ranktide.io/pricing",
+    "details_url_en": "https://aiymao.com/products/ranktide-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/ranktide-free-plan/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -7661,6 +7869,32 @@
     "details_url_en": "https://aiymao.com/products/requesty-free-models/",
     "details_url_zh": "https://aiymao.com/zh/products/requesty-free-models/",
     "models_count": 6,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "rhino-voice-free-plan",
+    "name": "Rhino Voice",
+    "name_zh": "Rhino Voice",
+    "provider": "Rhino Voice",
+    "section": "voice",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "voice"
+    ],
+    "audiences": [
+      "general"
+    ],
+    "benefit_en": "Free is unlimited for week one, then 2,000 words a week forever.",
+    "benefit_zh": "免费版首周不限量，之后每周 2,000 字，永久免费。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "unknown",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://rhinovoice.app/",
+    "details_url_en": "https://aiymao.com/products/rhino-voice-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/rhino-voice-free-plan/",
+    "models_count": 0,
     "has_setup_steps": false
   },
   {
@@ -8785,6 +9019,32 @@
     "has_setup_steps": false
   },
   {
+    "slug": "stand-chat-free-plan",
+    "name": "Stand Chat",
+    "name_zh": "Stand Chat",
+    "provider": "Stand Chat",
+    "section": "infra",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "chat"
+    ],
+    "audiences": [
+      "general"
+    ],
+    "benefit_en": "Base is $0 forever with 15 full chats a week and AI included.",
+    "benefit_zh": "Base 方案 $0 forever，每周 15 次完整对话，含 AI。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "unknown",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://stand.chat/pricing",
+    "details_url_en": "https://aiymao.com/products/stand-chat-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/stand-chat-free-plan/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "standard-compute-free-credits",
     "name": "Standard Compute",
     "name_zh": "Standard Compute",
@@ -9012,6 +9272,32 @@
     "official_url": "https://synthesys.io/pricing",
     "details_url_en": "https://aiymao.com/products/synthesys-deal-2026/",
     "details_url_zh": "https://aiymao.com/zh/products/synthesys-deal-2026/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "t0ggles-free-plan",
+    "name": "t0ggles",
+    "name_zh": "t0ggles",
+    "provider": "t0ggles",
+    "section": "infra",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "chat"
+    ],
+    "audiences": [
+      "general"
+    ],
+    "benefit_en": "Free is $0 forever with 25 AI actions a month and no card.",
+    "benefit_zh": "Free 方案 $0 forever，含每月 25 次 AI 操作，免绑卡。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "monthly",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://t0ggles.com/pricing",
+    "details_url_en": "https://aiymao.com/products/t0ggles-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/t0ggles-free-plan/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -9382,6 +9668,33 @@
     "official_url": "https://transgate.ai/pricing",
     "details_url_en": "https://aiymao.com/products/transgate-free-trial/",
     "details_url_zh": "https://aiymao.com/zh/products/transgate-free-trial/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "trebble-free-plan",
+    "name": "Trebble",
+    "name_zh": "Trebble",
+    "provider": "Trebble",
+    "section": "creative",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "voice",
+      "video"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "Free is $0 a month with 30 minutes of transcription and no card.",
+    "benefit_zh": "Free 方案 $0/月，含每月 30 分钟转写，免绑卡。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "monthly",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://trebble.fm/pricing",
+    "details_url_en": "https://aiymao.com/products/trebble-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/trebble-free-plan/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -10825,6 +11138,32 @@
     "official_url": "https://you.com/startup-grant",
     "details_url_en": "https://aiymao.com/products/youcom-api-free-signup-credits/",
     "details_url_zh": "https://aiymao.com/zh/products/youcom-api-free-signup-credits/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "zavi-ai-free-plan",
+    "name": "Zavi AI",
+    "name_zh": "Zavi AI",
+    "provider": "Zavi AI",
+    "section": "voice",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "voice"
+    ],
+    "audiences": [
+      "general"
+    ],
+    "benefit_en": "Free Tier is $0 forever with 1,000 words a week and no card.",
+    "benefit_zh": "Free Tier $0 forever，每周 1,000 字，免绑卡。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "unknown",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://zavivoice.com/pricing",
+    "details_url_en": "https://aiymao.com/products/zavi-ai-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/zavi-ai-free-plan/",
     "models_count": 0,
     "has_setup_steps": false
   },

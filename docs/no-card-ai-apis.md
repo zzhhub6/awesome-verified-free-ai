@@ -1,4 +1,4 @@
-# Free AI & LLM APIs Without a Credit Card (104 Verified)
+# Free AI & LLM APIs Without a Credit Card (105 Verified)
 
 > Back to **[Main README](../README.md)** · **[简体中文](../README_zh.md)** · Full interactive guide: **[Free AI API Credits & Tiers Without a Credit Card (aiymao.com)](https://aiymao.com/guides/free-ai-api-credits-no-card/)** ([中文指南](https://aiymao.com/zh/guides/free-ai-api-credits-no-card/))
 
@@ -57,6 +57,7 @@ Every API provider listed below has been checked against its official documentat
 | **[ModelScope](https://modelscope.cn/docs/model-service/API-Inference/intro)** | 2,000 free inference API calls per day via OpenAI-compatible endpoints after binding and verifying an Al… | No | Terms checked (`2026-11-21`) | [Details](https://aiymao.com/products/modelscope-api-inference-free/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[n8n](https://n8n.io/pricing/)** | 14-day Cloud free trial (no card): 1,000 executions, 800 Assistant credits, and 100 AI credits; annual b… | No | Terms checked (`2026-11-26`) | [Details](https://aiymao.com/products/n8n-free-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[NaraRouter](https://bynara.id/pricing)** | byNara lists NaraRouter Free at Rp 0/day with 7M tokens/day and 15 req/min, but router.bynara.id/pricing… | No | Terms checked (`2026-11-22`) | [Details](https://aiymao.com/products/nararouter-free-tier/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
+| **[NexaLink](https://nexalink.co/pricing)** | Free is $0 forever with 50 receipts and no card. | No | Terms checked (`2026-12-03`) | [Details](https://aiymao.com/products/nexalink-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Notta](https://www.notta.ai/en/pricing)** | Notta's card-free $0 plan includes 120 transcription minutes and 50 file uploads per month, plus 40% off… | No | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/products/notta-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Noveum](https://noveum.ai/pricing)** | Noveum offers a 30-day free trial on its official pricing page with no credit card required. | No | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/products/noveum-free-trial/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[NVIDIA NIM](https://developer.nvidia.com/nim)** | Free NVIDIA Developer Program membership unlocks hosted NIM API prototyping (1,000–5,000 trial credits p… | No | Terms checked (`2026-11-22`) | [Details](https://aiymao.com/products/nvidia-nim-free-inference/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |

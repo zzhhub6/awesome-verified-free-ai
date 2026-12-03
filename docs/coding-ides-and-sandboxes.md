@@ -1,4 +1,4 @@
-# Free AI Coding Tools, IDEs, CLI Agents & Cloud Sandboxes (327 Verified)
+# Free AI Coding Tools, IDEs, CLI Agents & Cloud Sandboxes (328 Verified)
 
 > Back to **[Main README](../README.md)** · **[简体中文](../README_zh.md)** · Full comparison guide: **[Free AI Coding Tools, IDEs & Cloud Sandboxes (aiymao.com)](https://aiymao.com/guides/free-ai-coding-tools-ides-guide/)** ([中文指南](https://aiymao.com/zh/guides/free-ai-coding-tools-ides-guide/))
 
@@ -67,6 +67,7 @@ Verified free tiers across AI code editors, VS Code / JetBrains extensions, term
 | **[Firecrawl](https://www.firecrawl.dev/student-program)** | Redeem promo code STUDENTEDU after academic email verification for 10,000 free scraping credits with no… | No | Terms checked (`2026-11-26`) | [Details](https://aiymao.com/products/firecrawl-student-offer/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Firecrawl Free Plan](https://www.firecrawl.dev/pricing)** | Free credits: 1,000 credits recurring · no card, Nov 2026 | No | Terms checked (`2026-11-15`) | [Details](https://aiymao.com/products/firecrawl-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Fireworks AI](https://fireworks.ai/solutions/for-startups)** | Fireworks for Startups grants Build Credits (valid 1 year; dollar amount not publicly fixed) to VC-backe… | No | Terms checked (`2026-11-22`) | [Details](https://aiymao.com/products/fireworks-ai-startup-program/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
+| **[Formula Foundry](https://formulafoundry.io/pricing)** | Free is $0 forever with 30 AI formula requests a month and no card. | No | Terms checked (`2026-12-03`) | [Details](https://aiymao.com/products/formula-foundry-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Free.ai Startup Grant](https://free.ai/startup/)** | Startup program: 15,000,000 tokens · no card, Nov 2026 | No | Terms checked (`2026-11-15`) | [Details](https://aiymao.com/products/free-ai-startup-tokens/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Freebuff Free Coding Agents](https://freebuff.com/pricing)** | Free tier: 30 hours recurring · no card, Nov 2026 | No | Terms checked (`2026-11-15`) | [Details](https://aiymao.com/products/freebuff-free-coding-agents/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Fulcra](https://fulcradynamics.com/)** | Get 5 GB of shared storage and 7 days of insights for $0, with shared context and messaging for AI agent… | No | Terms checked (`2026-12-02`) | [Details](https://aiymao.com/products/fulcra-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
