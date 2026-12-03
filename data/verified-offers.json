@@ -3409,6 +3409,32 @@
     "has_setup_steps": false
   },
   {
+    "slug": "fluxnative-free-plan",
+    "name": "FluxNative",
+    "name_zh": "FluxNative",
+    "provider": "FluxNative",
+    "section": "coding",
+    "plan_type": "free_credits",
+    "use_cases": [
+      "coding"
+    ],
+    "audiences": [
+      "developers"
+    ],
+    "benefit_en": "Free needs no card and includes welcome credits plus browser preview.",
+    "benefit_zh": "Free 方案免绑卡，含欢迎 credits 与浏览器预览。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "one_time",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://fluxnative.app/pricing",
+    "details_url_en": "https://aiymao.com/products/fluxnative-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/fluxnative-free-plan/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "formaloo-free-plan",
     "name": "Formaloo",
     "name_zh": "Formaloo",
@@ -4221,6 +4247,32 @@
     "has_setup_steps": false
   },
   {
+    "slug": "hiringnow-free-plan",
+    "name": "HiringNow",
+    "name_zh": "HiringNow",
+    "provider": "HiringNow",
+    "section": "infra",
+    "plan_type": "free_credits",
+    "use_cases": [
+      "chat"
+    ],
+    "audiences": [
+      "general"
+    ],
+    "benefit_en": "Free includes 10 auto-applies and needs no card.",
+    "benefit_zh": "Free 方案含 10 次自动投递，无需信用卡。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "one_time",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://hiringnow.ai/",
+    "details_url_en": "https://aiymao.com/products/hiringnow-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/hiringnow-free-plan/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "codearts-snap-free",
     "name": "Huawei Cloud CodeArts",
     "name_zh": "华为云码道 CodeArts",
@@ -4321,6 +4373,32 @@
     "official_url": "https://humanizeink.com/",
     "details_url_en": "https://aiymao.com/products/humanize-ink-free-ai-humanizer/",
     "details_url_zh": "https://aiymao.com/zh/products/humanize-ink-free-ai-humanizer/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "hydrilla-free-plan",
+    "name": "Hydrilla",
+    "name_zh": "Hydrilla",
+    "provider": "Hydrilla",
+    "section": "creative",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "image"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "Free is $0 a month with 100 credits and commercial use.",
+    "benefit_zh": "Free 方案 $0/月，含 100 credits 与商业使用权。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "monthly",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://www.hydrilla.ai/",
+    "details_url_en": "https://aiymao.com/products/hydrilla-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/hydrilla-free-plan/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -4609,6 +4687,32 @@
     "official_url": "https://insight7.io/pricing/",
     "details_url_en": "https://aiymao.com/products/insight7-free-plan/",
     "details_url_zh": "https://aiymao.com/zh/products/insight7-free-plan/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "instaku-free-credits",
+    "name": "Instaku",
+    "name_zh": "Instaku",
+    "provider": "Instaku",
+    "section": "infra",
+    "plan_type": "free_credits",
+    "use_cases": [
+      "chat"
+    ],
+    "audiences": [
+      "general"
+    ],
+    "benefit_en": "30 free credits with no credit card.",
+    "benefit_zh": "30 个免费 credits，无需信用卡。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "one_time",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://www.instaku.com/pricing",
+    "details_url_en": "https://aiymao.com/products/instaku-free-credits/",
+    "details_url_zh": "https://aiymao.com/zh/products/instaku-free-credits/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -10716,6 +10820,32 @@
     "has_setup_steps": false
   },
   {
+    "slug": "voice-cursor-free-plan",
+    "name": "Voice Cursor",
+    "name_zh": "Voice Cursor",
+    "provider": "Voice Cursor",
+    "section": "voice",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "voice"
+    ],
+    "audiences": [
+      "general"
+    ],
+    "benefit_en": "Free is $0 a month with 2,000 words a week and no card.",
+    "benefit_zh": "Free 方案 $0/月，每周 2,000 字，免绑卡。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "unknown",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://voicecursor.ai/",
+    "details_url_en": "https://aiymao.com/products/voice-cursor-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/voice-cursor-free-plan/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "voila-250-free-requests",
     "name": "Voilà",
     "name_zh": "Voilà",
@@ -12012,6 +12142,32 @@
     "official_url": "https://www.dartai.com/pricing",
     "details_url_en": "https://aiymao.com/products/dart-free-plan/",
     "details_url_zh": "https://aiymao.com/zh/products/dart-free-plan/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "dashform-free-plan",
+    "name": "Dashform",
+    "name_zh": "Dashform",
+    "provider": "Dashform",
+    "section": "infra",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "chat"
+    ],
+    "audiences": [
+      "general"
+    ],
+    "benefit_en": "The free plan stays free and needs no card.",
+    "benefit_zh": "免费方案永久免费，无需信用卡。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "unknown",
+    "verification": "official_tier_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://getaiform.com/pricing",
+    "details_url_en": "https://aiymao.com/products/dashform-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/dashform-free-plan/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -16859,6 +17015,33 @@
     "has_setup_steps": false
   },
   {
+    "slug": "cloudsketch-ai-free-plan",
+    "name": "CloudSketch AI",
+    "name_zh": "CloudSketch AI",
+    "provider": "CloudSketch AI",
+    "section": "coding",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "coding",
+      "research"
+    ],
+    "audiences": [
+      "developers"
+    ],
+    "benefit_en": "Free Forever starts with 20 credits, then 10 a month.",
+    "benefit_zh": "Free Forever，送 20 credits，之后每月 10 个。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "monthly",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://cloudsketchai.com/",
+    "details_url_en": "https://aiymao.com/products/cloudsketch-ai-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/cloudsketch-ai-free-plan/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "codeflash-free-trial",
     "name": "CodeFlash",
     "name_zh": "CodeFlash",
@@ -17886,6 +18069,33 @@
     "official_url": "https://deevid.ai/pricing",
     "details_url_en": "https://aiymao.com/products/deevid-free-ai-video/",
     "details_url_zh": "https://aiymao.com/zh/products/deevid-free-ai-video/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "deftform-free-plan",
+    "name": "Deftform",
+    "name_zh": "Deftform",
+    "provider": "Deftform",
+    "section": "llm_api",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "chat",
+      "api"
+    ],
+    "audiences": [
+      "general"
+    ],
+    "benefit_en": "The first form is free forever with unlimited responses and a custom domain.",
+    "benefit_zh": "第一个表单永久免费，含不限回收与自定义域名。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "unlimited",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://deftform.com/pricing",
+    "details_url_en": "https://aiymao.com/products/deftform-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/deftform-free-plan/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -23153,6 +23363,33 @@
     "has_setup_steps": false
   },
   {
+    "slug": "manufact-free-plan",
+    "name": "Manufact",
+    "name_zh": "Manufact",
+    "provider": "Manufact",
+    "section": "llm_api",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "api",
+      "coding"
+    ],
+    "audiences": [
+      "developers"
+    ],
+    "benefit_en": "Free is $0 a month with $5 of credits and one project.",
+    "benefit_zh": "Free 方案 $0/月，含每月 $5 credits 与 1 个项目。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "monthly",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://manufact.com/pricing",
+    "details_url_en": "https://aiymao.com/products/manufact-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/manufact-free-plan/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "manus-free-plan",
     "name": "Manus Free",
     "name_zh": "Manus",
@@ -25758,6 +25995,32 @@
     "official_url": "https://poly.cam/pricing",
     "details_url_en": "https://aiymao.com/products/polycam-black-friday-2026/",
     "details_url_zh": "https://aiymao.com/zh/products/polycam-black-friday-2026/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "postgrowly-free-plan",
+    "name": "PostGrowly",
+    "name_zh": "PostGrowly",
+    "provider": "PostGrowly",
+    "section": "infra",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "chat"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "Free is $0 a month with 30 AI credits and 10 posts.",
+    "benefit_zh": "Free 方案 $0/月，含 30 个 AI credits 与 10 条帖子。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "monthly",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://postgrowly.com/pricing",
+    "details_url_en": "https://aiymao.com/products/postgrowly-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/postgrowly-free-plan/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -28860,6 +29123,32 @@
     "official_url": "https://www.supergrow.ai/black-friday",
     "details_url_en": "https://aiymao.com/products/supergrow-free-plan/",
     "details_url_zh": "https://aiymao.com/zh/products/supergrow-free-plan/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "superhands-free-plan",
+    "name": "Superhands",
+    "name_zh": "Superhands",
+    "provider": "Superhands",
+    "section": "infra",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "chat"
+    ],
+    "audiences": [
+      "general"
+    ],
+    "benefit_en": "Free is $0 a month with 100 credits and no seat limit.",
+    "benefit_zh": "Free 方案 $0/月，含 100 credits 与不限人数。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "monthly",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://superhands.ai/",
+    "details_url_en": "https://aiymao.com/products/superhands-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/superhands-free-plan/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -32884,6 +33173,32 @@
     "official_url": "https://krosspost.ai/pricing",
     "details_url_en": "https://aiymao.com/products/krosspost-free-plan/",
     "details_url_zh": "https://aiymao.com/zh/products/krosspost-free-plan/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "lumoid-free-plan",
+    "name": "LumoID",
+    "name_zh": "LumoID",
+    "provider": "LumoID",
+    "section": "infra",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "chat"
+    ],
+    "audiences": [
+      "general"
+    ],
+    "benefit_en": "Free is available to everyone with AI enrichment and CRM sync.",
+    "benefit_zh": "Free 方案人人可用，含 AI 补全与 CRM 同步。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "unknown",
+    "verification": "official_tier_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://www.lumoid.me/",
+    "details_url_en": "https://aiymao.com/products/lumoid-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/lumoid-free-plan/",
     "models_count": 0,
     "has_setup_steps": false
   },
