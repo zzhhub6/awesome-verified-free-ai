@@ -3652,6 +3652,32 @@
     "has_setup_steps": false
   },
   {
+    "slug": "gatrends-free-plan",
+    "name": "GAtrends",
+    "name_zh": "GAtrends",
+    "provider": "GAtrends",
+    "section": "infra",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "research"
+    ],
+    "audiences": [
+      "general"
+    ],
+    "benefit_en": "Free covers three keywords with no card.",
+    "benefit_zh": "Free 方案含 3 个关键词，无需信用卡。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "monthly",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://gatrends.com/pricing",
+    "details_url_en": "https://aiymao.com/products/gatrends-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/gatrends-free-plan/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "gen-image-free-ai-image",
     "name": "Gen-Image",
     "name_zh": "Gen-Image",
@@ -7106,6 +7132,32 @@
     "has_setup_steps": false
   },
   {
+    "slug": "periscope-free-plan",
+    "name": "Periscope",
+    "name_zh": "Periscope",
+    "provider": "Periscope",
+    "section": "infra",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "research"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "Free is $0 forever with 25 watched accounts and 50 credits a month.",
+    "benefit_zh": "Free 方案 $0 forever，含 25 个账户与每月 50 credits。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "monthly",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://periscope.email/pricing",
+    "details_url_en": "https://aiymao.com/products/periscope-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/periscope-free-plan/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "photoeditor-ai-free-credits",
     "name": "PhotoEditor.ai",
     "name_zh": "PhotoEditor.ai",
@@ -10084,6 +10136,32 @@
     "official_url": "https://truefoundry.com/pricing",
     "details_url_en": "https://aiymao.com/products/truefoundry-free-plan/",
     "details_url_zh": "https://aiymao.com/zh/products/truefoundry-free-plan/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "turnstone-free-plan",
+    "name": "Turnstone",
+    "name_zh": "Turnstone",
+    "provider": "Turnstone",
+    "section": "infra",
+    "plan_type": "free_credits",
+    "use_cases": [
+      "research"
+    ],
+    "audiences": [
+      "general"
+    ],
+    "benefit_en": "Free includes 7 deal screens and needs no card.",
+    "benefit_zh": "Free 档含 7 次项目筛选，无需信用卡。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "one_time",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://turnstone.app/pricing",
+    "details_url_en": "https://aiymao.com/products/turnstone-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/turnstone-free-plan/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -13624,6 +13702,32 @@
     "has_setup_steps": false
   },
   {
+    "slug": "actualin-free-plan",
+    "name": "ACTUALin",
+    "name_zh": "ACTUALin",
+    "provider": "ACTUALin",
+    "section": "infra",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "research"
+    ],
+    "audiences": [
+      "general"
+    ],
+    "benefit_en": "Free is $0 forever with unlimited analyses and one Excel download.",
+    "benefit_zh": "Free 方案 $0 永久，含不限分析与 1 次 Excel 下载。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "unknown",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://actualin.com/pricing",
+    "details_url_en": "https://aiymao.com/products/actualin-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/actualin-free-plan/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "adcontrolcenter-startup-credits",
     "name": "AdControlCenter",
     "name_zh": "AdControlCenter",
@@ -15492,6 +15596,32 @@
     "details_url_en": "https://aiymao.com/products/baseten-deal-2026/",
     "details_url_zh": "https://aiymao.com/zh/products/baseten-deal-2026/",
     "models_count": 10,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "beerolls-free-plan",
+    "name": "Beerolls",
+    "name_zh": "Beerolls",
+    "provider": "Beerolls",
+    "section": "creative",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "video"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "Free gives 300 credits a month for the first reels.",
+    "benefit_zh": "Free 方案每月 300 credits，可先生成第一批短视频。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "monthly",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://www.beerolls.com/pricing",
+    "details_url_en": "https://aiymao.com/products/beerolls-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/beerolls-free-plan/",
+    "models_count": 0,
     "has_setup_steps": false
   },
   {
@@ -23359,6 +23489,32 @@
     "official_url": "https://makeugc.ai/pricing-65-off",
     "details_url_en": "https://aiymao.com/products/makeugc-black-friday-2026/",
     "details_url_zh": "https://aiymao.com/zh/products/makeugc-black-friday-2026/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "mamtack-free-tier",
+    "name": "Mamtack",
+    "name_zh": "Mamtack",
+    "provider": "Mamtack",
+    "section": "infra",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "chat"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "Free includes one site and 15 threads.",
+    "benefit_zh": "免费档含 1 个站点与 15 条线程。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "unknown",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://mamtack.com/pricing",
+    "details_url_en": "https://aiymao.com/products/mamtack-free-tier/",
+    "details_url_zh": "https://aiymao.com/zh/products/mamtack-free-tier/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -31299,6 +31455,32 @@
     "official_url": "https://www.volcengine.com/docs/82379/1099320",
     "details_url_en": "https://aiymao.com/products/volcengine-ark-web-search-deal-2026/",
     "details_url_zh": "https://aiymao.com/zh/products/volcengine-ark-web-search-deal-2026/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "voxmelt-free-tier",
+    "name": "Voxmelt",
+    "name_zh": "Voxmelt",
+    "provider": "Voxmelt",
+    "section": "voice",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "voice"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "Free keeps 60 minutes of dictation and 10 AI cleanups a day.",
+    "benefit_zh": "免费档每天 60 分钟听写 + 10 次 AI 润色。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "daily",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://voxmelt.com/pricing",
+    "details_url_en": "https://aiymao.com/products/voxmelt-free-tier/",
+    "details_url_zh": "https://aiymao.com/zh/products/voxmelt-free-tier/",
     "models_count": 0,
     "has_setup_steps": false
   },
