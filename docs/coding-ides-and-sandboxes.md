@@ -1,4 +1,4 @@
-# Free AI Coding Tools, IDEs, CLI Agents & Cloud Sandboxes (329 Verified)
+# Free AI Coding Tools, IDEs, CLI Agents & Cloud Sandboxes (330 Verified)
 
 > Back to **[Main README](../README.md)** · **[简体中文](../README_zh.md)** · Full comparison guide: **[Free AI Coding Tools, IDEs & Cloud Sandboxes (aiymao.com)](https://aiymao.com/guides/free-ai-coding-tools-ides-guide/)** ([中文指南](https://aiymao.com/zh/guides/free-ai-coding-tools-ides-guide/))
 
@@ -194,6 +194,7 @@ Verified free tiers across AI code editors, VS Code / JetBrains extensions, term
 | **[Ollama Cloud Free Plan](https://ollama.com/pricing)** | Free tier: official tier confirmed (API access) · no card, Nov 2026 | No | Tier confirmed (`2026-11-15`) | [Details](https://aiymao.com/products/ollama-cloud-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Pinecone for Startups](https://www.pinecone.io/startup-program/)** | Startup program: official tier confirmed (coding & developer tools) · no card, Nov 2026 | No | Tier confirmed (`2026-11-15`) | [Details](https://aiymao.com/products/pinecone-startup-program/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Qdrant Cloud Free Tier](https://cloud.qdrant.io/signup)** | Free-forever Qdrant Cloud cluster: 1 GB RAM, 0.5 vCPU, 4 GB disk · no card | No | Tier confirmed (`2026-11-15`) | [Details](https://aiymao.com/products/qdrant-cloud-free-tier/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
+| **[RTILA X](https://rtila.com/pricing)** | A free forever plan with no account needed. | No | Tier confirmed (`2026-12-03`) | [Details](https://aiymao.com/products/rtila-x-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Shortcut for Startups](https://www.shortcut.com/startups/)** | Startup program: official tier confirmed (coding & developer tools) · no card, Nov 2026 | No | Tier confirmed (`2026-11-15`) | [Details](https://aiymao.com/products/shortcut-startup-program/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Termius free for students](https://termius.com/education)** | Student program: official tier confirmed (coding & developer tools) · no card, Nov 2026 | No | Tier confirmed (`2026-11-15`) | [Details](https://aiymao.com/products/termius-student/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Visual Studio Dev Essentials](https://visualstudio.microsoft.com/dev-essentials/)** | Free tier: official tier confirmed (coding & developer tools) · no card, Nov 2026 | No | Tier confirmed (`2026-11-15`) | [Details](https://aiymao.com/products/vs-dev-essentials/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |

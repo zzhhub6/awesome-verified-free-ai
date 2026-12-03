@@ -1691,6 +1691,32 @@
     "has_setup_steps": false
   },
   {
+    "slug": "chartbrick-free-plan",
+    "name": "ChartBrick",
+    "name_zh": "ChartBrick",
+    "provider": "ChartBrick",
+    "section": "infra",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "research"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "Free is $0 with four charts and limited AI generation.",
+    "benefit_zh": "Free 方案 $0，含 4 张图表与有限 AI 生成，免绑卡。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "monthly",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://chartbrick.com/pricing",
+    "details_url_en": "https://aiymao.com/products/chartbrick-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/chartbrick-free-plan/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "cheapllm-free-credits",
     "name": "Cheapllm",
     "name_zh": "Cheapllm",
@@ -2823,6 +2849,32 @@
     "has_setup_steps": false
   },
   {
+    "slug": "domscan-free-plan",
+    "name": "DomScan",
+    "name_zh": "DomScan",
+    "provider": "DomScan",
+    "section": "llm_api",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "api"
+    ],
+    "audiences": [
+      "developers"
+    ],
+    "benefit_en": "1,000 free credits a month with no credit card.",
+    "benefit_zh": "每月 1,000 个免费 credits，无需信用卡。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "monthly",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://domscan.net/pricing",
+    "details_url_en": "https://aiymao.com/products/domscan-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/domscan-free-plan/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "doubao-work-free",
     "name": "Doubao",
     "name_zh": "豆包 / 豆包工作",
@@ -3220,6 +3272,32 @@
     "official_url": "https://fal.ai/minimax-h3-max",
     "details_url_en": "https://aiymao.com/products/fal-minimax-h3-max-free/",
     "details_url_zh": "https://aiymao.com/zh/products/fal-minimax-h3-max-free/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "feedbeo-free-plan",
+    "name": "Feedbeo",
+    "name_zh": "Feedbeo",
+    "provider": "Feedbeo",
+    "section": "infra",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "chat"
+    ],
+    "audiences": [
+      "general"
+    ],
+    "benefit_en": "Free is forever with unlimited events and AI CoPilot, no card.",
+    "benefit_zh": "Free 永久免费，含不限活动与 AI CoPilot，免绑卡。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "unlimited",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://feedbeo.com/pricing",
+    "details_url_en": "https://aiymao.com/products/feedbeo-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/feedbeo-free-plan/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -11728,6 +11806,32 @@
     "has_setup_steps": false
   },
   {
+    "slug": "chromepilot-free-plan",
+    "name": "ChromePilot",
+    "name_zh": "ChromePilot",
+    "provider": "ChromePilot",
+    "section": "infra",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "chat"
+    ],
+    "audiences": [
+      "general"
+    ],
+    "benefit_en": "Free is $0 forever with basic features and no sign-in or card.",
+    "benefit_zh": "Free 方案 $0 forever，含基础功能，无需登录与绑卡。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "unknown",
+    "verification": "official_tier_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://chromepilot.org/pricing",
+    "details_url_en": "https://aiymao.com/products/chromepilot-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/chromepilot-free-plan/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "claude-api-new-user-credits",
     "name": "Claude API New User Credits",
     "name_zh": "Claude API New User Credits",
@@ -12755,6 +12859,32 @@
     "details_url_en": "https://aiymao.com/products/replicate-try-for-free/",
     "details_url_zh": "https://aiymao.com/zh/products/replicate-try-for-free/",
     "models_count": 6,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "rtila-x-free-plan",
+    "name": "RTILA X",
+    "name_zh": "RTILA X",
+    "provider": "RTILA X",
+    "section": "coding",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "coding"
+    ],
+    "audiences": [
+      "developers"
+    ],
+    "benefit_en": "A free forever plan with no account needed.",
+    "benefit_zh": "free forever 方案，无需账号即可下载使用。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "unknown",
+    "verification": "official_tier_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://rtila.com/pricing",
+    "details_url_en": "https://aiymao.com/products/rtila-x-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/rtila-x-free-plan/",
+    "models_count": 0,
     "has_setup_steps": false
   },
   {
@@ -15259,6 +15389,32 @@
     "official_url": "https://bimg.ai/zh/black-friday",
     "details_url_en": "https://aiymao.com/products/bimg-ai-black-friday-2026/",
     "details_url_zh": "https://aiymao.com/zh/products/bimg-ai-black-friday-2026/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "biyond-free-tier",
+    "name": "Biyond",
+    "name_zh": "Biyond",
+    "provider": "Biyond",
+    "section": "infra",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "research"
+    ],
+    "audiences": [
+      "general"
+    ],
+    "benefit_en": "Free Tier is $0 with weekly analysis and quantitative indicators.",
+    "benefit_zh": "Free Tier $0，含每周分析与量化指标，免绑卡。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "monthly",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://biyond.co/pricing",
+    "details_url_en": "https://aiymao.com/products/biyond-free-tier/",
+    "details_url_zh": "https://aiymao.com/zh/products/biyond-free-tier/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -18640,6 +18796,32 @@
     "official_url": "https://fauxgen.com/pricing",
     "details_url_en": "https://aiymao.com/products/fauxgen-free-trial/",
     "details_url_zh": "https://aiymao.com/zh/products/fauxgen-free-trial/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "fieldgene-free-plan",
+    "name": "FieldGene",
+    "name_zh": "FieldGene",
+    "provider": "FieldGene",
+    "section": "infra",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "chat"
+    ],
+    "audiences": [
+      "general"
+    ],
+    "benefit_en": "Free is forever with 25 Gene AI messages and 10 jobs a month.",
+    "benefit_zh": "Free 永久免费，含 25 条 Gene AI 消息与 10 个工单/月。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "monthly",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://fieldgene.com/pricing",
+    "details_url_en": "https://aiymao.com/products/fieldgene-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/fieldgene-free-plan/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -22887,6 +23069,32 @@
     "official_url": "https://www.magnific.com/ai/docs/plans-and-pricing",
     "details_url_en": "https://aiymao.com/products/magnific-freepik-free-plan/",
     "details_url_zh": "https://aiymao.com/zh/products/magnific-freepik-free-plan/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "mailkite-free-plan",
+    "name": "MailKite",
+    "name_zh": "MailKite",
+    "provider": "MailKite",
+    "section": "llm_api",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "api"
+    ],
+    "audiences": [
+      "developers"
+    ],
+    "benefit_en": "Free is $0 with 3,000 emails a month and unlimited domains.",
+    "benefit_zh": "Free 方案 $0，含每月 3,000 封邮件与不限域名。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "monthly",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://mailkite.dev/pricing",
+    "details_url_en": "https://aiymao.com/products/mailkite-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/mailkite-free-plan/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -33407,6 +33615,32 @@
     "official_url": "https://www.vidau.ai/pricing",
     "details_url_en": "https://aiymao.com/products/vidau-free-credits/",
     "details_url_zh": "https://aiymao.com/zh/products/vidau-free-credits/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "vidtechy-free-plan",
+    "name": "VidTechy",
+    "name_zh": "VidTechy",
+    "provider": "VidTechy",
+    "section": "infra",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "research"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "Free is forever with one channel and limited tools.",
+    "benefit_zh": "Free 方案 free forever，含 1 个频道与基础工具。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "unknown",
+    "verification": "official_tier_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://vidtechy.com/pricing",
+    "details_url_en": "https://aiymao.com/products/vidtechy-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/vidtechy-free-plan/",
     "models_count": 0,
     "has_setup_steps": false
   },

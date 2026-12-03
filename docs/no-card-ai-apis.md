@@ -1,4 +1,4 @@
-# Free AI & LLM APIs Without a Credit Card (106 Verified)
+# Free AI & LLM APIs Without a Credit Card (107 Verified)
 
 > Back to **[Main README](../README.md)** · **[简体中文](../README_zh.md)** · Full interactive guide: **[Free AI API Credits & Tiers Without a Credit Card (aiymao.com)](https://aiymao.com/guides/free-ai-api-credits-no-card/)** ([中文指南](https://aiymao.com/zh/guides/free-ai-api-credits-no-card/))
 
@@ -32,6 +32,7 @@ Every API provider listed below has been checked against its official documentat
 | **[ContextStream](https://contextstream.io/pricing)** | ContextStream provides 10,000 free credits according to its official pricing page with no credit card re… | No | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/products/contextstream-free-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Deepgram Free $200 Credit](https://deepgram.com/pricing)** | Free credits: $200 · no card, Nov 2026 | No | Terms checked (`2026-11-15`) | [Details](https://aiymao.com/products/deepgram-free-credit/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Dexio](https://dexio.wiki/)** | Free forever for one person with no page limit and no card; all connected MCP AI agents incur zero seat… | No | Terms checked (`2026-11-26`) | [Details](https://aiymao.com/products/dexio-open-source-grant/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
+| **[DomScan](https://domscan.net/pricing)** | 1,000 free credits a month with no credit card. | No | Terms checked (`2026-12-03`) | [Details](https://aiymao.com/products/domscan-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[ElevenLabs Free Plan](https://elevenlabs.io/pricing)** | Free tier: 10,000 credits recurring · no card, Nov 2026 | No | Terms checked (`2026-11-15`) | [Details](https://aiymao.com/products/elevenlabs-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Exa Free Credits](https://exa.ai/pricing)** | Free credits: $20 · no card, Nov 2026 | No | Terms checked (`2026-11-15`) | [Details](https://aiymao.com/products/exa-free-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Firecrawl Free Plan](https://www.firecrawl.dev/pricing)** | Free credits: 1,000 credits recurring · no card, Nov 2026 | No | Terms checked (`2026-11-15`) | [Details](https://aiymao.com/products/firecrawl-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
