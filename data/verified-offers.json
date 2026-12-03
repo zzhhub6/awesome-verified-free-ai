@@ -30,6 +30,32 @@
     "has_setup_steps": false
   },
   {
+    "slug": "aeo-copilot-free-plan",
+    "name": "AEO Copilot",
+    "name_zh": "AEO Copilot",
+    "provider": "AEO Copilot",
+    "section": "infra",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "research"
+    ],
+    "audiences": [
+      "general"
+    ],
+    "benefit_en": "Free costs $0 with 50 tracked prompts and a monthly baseline report.",
+    "benefit_zh": "Free 方案 $0，含 50 条提示词与每月基线报告，免绑卡。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "monthly",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://aeo-copilot.com/pricing",
+    "details_url_en": "https://aiymao.com/products/aeo-copilot-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/aeo-copilot-free-plan/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "agentik-free-credits",
     "name": "Agentik",
     "name_zh": "Agentik",
@@ -51,6 +77,32 @@
     "official_url": "https://agentik.cc/pricing",
     "details_url_en": "https://aiymao.com/products/agentik-free-credits/",
     "details_url_zh": "https://aiymao.com/zh/products/agentik-free-credits/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "agently-free-plan",
+    "name": "Agently",
+    "name_zh": "Agently",
+    "provider": "Agently",
+    "section": "infra",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "chat"
+    ],
+    "audiences": [
+      "general"
+    ],
+    "benefit_en": "Free costs $0 and includes three apps and unlimited members, with agents running locally on a Mac.",
+    "benefit_zh": "Free 方案 $0，含 3 个应用与不限成员，AI 代理在 Mac 本地运行。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "unknown",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://agently.dev/pricing",
+    "details_url_en": "https://aiymao.com/products/agently-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/agently-free-plan/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -155,6 +207,33 @@
     "official_url": "https://www.aimagicx.com/",
     "details_url_en": "https://aiymao.com/products/ai-magicx-free-plan/",
     "details_url_zh": "https://aiymao.com/zh/products/ai-magicx-free-plan/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "ai-toolbox-free-plan",
+    "name": "AI Toolbox",
+    "name_zh": "AI Toolbox",
+    "provider": "AI Toolbox",
+    "section": "infra",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "chat",
+      "research"
+    ],
+    "audiences": [
+      "general"
+    ],
+    "benefit_en": "Free is $0 forever, needs no card and covers four AI platforms.",
+    "benefit_zh": "Free 方案 $0 永久可用，免绑卡，支持四个 AI 平台。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "unknown",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://www.ai-toolbox.co/pricing",
+    "details_url_en": "https://aiymao.com/products/ai-toolbox-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/ai-toolbox-free-plan/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -423,6 +502,33 @@
     "has_setup_steps": false
   },
   {
+    "slug": "alttext-ai-free-credits",
+    "name": "AltText.ai",
+    "name_zh": "AltText.ai",
+    "provider": "AltText.ai",
+    "section": "creative",
+    "plan_type": "free_credits",
+    "use_cases": [
+      "image",
+      "api"
+    ],
+    "audiences": [
+      "developers"
+    ],
+    "benefit_en": "Free includes 25 credits with no card required.",
+    "benefit_zh": "Free 方案送 25 个 credits，免绑卡，可升级。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "one_time",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://alttext.ai/pricing",
+    "details_url_en": "https://aiymao.com/products/alttext-ai-free-credits/",
+    "details_url_zh": "https://aiymao.com/zh/products/alttext-ai-free-credits/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "alysis-code-free-credits",
     "name": "Alysis Code Free Tier",
     "name_zh": "Alysis Code Free Tier",
@@ -604,6 +710,32 @@
     "has_setup_steps": false
   },
   {
+    "slug": "anychat-free-plan",
+    "name": "AnyChat",
+    "name_zh": "AnyChat",
+    "provider": "AnyChat",
+    "section": "infra",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "chat"
+    ],
+    "audiences": [
+      "general"
+    ],
+    "benefit_en": "Free costs $0 a month with live chat and AI agents, no card needed.",
+    "benefit_zh": "Free 方案 $0/月，含在线客服与 AI agents，免绑卡。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "monthly",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://anychat.one/",
+    "details_url_en": "https://aiymao.com/products/anychat-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/anychat-free-plan/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "apify-free-credits",
     "name": "Apify",
     "name_zh": "Apify",
@@ -630,6 +762,32 @@
     "official_url": "https://apify.com/pricing",
     "details_url_en": "https://aiymao.com/products/apify-free-credits/",
     "details_url_zh": "https://aiymao.com/zh/products/apify-free-credits/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "apiverve-free-credits",
+    "name": "APIVerve",
+    "name_zh": "APIVerve",
+    "provider": "APIVerve",
+    "section": "llm_api",
+    "plan_type": "free_api_limits",
+    "use_cases": [
+      "api"
+    ],
+    "audiences": [
+      "developers"
+    ],
+    "benefit_en": "APIVerve offers 200 free credits a month with no credit card across 420+ production APIs, including AI agent and MCP server entry points.",
+    "benefit_zh": "APIVerve 官网写明每月 200 个免费 credits、无需信用卡，可调用 420+ 生产级 API，含 AI Agent 与 MCP 服务器入口。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "monthly",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://apiverve.com/",
+    "details_url_en": "https://aiymao.com/products/apiverve-free-credits/",
+    "details_url_zh": "https://aiymao.com/zh/products/apiverve-free-credits/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -1323,6 +1481,33 @@
     "has_setup_steps": false
   },
   {
+    "slug": "canopy-hobby-free",
+    "name": "Canopy",
+    "name_zh": "Canopy",
+    "provider": "Canopy",
+    "section": "llm_api",
+    "plan_type": "free_api_limits",
+    "use_cases": [
+      "api",
+      "research"
+    ],
+    "audiences": [
+      "developers"
+    ],
+    "benefit_en": "Canopy lists a Hobby plan free forever with 100 requests a month and a 20-requests-per-minute limit, plus AI-enhanced insights and an Amazon MCP server for agents.",
+    "benefit_zh": "Canopy 定价页列出 Hobby 方案 Free Forever：每月 100 次请求、每分钟最多 20 次，无需额外费用，另提供 AI 增强数据洞察与供 Agent 使用的 MCP。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "monthly",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://www.canopyapi.co/",
+    "details_url_en": "https://aiymao.com/products/canopy-hobby-free/",
+    "details_url_zh": "https://aiymao.com/zh/products/canopy-hobby-free/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "canva-education-free",
     "name": "Canva Education",
     "name_zh": "Canva Education",
@@ -1399,6 +1584,32 @@
     "official_url": "https://canvane.com/",
     "details_url_en": "https://aiymao.com/products/canvane-free-ai-video/",
     "details_url_zh": "https://aiymao.com/zh/products/canvane-free-ai-video/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "captionbolt-free-plan",
+    "name": "CaptionBolt",
+    "name_zh": "CaptionBolt",
+    "provider": "CaptionBolt",
+    "section": "creative",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "video"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "Free is $0 forever with 10 minutes a month and every caption style.",
+    "benefit_zh": "Free 方案 $0 永久，含每月 10 分钟与全部字幕样式。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "monthly",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://captionbolt.com/pricing",
+    "details_url_en": "https://aiymao.com/products/captionbolt-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/captionbolt-free-plan/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -1507,6 +1718,32 @@
     "has_setup_steps": false
   },
   {
+    "slug": "checklist-gg-free-plan",
+    "name": "Checklist.gg",
+    "name_zh": "Checklist.gg",
+    "provider": "Checklist.gg",
+    "section": "infra",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "chat"
+    ],
+    "audiences": [
+      "general"
+    ],
+    "benefit_en": "Checklist.gg states it is free to start with no credit card and no time limit on free accounts, with three AI checklist generations on Starter and 20% off annual.",
+    "benefit_zh": "Checklist.gg 首页写明免费使用且无需信用卡、免费账号无时间限制，Starter 免费版含 3 次 AI 清单生成，年付另有 20% 折扣。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "unknown",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://checklist.gg/",
+    "details_url_en": "https://aiymao.com/products/checklist-gg-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/checklist-gg-free-plan/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "choicely-free-credits",
     "name": "Choicely",
     "name_zh": "Choicely",
@@ -1530,6 +1767,58 @@
     "official_url": "https://www.choicely.com/free-ai-app-builder",
     "details_url_en": "https://aiymao.com/products/choicely-free-credits/",
     "details_url_zh": "https://aiymao.com/zh/products/choicely-free-credits/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "citegraph-free-plan",
+    "name": "CiteGraph",
+    "name_zh": "CiteGraph",
+    "provider": "CiteGraph",
+    "section": "infra",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "research"
+    ],
+    "audiences": [
+      "general"
+    ],
+    "benefit_en": "CiteGraph offers a free plan with no card, paid plans from $99 a month, and five questions a month on ChatGPT to see whether your brand gets cited.",
+    "benefit_zh": "CiteGraph 写明免费方案无需信用卡、付费自 $99/月起；免费方案每月在 ChatGPT 上提 5 个问题，查看品牌是否被引用。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "monthly",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://www.citegraph.app/",
+    "details_url_en": "https://aiymao.com/products/citegraph-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/citegraph-free-plan/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "citerank-free-plan",
+    "name": "Citerank",
+    "name_zh": "Citerank",
+    "provider": "Citerank",
+    "section": "infra",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "research"
+    ],
+    "audiences": [
+      "general"
+    ],
+    "benefit_en": "Free is $0 forever with two scans a month and no card required.",
+    "benefit_zh": "Free 方案 $0 forever，每月 2 次扫描，免绑卡。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "monthly",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://citerankscore.com/pricing",
+    "details_url_en": "https://aiymao.com/products/citerank-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/citerank-free-plan/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -2126,6 +2415,32 @@
     "has_setup_steps": false
   },
   {
+    "slug": "cx-genie-free-plan",
+    "name": "CX Genie",
+    "name_zh": "CX Genie",
+    "provider": "CX Genie",
+    "section": "infra",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "chat"
+    ],
+    "audiences": [
+      "general"
+    ],
+    "benefit_en": "Free costs $0 with 200 conversations a month and AI Agent, always free.",
+    "benefit_zh": "Free 方案 $0，含每月 200 次对话与 AI Agent，始终免费。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "monthly",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://cxgenie.ai/pricing",
+    "details_url_en": "https://aiymao.com/products/cx-genie-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/cx-genie-free-plan/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "databricks-for-startups",
     "name": "Databricks",
     "name_zh": "Databricks",
@@ -2561,6 +2876,33 @@
     "has_setup_steps": false
   },
   {
+    "slug": "dubbingmate-free-trial",
+    "name": "DubbingMate",
+    "name_zh": "DubbingMate",
+    "provider": "DubbingMate",
+    "section": "creative",
+    "plan_type": "free_trial",
+    "use_cases": [
+      "voice",
+      "video"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "DubbingMate offers a 72-hour free trial that starts with your first dub and needs no payment details, and the Chrome extension keeps 30 free minutes a day afterwards.",
+    "benefit_zh": "DubbingMate 写明 72 小时免费试用，从第一次配音开始计时，试用期间无需填写任何付款信息；试用后 Chrome 扩展每天仍有 30 分钟免费额度。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "one_time",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://dubbingmate.com/pricing/",
+    "details_url_en": "https://aiymao.com/products/dubbingmate-free-trial/",
+    "details_url_zh": "https://aiymao.com/zh/products/dubbingmate-free-trial/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "e2b-free-credits",
     "name": "E2B Free Hobby Tier & $100 Usage Credits",
     "name_zh": "E2B Free Hobby Tier & $100 Usage Credits",
@@ -2695,6 +3037,32 @@
     "details_url_en": "https://aiymao.com/products/elevenlabs-startup-program/",
     "details_url_zh": "https://aiymao.com/zh/products/elevenlabs-startup-program/",
     "models_count": 4,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "ellora-free-plan",
+    "name": "Ellora",
+    "name_zh": "Ellora",
+    "provider": "Ellora",
+    "section": "infra",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "chat"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "Free is for one person with 50,000 words checked a month and no card.",
+    "benefit_zh": "Free 供 1 人使用，每月检查 50,000 字，免绑卡。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "monthly",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://getellora.com/#pricing",
+    "details_url_en": "https://aiymao.com/products/ellora-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/ellora-free-plan/",
+    "models_count": 0,
     "has_setup_steps": false
   },
   {
@@ -2959,6 +3327,59 @@
     "official_url": "https://fireworks.ai/solutions/for-startups",
     "details_url_en": "https://aiymao.com/products/fireworks-ai-startup-program/",
     "details_url_zh": "https://aiymao.com/zh/products/fireworks-ai-startup-program/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "formaloo-free-plan",
+    "name": "Formaloo",
+    "name_zh": "Formaloo",
+    "provider": "Formaloo",
+    "section": "llm_api",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "chat",
+      "api"
+    ],
+    "audiences": [
+      "general"
+    ],
+    "benefit_en": "Free costs $0 with unlimited forms and submissions plus 100 portal seats.",
+    "benefit_zh": "Free 方案 $0/月，表单与提交不限量，含 100 个门户席位，免绑卡。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "unlimited",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://www.formaloo.com/pricing",
+    "details_url_en": "https://aiymao.com/products/formaloo-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/formaloo-free-plan/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "formrobin-free-plan",
+    "name": "FormRobin",
+    "name_zh": "FormRobin",
+    "provider": "FormRobin",
+    "section": "infra",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "chat"
+    ],
+    "audiences": [
+      "general"
+    ],
+    "benefit_en": "Free is $0 forever with 10 AI form builds a month and advanced analytics.",
+    "benefit_zh": "Free 方案 $0 forever，含每月 10 次 AI 建表与高级分析，免绑卡。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "monthly",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://formrobin.com/pricing",
+    "details_url_en": "https://aiymao.com/products/formrobin-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/formrobin-free-plan/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -3517,6 +3938,32 @@
     "has_setup_steps": false
   },
   {
+    "slug": "gspeech-free-plan",
+    "name": "GSpeech",
+    "name_zh": "GSpeech",
+    "provider": "GSpeech",
+    "section": "voice",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "voice"
+    ],
+    "audiences": [
+      "developers"
+    ],
+    "benefit_en": "Free costs $0 with 50K machine credits a month plus a 50K welcome bonus.",
+    "benefit_zh": "Free 方案 $0，每月 50K 机器 credits，注册再送 50K。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "monthly",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://gspeech.io/pricing",
+    "details_url_en": "https://aiymao.com/products/gspeech-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/gspeech-free-plan/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "guidde-business-7-day-free-trial",
     "name": "Guidde",
     "name_zh": "Guidde",
@@ -3979,6 +4426,32 @@
     "official_url": "https://www.inkfluenceai.com/",
     "details_url_en": "https://aiymao.com/products/inkfluence-ai-free-plan/",
     "details_url_zh": "https://aiymao.com/zh/products/inkfluence-ai-free-plan/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "inro-free-plan",
+    "name": "Inrō",
+    "name_zh": "Inrō",
+    "provider": "Inrō",
+    "section": "infra",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "chat"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "Free costs €0 with 100 active contacts and 50 AI Agent credits.",
+    "benefit_zh": "Free 方案 €0，含 100 个活跃联系人与 50 个 AI Agent credits。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "monthly",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://www.inro.social/pricing",
+    "details_url_en": "https://aiymao.com/products/inro-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/inro-free-plan/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -4501,6 +4974,32 @@
     "has_setup_steps": false
   },
   {
+    "slug": "leadocean-free-plan",
+    "name": "LeadOcean",
+    "name_zh": "LeadOcean",
+    "provider": "LeadOcean",
+    "section": "llm_api",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "api"
+    ],
+    "audiences": [
+      "developers"
+    ],
+    "benefit_en": "Free costs $0 with 1,000 records and full database features, no card needed.",
+    "benefit_zh": "Free 方案 $0，含 1,000 条记录与完整数据库功能，免绑卡。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "one_time",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://leadocean.io/pricing",
+    "details_url_en": "https://aiymao.com/products/leadocean-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/leadocean-free-plan/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "leonardo-ai-free-plan",
     "name": "Leonardo.Ai",
     "name_zh": "Leonardo.Ai",
@@ -4852,6 +5351,33 @@
     "official_url": "https://meetcap.seacen.dev/",
     "details_url_en": "https://aiymao.com/products/meetcap-free-macos/",
     "details_url_zh": "https://aiymao.com/zh/products/meetcap-free-macos/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "meetmouse-free-plan",
+    "name": "MeetMouse",
+    "name_zh": "MeetMouse",
+    "provider": "MeetMouse",
+    "section": "voice",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "voice",
+      "chat"
+    ],
+    "audiences": [
+      "general"
+    ],
+    "benefit_en": "Free is unlimited for week one, then three meetings a week with notes never locked.",
+    "benefit_zh": "免费方案首周不限，之后每周 3 场会议，笔记永久可导出。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "unknown",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://meetmouse.com/",
+    "details_url_en": "https://aiymao.com/products/meetmouse-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/meetmouse-free-plan/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -5408,6 +5934,32 @@
     "has_setup_steps": false
   },
   {
+    "slug": "neogenio-free-trial",
+    "name": "Neogenio",
+    "name_zh": "Neogenio",
+    "provider": "Neogenio",
+    "section": "infra",
+    "plan_type": "free_trial",
+    "use_cases": [
+      "research"
+    ],
+    "audiences": [
+      "general"
+    ],
+    "benefit_en": "Neogenio offers a free trial with no credit card required, with Starter at EUR 35 a month and coverage for keywords, AI visibility, article generation and WordPress publishing.",
+    "benefit_zh": "Neogenio 官网写明可免费试用 7 天且无需信用卡，套餐 Starter 为 €35/月起；试用覆盖关键词、AI 可见度、文章生成与 WordPress 发布。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "one_time",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://seo.neogenio.ai/en",
+    "details_url_en": "https://aiymao.com/products/neogenio-free-trial/",
+    "details_url_zh": "https://aiymao.com/zh/products/neogenio-free-trial/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "neolemon-free-credits",
     "name": "Neolemon",
     "name_zh": "Neolemon",
@@ -5958,6 +6510,33 @@
     "has_setup_steps": false
   },
   {
+    "slug": "outlierkit-free-credits",
+    "name": "OutlierKit",
+    "name_zh": "OutlierKit",
+    "provider": "OutlierKit",
+    "section": "llm_api",
+    "plan_type": "free_credits",
+    "use_cases": [
+      "research",
+      "api"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "OutlierKit offers 30 credits to start free with no channel connection or card, plus an MCP server with 10 tools for Claude and other agents and AI title generation.",
+    "benefit_zh": "OutlierKit 首页写明可用 30 credits 免费开始，无需连接频道、无需信用卡；产品另提供供 Claude 等 AI Agent 使用的 MCP 服务器与 AI 标题生成。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "one_time",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://outlierkit.com/",
+    "details_url_en": "https://aiymao.com/products/outlierkit-free-credits/",
+    "details_url_zh": "https://aiymao.com/zh/products/outlierkit-free-credits/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "overboard-free-trial",
     "name": "Overboard",
     "name_zh": "Overboard",
@@ -6186,6 +6765,32 @@
     "official_url": "https://photoeditor.ai/",
     "details_url_en": "https://aiymao.com/products/photoeditor-ai-free-credits/",
     "details_url_zh": "https://aiymao.com/zh/products/photoeditor-ai-free-credits/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "photomentor-free-plan",
+    "name": "PhotoMentor",
+    "name_zh": "PhotoMentor",
+    "provider": "PhotoMentor",
+    "section": "creative",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "image"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "PhotoMentor lists Free at $0 with two welcome analyses plus one analysis a month, and a first Bulk Culler shoot free for up to 50 photos with no card.",
+    "benefit_zh": "PhotoMentor 定价页列出 Free $0：2 次欢迎分析 + 每月 1 次分析，首个 Bulk Culler 拍摄最多 50 张免费且无需信用卡。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "monthly",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://photomentor.pro/",
+    "details_url_en": "https://aiymao.com/products/photomentor-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/photomentor-free-plan/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -6610,6 +7215,32 @@
     "has_setup_steps": false
   },
   {
+    "slug": "quibo-free-plan",
+    "name": "Quibo",
+    "name_zh": "Quibo",
+    "provider": "Quibo",
+    "section": "infra",
+    "plan_type": "free_credits",
+    "use_cases": [
+      "chat"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "Free costs $0 with one article and 20 keywords, no card needed.",
+    "benefit_zh": "Free 方案 $0，含 1 篇文章与 20 个关键词，免绑卡。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "one_time",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://quibo.cc/pricing",
+    "details_url_en": "https://aiymao.com/products/quibo-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/quibo-free-plan/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "railway-free-plan-and-trial-credits",
     "name": "Railway Free Plan and Trial Credits",
     "name_zh": "Railway Free Plan and Trial Credits",
@@ -6664,6 +7295,33 @@
     "has_setup_steps": false
   },
   {
+    "slug": "read-ai-free-plan",
+    "name": "Read AI",
+    "name_zh": "Read AI",
+    "provider": "Read AI",
+    "section": "voice",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "voice",
+      "chat"
+    ],
+    "audiences": [
+      "general"
+    ],
+    "benefit_en": "Read AI offers five free meetings a month with no install and no credit card, producing summaries and next steps, with MCP and desktop and mobile apps.",
+    "benefit_zh": "Read AI 官网写明每月 5 场免费会议、无需安装且无需信用卡，可生成会议摘要与下一步建议，并提供 MCP 与多端客户端。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "monthly",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://www.read.ai/",
+    "details_url_en": "https://aiymao.com/products/read-ai-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/read-ai-free-plan/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "realdubbing-free-credits",
     "name": "RealDubbing",
     "name_zh": "RealDubbing",
@@ -6688,6 +7346,32 @@
     "details_url_en": "https://aiymao.com/products/realdubbing-free-credits/",
     "details_url_zh": "https://aiymao.com/zh/products/realdubbing-free-credits/",
     "models_count": 1,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "reap-free-plan",
+    "name": "reap",
+    "name_zh": "reap",
+    "provider": "reap",
+    "section": "creative",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "video"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "Free is $0 a month, free forever and needs no card, with 60 credits monthly.",
+    "benefit_zh": "Free 方案 $0/月，永久免费、免绑卡，含每月 60 credits。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "monthly",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://reap.video/pricing",
+    "details_url_en": "https://aiymao.com/products/reap-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/reap-free-plan/",
+    "models_count": 0,
     "has_setup_steps": false
   },
   {
@@ -7004,6 +7688,33 @@
     "has_setup_steps": false
   },
   {
+    "slug": "rizamo-free-plan",
+    "name": "Rizamo",
+    "name_zh": "Rizamo",
+    "provider": "Rizamo",
+    "section": "llm_api",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "api",
+      "chat"
+    ],
+    "audiences": [
+      "developers"
+    ],
+    "benefit_en": "Rizamo's pricing page makes two social accounts free with unlimited posts, profiles, seats and agents, plus the API and MCP, and no card.",
+    "benefit_zh": "Rizamo 定价页写明 2 个社交账号免费，帖文、资料、席位与 Agent 不限量，并含 API 与 MCP，无需信用卡。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "unlimited",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://rizamo.com/pricing",
+    "details_url_en": "https://aiymao.com/products/rizamo-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/rizamo-free-plan/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "rosebud-free-plan",
     "name": "Rosebud",
     "name_zh": "Rosebud",
@@ -7263,6 +7974,33 @@
     "official_url": "https://salesagent.chat/pricing",
     "details_url_en": "https://aiymao.com/products/salesagent-free-credits/",
     "details_url_zh": "https://aiymao.com/zh/products/salesagent-free-credits/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "samurai-memory-free-plan",
+    "name": "Samurai Memory",
+    "name_zh": "Samurai Memory",
+    "provider": "Samurai Memory",
+    "section": "voice",
+    "plan_type": "free_credits",
+    "use_cases": [
+      "research",
+      "voice"
+    ],
+    "audiences": [
+      "general"
+    ],
+    "benefit_en": "The first five videos are free with every feature and no card.",
+    "benefit_zh": "前 5 个视频免费，含全部功能，无需信用卡。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "one_time",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://samuraimemory.com/pricing",
+    "details_url_en": "https://aiymao.com/products/samurai-memory-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/samurai-memory-free-plan/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -7736,6 +8474,32 @@
     "has_setup_steps": false
   },
   {
+    "slug": "snaptax-free-plan",
+    "name": "SnapTax",
+    "name_zh": "SnapTax",
+    "provider": "SnapTax",
+    "section": "infra",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "research"
+    ],
+    "audiences": [
+      "general"
+    ],
+    "benefit_en": "SnapTax lists Free at $0 forever with no credit card and no expiration, covering quarterly estimates, a tax profile, all four IRS deadlines and AI expense categorisation.",
+    "benefit_zh": "SnapTax 定价页写明 Free 为 $0 永久、无需信用卡、无到期日，含季度税估算、税档档案、四个 IRS 截止日与 AI 支出分类。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "unknown",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://snaptaxapp.com/",
+    "details_url_en": "https://aiymao.com/products/snaptax-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/snaptax-free-plan/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "snaptrude-free-plan",
     "name": "Snaptrude",
     "name_zh": "Snaptrude",
@@ -7836,6 +8600,32 @@
     "official_url": "https://www.sourcery.ai/",
     "details_url_en": "https://aiymao.com/products/sourcery-open-source-grant/",
     "details_url_zh": "https://aiymao.com/zh/products/sourcery-open-source-grant/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "spectry-free-plan",
+    "name": "Spectry",
+    "name_zh": "Spectry",
+    "provider": "Spectry",
+    "section": "infra",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "research"
+    ],
+    "audiences": [
+      "general"
+    ],
+    "benefit_en": "Spectry offers a free-forever plan with 5,000 sessions a month, no credit card, session analytics and replay, plus first AI insights once traffic arrives.",
+    "benefit_zh": "Spectry 写明免费方案永久有效、每月 5,000 次会话且无需信用卡，含分析与会话回放，并给出首批 AI 洞察。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "monthly",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://spectry.io/",
+    "details_url_en": "https://aiymao.com/products/spectry-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/spectry-free-plan/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -8175,6 +8965,32 @@
     "has_setup_steps": false
   },
   {
+    "slug": "surmado-free-tier",
+    "name": "Surmado",
+    "name_zh": "Surmado",
+    "provider": "Surmado",
+    "section": "coding",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "coding"
+    ],
+    "audiences": [
+      "developers"
+    ],
+    "benefit_en": "Surmado's landing page lists a $0 plan with no credit card and 10 PR reviews a month, with custom STANDARDS.MD rules and a $15 plan for 100 PRs.",
+    "benefit_zh": "Surmado 落地页写明免费方案 $0/月、无需信用卡，每月可审查 10 个 PR，并支持自定义 STANDARDS.MD 规则，付费 $15/月含 100 个 PR。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "monthly",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://www.surmado.com/review/landing",
+    "details_url_en": "https://aiymao.com/products/surmado-free-tier/",
+    "details_url_zh": "https://aiymao.com/zh/products/surmado-free-tier/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "synthesys-deal-2026",
     "name": "Synthesys",
     "name_zh": "Synthesys",
@@ -8362,6 +9178,32 @@
     "has_setup_steps": true
   },
   {
+    "slug": "marketing-vault-free-trial",
+    "name": "The Marketing Vault",
+    "name_zh": "The Marketing Vault",
+    "provider": "The Marketing Vault",
+    "section": "infra",
+    "plan_type": "free_trial",
+    "use_cases": [
+      "chat"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "Five free AI workflow runs with no card needed.",
+    "benefit_zh": "5 次免费 AI 工作流运行，免绑卡。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "one_time",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://marketerprompts.com/pricing",
+    "details_url_en": "https://aiymao.com/products/marketing-vault-free-trial/",
+    "details_url_zh": "https://aiymao.com/zh/products/marketing-vault-free-trial/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "thumbnail-ai-free-tier",
     "name": "Thumbnail AI",
     "name_zh": "Thumbnail AI",
@@ -8412,6 +9254,58 @@
     "official_url": "https://www.thundercompute.com/students",
     "details_url_en": "https://aiymao.com/products/thundercompute-student-credit/",
     "details_url_zh": "https://aiymao.com/zh/products/thundercompute-student-credit/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "tidio-free-plan",
+    "name": "Tidio",
+    "name_zh": "Tidio",
+    "provider": "Tidio",
+    "section": "infra",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "chat"
+    ],
+    "audiences": [
+      "general"
+    ],
+    "benefit_en": "Tidio gives every account a one-time 50 Lyro AI conversations, and its Free plan includes 50 human conversations plus 100 Flow visitors a month, with a card-free 7-day trial on paid plans.",
+    "benefit_zh": "Tidio 写明每个账号都有一次性 50 次 Lyro AI 对话；Free 方案每月含 50 条人工会话与 100 名 Flows 访客，付费方案提供 7 天免卡试用。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "monthly",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://www.tidio.com/pricing/",
+    "details_url_en": "https://aiymao.com/products/tidio-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/tidio-free-plan/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "tiny-talk-free-plan",
+    "name": "Tiny Talk",
+    "name_zh": "Tiny Talk",
+    "provider": "Tiny Talk",
+    "section": "infra",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "chat"
+    ],
+    "audiences": [
+      "general"
+    ],
+    "benefit_en": "Free costs $0 a month with 25 AI credits and 25 messages.",
+    "benefit_zh": "Free 方案 $0/月，含 25 个 AI credits 与 25 条消息。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "monthly",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://tinytalk.ai/",
+    "details_url_en": "https://aiymao.com/products/tiny-talk-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/tiny-talk-free-plan/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -8853,6 +9747,34 @@
     "has_setup_steps": false
   },
   {
+    "slug": "unleashx-free-credits",
+    "name": "UnleashX",
+    "name_zh": "UnleashX",
+    "provider": "UnleashX",
+    "section": "creative",
+    "plan_type": "free_credits",
+    "use_cases": [
+      "chat",
+      "voice",
+      "video"
+    ],
+    "audiences": [
+      "general"
+    ],
+    "benefit_en": "Start with 1,000 credits and no card needed.",
+    "benefit_zh": "1,000 credits 免费起步，无需绑卡。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "one_time",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://unleashx.ai/pricing/",
+    "details_url_en": "https://aiymao.com/products/unleashx-free-credits/",
+    "details_url_zh": "https://aiymao.com/zh/products/unleashx-free-credits/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "uplup-free-plan",
     "name": "Uplup",
     "name_zh": "Uplup",
@@ -9220,6 +10142,32 @@
     "has_setup_steps": false
   },
   {
+    "slug": "vigi-free-video",
+    "name": "ViGi",
+    "name_zh": "ViGi",
+    "provider": "ViGi",
+    "section": "creative",
+    "plan_type": "free_credits",
+    "use_cases": [
+      "video"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "The first AI video is free with full editor access and no card.",
+    "benefit_zh": "第一条 AI 视频免费，含完整编辑器，免绑卡。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "one_time",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://vigivideo.com/pricing",
+    "details_url_en": "https://aiymao.com/products/vigi-free-video/",
+    "details_url_zh": "https://aiymao.com/zh/products/vigi-free-video/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "vmodel-api-free-signup-credit",
     "name": "VModel API Free Signup Credit",
     "name_zh": "VModel API Free Signup Credit",
@@ -9294,6 +10242,32 @@
     "official_url": "https://www.getvoila.ai/pricing",
     "details_url_en": "https://aiymao.com/products/voila-250-free-requests/",
     "details_url_zh": "https://aiymao.com/zh/products/voila-250-free-requests/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "vois-free-plan",
+    "name": "Vois",
+    "name_zh": "Vois",
+    "provider": "Vois",
+    "section": "voice",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "voice"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "Free has no time limit and no card, for non-commercial use.",
+    "benefit_zh": "Free 不限时间、无需绑卡，限非商业用途。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "unlimited",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://vois.so/pricing",
+    "details_url_en": "https://aiymao.com/products/vois-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/vois-free-plan/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -9797,6 +10771,32 @@
     "official_url": "https://www.yepapi.com/",
     "details_url_en": "https://aiymao.com/products/yepapi-free-credit/",
     "details_url_zh": "https://aiymao.com/zh/products/yepapi-free-credit/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "yingsuan-free-requests",
+    "name": "Yingsuan AI",
+    "name_zh": "Yingsuan AI",
+    "provider": "Yingsuan AI",
+    "section": "llm_api",
+    "plan_type": "free_api_limits",
+    "use_cases": [
+      "api"
+    ],
+    "audiences": [
+      "developers"
+    ],
+    "benefit_en": "Yingsuan AI's docs offer a free API key with 100 requests across three free models and no credit card, plus a separate 50-request promo trial.",
+    "benefit_zh": "盈算智服文档写明可免费领取 API key，获得 3 个免费模型上的 100 次请求额度，无需信用卡；另有 50 次促销试用额度。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "one_time",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://yingsuan.top/",
+    "details_url_en": "https://aiymao.com/products/yingsuan-free-requests/",
+    "details_url_zh": "https://aiymao.com/zh/products/yingsuan-free-requests/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -12791,6 +13791,58 @@
     "has_setup_steps": false
   },
   {
+    "slug": "amical-free-plan",
+    "name": "Amical",
+    "name_zh": "Amical",
+    "provider": "Amical",
+    "section": "voice",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "voice"
+    ],
+    "audiences": [
+      "general"
+    ],
+    "benefit_en": "Free is $0 a month with unlimited local dictation and 2,000 cloud words weekly.",
+    "benefit_zh": "Free 方案 $0/月，本地听写不限量，每周 2,000 字云端。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "unknown",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://amical.ai/pricing",
+    "details_url_en": "https://aiymao.com/products/amical-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/amical-free-plan/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "animazer-free-plan",
+    "name": "Animazer",
+    "name_zh": "Animazer",
+    "provider": "Animazer",
+    "section": "creative",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "video"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "Free is $0 forever with unlimited projects and previews, paying only per download.",
+    "benefit_zh": "Free 方案永久 $0，项目与预览不限，导出按次付费。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "unlimited",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://www.animazer.com/pricing",
+    "details_url_en": "https://aiymao.com/products/animazer-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/animazer-free-plan/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "anyscale-free-signup-credits",
     "name": "Anyscale",
     "name_zh": "Anyscale",
@@ -13474,6 +14526,33 @@
     "has_setup_steps": false
   },
   {
+    "slug": "backgroundcut-free-credits",
+    "name": "BackgroundCut",
+    "name_zh": "BackgroundCut",
+    "provider": "BackgroundCut",
+    "section": "creative",
+    "plan_type": "free_credits",
+    "use_cases": [
+      "image",
+      "api"
+    ],
+    "audiences": [
+      "developers"
+    ],
+    "benefit_en": "Free is $0 a month with 5 credits, and new accounts get 10 more.",
+    "benefit_zh": "免费档 $0/月含 5 个 credits，新账号再送 10 个。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "monthly",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://backgroundcut.co/pricing/",
+    "details_url_en": "https://aiymao.com/products/backgroundcut-free-credits/",
+    "details_url_zh": "https://aiymao.com/zh/products/backgroundcut-free-credits/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "baidu-ai-cloud-free-api-quota-deal-2026",
     "name": "Baidu AI Cloud Free API Quota",
     "name_zh": "百度智能云 免费调用",
@@ -13956,6 +15035,58 @@
     "has_setup_steps": false
   },
   {
+    "slug": "buildin-free-plan",
+    "name": "Buildin",
+    "name_zh": "Buildin",
+    "provider": "Buildin",
+    "section": "infra",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "chat"
+    ],
+    "audiences": [
+      "general"
+    ],
+    "benefit_en": "Free is $0 forever with 500 AI credits and 5,000 blocks.",
+    "benefit_zh": "Free 方案 $0 forever，含 500 AI credits 与 5,000 区块。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "one_time",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://buildin.ai/pricing",
+    "details_url_en": "https://aiymao.com/products/buildin-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/buildin-free-plan/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "bulkpublish-free-plan",
+    "name": "BulkPublish",
+    "name_zh": "BulkPublish",
+    "provider": "BulkPublish",
+    "section": "infra",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "chat"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "Free is $0 forever with three channels and 50 AI captions a month.",
+    "benefit_zh": "Free 方案 $0 永久，含 3 个渠道与每月 50 条 AI 文案。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "monthly",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://www.bulkpublish.com/pricing/",
+    "details_url_en": "https://aiymao.com/products/bulkpublish-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/bulkpublish-free-plan/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "butternut-deal-2026",
     "name": "Butternut",
     "name_zh": "Butternut",
@@ -14003,6 +15134,33 @@
     "official_url": "https://bylo.ai/pricing",
     "details_url_en": "https://aiymao.com/products/bylo-ai-free-ai-image/",
     "details_url_zh": "https://aiymao.com/zh/products/bylo-ai-free-ai-image/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "bytemail-lifetime-deal",
+    "name": "bytemail",
+    "name_zh": "bytemail",
+    "provider": "bytemail",
+    "section": "llm_api",
+    "plan_type": "paid_discount",
+    "use_cases": [
+      "chat",
+      "api"
+    ],
+    "audiences": [
+      "general"
+    ],
+    "benefit_en": "bytemail sells a $69 lifetime licence instead of $99 until midnight Paris time on December 7 for up to 5 devices, and ships an email MCP server that lets Claude, Codex and Cursor work your inbox.",
+    "benefit_zh": "bytemail 黑五终身授权 $69（原价 $99），至巴黎时间 12 月 7 日午夜，一台授权覆盖最多 5 台设备；应用内置邮件 MCP 服务器，可让 Claude、Codex、Cursor 读写邮箱。",
+    "card_required": "unknown",
+    "payment_required": "yes",
+    "reset_bucket": "one_time",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://bytemailapp.com/black-friday",
+    "details_url_en": "https://aiymao.com/products/bytemail-lifetime-deal/",
+    "details_url_zh": "https://aiymao.com/zh/products/bytemail-lifetime-deal/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -14139,6 +15297,33 @@
     "official_url": "https://www.capcut.com/tools/capcut-black-friday-sale",
     "details_url_en": "https://aiymao.com/products/capcut-black-friday-2026/",
     "details_url_zh": "https://aiymao.com/zh/products/capcut-black-friday-2026/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "captivate-black-friday-2026",
+    "name": "Captivate",
+    "name_zh": "Captivate",
+    "provider": "Captivate",
+    "section": "voice",
+    "plan_type": "paid_discount",
+    "use_cases": [
+      "voice",
+      "chat"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "Captivate's Black Friday offer gives 15 months for the price of 12 on annual plans until 11 December 2026, with AI tools such as Captivate Assistant included on every plan and a 30-day trial.",
+    "benefit_zh": "Captivate 黑五年付买 12 个月送 3 个月，有效期至 2026-12-11；所有方案自第一天起含 Captivate Assistant 等 AI 工具，另有 30 天试用。",
+    "card_required": "unknown",
+    "payment_required": "yes",
+    "reset_bucket": "one_time",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://www.captivate.fm/black-friday-2026",
+    "details_url_en": "https://aiymao.com/products/captivate-black-friday-2026/",
+    "details_url_zh": "https://aiymao.com/zh/products/captivate-black-friday-2026/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -14300,6 +15485,33 @@
     "official_url": "https://www.chat-data.com/pricing",
     "details_url_en": "https://aiymao.com/products/chat-data-free-plan/",
     "details_url_zh": "https://aiymao.com/zh/products/chat-data-free-plan/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "chatbotx-free-plan",
+    "name": "ChatbotX",
+    "name_zh": "ChatbotX",
+    "provider": "ChatbotX",
+    "section": "llm_api",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "chat",
+      "api"
+    ],
+    "audiences": [
+      "developers"
+    ],
+    "benefit_en": "FREE costs $0 a month with 1,000 bot messages and two channels, usable long term.",
+    "benefit_zh": "FREE 方案 $0/月，含 1,000 条机器人消息与 2 个渠道，可长期使用。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "monthly",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://chatbotx.io/pricing/",
+    "details_url_en": "https://aiymao.com/products/chatbotx-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/chatbotx-free-plan/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -15440,6 +16652,33 @@
     "official_url": "https://www.crewai.com/pricing",
     "details_url_en": "https://aiymao.com/products/crewai-free-plan/",
     "details_url_zh": "https://aiymao.com/zh/products/crewai-free-plan/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "cucloud-ai-desktop-trial",
+    "name": "CUCloud",
+    "name_zh": "联通云 CUCloud",
+    "provider": "China Unicom Cloud",
+    "section": "infra",
+    "plan_type": "free_trial",
+    "use_cases": [
+      "cloud",
+      "chat"
+    ],
+    "audiences": [
+      "general"
+    ],
+    "benefit_en": "CUCloud's campaign page offers new customers a free one-month AI cloud desktop (4C8G, 80GB SSD, list price 164.67 yuan) with the Qwen office agent preinstalled and a Token Plan Lite bundle.",
+    "benefit_zh": "联通云双 11 活动页写明新客可 0 元试用 AI 云桌面 1 个月（标准 4C8G、80GB SSD，原价 ¥164.67），预置千问办公智能体并随镜像赠送 Token Plan Lite。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "one_time",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://www.cucloud.cn/bwnnov.html",
+    "details_url_en": "https://aiymao.com/products/cucloud-ai-desktop-trial/",
+    "details_url_zh": "https://aiymao.com/zh/products/cucloud-ai-desktop-trial/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -17244,6 +18483,33 @@
     "has_setup_steps": false
   },
   {
+    "slug": "fly-io-startup-credits",
+    "name": "Fly.io",
+    "name_zh": "Fly.io",
+    "provider": "Fly.io",
+    "section": "startup",
+    "plan_type": "startup_credits",
+    "use_cases": [
+      "cloud",
+      "coding"
+    ],
+    "audiences": [
+      "developers"
+    ],
+    "benefit_en": "Fly.io offers up to $15,000 in credits for startups, applied straight to the organization's usage, with a shared Slack channel, by application.",
+    "benefit_zh": "Fly.io 初创页写明最高 15,000 美元额度，直接进入组织抵扣用量，并附共享 Slack 支持，需提交申请。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "one_time",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://fly.io/startups/",
+    "details_url_en": "https://aiymao.com/products/fly-io-startup-credits/",
+    "details_url_zh": "https://aiymao.com/zh/products/fly-io-startup-credits/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "focusee-black-friday-2026",
     "name": "FocuSee",
     "name_zh": "FocuSee",
@@ -17800,6 +19066,32 @@
     "has_setup_steps": false
   },
   {
+    "slug": "gitkraken-student-plan",
+    "name": "GitKraken",
+    "name_zh": "GitKraken",
+    "provider": "GitKraken",
+    "section": "student",
+    "plan_type": "student_access",
+    "use_cases": [
+      "coding"
+    ],
+    "audiences": [
+      "developers"
+    ],
+    "benefit_en": "GitKraken's student page gives verified GitHub Student Developer Pack members six months free across Desktop, CLI and GitLens.",
+    "benefit_zh": "GitKraken 学生页写明通过 GitHub Student Developer Pack 验证的学生可免费使用 6 个月，覆盖 Desktop、CLI 与 GitLens 等开发工具。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "one_time",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://www.gitkraken.com/github-student-developer-pack-bundle",
+    "details_url_en": "https://aiymao.com/products/gitkraken-student-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/gitkraken-student-plan/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "globalgpt-black-friday-2026",
     "name": "GlobalGPT",
     "name_zh": "GlobalGPT",
@@ -18338,6 +19630,33 @@
     "has_setup_steps": false
   },
   {
+    "slug": "hedy-free-plan",
+    "name": "Hedy AI",
+    "name_zh": "Hedy AI",
+    "provider": "Hedy AI",
+    "section": "voice",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "voice",
+      "chat"
+    ],
+    "audiences": [
+      "general"
+    ],
+    "benefit_en": "Free costs $0 a month with five meeting hours and live AI hints.",
+    "benefit_zh": "Free 方案 $0/月，含每月 5 小时会议与实时 AI 提示。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "monthly",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://hedy.ai/pricing/",
+    "details_url_en": "https://aiymao.com/products/hedy-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/hedy-free-plan/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "helicone-free-plan",
     "name": "Helicone",
     "name_zh": "Helicone",
@@ -18495,6 +19814,33 @@
     "official_url": "https://edimakor.hitpaw.com/sales-promotion.html",
     "details_url_en": "https://aiymao.com/products/hitpaw-edimakor-black-friday-2026/",
     "details_url_zh": "https://aiymao.com/zh/products/hitpaw-edimakor-black-friday-2026/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "honeycomb-free-plan",
+    "name": "Honeycomb",
+    "name_zh": "Honeycomb",
+    "provider": "Honeycomb",
+    "section": "infra",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "cloud",
+      "research"
+    ],
+    "audiences": [
+      "developers"
+    ],
+    "benefit_en": "Honeycomb's free plan is free forever with 20M spans and 100M data points a month, two triggers, Canvas and a Personal Agent.",
+    "benefit_zh": "Honeycomb 定价页把入门计划标为免费永久，含每月 20M spans、100M data points、2 个 Trigger、Canvas 与 Personal Agent。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "monthly",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://www.honeycomb.io/pricing",
+    "details_url_en": "https://aiymao.com/products/honeycomb-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/honeycomb-free-plan/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -18867,6 +20213,32 @@
     "details_url_en": "https://aiymao.com/products/inference-net-open-source-grant/",
     "details_url_zh": "https://aiymao.com/zh/products/inference-net-open-source-grant/",
     "models_count": 5,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "inferx-deepseek-price-cut",
+    "name": "InferX",
+    "name_zh": "InferX",
+    "provider": "InferX",
+    "section": "llm_api",
+    "plan_type": "paid_discount",
+    "use_cases": [
+      "api"
+    ],
+    "audiences": [
+      "developers"
+    ],
+    "benefit_en": "InferX lists DeepSeek V4.1 Flash and V4 Flash 0731 at 50% off list price, for example $0.30 to $0.15 per 1M input tokens, with no end date published.",
+    "benefit_zh": "InferX 端点价目页显示 DeepSeek V4.1 Flash 与 V4 Flash 0731 的输入输出单价均为 5 折（如 $0.30 → $0.15 /1M tokens），页面未标注促销截止日期。",
+    "card_required": "unknown",
+    "payment_required": "yes",
+    "reset_bucket": "unknown",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://inferx.net/pricing/endpoints",
+    "details_url_en": "https://aiymao.com/products/inferx-deepseek-price-cut/",
+    "details_url_zh": "https://aiymao.com/zh/products/inferx-deepseek-price-cut/",
+    "models_count": 0,
     "has_setup_steps": false
   },
   {
@@ -19629,6 +21001,33 @@
     "has_setup_steps": false
   },
   {
+    "slug": "kiosapi-free-tier",
+    "name": "Kiosapi",
+    "name_zh": "Kiosapi",
+    "provider": "Kiosapi",
+    "section": "llm_api",
+    "plan_type": "free_api_limits",
+    "use_cases": [
+      "api",
+      "chat"
+    ],
+    "audiences": [
+      "developers"
+    ],
+    "benefit_en": "Kiosapi's docs give a free tier of 50 requests a day, reset at 07:00 WIB, at 5 requests a minute with roughly 2048 output tokens, after email verification and over an OpenAI-compatible API.",
+    "benefit_zh": "Kiosapi 文档写明免费层每天 50 次请求（07:00 WIB 重置）、每分钟 5 次、输出约 2048 tokens，需先完成邮箱验证，接口与 OpenAI 兼容。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "daily",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://kiosapi.id/pricing",
+    "details_url_en": "https://aiymao.com/products/kiosapi-free-tier/",
+    "details_url_zh": "https://aiymao.com/zh/products/kiosapi-free-tier/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "kiro-startup-credits",
     "name": "Kiro for Startups",
     "name_zh": "Kiro 创业计划",
@@ -20013,6 +21412,32 @@
     "has_setup_steps": false
   },
   {
+    "slug": "kundaly-free-credits",
+    "name": "Kundaly",
+    "name_zh": "Kundaly",
+    "provider": "Kundaly",
+    "section": "infra",
+    "plan_type": "free_credits",
+    "use_cases": [
+      "chat"
+    ],
+    "audiences": [
+      "general"
+    ],
+    "benefit_en": "Kundaly's FAQ gives 24 free credits after email verification, split across the first two days, for its AI astrology readings.",
+    "benefit_zh": "Kundaly 的 FAQ 写明验证邮箱后可获 24 个免费 credits，分两天发放（首日大部分、次日其余），用于 AI 占星问答。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "one_time",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://kundaly.com/",
+    "details_url_en": "https://aiymao.com/products/kundaly-free-credits/",
+    "details_url_zh": "https://aiymao.com/zh/products/kundaly-free-credits/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "kveeky-black-friday-2026",
     "name": "Kveeky",
     "name_zh": "Kveeky",
@@ -20306,6 +21731,33 @@
     "official_url": "https://image.lightlyn.com/?lang=en",
     "details_url_en": "https://aiymao.com/products/lightlyn-images-free-ai-image/",
     "details_url_zh": "https://aiymao.com/zh/products/lightlyn-images-free-ai-image/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "lightvela-free-trial",
+    "name": "LightVela",
+    "name_zh": "LightVela",
+    "provider": "LightVela",
+    "section": "llm_api",
+    "plan_type": "free_trial",
+    "use_cases": [
+      "chat",
+      "api"
+    ],
+    "audiences": [
+      "general"
+    ],
+    "benefit_en": "LightVela's homepage offers new users one month free plus 4,500 AI credits for its cloud-hosted agent, which connects to WeChat, QQ, Feishu and DingTalk.",
+    "benefit_zh": "LightVela 首页写明新用户可免费体验 1 个月并赠送 4500 AI 积分，云端常驻的 AI 智能体可接微信、QQ、飞书、钉钉等通道。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "one_time",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://lightvela.com/",
+    "details_url_en": "https://aiymao.com/products/lightvela-free-trial/",
+    "details_url_zh": "https://aiymao.com/zh/products/lightvela-free-trial/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -21156,6 +22608,32 @@
     "has_setup_steps": false
   },
   {
+    "slug": "meku-free-plan",
+    "name": "Meku",
+    "name_zh": "Meku",
+    "provider": "Meku",
+    "section": "coding",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "coding"
+    ],
+    "audiences": [
+      "developers"
+    ],
+    "benefit_en": "Meku lists Free at $0 with 100 credits a month and a 50-credit daily cap, but its FAQ and billing docs also mention 150.",
+    "benefit_zh": "Meku 定价表把 Free 标为 $0：每月 100 credits、每日 50 credits 上限、3 个公开项目；官方 FAQ 与账单文档另有 150 credits 的说法，月额度口径不一致。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "monthly",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://meku.dev/pricing",
+    "details_url_en": "https://aiymao.com/products/meku-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/meku-free-plan/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "melies-deal-2026",
     "name": "Melies",
     "name_zh": "Melies",
@@ -21708,6 +23186,33 @@
     "has_setup_steps": false
   },
   {
+    "slug": "miro-education-free",
+    "name": "Miro",
+    "name_zh": "Miro",
+    "provider": "Miro",
+    "section": "student",
+    "plan_type": "student_access",
+    "use_cases": [
+      "chat",
+      "research"
+    ],
+    "audiences": [
+      "general"
+    ],
+    "benefit_en": "Miro's education page gives students two years free with 10 members and unlimited boards, and educators free forever with 100 members, both including 100 Miro AI credits a month.",
+    "benefit_zh": "Miro 教育页写明学生可免费使用 2 年（10 名成员、无限白板），教育者免费长期（100 名成员），两者均含每月 100 个 Miro AI credits。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "one_time",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://miro.com/education-whiteboard/",
+    "details_url_en": "https://aiymao.com/products/miro-education-free/",
+    "details_url_zh": "https://aiymao.com/zh/products/miro-education-free/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "miro-free-plan",
     "name": "Miro",
     "name_zh": "Miro",
@@ -21730,6 +23235,33 @@
     "official_url": "https://miro.com/pricing/",
     "details_url_en": "https://aiymao.com/products/miro-free-plan/",
     "details_url_zh": "https://aiymao.com/zh/products/miro-free-plan/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "miro-startup-program",
+    "name": "Miro",
+    "name_zh": "Miro",
+    "provider": "Miro",
+    "section": "startup",
+    "plan_type": "startup_credits",
+    "use_cases": [
+      "chat",
+      "research"
+    ],
+    "audiences": [
+      "developers"
+    ],
+    "benefit_en": "Miro's startup program gives three months of Miro Business plus Miro AI free, worth up to $12,000, for non-paying companies under 100 employees with a company-domain email.",
+    "benefit_zh": "Miro 初创计划写明可免费获得 Miro Business + Miro AI 3 个月（价值最高 12,000 美元），要求非付费客户、少于 100 人且使用公司域名邮箱。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "one_time",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://miro.com/startups/",
+    "details_url_en": "https://aiymao.com/products/miro-startup-program/",
+    "details_url_zh": "https://aiymao.com/zh/products/miro-startup-program/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -21759,6 +23291,32 @@
     "details_url_en": "https://aiymao.com/products/mistral-education-plan/",
     "details_url_zh": "https://aiymao.com/zh/products/mistral-education-plan/",
     "models_count": 1,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "mixpanel-startup-program",
+    "name": "Mixpanel",
+    "name_zh": "Mixpanel",
+    "provider": "Mixpanel",
+    "section": "startup",
+    "plan_type": "startup_credits",
+    "use_cases": [
+      "research"
+    ],
+    "audiences": [
+      "developers"
+    ],
+    "benefit_en": "Mixpanel's startup page gives eligible startups a full year free with 1 billion events, 1 million session replays and the full product suite, worth about $145,000.",
+    "benefit_zh": "Mixpanel 初创页写明符合条件的初创可免费使用一年，含 10 亿事件、100 万次 Session Replay 与全套产品，价值约 14.5 万美元。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "one_time",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://mixpanel.com/startups",
+    "details_url_en": "https://aiymao.com/products/mixpanel-startup-program/",
+    "details_url_zh": "https://aiymao.com/zh/products/mixpanel-startup-program/",
+    "models_count": 0,
     "has_setup_steps": false
   },
   {
@@ -22833,6 +24391,33 @@
     "has_setup_steps": false
   },
   {
+    "slug": "ownkube-free-credits",
+    "name": "Ownkube",
+    "name_zh": "Ownkube",
+    "provider": "Ownkube",
+    "section": "coding",
+    "plan_type": "free_credits",
+    "use_cases": [
+      "cloud",
+      "coding"
+    ],
+    "audiences": [
+      "developers"
+    ],
+    "benefit_en": "Ownkube gives $5 of credit at signup for hosting personal apps and coding agents, billed by the minute, with unused credit never expiring.",
+    "benefit_zh": "Ownkube 官网写明注册即送 5 美元额度，用于托管个人应用与编码 Agent，按分钟计费，未用额度不过期。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "one_time",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://ownkube.io/",
+    "details_url_en": "https://aiymao.com/products/ownkube-free-credits/",
+    "details_url_zh": "https://aiymao.com/zh/products/ownkube-free-credits/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "pageai-black-friday-2026",
     "name": "PageAI",
     "name_zh": "PageAI",
@@ -22904,6 +24489,32 @@
     "official_url": "https://pangram.com/pricing",
     "details_url_en": "https://aiymao.com/products/pangram-free-trial/",
     "details_url_zh": "https://aiymao.com/zh/products/pangram-free-trial/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "paperguide-free-plan",
+    "name": "Paperguide",
+    "name_zh": "Paperguide",
+    "provider": "Paperguide",
+    "section": "infra",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "research"
+    ],
+    "audiences": [
+      "general"
+    ],
+    "benefit_en": "Free includes 1,500 AI credits a month and reference management.",
+    "benefit_zh": "Free 方案含每月 1,500 个 AI credits 与文献管理功能。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "monthly",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://paperguide.ai/pricing/",
+    "details_url_en": "https://aiymao.com/products/paperguide-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/paperguide-free-plan/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -23982,6 +25593,33 @@
     "has_setup_steps": false
   },
   {
+    "slug": "raccoon-ai-free-plan",
+    "name": "Raccoon AI",
+    "name_zh": "Raccoon AI",
+    "provider": "Raccoon AI",
+    "section": "coding",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "coding",
+      "chat"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "Raccoon AI lists a $0 free-forever plan with one concurrent task, production deploys and ACE access, with usage subject to demand.",
+    "benefit_zh": "Raccoon AI 定价页把 Free 方案标为 $0 永久，含 1 个并行任务、可把应用部署到生产并访问 ACE，用量受平台供给影响。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "unknown",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://raccoonai.tech/pricing",
+    "details_url_en": "https://aiymao.com/products/raccoon-ai-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/raccoon-ai-free-plan/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "ramen-free-trial",
     "name": "Ramen",
     "name_zh": "Ramen",
@@ -24558,6 +26196,32 @@
     "has_setup_steps": false
   },
   {
+    "slug": "robinreach-free-plan",
+    "name": "RobinReach",
+    "name_zh": "RobinReach",
+    "provider": "RobinReach",
+    "section": "infra",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "chat"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "Seed is free forever with two profiles and 20 posts a month.",
+    "benefit_zh": "Seed 方案永久免费，含 2 个账号与每月 20 条帖子。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "monthly",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://robinreach.com/pricing",
+    "details_url_en": "https://aiymao.com/products/robinreach-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/robinreach-free-plan/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "roboflow-startup-credits",
     "name": "Roboflow",
     "name_zh": "Roboflow",
@@ -24927,6 +26591,32 @@
     "official_url": "https://saascaffold.com/",
     "details_url_en": "https://aiymao.com/products/saascaffold-black-friday-2026/",
     "details_url_zh": "https://aiymao.com/zh/products/saascaffold-black-friday-2026/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "safety-free-plan",
+    "name": "Safety",
+    "name_zh": "Safety",
+    "provider": "Safety",
+    "section": "coding",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "coding"
+    ],
+    "audiences": [
+      "developers"
+    ],
+    "benefit_en": "Safety's pricing page lists FREE at $0 per developer a month, forever, with one codebase and 100 scans a month for non-commercial use, plus AI fix recommendations and an MCP server.",
+    "benefit_zh": "Safety 定价页写明 FREE 为 $0/开发者/月且永久免费，含单个代码库与每月 100 次扫描，限个人与非商业用途，并提供 AI 修复建议与 MCP。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "monthly",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://www.getsafety.com/pricing",
+    "details_url_en": "https://aiymao.com/products/safety-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/safety-free-plan/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -25794,8 +27484,8 @@
     "audiences": [
       "creators"
     ],
-    "benefit_en": "A free plan that allows up to 12 designs a month.",
-    "benefit_zh": "免费方案每月最多创建 12 个设计。",
+    "benefit_en": "12 credits each month, one brand and 100 MB of storage.",
+    "benefit_zh": "每月 12 积分，含 1 个品牌和 100 MB 存储。",
     "card_required": "unknown",
     "payment_required": "no",
     "reset_bucket": "monthly",
@@ -25886,6 +27576,33 @@
     "official_url": "https://thesmartoken.com/campaign",
     "details_url_en": "https://aiymao.com/products/smartoken-5-signup-credit/",
     "details_url_zh": "https://aiymao.com/zh/products/smartoken-5-signup-credit/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "snappyit-free-credits",
+    "name": "Snappyit",
+    "name_zh": "Snappyit",
+    "provider": "Snappyit",
+    "section": "creative",
+    "plan_type": "free_credits",
+    "use_cases": [
+      "image",
+      "video"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "New accounts get 6 free credits, and failed generations are not charged.",
+    "benefit_zh": "新用户一次性 6 个免费 credits，失败生成不扣费。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "one_time",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://snappyit.ai/pricing",
+    "details_url_en": "https://aiymao.com/products/snappyit-free-credits/",
+    "details_url_zh": "https://aiymao.com/zh/products/snappyit-free-credits/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -25988,6 +27705,32 @@
     "official_url": "https://sourcegraph.com/blog/credit-pricing-update",
     "details_url_en": "https://aiymao.com/products/sourcegraph-credit-pricing-update/",
     "details_url_zh": "https://aiymao.com/zh/products/sourcegraph-credit-pricing-update/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "speechactors-free-credits",
+    "name": "Speechactors",
+    "name_zh": "Speechactors",
+    "provider": "Speechactors",
+    "section": "voice",
+    "plan_type": "free_credits",
+    "use_cases": [
+      "voice"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "Signup includes 125 credits, about 1,000 characters of standard speech.",
+    "benefit_zh": "注册送 125 个 credits，约 1,000 字符标准语音。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "one_time",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://speechactors.com/pricing",
+    "details_url_en": "https://aiymao.com/products/speechactors-free-credits/",
+    "details_url_zh": "https://aiymao.com/zh/products/speechactors-free-credits/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -26230,6 +27973,32 @@
     "official_url": "https://www.steinberg.net/promotion/",
     "details_url_en": "https://aiymao.com/products/steinberg-spectralayers-13-student-offer/",
     "details_url_zh": "https://aiymao.com/zh/products/steinberg-spectralayers-13-student-offer/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "storycraftr-free-plan",
+    "name": "StoryCraftr",
+    "name_zh": "StoryCraftr",
+    "provider": "StoryCraftr",
+    "section": "creative",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "image"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "StoryCraftr's FAQ says multiple stories can be created free up to 20 pages in total, with a 7-day free trial and Starter at $8 a month.",
+    "benefit_zh": "StoryCraftr 的 FAQ 写明可免费创建多个故事，合计最多 20 页，另提供 7 天免费试用；Starter 套餐 $8/月起。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "one_time",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://www.storycraftr.ai/",
+    "details_url_en": "https://aiymao.com/products/storycraftr-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/storycraftr-free-plan/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -26683,6 +28452,33 @@
     "has_setup_steps": false
   },
   {
+    "slug": "temporal-startup-credits",
+    "name": "Temporal Cloud",
+    "name_zh": "Temporal Cloud",
+    "provider": "Temporal",
+    "section": "startup",
+    "plan_type": "startup_credits",
+    "use_cases": [
+      "cloud",
+      "coding"
+    ],
+    "audiences": [
+      "developers"
+    ],
+    "benefit_en": "Temporal's startup program gives funded startups that have raised $30M or less $6,000 in Temporal Cloud credits plus expert advice, by application.",
+    "benefit_zh": "Temporal 初创计划为累计融资不超过 3,000 万美元的初创提供 6,000 美元 Temporal Cloud 额度，并附专家支持，需提交申请。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "one_time",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://temporal.io/startup",
+    "details_url_en": "https://aiymao.com/products/temporal-startup-credits/",
+    "details_url_zh": "https://aiymao.com/zh/products/temporal-startup-credits/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "tencent-tokenhub-new-user-free-trial",
     "name": "Tencent Cloud TokenHub trial pack",
     "name_zh": "腾讯云 TokenHub 新人体验包",
@@ -26930,6 +28726,32 @@
     "details_url_en": "https://aiymao.com/products/together-ai-free-credits/",
     "details_url_zh": "https://aiymao.com/zh/products/together-ai-free-credits/",
     "models_count": 1,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "tomosu-community-free",
+    "name": "Tomosu AI",
+    "name_zh": "Tomosu AI",
+    "provider": "Tomosu AI",
+    "section": "coding",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "coding"
+    ],
+    "audiences": [
+      "developers"
+    ],
+    "benefit_en": "Tomosu's pricing page says Community is the full engine, free forever with unlimited repositories and services, and the first 200 users get free credits to run the Agent without their own model key.",
+    "benefit_zh": "Tomosu 定价页写明 Community 为完整引擎且永久免费、不限仓库与服务数量；前 200 名用户另获 Tomosu Free Credits，可在没有自有模型 key 时运行 Agent。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "one_time",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://tomosu.ai/pricing",
+    "details_url_en": "https://aiymao.com/products/tomosu-community-free/",
+    "details_url_zh": "https://aiymao.com/zh/products/tomosu-community-free/",
+    "models_count": 0,
     "has_setup_steps": false
   },
   {
@@ -29353,6 +31175,33 @@
     "has_setup_steps": false
   },
   {
+    "slug": "zro-free-tier",
+    "name": "Zro",
+    "name_zh": "Zro",
+    "provider": "MoonMath.ai",
+    "section": "llm_api",
+    "plan_type": "free_credits",
+    "use_cases": [
+      "api",
+      "coding"
+    ],
+    "audiences": [
+      "developers"
+    ],
+    "benefit_en": "MoonMath's Zro inference platform has a $0 tier with free daily DeepSeek V4.1 Flash usage that resets each day, while Pro costs $20 a month for $40 of usage.",
+    "benefit_zh": "MoonMath 的 Zro 推理平台提供 Free $0 层，每天可免费调用 DeepSeek V4.1 Flash，用量每日重置；Pro 为 $20/月含 40 美元用量。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "daily",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://zro.moonmath.ai/",
+    "details_url_en": "https://aiymao.com/products/zro-free-tier/",
+    "details_url_zh": "https://aiymao.com/zh/products/zro-free-tier/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "zxclip-black-friday-2026",
     "name": "ZxClip",
     "name_zh": "ZxClip",
@@ -29509,6 +31358,33 @@
     "official_url": "https://alison.ai/",
     "details_url_en": "https://aiymao.com/products/alison-free-trial/",
     "details_url_zh": "https://aiymao.com/zh/products/alison-free-trial/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "amymind-free-plan",
+    "name": "AmyMind",
+    "name_zh": "AmyMind",
+    "provider": "AmyMind",
+    "section": "infra",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "chat",
+      "research"
+    ],
+    "audiences": [
+      "general"
+    ],
+    "benefit_en": "Free lets you test the editor and AI generation with capped files and daily actions.",
+    "benefit_zh": "Free 方案可试用编辑器与 AI 生成，文件与每日次数有限。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "daily",
+    "verification": "official_tier_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://amymind.com/pricing",
+    "details_url_en": "https://aiymao.com/products/amymind-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/amymind-free-plan/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -30336,6 +32212,32 @@
     "details_url_en": "https://aiymao.com/products/opencode-zen-free-models/",
     "details_url_zh": "https://aiymao.com/zh/products/opencode-zen-free-models/",
     "models_count": 14,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "pageforge-free-plugin",
+    "name": "PageForge",
+    "name_zh": "PageForge",
+    "provider": "PageForge",
+    "section": "coding",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "coding"
+    ],
+    "audiences": [
+      "developers"
+    ],
+    "benefit_en": "The free plugin covers the full CSV-to-pages workflow before you pay.",
+    "benefit_zh": "免费插件含完整 CSV 转页面流程，可先验证再付费。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "unknown",
+    "verification": "official_tier_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://pageforge.pro/pricing/",
+    "details_url_en": "https://aiymao.com/products/pageforge-free-plugin/",
+    "details_url_zh": "https://aiymao.com/zh/products/pageforge-free-plugin/",
+    "models_count": 0,
     "has_setup_steps": false
   },
   {
