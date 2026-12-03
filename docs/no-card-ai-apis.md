@@ -1,4 +1,4 @@
-# Free AI & LLM APIs Without a Credit Card (105 Verified)
+# Free AI & LLM APIs Without a Credit Card (106 Verified)
 
 > Back to **[Main README](../README.md)** · **[简体中文](../README_zh.md)** · Full interactive guide: **[Free AI API Credits & Tiers Without a Credit Card (aiymao.com)](https://aiymao.com/guides/free-ai-api-credits-no-card/)** ([中文指南](https://aiymao.com/zh/guides/free-ai-api-credits-no-card/))
 
@@ -37,6 +37,7 @@ Every API provider listed below has been checked against its official documentat
 | **[Firecrawl Free Plan](https://www.firecrawl.dev/pricing)** | Free credits: 1,000 credits recurring · no card, Nov 2026 | No | Terms checked (`2026-11-15`) | [Details](https://aiymao.com/products/firecrawl-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Formaloo](https://www.formaloo.com/pricing)** | Free costs $0 with unlimited forms and submissions plus 100 portal seats. | No | Terms checked (`2026-12-03`) | [Details](https://aiymao.com/products/formaloo-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Fulcra](https://fulcradynamics.com/)** | Get 5 GB of shared storage and 7 days of insights for $0, with shared context and messaging for AI agent… | No | Terms checked (`2026-12-02`) | [Details](https://aiymao.com/products/fulcra-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
+| **[Get MCP Ads](https://getmcpads.com/pricing)** | Free is $0 a month with 200 requests and one read-only ad account. | No | Terms checked (`2026-12-03`) | [Details](https://aiymao.com/products/get-mcp-ads-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[GetXAPI](https://www.getxapi.com/twitter-free-api)** | $0.10 free credits at signup with no credit card (~100 API calls or ~2,000 tweets at $0.001/call); pay-a… | No | Terms checked (`2026-11-26`) | [Details](https://aiymao.com/products/getxapi-free-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[GoLogin Cloud Browser](https://gologin.com/cloud-browser/)** | The free tier includes 3 runs of up to 15 minutes on 1 parallel session, with no card. | No | Terms checked (`2026-12-02`) | [Details](https://aiymao.com/products/gologin-cloud-browser-free/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Gonka Broker Free Monthly Tier](https://gonkabroker.com/free-llm-api/)** | 1M+ free tokens every month across catalog open models · no card | No | Terms checked (`2026-11-30`) | [Details](https://aiymao.com/products/gonka-broker-free-tier/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
