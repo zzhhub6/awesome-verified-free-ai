@@ -30,6 +30,32 @@
     "has_setup_steps": false
   },
   {
+    "slug": "aeo-bob-free-check",
+    "name": "AEO Bob",
+    "name_zh": "AEO Bob",
+    "provider": "AEO Bob",
+    "section": "infra",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "research"
+    ],
+    "audiences": [
+      "general"
+    ],
+    "benefit_en": "Free to use with no card.",
+    "benefit_zh": "免费使用，无需信用卡。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "unknown",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://ceobob.com/",
+    "details_url_en": "https://aiymao.com/products/aeo-bob-free-check/",
+    "details_url_zh": "https://aiymao.com/zh/products/aeo-bob-free-check/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "aeo-copilot-free-plan",
     "name": "AEO Copilot",
     "name_zh": "AEO Copilot",
@@ -1193,6 +1219,33 @@
     "official_url": "https://www.betterclaw.io/free-plan",
     "details_url_en": "https://aiymao.com/products/betterclaw-free-credits/",
     "details_url_zh": "https://aiymao.com/zh/products/betterclaw-free-credits/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "biviu-free-credits",
+    "name": "Biviu",
+    "name_zh": "Biviu",
+    "provider": "Biviu",
+    "section": "infra",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "research",
+      "chat"
+    ],
+    "audiences": [
+      "general"
+    ],
+    "benefit_en": "500 free credits a month with no card.",
+    "benefit_zh": "每月 500 个免费 credits，无需信用卡。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "monthly",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://biviu.com/pricing",
+    "details_url_en": "https://aiymao.com/products/biviu-free-credits/",
+    "details_url_zh": "https://aiymao.com/zh/products/biviu-free-credits/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -3805,6 +3858,32 @@
     "official_url": "https://www.getxapi.com/twitter-free-api",
     "details_url_en": "https://aiymao.com/products/getxapi-free-credits/",
     "details_url_zh": "https://aiymao.com/zh/products/getxapi-free-credits/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "gistbrief-free-credits",
+    "name": "GistBrief",
+    "name_zh": "GistBrief",
+    "provider": "GistBrief",
+    "section": "infra",
+    "plan_type": "free_credits",
+    "use_cases": [
+      "research"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "20 free credits with no card.",
+    "benefit_zh": "注册送 20 个免费 credits，无需信用卡。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "one_time",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://gistbrief.com/",
+    "details_url_en": "https://aiymao.com/products/gistbrief-free-credits/",
+    "details_url_zh": "https://aiymao.com/zh/products/gistbrief-free-credits/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -6893,6 +6972,32 @@
     "official_url": "https://open-design.ai/",
     "details_url_en": "https://aiymao.com/products/open-design-free-credits/",
     "details_url_zh": "https://aiymao.com/zh/products/open-design-free-credits/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "openmail-free-plan",
+    "name": "OpenMail",
+    "name_zh": "OpenMail",
+    "provider": "OpenMail",
+    "section": "llm_api",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "api"
+    ],
+    "audiences": [
+      "developers"
+    ],
+    "benefit_en": "Free is forever with 3 inboxes and 3,000 emails a month.",
+    "benefit_zh": "Free 永久免费，含 3 个收件箱与 3,000 封/月。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "monthly",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://openmail.to/pricing",
+    "details_url_en": "https://aiymao.com/products/openmail-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/openmail-free-plan/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -15801,6 +15906,32 @@
     "official_url": "https://bardeen.ai/pricing",
     "details_url_en": "https://aiymao.com/products/bardeen-deal-2026/",
     "details_url_zh": "https://aiymao.com/zh/products/bardeen-deal-2026/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "barefilm-free-credits",
+    "name": "BareFilm",
+    "name_zh": "BareFilm",
+    "provider": "BareFilm",
+    "section": "creative",
+    "plan_type": "free_credits",
+    "use_cases": [
+      "image"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "20 free credits to try the AI photo workflow.",
+    "benefit_zh": "20 个免费 credits，可试 AI 照片工作流。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "one_time",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://barefilm.com/pricing",
+    "details_url_en": "https://aiymao.com/products/barefilm-free-credits/",
+    "details_url_zh": "https://aiymao.com/zh/products/barefilm-free-credits/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -24932,6 +25063,32 @@
     "official_url": "https://www.morphstudio.com/pricing",
     "details_url_en": "https://aiymao.com/products/morph-studio-free-ai-video/",
     "details_url_zh": "https://aiymao.com/zh/products/morph-studio-free-ai-video/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "movireva-free-runs",
+    "name": "Movireva",
+    "name_zh": "Movireva",
+    "provider": "Movireva",
+    "section": "creative",
+    "plan_type": "free_credits",
+    "use_cases": [
+      "image"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "Up to five free runs a day via check-in.",
+    "benefit_zh": "每日签到最多 5 次免费生成。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "daily",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://movireva.com/",
+    "details_url_en": "https://aiymao.com/products/movireva-free-runs/",
+    "details_url_zh": "https://aiymao.com/zh/products/movireva-free-runs/",
     "models_count": 0,
     "has_setup_steps": false
   },

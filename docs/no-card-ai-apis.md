@@ -1,4 +1,4 @@
-# Free AI & LLM APIs Without a Credit Card (107 Verified)
+# Free AI & LLM APIs Without a Credit Card (108 Verified)
 
 > Back to **[Main README](../README.md)** · **[简体中文](../README_zh.md)** · Full interactive guide: **[Free AI API Credits & Tiers Without a Credit Card (aiymao.com)](https://aiymao.com/guides/free-ai-api-credits-no-card/)** ([中文指南](https://aiymao.com/zh/guides/free-ai-api-credits-no-card/))
 
@@ -64,6 +64,7 @@ Every API provider listed below has been checked against its official documentat
 | **[Noveum](https://noveum.ai/pricing)** | Noveum offers a 30-day free trial on its official pricing page with no credit card required. | No | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/products/noveum-free-trial/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[NVIDIA NIM](https://developer.nvidia.com/nim)** | Free NVIDIA Developer Program membership unlocks hosted NIM API prototyping (1,000–5,000 trial credits p… | No | Terms checked (`2026-11-22`) | [Details](https://aiymao.com/products/nvidia-nim-free-inference/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[OMOPHub Free Plan](https://omophub.com/pricing)** | Free tier: 3,000 requests recurring · no card, Nov 2026 | No | Terms checked (`2026-11-15`) | [Details](https://aiymao.com/products/omophub-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
+| **[OpenMail](https://openmail.to/pricing)** | Free is forever with 3 inboxes and 3,000 emails a month. | No | Terms checked (`2026-12-03`) | [Details](https://aiymao.com/products/openmail-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[OrcaRouter](https://www.orcarouter.ai/offers)** | OrcaRouter offers 5 always-free ($0/token) models: hy4-preview-free at 50 RPM / 250 req/day, and 4 other… | No | Terms checked (`2026-11-22`) | [Details](https://aiymao.com/products/orcarouter-free-models/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[OutlierKit](https://outlierkit.com/)** | OutlierKit offers 30 credits to start free with no channel connection or card, plus an MCP server with 1… | No | Terms checked (`2026-12-03`) | [Details](https://aiymao.com/products/outlierkit-free-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Pinecone](https://www.pinecone.io/pricing/)** | Pinecone Starter ($0/mo) includes 2 GB serverless storage (up to 5 indexes, AWS us-east-1 only), 1M read… | No | Terms checked (`2026-11-22`) | [Details](https://aiymao.com/products/pinecone-starter-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
