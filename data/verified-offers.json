@@ -4558,6 +4558,32 @@
     "has_setup_steps": false
   },
   {
+    "slug": "imagetovideo-free-credits",
+    "name": "Image to Video",
+    "name_zh": "Image to Video",
+    "provider": "Image to Video",
+    "section": "creative",
+    "plan_type": "free_credits",
+    "use_cases": [
+      "video"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "Free starter credits with no card.",
+    "benefit_zh": "新账号起始 credits，无需信用卡。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "one_time",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://imagetovideo.io/",
+    "details_url_en": "https://aiymao.com/products/imagetovideo-free-credits/",
+    "details_url_zh": "https://aiymao.com/zh/products/imagetovideo-free-credits/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "image2img-free-daily-image",
     "name": "Image2Img Free Daily Image",
     "name_zh": "Image2Img Free Daily Image",
@@ -16075,6 +16101,32 @@
     "has_setup_steps": false
   },
   {
+    "slug": "bridge-free-plan",
+    "name": "Bridge",
+    "name_zh": "Bridge",
+    "provider": "Bridge",
+    "section": "infra",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "chat"
+    ],
+    "audiences": [
+      "general"
+    ],
+    "benefit_en": "Free includes AI notetaking and cloud recording.",
+    "benefit_zh": "免费方案含 AI 会议记录与云录制。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "unknown",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://meetonbridge.com/",
+    "details_url_en": "https://aiymao.com/products/bridge-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/bridge-free-plan/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "brilliant-black-friday-2026",
     "name": "Brilliant",
     "name_zh": "Brilliant",
@@ -18815,6 +18867,32 @@
     "official_url": "https://ekhos.ai/pricing",
     "details_url_en": "https://aiymao.com/products/ekhos-free-plan/",
     "details_url_zh": "https://aiymao.com/zh/products/ekhos-free-plan/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "ekline-free-credits",
+    "name": "EkLine",
+    "name_zh": "EkLine",
+    "provider": "EkLine",
+    "section": "infra",
+    "plan_type": "free_credits",
+    "use_cases": [
+      "research"
+    ],
+    "audiences": [
+      "developers"
+    ],
+    "benefit_en": "A free report plus $20 in credits.",
+    "benefit_zh": "免费报告 + 20 美元 credits。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "one_time",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://ekline.io/pricing",
+    "details_url_en": "https://aiymao.com/products/ekline-free-credits/",
+    "details_url_zh": "https://aiymao.com/zh/products/ekline-free-credits/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -22761,6 +22839,33 @@
     "official_url": "https://lambda.ai/research",
     "details_url_en": "https://aiymao.com/products/lambda-research-grant/",
     "details_url_zh": "https://aiymao.com/zh/products/lambda-research-grant/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "landbase-free-credits",
+    "name": "Landbase",
+    "name_zh": "Landbase",
+    "provider": "Landbase",
+    "section": "llm_api",
+    "plan_type": "free_credits",
+    "use_cases": [
+      "api",
+      "research"
+    ],
+    "audiences": [
+      "developers"
+    ],
+    "benefit_en": "1,000 free credits for AI agent data.",
+    "benefit_zh": "1,000 个免费 credits，用于 AI agent 数据查询。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "one_time",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://landbase.ai/pricing",
+    "details_url_en": "https://aiymao.com/products/landbase-free-credits/",
+    "details_url_zh": "https://aiymao.com/zh/products/landbase-free-credits/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -27515,6 +27620,32 @@
     "has_setup_steps": false
   },
   {
+    "slug": "ridian-free-plan",
+    "name": "Ridian",
+    "name_zh": "Ridian",
+    "provider": "Ridian",
+    "section": "infra",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "chat"
+    ],
+    "audiences": [
+      "general"
+    ],
+    "benefit_en": "Free is always free with unlimited bookings.",
+    "benefit_zh": "Free 永久免费，含不限活动类型与预约。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "unknown",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://getridian.com/pricing/",
+    "details_url_en": "https://aiymao.com/products/ridian-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/ridian-free-plan/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "rightnow-ai-startup-credits",
     "name": "RightNow AI",
     "name_zh": "RightNow AI",
@@ -29696,6 +29827,32 @@
     "has_setup_steps": false
   },
   {
+    "slug": "tday-free-plan",
+    "name": "tday",
+    "name_zh": "tday",
+    "provider": "tday",
+    "section": "creative",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "video"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "Free allows five saved demos.",
+    "benefit_zh": "Free 方案含 5 个保存的演示。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "unknown",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://docs.tday.com/",
+    "details_url_en": "https://aiymao.com/products/tday-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/tday-free-plan/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "tella-free-trial",
     "name": "Tella",
     "name_zh": "Tella",
@@ -31831,6 +31988,32 @@
     "official_url": "https://wisprflow.ai/pricing",
     "details_url_en": "https://aiymao.com/products/wispr-flow-free-plan/",
     "details_url_zh": "https://aiymao.com/zh/products/wispr-flow-free-plan/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "wizstar-r1-free-credits",
+    "name": "Wizstar R1",
+    "name_zh": "Wizstar R1",
+    "provider": "Wizstar R1",
+    "section": "creative",
+    "plan_type": "free_credits",
+    "use_cases": [
+      "video"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "20 free credits to try the AI video agent.",
+    "benefit_zh": "20 个免费 credits，可试 AI 视频 agent。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "one_time",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://wizstar.com/",
+    "details_url_en": "https://aiymao.com/products/wizstar-r1-free-credits/",
+    "details_url_zh": "https://aiymao.com/zh/products/wizstar-r1-free-credits/",
     "models_count": 0,
     "has_setup_steps": false
   },
