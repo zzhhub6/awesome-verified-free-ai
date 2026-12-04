@@ -16299,34 +16299,6 @@
     "has_setup_steps": false
   },
   {
-    "slug": "boris-fx-black-friday-2026",
-    "name": "Boris FX",
-    "name_zh": "Boris FX",
-    "provider": "Boris FX",
-    "section": "creative",
-    "plan_type": "paid_discount",
-    "use_cases": [
-      "image",
-      "video"
-    ],
-    "audiences": [
-      "creators",
-      "teams"
-    ],
-    "benefit_en": "25% off Silhouette 2027 (with AI rotoscoping, video inpainting ML, and Runway Nodes) and the entire Boris FX family, auto-applied at checkout (regular Silhouette starts at $545/yr or $103/mo).",
-    "benefit_zh": "Silhouette 2027（含 Body/Roto/Matte/Video Inpaint ML 及 Runway Nodes）及 Boris FX 全线产品减 25%，结账自动应用；Silhouette 常规订阅 $545/年起或 $103/月起。",
-    "card_required": "unknown",
-    "payment_required": "yes",
-    "reset_bucket": "one_time",
-    "verification": "official_checked",
-    "checked_at": "2026-11-26",
-    "official_url": "https://blog.borisfx.com/press/silhouette-2027-expands-ai-rotoscoping-object-removal-and-3d-compositing",
-    "details_url_en": "https://aiymao.com/products/boris-fx-black-friday-2026/",
-    "details_url_zh": "https://aiymao.com/zh/products/boris-fx-black-friday-2026/",
-    "models_count": 0,
-    "has_setup_steps": false
-  },
-  {
     "slug": "botpress-free-plan",
     "name": "Botpress",
     "name_zh": "Botpress",
@@ -17067,6 +17039,31 @@
     "details_url_en": "https://aiymao.com/products/chatgpt-nonprofit-grant/",
     "details_url_zh": "https://aiymao.com/zh/products/chatgpt-nonprofit-grant/",
     "models_count": 2,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "openai-chatgpt-enterprise-california-government",
+    "name": "ChatGPT Enterprise",
+    "name_zh": "ChatGPT Enterprise",
+    "provider": "OpenAI",
+    "section": "infra",
+    "plan_type": "paid_discount",
+    "use_cases": [
+      "chat",
+      "research"
+    ],
+    "audiences": [],
+    "benefit_en": "Eligible California state and local government agencies can use ChatGPT Enterprise with no monthly per-user platform fee, 50% off usage, and no minimum seat count or spending commitment.",
+    "benefit_zh": "符合条件的加州州与地方政府机构使用 ChatGPT Enterprise 时，每用户免月度平台费，用量费用享 5 折，且无最低席位或最低消费承诺。",
+    "card_required": "unknown",
+    "payment_required": "yes",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-05",
+    "official_url": "https://openai.com/index/expanding-ai-access-california-government/",
+    "details_url_en": "https://aiymao.com/products/openai-chatgpt-enterprise-california-government/",
+    "details_url_zh": "https://aiymao.com/zh/products/openai-chatgpt-enterprise-california-government/",
+    "models_count": 0,
     "has_setup_steps": false
   },
   {
@@ -19956,36 +19953,6 @@
     "has_setup_steps": false
   },
   {
-    "slug": "flowith-black-friday-2026",
-    "name": "Flowith",
-    "name_zh": "Flowith",
-    "provider": "Flowith",
-    "section": "coding",
-    "plan_type": "paid_discount",
-    "use_cases": [
-      "coding",
-      "chat",
-      "image",
-      "video"
-    ],
-    "audiences": [
-      "creators",
-      "developers"
-    ],
-    "benefit_en": "Limited-time Infinite Black Pass offers cloud Claude Code, OpenAI Codex, and 60+ multimodal models on one canvas at up to 80% off (EN page) to 90% off (ZH page) compared to official API pricing.",
-    "benefit_zh": "Flowith 3.0 活动期内推出 Infinite 套餐 Black Pass 限时价，在画布中调用云端 Claude Code、OpenAI Codex 及 60+ 文本/图像/视频/音频模型，官网标注指定用量较官方 API 价最高立省 80%（英文页）至 90%（中文页）。",
-    "card_required": "unknown",
-    "payment_required": "yes",
-    "reset_bucket": "monthly",
-    "verification": "official_checked",
-    "checked_at": "2026-11-28",
-    "official_url": "https://flowith.io/",
-    "details_url_en": "https://aiymao.com/products/flowith-black-friday-2026/",
-    "details_url_zh": "https://aiymao.com/zh/products/flowith-black-friday-2026/",
-    "models_count": 2,
-    "has_setup_steps": false
-  },
-  {
     "slug": "flutterflow-free-plan",
     "name": "FlutterFlow",
     "name_zh": "FlutterFlow",
@@ -20007,34 +19974,6 @@
     "details_url_en": "https://aiymao.com/products/flutterflow-free-plan/",
     "details_url_zh": "https://aiymao.com/zh/products/flutterflow-free-plan/",
     "models_count": 0,
-    "has_setup_steps": false
-  },
-  {
-    "slug": "flux1-ai-black-friday-2026",
-    "name": "Flux1.ai",
-    "name_zh": "Flux1.ai",
-    "provider": "Flux1.ai",
-    "section": "creative",
-    "plan_type": "paid_discount",
-    "use_cases": [
-      "image",
-      "video"
-    ],
-    "audiences": [
-      "creators",
-      "general"
-    ],
-    "benefit_en": "Up to 65% off annual plans (starting at $11.90/mo billed yearly vs. $16.90/mo monthly for 300 credits/mo), plus 10 free sign-up credits (FLUX.2 Pro uses 6 credits/image).",
-    "benefit_zh": "黑五年付最高减 65%（起步档年付折合 $11.90/月，对比月付 $16.90/月，含 300 积分/月）；新用户注册即送 10 免费积分（FLUX.2 Pro 生成单图耗 6 积分）。",
-    "card_required": "unknown",
-    "payment_required": "yes",
-    "reset_bucket": "monthly",
-    "verification": "official_checked",
-    "checked_at": "2026-11-26",
-    "official_url": "https://flux1.ai/",
-    "details_url_en": "https://aiymao.com/products/flux1-ai-black-friday-2026/",
-    "details_url_zh": "https://aiymao.com/zh/products/flux1-ai-black-friday-2026/",
-    "models_count": 2,
     "has_setup_steps": false
   },
   {
@@ -20275,6 +20214,30 @@
     "has_setup_steps": false
   },
   {
+    "slug": "freeaigenerator-30-trial-credits",
+    "name": "FreeAIGenerator.ai",
+    "name_zh": "FreeAIGenerator.ai",
+    "provider": "FreeAIGenerator.ai",
+    "section": "creative",
+    "plan_type": "free_credits",
+    "use_cases": [
+      "image"
+    ],
+    "audiences": [],
+    "benefit_en": "Eligible verified accounts receive 30 one-time trial credits; image generation costs 2 credits per output, covering up to 15 images, and credits expire 7 days after registration.",
+    "benefit_zh": "符合条件的已验证账号可一次性获得 30 个试用积分；图像生成每次输出 2 积分，最多 15 张，注册后 7 天过期。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-05",
+    "official_url": "https://freeaigenerator.ai/pricing/",
+    "details_url_en": "https://aiymao.com/products/freeaigenerator-30-trial-credits/",
+    "details_url_zh": "https://aiymao.com/zh/products/freeaigenerator-30-trial-credits/",
+    "models_count": 2,
+    "has_setup_steps": false
+  },
+  {
     "slug": "freevideo-ai-free-ai-video",
     "name": "FreeVideo AI",
     "name_zh": "FreeVideo AI",
@@ -20453,33 +20416,6 @@
     "details_url_en": "https://aiymao.com/products/genei-deal-2026/",
     "details_url_zh": "https://aiymao.com/zh/products/genei-deal-2026/",
     "models_count": 0,
-    "has_setup_steps": false
-  },
-  {
-    "slug": "gensong-black-friday-2026",
-    "name": "GenSong",
-    "name_zh": "GenSong",
-    "provider": "GenSong",
-    "section": "voice",
-    "plan_type": "paid_discount",
-    "use_cases": [
-      "voice"
-    ],
-    "audiences": [
-      "creators",
-      "general"
-    ],
-    "benefit_en": "Max first year $124.80 (12,000 credits delivered day one) and Ultra first year $208.80 (24,000 credits delivered day one), up to 65% off; monthly plans excluded.",
-    "benefit_zh": "Max 首年 $124.80（首日发放 12,000 积分）、Ultra 首年 $208.80（首日发放 24,000 积分），最高较常规价省 65%；月付不参与。",
-    "card_required": "unknown",
-    "payment_required": "yes",
-    "reset_bucket": "one_time",
-    "verification": "official_checked",
-    "checked_at": "2026-11-26",
-    "official_url": "https://gensong.ai/black-friday",
-    "details_url_en": "https://aiymao.com/products/gensong-black-friday-2026/",
-    "details_url_zh": "https://aiymao.com/zh/products/gensong-black-friday-2026/",
-    "models_count": 1,
     "has_setup_steps": false
   },
   {
@@ -23147,34 +23083,6 @@
     "details_url_en": "https://aiymao.com/products/kveeky-black-friday-2026/",
     "details_url_zh": "https://aiymao.com/zh/products/kveeky-black-friday-2026/",
     "models_count": 0,
-    "has_setup_steps": false
-  },
-  {
-    "slug": "lalal-ai-black-friday-2026",
-    "name": "LALAL.AI Black Friday 2026",
-    "name_zh": "LALAL.AI 黑五活动",
-    "provider": "LALAL.AI",
-    "section": "voice",
-    "plan_type": "paid_discount",
-    "use_cases": [
-      "voice",
-      "api"
-    ],
-    "audiences": [
-      "creators",
-      "developers"
-    ],
-    "benefit_en": "Save 40% on Annual PRO year one ($108) and 3,000/5,000-minute Fast Queue packs through December 4, 2026.",
-    "benefit_zh": "至 2026 年 12 月 4 日前购买 LALAL.AI 年付 PRO 首年享 6 折（$108），3,000/5,000 分钟包同享 6 折。",
-    "card_required": "unknown",
-    "payment_required": "yes",
-    "reset_bucket": "monthly",
-    "verification": "official_checked",
-    "checked_at": "2026-11-25",
-    "official_url": "https://www.lalal.ai/blog/black-friday-sale-2026/",
-    "details_url_en": "https://aiymao.com/products/lalal-ai-black-friday-2026/",
-    "details_url_zh": "https://aiymao.com/zh/products/lalal-ai-black-friday-2026/",
-    "models_count": 1,
     "has_setup_steps": false
   },
   {
@@ -26769,6 +26677,31 @@
     "has_setup_steps": false
   },
   {
+    "slug": "poseloop-15-free-credits",
+    "name": "PoseLoop",
+    "name_zh": "PoseLoop",
+    "provider": "PoseLoop",
+    "section": "creative",
+    "plan_type": "free_credits",
+    "use_cases": [
+      "image",
+      "video"
+    ],
+    "audiences": [],
+    "benefit_en": "New accounts receive 15 credits valid for 90 days, usable for images.",
+    "benefit_zh": "新账号获赠 15 个积分，90 天内可用于图片。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-05",
+    "official_url": "https://poseloop.app/",
+    "details_url_en": "https://aiymao.com/products/poseloop-15-free-credits/",
+    "details_url_zh": "https://aiymao.com/zh/products/poseloop-15-free-credits/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "postgrowly-free-plan",
     "name": "PostGrowly",
     "name_zh": "PostGrowly",
@@ -27141,34 +27074,6 @@
     "official_url": "https://prores.ai/",
     "details_url_en": "https://aiymao.com/products/prores-ai-lifetime-deal/",
     "details_url_zh": "https://aiymao.com/zh/products/prores-ai-lifetime-deal/",
-    "models_count": 0,
-    "has_setup_steps": false
-  },
-  {
-    "slug": "prowritingaid-black-friday-2026",
-    "name": "ProWritingAid",
-    "name_zh": "ProWritingAid",
-    "provider": "ProWritingAid",
-    "section": "infra",
-    "plan_type": "paid_discount",
-    "use_cases": [
-      "research",
-      "chat"
-    ],
-    "audiences": [
-      "creators",
-      "general"
-    ],
-    "benefit_en": "50% off Premium and Premium Pro yearly and lifetime plans, plus a 25% Story Credits deal (exact USD prices are shown at checkout).",
-    "benefit_zh": "Premium 与 Premium Pro 年付及终身授权享 50% OFF，Story Credits 另享 25% 优惠或加赠（当前博客页未列明具体美元标价）。",
-    "card_required": "unknown",
-    "payment_required": "yes",
-    "reset_bucket": "one_time",
-    "verification": "official_checked",
-    "checked_at": "2026-11-26",
-    "official_url": "https://prowritingaid.com/black-friday-deals-for-writers",
-    "details_url_en": "https://aiymao.com/products/prowritingaid-black-friday-2026/",
-    "details_url_zh": "https://aiymao.com/zh/products/prowritingaid-black-friday-2026/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -28817,34 +28722,6 @@
     "has_setup_steps": false
   },
   {
-    "slug": "se-ranking-black-friday-2026",
-    "name": "SE Ranking",
-    "name_zh": "SE Ranking",
-    "provider": "SE Ranking",
-    "section": "startup",
-    "plan_type": "paid_discount",
-    "use_cases": [
-      "research",
-      "api"
-    ],
-    "audiences": [
-      "teams",
-      "startups"
-    ],
-    "benefit_en": "Extra 20% off on top of the standard 20% annual discount (auto-applied): Core $82.56/mo (reg. $103.20, save $247.68/yr), Growth $178.56/mo (save $535.68/yr), plus 20% off SE Visible AI or Planable add-ons.",
-    "benefit_zh": "年付在常规 20% 年付折扣基础上再减 20%（结账自动减免）：Core $82.56/月（原 $103.20，年省 $247.68）、Growth $178.56/月（年省 $535.68），加购 SE Visible AI 可见度平台或 Planable 同享 20% OFF。",
-    "card_required": "unknown",
-    "payment_required": "yes",
-    "reset_bucket": "one_time",
-    "verification": "official_checked",
-    "checked_at": "2026-11-26",
-    "official_url": "https://seranking.com/black-friday.html",
-    "details_url_en": "https://aiymao.com/products/se-ranking-black-friday-2026/",
-    "details_url_zh": "https://aiymao.com/zh/products/se-ranking-black-friday-2026/",
-    "models_count": 0,
-    "has_setup_steps": false
-  },
-  {
     "slug": "sea-imagine-free-image-to-video",
     "name": "Sea Imagine AI",
     "name_zh": "Sea Imagine AI",
@@ -29443,34 +29320,6 @@
     "official_url": "https://snappyit.ai/pricing",
     "details_url_en": "https://aiymao.com/products/snappyit-free-credits/",
     "details_url_zh": "https://aiymao.com/zh/products/snappyit-free-credits/",
-    "models_count": 0,
-    "has_setup_steps": false
-  },
-  {
-    "slug": "snov-io-black-friday-2026",
-    "name": "Snov.io",
-    "name_zh": "Snov.io",
-    "provider": "Snov.io",
-    "section": "startup",
-    "plan_type": "paid_discount",
-    "use_cases": [
-      "research",
-      "chat"
-    ],
-    "audiences": [
-      "teams",
-      "startups"
-    ],
-    "benefit_en": "50% off all annual plans with code BLACKFRIDAY: Starter $234/yr (reg. $468), Pro S $594/yr (reg. $1,188), Pro M $1,134/yr, Pro L $2,214/yr, Ultra $4,428/yr; 10% off 3-month plans with BLACKFRIDAY10.",
-    "benefit_zh": "年付全线用码 BLACKFRIDAY 减 50%：Starter $234/年（原 $468）、Pro S $594/年（原 $1,188）、Pro M $1,134/年、Pro L $2,214/年、Ultra $4,428/年；3 个月付用码 BLACKFRIDAY10 减 10%。",
-    "card_required": "unknown",
-    "payment_required": "yes",
-    "reset_bucket": "ongoing",
-    "verification": "official_checked",
-    "checked_at": "2026-11-26",
-    "official_url": "https://snov.io/black-friday",
-    "details_url_en": "https://aiymao.com/products/snov-io-black-friday-2026/",
-    "details_url_zh": "https://aiymao.com/zh/products/snov-io-black-friday-2026/",
     "models_count": 0,
     "has_setup_steps": false
   },

@@ -1,4 +1,4 @@
-# Free AI Coding Tools, IDEs, CLI Agents & Cloud Sandboxes (331 Verified)
+# Free AI Coding Tools, IDEs, CLI Agents & Cloud Sandboxes (330 Verified)
 
 > Back to **[Main README](../README.md)** · **[简体中文](../README_zh.md)** · Full comparison guide: **[Free AI Coding Tools, IDEs & Cloud Sandboxes (aiymao.com)](https://aiymao.com/guides/free-ai-coding-tools-ides-guide/)** ([中文指南](https://aiymao.com/zh/guides/free-ai-coding-tools-ides-guide/))
 
@@ -244,7 +244,6 @@ Verified free tiers across AI code editors, VS Code / JetBrains extensions, term
 | **[Durable](https://durable.co/pricing)** | Durable offers a Free plan alongside 15% off annual billing savings on its official pricing page. | Check console | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/products/durable-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Ellipsis](https://www.ellipsis.dev/pricing)** | Ellipsis offers 10% off as listed on its official pricing page. | Yes | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/products/ellipsis-deal-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Excelmatic](https://excelmatic.ai/pricing)** | Excelmatic offers 17% off on annual billing as listed on its official pricing page. | Yes | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/products/excelmatic-deal-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
-| **[Flowith](https://flowith.io/)** | Limited-time Infinite Black Pass offers cloud Claude Code, OpenAI Codex, and 60+ multimodal models on on… | Check console | Terms checked (`2026-11-28`) | [Details](https://aiymao.com/products/flowith-black-friday-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[FlutterFlow](https://flutterflow.io/pricing)** | Save 25% when billed yearly. | Check console | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/products/flutterflow-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Gadwal](https://gadwal.dev/)** | Lifetime Mac license for $9.99 one-time (increases to $29.99 after Dec 5), with one-click MCP setup for… | Check console | Terms checked (`2026-11-28`) | [Details](https://aiymao.com/products/gadwal-black-friday-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[GitHub Copilot](https://docs.github.com/en/copilot/get-started/plans)** | A limited free plan that includes up to 2,000 inline completions per month. | Check console | Terms checked (`2026-11-06`) | [Details](https://aiymao.com/products/github-copilot-free/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
