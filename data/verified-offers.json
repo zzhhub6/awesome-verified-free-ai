@@ -4968,6 +4968,33 @@
     "has_setup_steps": false
   },
   {
+    "slug": "jiufeng-ai-free-credits",
+    "name": "JIUFENG AI",
+    "name_zh": "JIUFENG AI",
+    "provider": "JIUFENG AI",
+    "section": "creative",
+    "plan_type": "free_credits",
+    "use_cases": [
+      "image",
+      "video"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "New accounts get 5 free credits with no card.",
+    "benefit_zh": "新账号 5 个免费 credits，无需信用卡。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "one_time",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://jiufeng.ai/pricing",
+    "details_url_en": "https://aiymao.com/products/jiufeng-ai-free-credits/",
+    "details_url_zh": "https://aiymao.com/zh/products/jiufeng-ai-free-credits/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "jsonify-free-plan",
     "name": "Jsonify",
     "name_zh": "Jsonify",
@@ -33442,6 +33469,32 @@
     "official_url": "https://modal.com/startups#apply",
     "details_url_en": "https://aiymao.com/products/modal-startup-program/",
     "details_url_zh": "https://aiymao.com/zh/products/modal-startup-program/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "munito-ai-free-tier",
+    "name": "Munito AI",
+    "name_zh": "Munito AI",
+    "provider": "Munito AI",
+    "section": "llm_api",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "api"
+    ],
+    "audiences": [
+      "developers"
+    ],
+    "benefit_en": "Free is $0 and runs on spare capacity.",
+    "benefit_zh": "Free 档 $0，使用闲置算力调用开源模型 API。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "unknown",
+    "verification": "official_tier_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://munito.ai/pricing",
+    "details_url_en": "https://aiymao.com/products/munito-ai-free-tier/",
+    "details_url_zh": "https://aiymao.com/zh/products/munito-ai-free-tier/",
     "models_count": 0,
     "has_setup_steps": false
   },

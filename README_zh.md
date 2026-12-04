@@ -2,13 +2,13 @@
 
 > **[English (README.md)](./README.md)** | **简体中文** · 在线多维筛选与实时目录：**[aiymao.com/zh/](https://aiymao.com/zh/?utm_source=github&utm_medium=referral&utm_campaign=awesome_readme_zh)**（[全部产品目录](https://aiymao.com/zh/products/?utm_source=github&utm_medium=referral&utm_campaign=awesome_readme_zh) · [条件筛选器](https://aiymao.com/zh/offers/?utm_source=github&utm_medium=referral&utm_campaign=awesome_readme_zh) · [免费 API 额度](https://aiymao.com/zh/api-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_readme_zh)）
 
-一份**只收录经官方定价页/开发者文档实测核验**的免费 AI 资源开源清单，当前涵盖 **1298 项在架免费大模型 API、AI 编程 IDE、Agent 云沙盒、学生教育包与初创扶持计划**，并附带 **[已失效 / 伪免费避坑墓碑榜（229 项）](./docs/expired-graveyard.md)**。
+一份**只收录经官方定价页/开发者文档实测核验**的免费 AI 资源开源清单，当前涵盖 **1300 项在架免费大模型 API、AI 编程 IDE、Agent 云沙盒、学生教育包与初创扶持计划**，并附带 **[已失效 / 伪免费避坑墓碑榜（229 项）](./docs/expired-graveyard.md)**。
 
 区别于市面上把“7 天绑卡自动扣费试用”、早已下线的历史活动甚至非 AI 软件混为一谈的采集站，本仓库所有条目均直接对照服务商官网原文核验：
 
-- **1163 项「官方条款已核验」**：官网定价或文档页明确载明具体免费额度、Token 数量或 RPM/RPD 速率上限。
-- **135 项「官方套餐已确认」**：已确认存在官方免费档或学生/创业计划，具体额度由控制台动态分配。
-- **526 项明确免绑卡**：确认注册与开通免费层无需绑定信用卡。
+- **1164 项「官方条款已核验」**：官网定价或文档页明确载明具体免费额度、Token 数量或 RPM/RPD 速率上限。
+- **136 项「官方套餐已确认」**：已确认存在官方免费档或学生/创业计划，具体额度由控制台动态分配。
+- **527 项明确免绑卡**：确认注册与开通免费层无需绑定信用卡。
 - **零商业推广排名**：按免卡优先、核验等级与名称排序，无任何付费排位。
 
 ---
@@ -63,10 +63,10 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 
 ## 目录导航
 
-- [大模型与多模态推理 API](#llm-api) (203)
+- [大模型与多模态推理 API](#llm-api) (204)
 - [AI 编程 IDE、CLI 智能体与云端沙盒](#coding) (224)
 - [AI 搜索、网页抓取、向量数据库与评测设施](#infra) (234)
-- [AI 图像、视频与视觉创作工具](#creative) (292)
+- [AI 图像、视频与视觉创作工具](#creative) (293)
 - [AI 语音合成（TTS）、转写（ASR）与音频工具](#voice) (108)
 - [学生与高校教师免费 AI 及开发者权益](#student) (67)
 - [初创企业 AI 与云算力扶持计划](#startup) (170)
@@ -278,6 +278,7 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 | **[DGrid AI](https://docs.dgrid.ai/ai-gateway/free-models-router)** | 通过 `dgridai/free` 免费调用兼容 OpenAI 的聊天补全 API，由 DGrid 自动选择可用模型。 | 见官网 | 套餐已确认 (`2026-11-29`) | [详情与步骤](https://aiymao.com/zh/products/dgrid-free-api-models/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[KRAFTON Raon-1 mini Free Preview](https://raon-mini.krafton.ai/en)** | 免费套餐（已核验官方条款） | 见官网 | 套餐已确认 (`2026-11-30`) | [详情与步骤](https://aiymao.com/zh/products/krafton-raon-1-mini-free-preview/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[Lyzr Agent Studio](https://www.lyzr.ai/pricing/)** | 在 Architect 与 Agent Studio 中构建和测试 Agent 永久免费、无时间限制。 | 见官网 | 套餐已确认 (`2026-12-02`) | [详情与步骤](https://aiymao.com/zh/products/lyzr-free-agent-builder/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
+| **[Munito AI](https://munito.ai/pricing)** | Free 档 $0，使用闲置算力调用开源模型 API。 | 见官网 | 套餐已确认 (`2026-12-03`) | [详情与步骤](https://aiymao.com/zh/products/munito-ai-free-tier/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[Nous Portal](https://portal.nousresearch.com/)** | 提供开源模型免费推理选项与 Hermes Agent 工具网关接入支持。 | 见官网 | 套餐已确认 (`2026-11-16`) | [详情与步骤](https://aiymao.com/zh/products/nous-portal-free/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[Octoparse AI](https://www.octoparse.ai/)** | 免费轻量 RPA 工具，核心功能永久免费，AI 自动搭建工作流。 | 见官网 | 套餐已确认 (`2026-12-03`) | [详情与步骤](https://aiymao.com/zh/products/octoparse-ai-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[Thunderbit](https://thunderbit.com/)** | 提供免费额度，AI 生成抓取器并导出到表格。 | 见官网 | 套餐已确认 (`2026-12-03`) | [详情与步骤](https://aiymao.com/zh/products/thunderbit-free-tier/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
@@ -783,6 +784,7 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 | **[Image2Img Free Daily Image](https://image2img.net/)** | 免费套餐 · 1 张图像（周期发放） | 免绑卡 | 条款已核验 (`2026-11-15`) | [详情与步骤](https://aiymao.com/zh/products/image2img-free-daily-image/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[ImagineArt](https://www.imagine.art/ai-image-generator)** | 官方生图页列出每日 100 积分、免绑卡，可覆盖多个模型。 | 免绑卡 | 条款已核验 (`2026-12-02`) | [详情与步骤](https://aiymao.com/zh/products/imagineart-free-ai-image/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[Interviews.chat](https://interviews.chat/pricing)** | 送 30 credits，免绑卡 | 免绑卡 | 条款已核验 (`2026-11-29`) | [详情与步骤](https://aiymao.com/zh/products/interviews-chat-free-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
+| **[JIUFENG AI](https://jiufeng.ai/pricing)** | 新账号 5 个免费 credits，无需信用卡。 | 免绑卡 | 条款已核验 (`2026-12-03`) | [详情与步骤](https://aiymao.com/zh/products/jiufeng-ai-free-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[Krea AI](https://www.krea.ai/pricing)** | $0/月 Free 套餐包含每日 100 compute units，支持 Krea 3 与实时创作基础体验，无需绑卡。 | 免绑卡 | 条款已核验 (`2026-11-21`) | [详情与步骤](https://aiymao.com/zh/products/krea-ai-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[KreatorFlow](https://kreatorflow.ai/free-ai-image-generator)** | 注册赠 10 积分，绑定 Discord 另领 100 积分，免绑卡。Seedream 4.5 示例为每张 2 积分，注册赠送约够 5 张。 | 免绑卡 | 条款已核验 (`2026-12-02`) | [详情与步骤](https://aiymao.com/zh/products/kreatorflow-free-ai-image/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[Leonardo.Ai](https://leonardo.ai/pricing)** | Leonardo.Ai 免费方案（$0/月）每日刷新 150 枚 Fast Tokens，默认采用 Auto Only 模型调度、基础画质、公开生成作品及 1 个个人收藏夹。 | 免绑卡 | 条款已核验 (`2026-11-22`) | [详情与步骤](https://aiymao.com/zh/products/leonardo-ai-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
