@@ -2,13 +2,13 @@
 
 > **[English (README.md)](./README.md)** | **简体中文** · 在线多维筛选与实时目录：**[aiymao.com/zh/](https://aiymao.com/zh/?utm_source=github&utm_medium=referral&utm_campaign=awesome_readme_zh)**（[全部产品目录](https://aiymao.com/zh/products/?utm_source=github&utm_medium=referral&utm_campaign=awesome_readme_zh) · [条件筛选器](https://aiymao.com/zh/offers/?utm_source=github&utm_medium=referral&utm_campaign=awesome_readme_zh) · [免费 API 额度](https://aiymao.com/zh/api-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_readme_zh)）
 
-一份**只收录经官方定价页/开发者文档实测核验**的免费 AI 资源开源清单，当前涵盖 **1317 项在架免费大模型 API、AI 编程 IDE、Agent 云沙盒、学生教育包与初创扶持计划**，并附带 **[已失效 / 伪免费避坑墓碑榜（229 项）](./docs/expired-graveyard.md)**。
+一份**只收录经官方定价页/开发者文档实测核验**的免费 AI 资源开源清单，当前涵盖 **1321 项在架免费大模型 API、AI 编程 IDE、Agent 云沙盒、学生教育包与初创扶持计划**，并附带 **[已失效 / 伪免费避坑墓碑榜（229 项）](./docs/expired-graveyard.md)**。
 
 区别于市面上把“7 天绑卡自动扣费试用”、早已下线的历史活动甚至非 AI 软件混为一谈的采集站，本仓库所有条目均直接对照服务商官网原文核验：
 
-- **1180 项「官方条款已核验」**：官网定价或文档页明确载明具体免费额度、Token 数量或 RPM/RPD 速率上限。
-- **137 项「官方套餐已确认」**：已确认存在官方免费档或学生/创业计划，具体额度由控制台动态分配。
-- **533 项明确免绑卡**：确认注册与开通免费层无需绑定信用卡。
+- **1182 项「官方条款已核验」**：官网定价或文档页明确载明具体免费额度、Token 数量或 RPM/RPD 速率上限。
+- **139 项「官方套餐已确认」**：已确认存在官方免费档或学生/创业计划，具体额度由控制台动态分配。
+- **536 项明确免绑卡**：确认注册与开通免费层无需绑定信用卡。
 - **零商业推广排名**：按免卡优先、核验等级与名称排序，无任何付费排位。
 
 ---
@@ -66,7 +66,7 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 - [大模型与多模态推理 API](#llm-api) (207)
 - [AI 编程 IDE、CLI 智能体与云端沙盒](#coding) (224)
 - [AI 搜索、网页抓取、向量数据库与评测设施](#infra) (242)
-- [AI 图像、视频与视觉创作工具](#creative) (299)
+- [AI 图像、视频与视觉创作工具](#creative) (303)
 - [AI 语音合成（TTS）、转写（ASR）与音频工具](#voice) (108)
 - [学生与高校教师免费 AI 及开发者权益](#student) (67)
 - [初创企业 AI 与云算力扶持计划](#startup) (170)
@@ -833,10 +833,12 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 | **[RELTO](https://relto.app/free)** | 新账户一次性免费生成 3 张 AI 虚拟软装效果图，导出规格与付费版完全一致，无需信用卡且无试用倒计时。 | 免绑卡 | 条款已核验 (`2026-11-26`) | [详情与步骤](https://aiymao.com/zh/products/relto-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[Remix the Trend](https://remixthetrend.com/free-background-remover)** | AI 背景移除永久 0 美元，不限张数、无水印且通过 WebGPU/CPU 在本地设备运行；页眉同期展示感恩节促销，Starter 视频模板 7 折（6.99 美元，原价 9.9… | 免绑卡 | 条款已核验 (`2026-11-26`) | [详情与步骤](https://aiymao.com/zh/products/remix-the-trend-free-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[Renderforest](https://help.renderforest.com/support/solutions/articles/72000662238/)** | 免费档可用 Renderforest 自家模型生成带水印 HD 视频，免绑卡。Fast 模式的 0 积分无限生成适用于 Pro 和 Business。 | 免绑卡 | 条款已核验 (`2026-12-02`) | [详情与步骤](https://aiymao.com/zh/products/renderforest-free-ai-video/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
+| **[Retouchia](https://retouchia.com/pricing)** | 购买首个付费包前，每天 5 个免费 credits，约可生成 2 张 SparkPix 1K 图片或 1 张高级模型 1K 图片。 | 免绑卡 | 条款已核验 (`2026-12-04`) | [详情与步骤](https://aiymao.com/zh/products/retouchia-free-daily-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[Runway Free Plan](https://app.runwayml.com/)** | 赠送额度 · 125 积分 | 免绑卡 | 条款已核验 (`2026-11-15`) | [详情与步骤](https://aiymao.com/zh/products/runway-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[Scribbl](https://scribbl.co/pricing)** | 免费档每月 10 场会议（支持 Meet/Zoom/Teams） | 免绑卡 | 条款已核验 (`2026-11-29`) | [详情与步骤](https://aiymao.com/zh/products/scribbl-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[Seedream-5.io](https://seedream-5.io/)** | 新用户注册即送免费积分（无需信用卡）；付费阶梯单价优惠：Basic 7.99 美元/月（240 积分）、Pro 25.90 美元/月（1,100 积分，单积分省 29%）、Max… | 免绑卡 | 条款已核验 (`2026-11-26`) | [详情与步骤](https://aiymao.com/zh/products/seedream-5-io-free-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[Sesshu](https://sesshu.app/en/free/sites)** | 官方指南确认注册 48 积分、30 天有效且免绑卡。产品视频页确认签到每周最多 60 积分，免费积分成片下载带水印。 | 免绑卡 | 条款已核验 (`2026-12-02`) | [详情与步骤](https://aiymao.com/zh/products/sesshu-free-ai-video/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
+| **[SharkFoto](https://sharkfoto.com/pricing/)** | Free 方案 $0/月，含 10 个免费额度，可用于 AI 图像生成与编辑，并提供商业许可。 | 免绑卡 | 条款已核验 (`2026-12-04`) | [详情与步骤](https://aiymao.com/zh/products/sharkfoto-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[ShortMake](https://www.shortmake.com/ai-series-generator/pricing)** | 免费制作 1 个 AI 视频系列，无需绑卡或付款。 | 免绑卡 | 条款已核验 (`2026-12-02`) | [详情与步骤](https://aiymao.com/zh/products/shortmake-free-first-series/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[Shorts Generator AI](https://shortsgenerator.ai/)** | 新账号可用注册赠送积分生成带字幕的竖屏片段并发布到 YouTube，费用为 $0。 | 免绑卡 | 条款已核验 (`2026-12-02`) | [详情与步骤](https://aiymao.com/zh/products/shorts-generator-ai-free-clipping-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[SmartTaxReceipt](https://smarttaxreceipt.com/)** | 新用户注册免费获赠 10 页 AI 发票与报销单据提取处理额度，无需信用卡；付费 Starter 为 AED 75/月（年付 AED 899/年）。 | 免绑卡 | 条款已核验 (`2026-11-26`) | [详情与步骤](https://aiymao.com/zh/products/smarttaxreceipt-free-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
@@ -862,6 +864,7 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 | **[Adobe Firefly](https://helpx.adobe.com/creative-cloud/apps/generative-ai/generative-credits-faq.html)** | 免费 Adobe ID 可在每个月度周期获发 Firefly 生成积分（触发使用后起算，有效期 1 个月），无需订阅 Creative Cloud。 | 免绑卡 | 套餐已确认 (`2026-11-21`) | [详情与步骤](https://aiymao.com/zh/products/adobe-firefly-free-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[CapCut](https://www.capcut.com/)** | 免费在线使用 AI 视频去背景、自动字幕和英文文字转语音。 | 免绑卡 | 套餐已确认 (`2026-11-29`) | [详情与步骤](https://aiymao.com/zh/products/capcut-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[EnhanceWizard Free Browser AI](https://enhancewizard.com/)** | 免费套餐（已核验官方条款） | 免绑卡 | 套餐已确认 (`2026-11-15`) | [详情与步骤](https://aiymao.com/zh/products/enhancewizard-free-standard/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
+| **[Flaq.ai](https://flaq.ai/free-ai-video-generator/)** | 免注册、无水印地免费生成带内置音频的 AI 短视频，支持文本提示或首尾帧图像输入。 | 免绑卡 | 套餐已确认 (`2026-12-04`) | [详情与步骤](https://aiymao.com/zh/products/flaq-free-minimax-h3-video-generator/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[Google Flow Music](https://www.flowmusic.app/pricing?plan=monthly)** | 每月 0 美元，每日补充积分，最多同时运行 2 个生成任务，可生成完整歌曲和 AI 音乐视频。 | 免绑卡 | 套餐已确认 (`2026-12-02`) | [详情与步骤](https://aiymao.com/zh/products/google-flow-music-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[Hailuo AI Video Free Plan](https://hailuoai.video/create)** | 免费套餐（已核验官方条款） | 免绑卡 | 套餐已确认 (`2026-11-15`) | [详情与步骤](https://aiymao.com/zh/products/hailuo-ai-video-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[Poe](https://help.poe.com/hc/en-us/articles/19944206309524-Poe-FAQs)** | 非付费用户每 24 小时获发一次免费计算积分（Compute Points），用尽可等次日刷新或升级订阅。 | 免绑卡 | 套餐已确认 (`2026-11-21`) | [详情与步骤](https://aiymao.com/zh/products/poe-free-daily-points/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
@@ -1051,6 +1054,7 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 | **[Captions](https://captions.ai/)** | 免费下载，部分功能无需订阅；完整能力需订阅。 | 见官网 | 套餐已确认 (`2026-12-03`) | [详情与步骤](https://aiymao.com/zh/products/captions-free-app/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[CinePixel](https://cinepixel.ai/prompt-generator)** | 把图像构想扩写成提示词，免费使用，无需账号，消耗 0 积分。 | 见官网 | 套餐已确认 (`2026-11-30`) | [详情与步骤](https://aiymao.com/zh/products/cinepixel-free-ai-image-prompt-generator/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[Coralflavor](https://coralflavor.com/)** | 免费方案提供有限次对话额度（次数未公布）。 | 见官网 | 套餐已确认 (`2026-12-03`) | [详情与步骤](https://aiymao.com/zh/products/coralflavor-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
+| **[FaceBlur](https://faceblur.org/pricing)** | 在浏览器本地免费模糊照片和 Private mode 视频中的人脸，无需注册。 | 见官网 | 套餐已确认 (`2026-12-04`) | [详情与步骤](https://aiymao.com/zh/products/faceblur-free-private-mode/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[Flowstep](https://flowstep.ai/pricing)** | 每月 0 美元，提供限量设计提示、多屏设计和项目。 | 见官网 | 套餐已确认 (`2026-12-02`) | [详情与步骤](https://aiymao.com/zh/products/flowstep-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[Freebeat](https://freebeat.ai/)** | Freebeat 提供免费方案，可零成本测试 AI 音乐视频生成。 | 见官网 | 套餐已确认 (`2026-12-02`) | [详情与步骤](https://aiymao.com/zh/products/freebeat-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[Gling](https://www.gling.ai/pricing)** | Free 方案 $0，无限导出带水印视频，含有限 AI 剪辑时长。 | 见官网 | 套餐已确认 (`2026-12-03`) | [详情与步骤](https://aiymao.com/zh/products/gling-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |

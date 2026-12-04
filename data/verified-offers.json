@@ -8417,6 +8417,30 @@
     "has_setup_steps": false
   },
   {
+    "slug": "retouchia-free-daily-credits",
+    "name": "Retouchia",
+    "name_zh": "Retouchia",
+    "provider": "Retouchia",
+    "section": "creative",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "image"
+    ],
+    "audiences": [],
+    "benefit_en": "5 free credits per day until the first paid pack, enough for about 2 SparkPix 1K images or 1 premium-model 1K image.",
+    "benefit_zh": "购买首个付费包前，每天 5 个免费 credits，约可生成 2 张 SparkPix 1K 图片或 1 张高级模型 1K 图片。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-04",
+    "official_url": "https://retouchia.com/pricing",
+    "details_url_en": "https://aiymao.com/products/retouchia-free-daily-credits/",
+    "details_url_zh": "https://aiymao.com/zh/products/retouchia-free-daily-credits/",
+    "models_count": 3,
+    "has_setup_steps": false
+  },
+  {
     "slug": "rhino-voice-free-plan",
     "name": "Rhino Voice",
     "name_zh": "Rhino Voice",
@@ -9175,6 +9199,30 @@
     "official_url": "https://sesshu.app/en/free/sites",
     "details_url_en": "https://aiymao.com/products/sesshu-free-ai-video/",
     "details_url_zh": "https://aiymao.com/zh/products/sesshu-free-ai-video/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "sharkfoto-free-plan",
+    "name": "SharkFoto",
+    "name_zh": "SharkFoto",
+    "provider": "SharkFoto",
+    "section": "creative",
+    "plan_type": "free_credits",
+    "use_cases": [
+      "image"
+    ],
+    "audiences": [],
+    "benefit_en": "Free plan at $0/month with 10 free credits for AI image generation and editing, plus a commercial license.",
+    "benefit_zh": "Free 方案 $0/月，含 10 个免费额度，可用于 AI 图像生成与编辑，并提供商业许可。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-04",
+    "official_url": "https://sharkfoto.com/pricing/",
+    "details_url_en": "https://aiymao.com/products/sharkfoto-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/sharkfoto-free-plan/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -12720,6 +12768,30 @@
     "details_url_zh": "https://aiymao.com/zh/products/figma-for-education/",
     "models_count": 0,
     "has_setup_steps": true
+  },
+  {
+    "slug": "flaq-free-minimax-h3-video-generator",
+    "name": "Flaq.ai",
+    "name_zh": "Flaq.ai",
+    "provider": "Flaq.ai",
+    "section": "creative",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "video"
+    ],
+    "audiences": [],
+    "benefit_en": "Free short AI video clips with built-in audio from a text prompt or start/end frame images, with no signup and no watermark.",
+    "benefit_zh": "免注册、无水印地免费生成带内置音频的 AI 短视频，支持文本提示或首尾帧图像输入。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_tier_checked",
+    "checked_at": "2026-12-04",
+    "official_url": "https://flaq.ai/free-ai-video-generator/",
+    "details_url_en": "https://aiymao.com/products/flaq-free-minimax-h3-video-generator/",
+    "details_url_zh": "https://aiymao.com/zh/products/flaq-free-minimax-h3-video-generator/",
+    "models_count": 1,
+    "has_setup_steps": false
   },
   {
     "slug": "formulas-hq-free-plan",
@@ -33449,6 +33521,31 @@
     "official_url": "https://docs.dgrid.ai/ai-gateway/free-models-router",
     "details_url_en": "https://aiymao.com/products/dgrid-free-api-models/",
     "details_url_zh": "https://aiymao.com/zh/products/dgrid-free-api-models/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "faceblur-free-private-mode",
+    "name": "FaceBlur",
+    "name_zh": "FaceBlur",
+    "provider": "FaceBlur",
+    "section": "creative",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "image",
+      "video"
+    ],
+    "audiences": [],
+    "benefit_en": "Free local face blurring for photos and Private mode videos, with no sign-up.",
+    "benefit_zh": "在浏览器本地免费模糊照片和 Private mode 视频中的人脸，无需注册。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_tier_checked",
+    "checked_at": "2026-12-04",
+    "official_url": "https://faceblur.org/pricing",
+    "details_url_en": "https://aiymao.com/products/faceblur-free-private-mode/",
+    "details_url_zh": "https://aiymao.com/zh/products/faceblur-free-private-mode/",
     "models_count": 0,
     "has_setup_steps": false
   },
