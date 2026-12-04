@@ -1,4 +1,4 @@
-# Free AI & LLM APIs Without a Credit Card (108 Verified)
+# Free AI & LLM APIs Without a Credit Card (109 Verified)
 
 > Back to **[Main README](../README.md)** · **[简体中文](../README_zh.md)** · Full interactive guide: **[Free AI API Credits & Tiers Without a Credit Card (aiymao.com)](https://aiymao.com/guides/free-ai-api-credits-no-card/)** ([中文指南](https://aiymao.com/zh/guides/free-ai-api-credits-no-card/))
 
@@ -100,6 +100,7 @@ Every API provider listed below has been checked against its official documentat
 | **[VModel API Free Signup Credit](https://vmodel.ai/docs/api/pricing.html)** | $10 free signup credit across image, video & text APIs · no card | No | Terms checked (`2026-11-30`) | [Details](https://aiymao.com/products/vmodel-api-free-signup-credit/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Voyage AI Free Embedding and Reranking To…](https://docs.voyageai.com/pricing/)** | Free credits: 200,000,000 tokens · no card, Nov 2026 | No | Terms checked (`2026-11-15`) | [Details](https://aiymao.com/products/voyage-ai-free-embedding-tokens/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Wallaby](https://wallabytoken.com/)** | $0.50 free credit on signup (no card, no top-up, never expires, ~50 calls) plus Kimi K3.1 Pro at 10% off… | No | Terms checked (`2026-11-26`) | [Details](https://aiymao.com/products/wallaby-free-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
+| **[WorkLLM](https://workllm.io/pricing)** | Free is $0 a month with 200 credits and five users. | No | Terms checked (`2026-12-03`) | [Details](https://aiymao.com/products/workllm-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[XCrawl Free Credits](https://www.xcrawl.ai/)** | Free credits: 1,000 credits · no card, Nov 2026 | No | Terms checked (`2026-11-15`) | [Details](https://aiymao.com/products/xcrawl-free-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[XFlux](https://www.xfluxapi.com/)** | 1,000 monthly X/Twitter data API calls and 1 account monitor free forever with no credit card, featuring… | No | Terms checked (`2026-11-26`) | [Details](https://aiymao.com/products/xflux-free-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Yingsuan AI](https://yingsuan.top/)** | Yingsuan AI's docs offer a free API key with 100 requests across three free models and no credit card, p… | No | Terms checked (`2026-12-03`) | [Details](https://aiymao.com/products/yingsuan-free-requests/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |

@@ -11501,6 +11501,33 @@
     "has_setup_steps": false
   },
   {
+    "slug": "workllm-free-plan",
+    "name": "WorkLLM",
+    "name_zh": "WorkLLM",
+    "provider": "WorkLLM",
+    "section": "llm_api",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "chat",
+      "api"
+    ],
+    "audiences": [
+      "general"
+    ],
+    "benefit_en": "Free is $0 a month with 200 credits and five users.",
+    "benefit_zh": "Free 方案 $0/月，含 200 credits 与 5 名用户。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "monthly",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://workllm.io/pricing",
+    "details_url_en": "https://aiymao.com/products/workllm-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/workllm-free-plan/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "woxo-free-ai-video",
     "name": "Woxo",
     "name_zh": "Woxo",
@@ -21566,6 +21593,32 @@
     "has_setup_steps": false
   },
   {
+    "slug": "imintify-free-credits",
+    "name": "iMintify",
+    "name_zh": "iMintify",
+    "provider": "iMintify",
+    "section": "creative",
+    "plan_type": "free_credits",
+    "use_cases": [
+      "image"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "Free credits to start, no subscription.",
+    "benefit_zh": "免费 credits 起步，无订阅。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "one_time",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://imintify.com/",
+    "details_url_en": "https://aiymao.com/products/imintify-free-credits/",
+    "details_url_zh": "https://aiymao.com/zh/products/imintify-free-credits/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "immersive-fox-free-trial",
     "name": "Immersive Fox",
     "name_zh": "Immersive Fox",
@@ -30169,6 +30222,32 @@
     "has_setup_steps": false
   },
   {
+    "slug": "threadvault-free-tier",
+    "name": "ThreadVault",
+    "name_zh": "ThreadVault",
+    "provider": "ThreadVault",
+    "section": "infra",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "research"
+    ],
+    "audiences": [
+      "general"
+    ],
+    "benefit_en": "Free exports up to 25 chats.",
+    "benefit_zh": "免费档可导出最多 25 个对话。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "unknown",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://threadvault.app/",
+    "details_url_en": "https://aiymao.com/products/threadvault-free-tier/",
+    "details_url_zh": "https://aiymao.com/zh/products/threadvault-free-tier/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "tidio-black-friday-2026",
     "name": "Tidio",
     "name_zh": "Tidio",
@@ -33728,6 +33807,33 @@
     "official_url": "https://www.lumoid.me/",
     "details_url_en": "https://aiymao.com/products/lumoid-free-plan/",
     "details_url_zh": "https://aiymao.com/zh/products/lumoid-free-plan/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "lynote-free-plan",
+    "name": "Lynote",
+    "name_zh": "Lynote",
+    "provider": "Lynote",
+    "section": "infra",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "chat",
+      "research"
+    ],
+    "audiences": [
+      "general"
+    ],
+    "benefit_en": "Free plan to try the core study tools.",
+    "benefit_zh": "免费方案可试核心学习工具。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "unknown",
+    "verification": "official_tier_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://lynote.ai/",
+    "details_url_en": "https://aiymao.com/products/lynote-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/lynote-free-plan/",
     "models_count": 0,
     "has_setup_steps": false
   },
