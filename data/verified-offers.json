@@ -3037,6 +3037,33 @@
     "has_setup_steps": false
   },
   {
+    "slug": "eazystudio-free-tools",
+    "name": "EazyStudio",
+    "name_zh": "EazyStudio",
+    "provider": "EazyStudio",
+    "section": "creative",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "image",
+      "video"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "80+ free tools, no signup and no card.",
+    "benefit_zh": "80+ 免费工具永久可用，无需注册。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "unlimited",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://www.eazystudio.com/pricing",
+    "details_url_en": "https://aiymao.com/products/eazystudio-free-tools/",
+    "details_url_zh": "https://aiymao.com/zh/products/eazystudio-free-tools/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "elevenlabs-free-plan",
     "name": "ElevenLabs Free Plan",
     "name_zh": "ElevenLabs Free Plan",
@@ -5462,6 +5489,32 @@
     "has_setup_steps": false
   },
   {
+    "slug": "loveimage-free-plan",
+    "name": "LoveImage",
+    "name_zh": "LoveImage",
+    "provider": "LoveImage",
+    "section": "creative",
+    "plan_type": "free_credits",
+    "use_cases": [
+      "image"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "Free starter credits with no card and watermark-free images.",
+    "benefit_zh": "免卡送起始 credits，免费档可无水印出图。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "one_time",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://loveimage.ai/pricing",
+    "details_url_en": "https://aiymao.com/products/loveimage-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/loveimage-free-plan/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "luminixai-free-plan",
     "name": "LuminixAI",
     "name_zh": "LuminixAI",
@@ -7079,6 +7132,32 @@
     "official_url": "https://party.build/",
     "details_url_en": "https://aiymao.com/products/party-free-credits/",
     "details_url_zh": "https://aiymao.com/zh/products/party-free-credits/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "paxper-free-plan",
+    "name": "Paxper",
+    "name_zh": "Paxper",
+    "provider": "Paxper",
+    "section": "coding",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "coding"
+    ],
+    "audiences": [
+      "developers"
+    ],
+    "benefit_en": "Free is $0 per user with unlimited projects and an AI assistant.",
+    "benefit_zh": "Free 方案 $0/用户/月，含不限项目与 AI 助手。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "unknown",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://paxper.com/pricing",
+    "details_url_en": "https://aiymao.com/products/paxper-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/paxper-free-plan/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -12353,6 +12432,32 @@
     "official_url": "https://falconllm.tii.ae/",
     "details_url_en": "https://aiymao.com/products/falcon-llm-open-weights/",
     "details_url_zh": "https://aiymao.com/zh/products/falcon-llm-open-weights/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "fi-go-free-plan",
+    "name": "Fi-Go",
+    "name_zh": "Fi-Go",
+    "provider": "Fi-Go",
+    "section": "infra",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "chat"
+    ],
+    "audiences": [
+      "general"
+    ],
+    "benefit_en": "Free needs no card and includes the AI goal coach.",
+    "benefit_zh": "Free 方案免绑卡，含 AI 目标拆解与每日步骤。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "unknown",
+    "verification": "official_tier_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://fi-go.app/pricing",
+    "details_url_en": "https://aiymao.com/products/fi-go-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/fi-go-free-plan/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -32662,6 +32767,32 @@
     "official_url": "https://alison.ai/",
     "details_url_en": "https://aiymao.com/products/alison-free-trial/",
     "details_url_zh": "https://aiymao.com/zh/products/alison-free-trial/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "altercontacts-free-plan",
+    "name": "AlterContacts",
+    "name_zh": "AlterContacts",
+    "provider": "AlterContacts",
+    "section": "infra",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "chat"
+    ],
+    "audiences": [
+      "general"
+    ],
+    "benefit_en": "Free download and free plan with AI client follow-up.",
+    "benefit_zh": "免费下载与免费方案，含 AI 客户跟进。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "unknown",
+    "verification": "official_tier_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://altercontacts.ai/pricing",
+    "details_url_en": "https://aiymao.com/products/altercontacts-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/altercontacts-free-plan/",
     "models_count": 0,
     "has_setup_steps": false
   },

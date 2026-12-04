@@ -1,4 +1,4 @@
-# Free AI Coding Tools, IDEs, CLI Agents & Cloud Sandboxes (332 Verified)
+# Free AI Coding Tools, IDEs, CLI Agents & Cloud Sandboxes (333 Verified)
 
 > Back to **[Main README](../README.md)** · **[简体中文](../README_zh.md)** · Full comparison guide: **[Free AI Coding Tools, IDEs & Cloud Sandboxes (aiymao.com)](https://aiymao.com/guides/free-ai-coding-tools-ides-guide/)** ([中文指南](https://aiymao.com/zh/guides/free-ai-coding-tools-ides-guide/))
 
@@ -117,6 +117,7 @@ Verified free tiers across AI code editors, VS Code / JetBrains extensions, term
 | **[Overboard](https://tryoverboard.com)** | Overboard for macOS 14+ offers a full-feature 14-day free trial with no email or credit card required. | No | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/products/overboard-free-trial/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Papi](https://getpapi.ai/pricing)** | Papi offers a Free plan alongside 20% off annual billing savings on its official pricing page with no cr… | No | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/products/papi-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Party](https://party.build/)** | Free $0/mo plan includes $100 in one-time credits and 2 concurrent sessions with no credit card; Starter… | No | Terms checked (`2026-11-26`) | [Details](https://aiymao.com/products/party-free-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
+| **[Paxper](https://paxper.com/pricing)** | Free is $0 per user with unlimited projects and an AI assistant. | No | Terms checked (`2026-12-03`) | [Details](https://aiymao.com/products/paxper-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Pinecone](https://www.pinecone.io/pricing/)** | Pinecone Starter ($0/mo) includes 2 GB serverless storage (up to 5 indexes, AWS us-east-1 only), 1M read… | No | Terms checked (`2026-11-22`) | [Details](https://aiymao.com/products/pinecone-starter-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Pinthread](https://pinthread.dev/pricing)** | Pinthread publishes a $0 Free plan on its official pricing page with no credit card required. | No | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/products/pinthread-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Pipedream](https://pipedream.com/pricing)** | $0 plan (no credit card required) with every Connect feature in development, 3,000+ API connectors, 10,0… | No | Terms checked (`2026-11-26`) | [Details](https://aiymao.com/products/pipedream-startup-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
