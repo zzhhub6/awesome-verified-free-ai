@@ -2576,6 +2576,33 @@
     "has_setup_steps": false
   },
   {
+    "slug": "dawnwood-free-credits",
+    "name": "Dawnwood",
+    "name_zh": "Dawnwood",
+    "provider": "Dawnwood",
+    "section": "creative",
+    "plan_type": "free_credits",
+    "use_cases": [
+      "video",
+      "chat"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "No card until episode one, with free credits.",
+    "benefit_zh": "第 1 集完成前无需绑卡，含免费 credits。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "one_time",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://dawnwood.ai/pricing",
+    "details_url_en": "https://aiymao.com/products/dawnwood-free-credits/",
+    "details_url_zh": "https://aiymao.com/zh/products/dawnwood-free-credits/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "daytona-free-compute-credits",
     "name": "Daytona Free Compute Credits",
     "name_zh": "Daytona Free Compute Credits",
@@ -11178,6 +11205,33 @@
     "has_setup_steps": false
   },
   {
+    "slug": "vivadub-free-plan",
+    "name": "VivaDub",
+    "name_zh": "VivaDub",
+    "provider": "VivaDub",
+    "section": "creative",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "video",
+      "voice"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "Ten free minutes per Google account.",
+    "benefit_zh": "每个 Google 账号 10 分钟免费额度。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "unknown",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://vivadub.com/",
+    "details_url_en": "https://aiymao.com/products/vivadub-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/vivadub-free-plan/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "vmodel-api-free-signup-credit",
     "name": "VModel API Free Signup Credit",
     "name_zh": "VModel API Free Signup Credit",
@@ -12321,6 +12375,32 @@
     "has_setup_steps": false
   },
   {
+    "slug": "brandos-free-plan",
+    "name": "BrandOS",
+    "name_zh": "BrandOS",
+    "provider": "BrandOS",
+    "section": "infra",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "chat"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "Free forever with no card.",
+    "benefit_zh": "免费永久使用，无需信用卡。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "unknown",
+    "verification": "official_tier_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://quantumbranding.ai/",
+    "details_url_en": "https://aiymao.com/products/brandos-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/brandos-free-plan/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "capcut-free-plan",
     "name": "CapCut",
     "name_zh": "CapCut",
@@ -12606,6 +12686,32 @@
     "official_url": "https://getaiform.com/pricing",
     "details_url_en": "https://aiymao.com/products/dashform-free-plan/",
     "details_url_zh": "https://aiymao.com/zh/products/dashform-free-plan/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "demoly-free-plan",
+    "name": "Demoly",
+    "name_zh": "Demoly",
+    "provider": "Demoly",
+    "section": "creative",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "video"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "Free to start with no card.",
+    "benefit_zh": "免费开始，无需信用卡。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "unknown",
+    "verification": "official_tier_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://demoly.dev/",
+    "details_url_en": "https://aiymao.com/products/demoly-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/demoly-free-plan/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -26934,6 +27040,32 @@
     "official_url": "https://prompt-architects.com/pricing",
     "details_url_en": "https://aiymao.com/products/prompt-architects-free-plan/",
     "details_url_zh": "https://aiymao.com/zh/products/prompt-architects-free-plan/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "prompt-collections-free-credits",
+    "name": "Prompt Collections",
+    "name_zh": "Prompt Collections",
+    "provider": "Prompt Collections",
+    "section": "infra",
+    "plan_type": "free_credits",
+    "use_cases": [
+      "chat"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "10 free credits to run prompts in place.",
+    "benefit_zh": "注册送 10 个 credits，可站内运行提示词。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "one_time",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://promptcollections.com/",
+    "details_url_en": "https://aiymao.com/products/prompt-collections-free-credits/",
+    "details_url_zh": "https://aiymao.com/zh/products/prompt-collections-free-credits/",
     "models_count": 0,
     "has_setup_steps": false
   },
