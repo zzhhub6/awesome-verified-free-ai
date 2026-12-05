@@ -19881,30 +19881,6 @@
     "has_setup_steps": false
   },
   {
-    "slug": "filterpixel-black-friday-2026",
-    "name": "FilterPixel",
-    "name_zh": "FilterPixel",
-    "provider": "FilterPixel",
-    "section": "creative",
-    "plan_type": "paid_discount",
-    "use_cases": [
-      "image"
-    ],
-    "audiences": [],
-    "benefit_en": "Black Friday price of $90/year, down from $180/year, on the annual plan with unlimited basic AI photo culling.",
-    "benefit_zh": "含无限量基础 AI 照片筛选的年付方案，黑五价每年 90 美元，原价每年 180 美元。",
-    "card_required": "unknown",
-    "payment_required": "yes",
-    "reset_bucket": "none",
-    "verification": "official_checked",
-    "checked_at": "2026-11-29",
-    "official_url": "https://accounts.filterpixel.com/pricing",
-    "details_url_en": "https://aiymao.com/products/filterpixel-black-friday-2026/",
-    "details_url_zh": "https://aiymao.com/zh/products/filterpixel-black-friday-2026/",
-    "models_count": 0,
-    "has_setup_steps": false
-  },
-  {
     "slug": "finevoice-free-daily-tts",
     "name": "FineVoice",
     "name_zh": "FineVoice",
@@ -25999,34 +25975,6 @@
     "has_setup_steps": false
   },
   {
-    "slug": "open-design-black-friday-2026",
-    "name": "OpenDesign Go",
-    "name_zh": "OpenDesign Go",
-    "provider": "OpenDesign",
-    "section": "coding",
-    "plan_type": "paid_discount",
-    "use_cases": [
-      "image",
-      "coding"
-    ],
-    "audiences": [
-      "creators",
-      "teams"
-    ],
-    "benefit_en": "First-year annual discounts: 30% off Go/Go Plus, 40% off Go Pro ($720 yr 1, $1,200 yr 2), 50% off Go Max ($1,200 yr 1, $2,400 yr 2); 20% off first month across all 4 tiers; 10%-20% API top-up bonus and 10%/20% off Claude/GPT on Pro/Max.",
-    "benefit_zh": "Go/Go Plus 年付首年 7 折、Go Pro 年付首年 6 折（US$720，次年 US$1,200）、Go Max 年付首年 5 折（US$1,200，次年 US$2,400）；四档月付首月 8 折；API 充赠 10%–20%，Pro/Max 享 Claude/GPT 9 折/8 折。",
-    "card_required": "unknown",
-    "payment_required": "yes",
-    "reset_bucket": "one_time",
-    "verification": "official_checked",
-    "checked_at": "2026-11-26",
-    "official_url": "https://open-design.ai/zh/pricing/",
-    "details_url_en": "https://aiymao.com/products/open-design-black-friday-2026/",
-    "details_url_zh": "https://aiymao.com/zh/products/open-design-black-friday-2026/",
-    "models_count": 2,
-    "has_setup_steps": false
-  },
-  {
     "slug": "openrouter-free-models",
     "name": "OpenRouter",
     "name_zh": "OpenRouter",
@@ -28901,35 +28849,6 @@
     "has_setup_steps": false
   },
   {
-    "slug": "screenverb-black-friday-2026",
-    "name": "ScreenVerb",
-    "name_zh": "ScreenVerb",
-    "provider": "ScreenVerb",
-    "section": "creative",
-    "plan_type": "paid_discount",
-    "use_cases": [
-      "research",
-      "image",
-      "chat"
-    ],
-    "audiences": [
-      "general",
-      "developers"
-    ],
-    "benefit_en": "50% off Pro lifetime licenses—Mac lifetime $14.50, Universal lifetime $19.50—for instant AI OCR, translation, explanation, code extraction, and cloud library search.",
-    "benefit_zh": "Pro 买断档全面 5 折：Mac 终身买断 $14.50、Universal 终身买断 $19.50（原价 2 倍），支持截图标注、AI 识字/翻译/代码提取/解释并直接粘贴到任意编辑器或聊天框。",
-    "card_required": "unknown",
-    "payment_required": "yes",
-    "reset_bucket": "one_time",
-    "verification": "official_checked",
-    "checked_at": "2026-11-28",
-    "official_url": "https://screenverb.com/",
-    "details_url_en": "https://aiymao.com/products/screenverb-black-friday-2026/",
-    "details_url_zh": "https://aiymao.com/zh/products/screenverb-black-friday-2026/",
-    "models_count": 0,
-    "has_setup_steps": false
-  },
-  {
     "slug": "sea-imagine-free-image-to-video",
     "name": "Sea Imagine AI",
     "name_zh": "Sea Imagine AI",
@@ -29973,34 +29892,6 @@
     "official_url": "https://supayatta.com/",
     "details_url_en": "https://aiymao.com/products/supayatta-black-friday-2026/",
     "details_url_zh": "https://aiymao.com/zh/products/supayatta-black-friday-2026/",
-    "models_count": 0,
-    "has_setup_steps": false
-  },
-  {
-    "slug": "supergrow-free-plan",
-    "name": "Supergrow",
-    "name_zh": "Supergrow",
-    "provider": "Supergrow",
-    "section": "infra",
-    "plan_type": "paid_discount",
-    "use_cases": [
-      "research",
-      "chat"
-    ],
-    "audiences": [
-      "creators",
-      "teams"
-    ],
-    "benefit_en": "50% off year one on all annual plans with code BF50: Pro $186 (reg. $372), Teams $1,134 (reg. $2,268), and 50% off Enterprise year one, including a 7-day free trial.",
-    "benefit_zh": "所有年付方案首年 5 折（结账手动输入码 BF50）：Pro 首年 $186（原价 $372）、Teams 首年 $1,134（原价 $2,268）、Enterprise 首年报价 5 折；含 7 天免费试用。",
-    "card_required": "yes",
-    "payment_required": "yes",
-    "reset_bucket": "one_time",
-    "verification": "official_checked",
-    "checked_at": "2026-11-26",
-    "official_url": "https://www.supergrow.ai/black-friday",
-    "details_url_en": "https://aiymao.com/products/supergrow-free-plan/",
-    "details_url_zh": "https://aiymao.com/zh/products/supergrow-free-plan/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -31878,34 +31769,6 @@
     "has_setup_steps": false
   },
   {
-    "slug": "voiceink-black-friday-2026",
-    "name": "VoiceInk",
-    "name_zh": "VoiceInk",
-    "provider": "VoiceInk",
-    "section": "voice",
-    "plan_type": "paid_discount",
-    "use_cases": [
-      "voice"
-    ],
-    "audiences": [
-      "general",
-      "creators",
-      "developers"
-    ],
-    "benefit_en": "40% off a VoiceInk lifetime one-time license with code BFVI2640 (exact dollar pricing is displayed at checkout).",
-    "benefit_zh": "使用优惠码 BFVI2640 享 VoiceInk 终身买断授权 40% OFF（当前黑五专页未直接标示折前折后美元金额）。",
-    "card_required": "unknown",
-    "payment_required": "yes",
-    "reset_bucket": "one_time",
-    "verification": "official_checked",
-    "checked_at": "2026-11-26",
-    "official_url": "https://tryvoiceink.com/black-friday",
-    "details_url_en": "https://aiymao.com/products/voiceink-black-friday-2026/",
-    "details_url_zh": "https://aiymao.com/zh/products/voiceink-black-friday-2026/",
-    "models_count": 0,
-    "has_setup_steps": false
-  },
-  {
     "slug": "voicestudio-free-trial",
     "name": "VoiceStudio",
     "name_zh": "VoiceStudio",
@@ -32613,34 +32476,6 @@
     "official_url": "https://filmora.wondershare.com/sales-promotion.html",
     "details_url_en": "https://aiymao.com/products/wondershare-filmora-black-friday-2026/",
     "details_url_zh": "https://aiymao.com/zh/products/wondershare-filmora-black-friday-2026/",
-    "models_count": 0,
-    "has_setup_steps": false
-  },
-  {
-    "slug": "wondershare-pdfelement-black-friday-2026",
-    "name": "Wondershare PDFelement",
-    "name_zh": "Wondershare PDFelement",
-    "provider": "Wondershare",
-    "section": "infra",
-    "plan_type": "paid_discount",
-    "use_cases": [
-      "research",
-      "chat"
-    ],
-    "audiences": [
-      "general",
-      "teams"
-    ],
-    "benefit_en": "Multi-Platform Bundle Perpetual $128.99 (reg. $695, plus $17 coupon; Win/Mac perpetual + 3yr mobile/cloud), Bundle Annual $71.99/yr (reg. $304), Win/Mac Perpetual $103.99 (reg. $159), Annual $63.99 (reg. $129), mobile 15% off.",
-    "benefit_zh": "Multi-Platform Bundle Perpetual $128.99（原 $695，另可领 $17 券，含 Win/Mac 买断+移动/云 3 年）、Bundle Annual $71.99/年（原 $304）；Win/Mac 单端买断 $103.99（原 $159）、年付 $63.99（原 $129）；移动端 85 折。",
-    "card_required": "unknown",
-    "payment_required": "yes",
-    "reset_bucket": "one_time",
-    "verification": "official_checked",
-    "checked_at": "2026-11-26",
-    "official_url": "https://pdf.wondershare.com/sales-promotion.html",
-    "details_url_en": "https://aiymao.com/products/wondershare-pdfelement-black-friday-2026/",
-    "details_url_zh": "https://aiymao.com/zh/products/wondershare-pdfelement-black-friday-2026/",
     "models_count": 0,
     "has_setup_steps": false
   },
