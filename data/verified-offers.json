@@ -14480,6 +14480,32 @@
     "has_setup_steps": false
   },
   {
+    "slug": "ai-generator-hub-free-plan",
+    "name": "AI Generator Hub",
+    "name_zh": "AI Generator Hub",
+    "provider": "AI Generator Hub",
+    "section": "creative",
+    "plan_type": "free_credits",
+    "use_cases": [
+      "video",
+      "image",
+      "voice"
+    ],
+    "audiences": [],
+    "benefit_en": "Access the $0 Free plan with 20 trial credits for basic AI video, image, music and voice creation, capped at up to 1 video.",
+    "benefit_zh": "访问 $0 Free 计划，含 20 个试用额度，可用于基础 AI 视频、图像、音乐和语音创作，最多生成 1 个视频。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-05",
+    "official_url": "https://www.aigeneratorhub.ai/pricing",
+    "details_url_en": "https://aiymao.com/products/ai-generator-hub-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/ai-generator-hub-free-plan/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "ai-image-black-friday-2026",
     "name": "AI Image",
     "name_zh": "AI Image",
@@ -22131,30 +22157,6 @@
     "has_setup_steps": false
   },
   {
-    "slug": "joggai-black-friday-2026",
-    "name": "JoggAI",
-    "name_zh": "JoggAI",
-    "provider": "JoggAI",
-    "section": "creative",
-    "plan_type": "paid_discount",
-    "use_cases": [
-      "video"
-    ],
-    "audiences": [],
-    "benefit_en": "Spin for up to 100% extra AI video credits at the regular price on an eligible new subscription or upgrade. Keep the bonus on eligible renewals.",
-    "benefit_zh": "转盘抽取最多 100% 额外 AI 视频点数，适用于按原价开通的合格新订阅或升级。符合条件的续订可保留赠额。",
-    "card_required": "unknown",
-    "payment_required": "yes",
-    "reset_bucket": "none",
-    "verification": "official_checked",
-    "checked_at": "2026-11-29",
-    "official_url": "https://www.jogg.ai/black-friday/",
-    "details_url_en": "https://aiymao.com/products/joggai-black-friday-2026/",
-    "details_url_zh": "https://aiymao.com/zh/products/joggai-black-friday-2026/",
-    "models_count": 0,
-    "has_setup_steps": false
-  },
-  {
     "slug": "jolene-free-monthly-credits",
     "name": "Jolene.pro",
     "name_zh": "Jolene.pro",
@@ -28772,6 +28774,31 @@
     "has_setup_steps": false
   },
   {
+    "slug": "seltlox-free-daily-ai-analyses",
+    "name": "Seltlox",
+    "name_zh": "Seltlox",
+    "provider": "Seltlox",
+    "section": "infra",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "chat",
+      "research"
+    ],
+    "audiences": [],
+    "benefit_en": "5 analyses per day with Balanced and Supportive modes and up to 4,000 characters of input per analysis.",
+    "benefit_zh": "每天 5 次分析，支持 Balanced 与 Supportive 模式，单次输入最多 4,000 字符。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-05",
+    "official_url": "https://seltlox.com/pricing",
+    "details_url_en": "https://aiymao.com/products/seltlox-free-daily-ai-analyses/",
+    "details_url_zh": "https://aiymao.com/zh/products/seltlox-free-daily-ai-analyses/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "sensechat-raccoon-double-11-2026",
     "name": "SenseChat Raccoon 11.11",
     "name_zh": "商汤小浣熊双十一特惠",
@@ -33785,6 +33812,30 @@
     "has_setup_steps": false
   },
   {
+    "slug": "imgai-free-trial-credits",
+    "name": "IMG AI",
+    "name_zh": "IMG AI",
+    "provider": "IMG AI",
+    "section": "creative",
+    "plan_type": "free_credits",
+    "use_cases": [
+      "image"
+    ],
+    "audiences": [],
+    "benefit_en": "Free credits for new accounts, usable with GPT Image 2 or Nano Banana; the exact allowance is not published.",
+    "benefit_zh": "新账号获赠免费额度，用于试用页面所列的 GPT Image 2 或 Nano Banana 图像生成；具体免费额度未公布。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_tier_checked",
+    "checked_at": "2026-12-05",
+    "official_url": "https://imgai.pro/",
+    "details_url_en": "https://aiymao.com/products/imgai-free-trial-credits/",
+    "details_url_zh": "https://aiymao.com/zh/products/imgai-free-trial-credits/",
+    "models_count": 2,
+    "has_setup_steps": false
+  },
+  {
     "slug": "jam-free-plan",
     "name": "Jam",
     "name_zh": "Jam",
@@ -34151,6 +34202,31 @@
     "details_url_en": "https://aiymao.com/products/opencode-zen-free-models/",
     "details_url_zh": "https://aiymao.com/zh/products/opencode-zen-free-models/",
     "models_count": 14,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "openrouter-tinsel-alpha-free-model",
+    "name": "OpenRouter",
+    "name_zh": "OpenRouter",
+    "provider": "OpenRouter",
+    "section": "llm_api",
+    "plan_type": "free_api_limits",
+    "use_cases": [
+      "api",
+      "chat"
+    ],
+    "audiences": [],
+    "benefit_en": "Use the stealth/tinsel-alpha model at $0; the Stealth provider price is listed as Free.",
+    "benefit_zh": "以 $0 使用 stealth/tinsel-alpha 模型，Stealth 供应方价格标为 Free。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_tier_checked",
+    "checked_at": "2026-12-05",
+    "official_url": "https://openrouter.ai/stealth/tinsel-alpha",
+    "details_url_en": "https://aiymao.com/products/openrouter-tinsel-alpha-free-model/",
+    "details_url_zh": "https://aiymao.com/zh/products/openrouter-tinsel-alpha-free-model/",
+    "models_count": 1,
     "has_setup_steps": false
   },
   {
@@ -34619,6 +34695,31 @@
     "details_url_en": "https://aiymao.com/products/upheal-free-plan/",
     "details_url_zh": "https://aiymao.com/zh/products/upheal-free-plan/",
     "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "vercel-ai-gateway-fish-audio-free",
+    "name": "Vercel AI Gateway",
+    "name_zh": "Vercel AI Gateway",
+    "provider": "Vercel",
+    "section": "voice",
+    "plan_type": "free_api_limits",
+    "use_cases": [
+      "voice",
+      "api"
+    ],
+    "audiences": [],
+    "benefit_en": "Free use of the S3 Pro text-to-speech and Transcribe 2 Pro speech-to-text models on AI Gateway through December 31, 2026.",
+    "benefit_zh": "在 AI Gateway 免费使用 S3 Pro 文本转语音与 Transcribe 2 Pro 语音转文字模型，至 2026 年 12 月 31 日。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_tier_checked",
+    "checked_at": "2026-12-05",
+    "official_url": "https://vercel.com/changelog/fish-audio-s3-pro-and-transcribe-2-pro-now-available-on-ai-gateway-for-free",
+    "details_url_en": "https://aiymao.com/products/vercel-ai-gateway-fish-audio-free/",
+    "details_url_zh": "https://aiymao.com/zh/products/vercel-ai-gateway-fish-audio-free/",
+    "models_count": 2,
     "has_setup_steps": false
   },
   {

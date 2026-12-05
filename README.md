@@ -2,12 +2,12 @@
 
 > **English** | **[简体中文 (README_zh.md)](./README_zh.md)** · Live searchable directory & filter engine: **[aiymao.com](https://aiymao.com/?utm_source=github&utm_medium=referral&utm_campaign=awesome_readme_en)** · Agent-readable index: **[llms.txt](https://aiymao.com/llms.txt)**
 
-A strictly verified, continuously audited catalog of **1321 active free AI plans, LLM API tiers, coding assistants, student developer packs, and startup credit programs**—plus a **[Graveyard of 237 retired/false-free offers](./docs/expired-graveyard.md)** so developers stop wasting time on dead trials.
+A strictly verified, continuously audited catalog of **1325 active free AI plans, LLM API tiers, coding assistants, student developer packs, and startup credit programs**—plus a **[Graveyard of 238 retired/false-free offers](./docs/expired-graveyard.md)** so developers stop wasting time on dead trials.
 
 Unlike scraped directories that mix 7-day credit-card trials, expired 2023 promos, and non-AI tools, every single entry in this repository is checked directly against its provider's official pricing, documentation, or program page:
 
-- **1180 Official Terms Checked**: Exact free quota, rate limits, or credit amount verified on the official pricing/docs page.
-- **141 Official Tier Confirmed**: Official free or student/startup tier verified, where exact token/point caps are dynamic or assigned inside the developer console.
+- **1181 Official Terms Checked**: Exact free quota, rate limits, or credit amount verified on the official pricing/docs page.
+- **144 Official Tier Confirmed**: Official free or student/startup tier verified, where exact token/point caps are dynamic or assigned inside the developer console.
 - **540 No-Credit-Card Offers**: Explicitly verified to require **no payment card** at signup.
 - **Zero Affiliate / Paid Placement**: Ordered strictly by card requirement, verification tier, and name.
 
@@ -63,14 +63,14 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 
 ## Contents
 
-- [LLM & Multimodal Inference APIs](#llm-api) (207)
+- [LLM & Multimodal Inference APIs](#llm-api) (208)
 - [AI Coding IDEs, CLI Agents & Cloud Sandboxes](#coding) (223)
-- [AI Search, Web Scraping, Vector DBs & Evals](#infra) (244)
-- [AI Image, Video & Creative Tools](#creative) (306)
-- [Voice, Speech (STT/TTS) & Audio AI](#voice) (106)
+- [AI Search, Web Scraping, Vector DBs & Evals](#infra) (245)
+- [AI Image, Video & Creative Tools](#creative) (307)
+- [Voice, Speech (STT/TTS) & Audio AI](#voice) (107)
 - [Student & Academic Free AI / Developer Packs](#student) (67)
 - [Startup AI & Cloud Credit Programs](#startup) (168)
-- [Expired & Discontinued Graveyard](./docs/expired-graveyard.md) (237)
+- [Expired & Discontinued Graveyard](./docs/expired-graveyard.md) (238)
 - [Contributing & Verification Rules](./CONTRIBUTING.md)
 
 ---
@@ -285,6 +285,7 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 | **[Munito AI](https://munito.ai/pricing)** | Free is $0 and runs on spare capacity. | Check console | Tier confirmed (`2026-12-03`) | [Details](https://aiymao.com/products/munito-ai-free-tier/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Nous Portal](https://portal.nousresearch.com/)** | Free open-model inference access and Tool Gateway integration for Hermes Agent. | Check console | Tier confirmed (`2026-11-16`) | [Details](https://aiymao.com/products/nous-portal-free/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Octoparse AI](https://www.octoparse.ai/)** | A free lightweight RPA tool with core features free forever and AI-built workflows. | Check console | Tier confirmed (`2026-12-03`) | [Details](https://aiymao.com/products/octoparse-ai-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
+| **[OpenRouter](https://openrouter.ai/stealth/tinsel-alpha)** | Use the stealth/tinsel-alpha model at $0; the Stealth provider price is listed as Free. | Check console | Tier confirmed (`2026-12-05`) | [Details](https://aiymao.com/products/openrouter-tinsel-alpha-free-model/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Thunderbit](https://thunderbit.com/)** | A free tier where the AI agent builds the scraper and exports to a sheet. | Check console | Tier confirmed (`2026-12-03`) | [Details](https://aiymao.com/products/thunderbit-free-tier/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 ## <a id="coding"></a>AI Coding IDEs, CLI Agents & Cloud Sandboxes
 
@@ -718,6 +719,7 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 | **[Saga](https://saga.so/pricing)** | Saga offers 50% off as listed on its official pricing page. | Yes | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/products/saga-deal-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Sail Research](https://www.sailresearch.com/)** | Sail Research confirms $5 in free credits every month when you attach a payment method, usable for Kimi… | Yes | Terms checked (`2026-11-22`) | [Details](https://aiymao.com/products/sail-research-free-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Saner.AI](https://www.saner.ai/blogs/best-black-friday-ai-deals)** | Code BF26STANDARDMONTHLY takes 50% off Standard Monthly for 2 months; code BF26STANDARDYEARLY takes 30%… | Check console | Terms checked (`2026-11-26`) | [Details](https://aiymao.com/products/saner-ai-black-friday-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
+| **[Seltlox](https://seltlox.com/pricing)** | 5 analyses per day with Balanced and Supportive modes and up to 4,000 characters of input per analysis. | Check console | Terms checked (`2026-12-05`) | [Details](https://aiymao.com/products/seltlox-free-daily-ai-analyses/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[SEOwriting.ai](https://seowriting.ai/pricing)** | 40% off yearly plans every year (Starter $14/mo or $168/yr, Pro $59/mo billed yearly), plus a free tier… | Check console | Terms checked (`2026-11-26`) | [Details](https://aiymao.com/products/seowriting-ai-black-friday-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[ShyEditor](https://shyeditor.com/pricing)** | ShyEditor publishes a $0 Free plan on its official pricing page. | Check console | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/products/shyeditor-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[SiteGPT](https://sitegpt.ai/pricing)** | SiteGPT offers a 7-day free trial on its official pricing page. | Yes | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/products/sitegpt-free-trial/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
@@ -879,6 +881,7 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 | **[Stable Horde](https://stablehorde.net/)** | A free, community-run open-source service where volunteer compute powers image and text generation. | No | Tier confirmed (`2026-12-02`) | [Details](https://aiymao.com/products/stable-horde-free-images/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Vidu Free Plan](https://www.vidu.com/create/text2video)** | Free tier: official tier confirmed (video tools) · no card, Nov 2026 | No | Tier confirmed (`2026-11-15`) | [Details](https://aiymao.com/products/vidu-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Adobe Firefly Pro Black Friday](https://www.adobe.com/offer-terms/ff-special-offer.html)** | Eligible first-time Firefly Pro subscribers pay US$9.99/month on monthly billing or US$8.49/month on ann… | Check console | Terms checked (`2026-11-22`) | [Details](https://aiymao.com/products/adobe-firefly-pro-black-friday-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
+| **[AI Generator Hub](https://www.aigeneratorhub.ai/pricing)** | Access the $0 Free plan with 20 trial credits for basic AI video, image, music and voice creation, cappe… | Check console | Terms checked (`2026-12-05`) | [Details](https://aiymao.com/products/ai-generator-hub-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[AI Image](https://aiimage.com/)** | Black Friday: 50% off all plans and credit packs. The subscription discount applies to the first term on… | Check console | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/products/ai-image-black-friday-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[AI Studios (DeepBrain AI)](https://www.aistudios.com/pricing)** | The pricing FAQ lists a one-time grant of 12 credits for new users. The free plan also lists up to three… | Check console | Terms checked (`2026-12-02`) | [Details](https://aiymao.com/products/ai-studios-free-ai-video/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[AIFree Video](https://aifree.video/)** | Use Wan 2.2 5B Fast for a text-to-video clip of about five seconds at 480p without an account. See the v… | Check console | Terms checked (`2026-12-02`) | [Details](https://aiymao.com/products/aifree-video-free-ai-video/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
@@ -943,7 +946,6 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 | **[Immersive Fox](https://www.immersive-fox.com/blog/best-ai-video-generator-10-top-picks-for-2026)** | Create 2 minutes of AI video for free. | Check console | Terms checked (`2026-12-02`) | [Details](https://aiymao.com/products/immersive-fox-free-trial/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[InVideo AI Black Friday](https://invideo.io/pricing/)** | Save 50% on Starter ($120/yr), 60% on Plus ($288/yr), or 75% on Max via 2-for-1 annual billing ($1,500 f… | Check console | Terms checked (`2026-11-25`) | [Details](https://aiymao.com/products/invideo-black-friday-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Jasper](https://www.jasper.ai/pricing)** | Jasper offers a 7-day free trial including 1 seat and access to its Canvas AI marketing platform. | Check console | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/products/jasper-free-trial/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
-| **[JoggAI](https://www.jogg.ai/black-friday/)** | Spin for up to 100% extra AI video credits at the regular price on an eligible new subscription or upgra… | Check console | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/products/joggai-black-friday-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Kapwing](https://www.kapwing.com/pricing)** | $0 Free plan includes 10 credits and unlimited exports with a watermark. | Check console | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/products/kapwing-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[KaraVideo](https://karavideo.ai/pricing)** | Free at $0 with 50 credits and up to 2 videos, exported with a watermark. | Check console | Terms checked (`2026-12-03`) | [Details](https://aiymao.com/products/karavideo-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Kavel AI](https://www.kavel.ai/video?mode=image-to-video)** | Signing in grants 20 credits. Check-ins offer up to 100 more per week. A four-second 480p MiniMax H3 Fas… | Check console | Terms checked (`2026-12-02`) | [Details](https://aiymao.com/products/kavel-ai-free-ai-video/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
@@ -1063,6 +1065,7 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 | **[Flowstep](https://flowstep.ai/pricing)** | US$0 per month with limited design prompts, multi-screen features, and projects. | Check console | Tier confirmed (`2026-12-02`) | [Details](https://aiymao.com/products/flowstep-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Freebeat](https://freebeat.ai/)** | A free plan lets you test AI music video generation at no cost. | Check console | Tier confirmed (`2026-12-02`) | [Details](https://aiymao.com/products/freebeat-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Gling](https://www.gling.ai/pricing)** | Free at $0 with unlimited watermarked exports and limited AI editing time. | Check console | Tier confirmed (`2026-12-03`) | [Details](https://aiymao.com/products/gling-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
+| **[IMG AI](https://imgai.pro/)** | Free credits for new accounts, usable with GPT Image 2 or Nano Banana; the exact allowance is not publis… | Check console | Tier confirmed (`2026-12-05`) | [Details](https://aiymao.com/products/imgai-free-trial-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[PFPMaker](https://pfpmaker.com/)** | Remove or replace profile picture backgrounds and add borders or text for free forever, with no credits… | Check console | Tier confirmed (`2026-12-02`) | [Details](https://aiymao.com/products/pfpmaker-classic-free-editor/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Phedra X](https://www.phedra.ai/pricing/)** | Free generations to try the tool before subscribing. | Check console | Tier confirmed (`2026-12-03`) | [Details](https://aiymao.com/products/phedra-x-free-generations/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Photoroom Free Plan](https://help.photoroom.com/en/articles/6976012-what-are-photoroom-s-plans)** | Free access to some image editing features, with limited AI credits and exports. | Check console | Tier confirmed (`2026-11-29`) | [Details](https://aiymao.com/products/photoroom-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
@@ -1181,6 +1184,7 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 | **[tl;dv](https://tldv.io/)** | A free plan that stays available, with transcripts and summaries. | Check console | Tier confirmed (`2026-12-03`) | [Details](https://aiymao.com/products/tldv-free-forever/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Uberduck](https://www.uberduck.ai/pricing)** | A free tier for voice and rap generation; commercial use needs an upgrade. | Check console | Tier confirmed (`2026-12-03`) | [Details](https://aiymao.com/products/uberduck-free-tier/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Unreal Speech](https://unrealspeech.com/)** | A free API key and a Free $0 tier, with paid tiers priced by characters. | Check console | Tier confirmed (`2026-12-02`) | [Details](https://aiymao.com/products/unreal-speech-free-api/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
+| **[Vercel AI Gateway](https://vercel.com/changelog/fish-audio-s3-pro-and-transcribe-2-pro-now-available-on-ai-gateway-for-free)** | Free use of the S3 Pro text-to-speech and Transcribe 2 Pro speech-to-text models on AI Gateway through D… | Check console | Tier confirmed (`2026-12-05`) | [Details](https://aiymao.com/products/vercel-ai-gateway-fish-audio-free/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 ## <a id="student"></a>Student & Academic Free AI / Developer Packs
 
 | Product | Verified Free Tier / Allowance | Card Required | Status & Checked | Specs & Setup |
