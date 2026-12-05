@@ -1088,6 +1088,33 @@
     "has_setup_steps": false
   },
   {
+    "slug": "background-noise-remover-free-preview",
+    "name": "Background Noise Remover",
+    "name_zh": "Background Noise Remover",
+    "provider": "Background Noise Remover",
+    "section": "creative",
+    "plan_type": "free_trial",
+    "use_cases": [
+      "voice",
+      "video"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "A free 30-second test with no signup or card.",
+    "benefit_zh": "免费试 30 秒，无需注册与绑卡。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "one_time",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://backgroundnoiseremover.net/pricing",
+    "details_url_en": "https://aiymao.com/products/background-noise-remover-free-preview/",
+    "details_url_zh": "https://aiymao.com/zh/products/background-noise-remover-free-preview/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "barrion-free-plan",
     "name": "Barrion",
     "name_zh": "Barrion",
@@ -11281,6 +11308,32 @@
     "official_url": "https://vocalseparator.com/pricing",
     "details_url_en": "https://aiymao.com/products/vocal-separator-free-daily/",
     "details_url_zh": "https://aiymao.com/zh/products/vocal-separator-free-daily/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "vocalremoverapp-free-mode",
+    "name": "VocalRemoverApp",
+    "name_zh": "VocalRemoverApp",
+    "provider": "VocalRemoverApp",
+    "section": "voice",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "voice"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "Free browser mode with no account, plus two HQ minutes.",
+    "benefit_zh": "浏览器模式免费、无需账号；新账号 2 分钟 HQ。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "unlimited",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://vocalremoverapp.com/pricing",
+    "details_url_en": "https://aiymao.com/products/vocalremoverapp-free-mode/",
+    "details_url_zh": "https://aiymao.com/zh/products/vocalremoverapp-free-mode/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -21704,6 +21757,32 @@
     "has_setup_steps": false
   },
   {
+    "slug": "imagetoimage-free-credits",
+    "name": "Image to Image",
+    "name_zh": "Image to Image",
+    "provider": "Image to Image",
+    "section": "creative",
+    "plan_type": "free_credits",
+    "use_cases": [
+      "image"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "Two free credits for one Pro edit.",
+    "benefit_zh": "新账号 2 个免费 credits，够一次 Pro 编辑。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "one_time",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://imagetoimage.tools/pricing",
+    "details_url_en": "https://aiymao.com/products/imagetoimage-free-credits/",
+    "details_url_zh": "https://aiymao.com/zh/products/imagetoimage-free-credits/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "imgai-free-credits",
     "name": "ImgAI",
     "name_zh": "ImgAI",
@@ -27796,6 +27875,33 @@
     "has_setup_steps": false
   },
   {
+    "slug": "removemusicfromvideo-free-credits",
+    "name": "Remove Music From Video",
+    "name_zh": "Remove Music From Video",
+    "provider": "Remove Music From Video",
+    "section": "creative",
+    "plan_type": "free_credits",
+    "use_cases": [
+      "video",
+      "voice"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "Five free minutes for new accounts.",
+    "benefit_zh": "新账号 5 个 credits，够 5 分钟视频。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "one_time",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://removemusicfromvideo.com/pricing",
+    "details_url_en": "https://aiymao.com/products/removemusicfromvideo-free-credits/",
+    "details_url_zh": "https://aiymao.com/zh/products/removemusicfromvideo-free-credits/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "remusic-free-trial",
     "name": "ReMusic",
     "name_zh": "ReMusic",
@@ -29007,6 +29113,32 @@
     "official_url": "https://www.sheencloud.cn/pricing",
     "details_url_en": "https://aiymao.com/products/sheencloud-free-ai-image/",
     "details_url_zh": "https://aiymao.com/zh/products/sheencloud-free-ai-image/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "sheet-music-to-midi-free-pages",
+    "name": "Sheet Music to MIDI",
+    "name_zh": "Sheet Music to MIDI",
+    "provider": "Sheet Music to MIDI",
+    "section": "voice",
+    "plan_type": "free_credits",
+    "use_cases": [
+      "voice"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "The first three pages are free.",
+    "benefit_zh": "前 3 页免费，1 页消耗 1 个 credit。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "one_time",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://sheetmusictomidi.net/pricing",
+    "details_url_en": "https://aiymao.com/products/sheet-music-to-midi-free-pages/",
+    "details_url_zh": "https://aiymao.com/zh/products/sheet-music-to-midi-free-pages/",
     "models_count": 0,
     "has_setup_steps": false
   },
