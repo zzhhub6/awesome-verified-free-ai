@@ -2,12 +2,12 @@
 
 > **English** | **[简体中文 (README_zh.md)](./README_zh.md)** · Live searchable directory & filter engine: **[aiymao.com](https://aiymao.com/?utm_source=github&utm_medium=referral&utm_campaign=awesome_readme_en)** · Agent-readable index: **[llms.txt](https://aiymao.com/llms.txt)**
 
-A strictly verified, continuously audited catalog of **1331 active free AI plans, LLM API tiers, coding assistants, student developer packs, and startup credit programs**—plus a **[Graveyard of 245 retired/false-free offers](./docs/expired-graveyard.md)** so developers stop wasting time on dead trials.
+A strictly verified, continuously audited catalog of **1333 active free AI plans, LLM API tiers, coding assistants, student developer packs, and startup credit programs**—plus a **[Graveyard of 246 retired/false-free offers](./docs/expired-graveyard.md)** so developers stop wasting time on dead trials.
 
 Unlike scraped directories that mix 7-day credit-card trials, expired 2023 promos, and non-AI tools, every single entry in this repository is checked directly against its provider's official pricing, documentation, or program page:
 
 - **1184 Official Terms Checked**: Exact free quota, rate limits, or credit amount verified on the official pricing/docs page.
-- **147 Official Tier Confirmed**: Official free or student/startup tier verified, where exact token/point caps are dynamic or assigned inside the developer console.
+- **149 Official Tier Confirmed**: Official free or student/startup tier verified, where exact token/point caps are dynamic or assigned inside the developer console.
 - **543 No-Credit-Card Offers**: Explicitly verified to require **no payment card** at signup.
 - **Zero Affiliate / Paid Placement**: Ordered strictly by card requirement, verification tier, and name.
 
@@ -63,14 +63,14 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 
 ## Contents
 
-- [LLM & Multimodal Inference APIs](#llm-api) (209)
-- [AI Coding IDEs, CLI Agents & Cloud Sandboxes](#coding) (222)
-- [AI Search, Web Scraping, Vector DBs & Evals](#infra) (245)
+- [LLM & Multimodal Inference APIs](#llm-api) (210)
+- [AI Coding IDEs, CLI Agents & Cloud Sandboxes](#coding) (221)
+- [AI Search, Web Scraping, Vector DBs & Evals](#infra) (246)
 - [AI Image, Video & Creative Tools](#creative) (312)
-- [Voice, Speech (STT/TTS) & Audio AI](#voice) (109)
+- [Voice, Speech (STT/TTS) & Audio AI](#voice) (110)
 - [Student & Academic Free AI / Developer Packs](#student) (67)
 - [Startup AI & Cloud Credit Programs](#startup) (167)
-- [Expired & Discontinued Graveyard](./docs/expired-graveyard.md) (245)
+- [Expired & Discontinued Graveyard](./docs/expired-graveyard.md) (246)
 - [Contributing & Verification Rules](./CONTRIBUTING.md)
 
 ---
@@ -283,6 +283,7 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 | **[DGrid AI](https://docs.dgrid.ai/ai-gateway/free-models-router)** | Use `dgridai/free` for free OpenAI-compatible chat completions with automatic model selection. | Check console | Tier confirmed (`2026-11-29`) | [Details](https://aiymao.com/products/dgrid-free-api-models/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[KRAFTON Raon-1 mini Free Preview](https://raon-mini.krafton.ai/en)** | Limited-time free Raon-1 preview API & no-signup web demo | Check console | Tier confirmed (`2026-11-30`) | [Details](https://aiymao.com/products/krafton-raon-1-mini-free-preview/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Lyzr Agent Studio](https://www.lyzr.ai/pricing/)** | Building and testing agents in Architect and Agent Studio is free forever with no time limit. | Check console | Tier confirmed (`2026-12-02`) | [Details](https://aiymao.com/products/lyzr-free-agent-builder/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
+| **[MakuluLinux Electra](https://makululinux.us/)** | Free accounts can access the Electra API; the page lists 2 models, and free-tier users may only use mode… | Check console | Tier confirmed (`2026-12-06`) | [Details](https://aiymao.com/products/electra-makululinux-free-api/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Munito AI](https://munito.ai/pricing)** | Free is $0 and runs on spare capacity. | Check console | Tier confirmed (`2026-12-03`) | [Details](https://aiymao.com/products/munito-ai-free-tier/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Nous Portal](https://portal.nousresearch.com/)** | Free open-model inference access and Tool Gateway integration for Hermes Agent. | Check console | Tier confirmed (`2026-11-16`) | [Details](https://aiymao.com/products/nous-portal-free/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Octoparse AI](https://www.octoparse.ai/)** | A free lightweight RPA tool with core features free forever and AI-built workflows. | Check console | Tier confirmed (`2026-12-03`) | [Details](https://aiymao.com/products/octoparse-ai-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
@@ -424,7 +425,6 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 | **[Ellipsis](https://www.ellipsis.dev/pricing)** | Ellipsis offers 10% off as listed on its official pricing page. | Yes | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/products/ellipsis-deal-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Excelmatic](https://excelmatic.ai/pricing)** | Excelmatic offers 17% off on annual billing as listed on its official pricing page. | Yes | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/products/excelmatic-deal-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[FlutterFlow](https://flutterflow.io/pricing)** | Save 25% when billed yearly. | Check console | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/products/flutterflow-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
-| **[Gadwal](https://gadwal.dev/)** | Lifetime Mac license for $9.99 one-time (increases to $29.99 after Dec 5), with one-click MCP setup for… | Check console | Terms checked (`2026-11-28`) | [Details](https://aiymao.com/products/gadwal-black-friday-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[GitHub Copilot](https://docs.github.com/en/copilot/get-started/plans)** | A limited free plan that includes up to 2,000 inline completions per month. | Check console | Terms checked (`2026-11-06`) | [Details](https://aiymao.com/products/github-copilot-free/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[GitHub Copilot Fusion](https://docs.github.com/en/copilot/concepts/models/copilot-fusion)** | Users on paid GitHub Copilot plans automatically receive 30% off model costs when using Copilot Fusion f… | Check console | Terms checked (`2026-11-28`) | [Details](https://aiymao.com/products/github-copilot-fusion-black-friday-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[GoCodeo](https://gocodeo.com/pricing)** | GoCodeo offers a Free plan alongside 20% off annual billing savings on its official pricing page. | Check console | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/products/gocodeo-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
@@ -753,6 +753,7 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 | **[Chatbot App](https://chatbotapp.ai/)** | A $0 Free plan with limited access to GPT-5.6 Luna and limited messages. | Check console | Tier confirmed (`2026-12-02`) | [Details](https://aiymao.com/products/chatbot-app-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[forms.app](https://forms.app/)** | Unlimited responses, views and team members on the free plan. | Check console | Tier confirmed (`2026-12-03`) | [Details](https://aiymao.com/products/formsapp-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Friends & Fables](https://fables.gg/pricing)** | Free at $0 a month, with unlimited turns on every plan. | Check console | Tier confirmed (`2026-12-03`) | [Details](https://aiymao.com/products/friends-and-fables-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
+| **[Gemini](https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/)** | Free access to Tasks in Gemini in the U.S., Japan, Korea, Canada, Australia and India; advanced features… | Check console | Tier confirmed (`2026-12-06`) | [Details](https://aiymao.com/products/google-gemini-tasks-free/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[IdeaBuddy](https://ideabuddy.com/pricing)** | Free includes one project with basic AI business-plan guidance. | Check console | Tier confirmed (`2026-12-03`) | [Details](https://aiymao.com/products/ideabuddy-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Krosspost](https://krosspost.ai/pricing)** | The FREE plan is ₹0 forever with basic automation and scheduling. | Check console | Tier confirmed (`2026-12-03`) | [Details](https://aiymao.com/products/krosspost-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[LumoID](https://www.lumoid.me/)** | Free is available to everyone with AI enrichment and CRM sync. | Check console | Tier confirmed (`2026-12-03`) | [Details](https://aiymao.com/products/lumoid-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
@@ -1142,6 +1143,7 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 | **[Ecrett Music](https://ecrettmusic.com)** | Ecrett Music offers 38% off on annual billing as listed on its official pricing page. | Yes | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/products/ecrett-music-deal-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Ekhos](https://ekhos.ai/pricing)** | Ekhos publishes a $0 Free plan on its official pricing page. | Check console | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/products/ekhos-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Fathom](https://www.fathom.ai/pricing)** | Free $0 forever (unlimited recordings, transcriptions, and AI summaries); annual billing saves 25%+: Pre… | Check console | Terms checked (`2026-11-26`) | [Details](https://aiymao.com/products/fathom-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
+| **[Fine Voice](https://finevoice.org/)** | Free plan allows up to 120 characters per TTS conversion; sign-in grants 15 welcome credits. | Check console | Terms checked (`2026-12-06`) | [Details](https://aiymao.com/products/finevoice-free-ai-tts/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[FineVoice](https://finevoice.ai/pricing)** | Convert up to 1,000 text-to-speech characters per day on the $0.00 free tier. | Check console | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/products/finevoice-free-daily-tts/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Hedy AI](https://hedy.ai/pricing/)** | Free costs $0 a month with five meeting hours and live AI hints. | Check console | Terms checked (`2026-12-03`) | [Details](https://aiymao.com/products/hedy-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[iFlytek Open Platform](https://www.xfyun.cn/beginner)** | New-user pack with million-level free interactions across 8 AI services (ASR, TTS, transcription, etc.),… | Check console | Terms checked (`2026-11-26`) | [Details](https://aiymao.com/products/xfyun-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
