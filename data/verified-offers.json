@@ -10082,6 +10082,30 @@
     "has_setup_steps": false
   },
   {
+    "slug": "tatany",
+    "name": "Tatany",
+    "name_zh": "Tatany",
+    "provider": "Tatany",
+    "section": "creative",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "image"
+    ],
+    "audiences": [],
+    "benefit_en": "One free standard AI tattoo generation per day across eight tools, plus 15 welcome credits after email verification.",
+    "benefit_zh": "每日 1 次免费标准 AI 纹身生成，覆盖 8 个工具；注册验证邮箱另送 15 积分。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-05",
+    "official_url": "https://tatany.app/",
+    "details_url_en": "https://aiymao.com/products/tatany/",
+    "details_url_zh": "https://aiymao.com/zh/products/tatany/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "tavily-free-researcher-plan",
     "name": "Tavily Free Researcher Plan",
     "name_zh": "Tavily Free Researcher Plan",
@@ -25124,6 +25148,30 @@
     "has_setup_steps": false
   },
   {
+    "slug": "modelfy-3d",
+    "name": "Modelfy 3D",
+    "name_zh": "Modelfy 3D",
+    "provider": "Modelfy 3D",
+    "section": "creative",
+    "plan_type": "free_credits",
+    "use_cases": [
+      "image"
+    ],
+    "audiences": [],
+    "benefit_en": "5 welcome credits; Standard image and text to 3D; up to 60K polygons; unlimited GLB downloads of completed models.",
+    "benefit_zh": "5 个欢迎积分；Standard 图片与文本转 3D；最高 60K 多边形；已完成模型无限下载 GLB。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-05",
+    "official_url": "https://modelfy.art/",
+    "details_url_en": "https://aiymao.com/products/modelfy-3d/",
+    "details_url_zh": "https://aiymao.com/zh/products/modelfy-3d/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "moises-black-friday-2026",
     "name": "Moises",
     "name_zh": "Moises",
@@ -30916,6 +30964,30 @@
     "has_setup_steps": false
   },
   {
+    "slug": "uncrop-ai-free-signup-credits",
+    "name": "Uncrop AI",
+    "name_zh": "Uncrop AI",
+    "provider": "Uncrop AI",
+    "section": "creative",
+    "plan_type": "free_credits",
+    "use_cases": [
+      "image"
+    ],
+    "audiences": [],
+    "benefit_en": "New accounts receive 15 free credits for AI image expansion; Fast costs 10 credits and Pro costs 20.",
+    "benefit_zh": "新账号获 15 个免费积分，可用于 AI 扩图；Fast 每次 10 积分，Pro 每次 20 积分。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-05",
+    "official_url": "https://uncropai.pro/",
+    "details_url_en": "https://aiymao.com/products/uncrop-ai-free-signup-credits/",
+    "details_url_zh": "https://aiymao.com/zh/products/uncrop-ai-free-signup-credits/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "undetectable-ai-free-plan",
     "name": "Undetectable AI",
     "name_zh": "Undetectable AI",
@@ -32304,34 +32376,6 @@
     "official_url": "https://wandb.ai/site/pricing/",
     "details_url_en": "https://aiymao.com/products/weights-biases-free-plan/",
     "details_url_zh": "https://aiymao.com/zh/products/weights-biases-free-plan/",
-    "models_count": 0,
-    "has_setup_steps": false
-  },
-  {
-    "slug": "wellows-black-friday-2026",
-    "name": "Wellows",
-    "name_zh": "Wellows",
-    "provider": "Wellows",
-    "section": "startup",
-    "plan_type": "paid_discount",
-    "use_cases": [
-      "research"
-    ],
-    "audiences": [
-      "teams",
-      "startups",
-      "creators"
-    ],
-    "benefit_en": "Apply code CITED30 for 30% off your first 3 monthly bills after the 7-day free trial ($20.30 vs $29/mo, $67.90 vs $97/mo, $174.30 vs $249/mo).",
-    "benefit_zh": "结账使用 CITED30，在 7 天免费试用结束后前 3 个月月付均减 30%（入门档 $20.30/月原 $29、成长档 $67.90/月原 $97、高阶档 $174.30/月原 $249）。",
-    "card_required": "unknown",
-    "payment_required": "yes",
-    "reset_bucket": "monthly",
-    "verification": "official_checked",
-    "checked_at": "2026-11-28",
-    "official_url": "https://wellows.com/bfcm/",
-    "details_url_en": "https://aiymao.com/products/wellows-black-friday-2026/",
-    "details_url_zh": "https://aiymao.com/zh/products/wellows-black-friday-2026/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -34205,6 +34249,30 @@
     "has_setup_steps": false
   },
   {
+    "slug": "miso-one-free-credits",
+    "name": "Miso One",
+    "name_zh": "Miso One",
+    "provider": "Miso Labs",
+    "section": "voice",
+    "plan_type": "free_credits",
+    "use_cases": [
+      "voice"
+    ],
+    "audiences": [],
+    "benefit_en": "Free starting credits for Miso TTS 8B; free users are limited to 120 characters per conversion.",
+    "benefit_zh": "获得 Miso TTS 8B 的免费起始积分；免费用户每次转换最多 120 字符。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_tier_checked",
+    "checked_at": "2026-12-05",
+    "official_url": "https://miso-one.com/",
+    "details_url_en": "https://aiymao.com/products/miso-one-free-credits/",
+    "details_url_zh": "https://aiymao.com/zh/products/miso-one-free-credits/",
+    "models_count": 1,
+    "has_setup_steps": false
+  },
+  {
     "slug": "modal-startup-program",
     "name": "Modal for Startups",
     "name_zh": "Modal for Startups",
@@ -34907,6 +34975,30 @@
     "has_setup_steps": false
   },
   {
+    "slug": "vercel-ai-gateway-flint-free",
+    "name": "Vercel AI Gateway",
+    "name_zh": "Vercel AI Gateway",
+    "provider": "Vercel",
+    "section": "infra",
+    "plan_type": "free_api_limits",
+    "use_cases": [
+      "api"
+    ],
+    "audiences": [],
+    "benefit_en": "Free use of Flint v1.1 through Vercel AI Gateway, replacing recursive/flint-v1.",
+    "benefit_zh": "通过 Vercel AI Gateway 免费使用 Flint v1.1，替代 recursive/flint-v1。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_tier_checked",
+    "checked_at": "2026-12-05",
+    "official_url": "https://vercel.com/changelog/flint-v1-1-now-available-on-ai-gateway-for-free",
+    "details_url_en": "https://aiymao.com/products/vercel-ai-gateway-flint-free/",
+    "details_url_zh": "https://aiymao.com/zh/products/vercel-ai-gateway-flint-free/",
+    "models_count": 1,
+    "has_setup_steps": false
+  },
+  {
     "slug": "vercel-ai-gateway-free-tier",
     "name": "Vercel AI Gateway",
     "name_zh": "Vercel AI Gateway",
@@ -34929,6 +35021,31 @@
     "details_url_en": "https://aiymao.com/products/vercel-ai-gateway-free-tier/",
     "details_url_zh": "https://aiymao.com/zh/products/vercel-ai-gateway-free-tier/",
     "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "vercel-ai-gateway-tinsel-alpha-free",
+    "name": "Vercel AI Gateway",
+    "name_zh": "Vercel AI Gateway",
+    "provider": "Vercel",
+    "section": "infra",
+    "plan_type": "free_api_limits",
+    "use_cases": [
+      "coding",
+      "api"
+    ],
+    "audiences": [],
+    "benefit_en": "Free use of the Tinsel Alpha model through AI Gateway during the stealth period.",
+    "benefit_zh": "在 stealth 期间通过 AI Gateway 免费使用 Tinsel Alpha 模型。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_tier_checked",
+    "checked_at": "2026-12-05",
+    "official_url": "https://vercel.com/changelog/tinsel-alpha-is-now-available-in-stealth-for-free-on-ai-gateway",
+    "details_url_en": "https://aiymao.com/products/vercel-ai-gateway-tinsel-alpha-free/",
+    "details_url_zh": "https://aiymao.com/zh/products/vercel-ai-gateway-tinsel-alpha-free/",
+    "models_count": 1,
     "has_setup_steps": false
   },
   {
