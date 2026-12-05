@@ -25441,6 +25441,32 @@
     "has_setup_steps": false
   },
   {
+    "slug": "nano-banana-pro-basic-50-off",
+    "name": "Nano Banana Pro",
+    "name_zh": "Nano Banana Pro",
+    "provider": "Nano Banana Pro",
+    "section": "creative",
+    "plan_type": "paid_discount",
+    "use_cases": [
+      "image"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "Basic yearly is 50% off at $118.80 versus $238.80.",
+    "benefit_zh": "Basic 年付 5 折，$118.80/年（原 $238.80）。",
+    "card_required": "unknown",
+    "payment_required": "yes",
+    "reset_bucket": "unknown",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://nanobananai.pro/pricing",
+    "details_url_en": "https://aiymao.com/products/nano-banana-pro-basic-50-off/",
+    "details_url_zh": "https://aiymao.com/zh/products/nano-banana-pro-basic-50-off/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "nanomaker-free-credits",
     "name": "NanoMaker AI",
     "name_zh": "NanoMaker AI",
@@ -25761,6 +25787,32 @@
     "details_url_en": "https://aiymao.com/products/novita-ai-startup-credits/",
     "details_url_zh": "https://aiymao.com/zh/products/novita-ai-startup-credits/",
     "models_count": 8,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "ofoxai-gemini-4-argon-15-off",
+    "name": "OfoxAI",
+    "name_zh": "OfoxAI",
+    "provider": "OfoxAI",
+    "section": "llm_api",
+    "plan_type": "paid_discount",
+    "use_cases": [
+      "api"
+    ],
+    "audiences": [
+      "developers"
+    ],
+    "benefit_en": "Gemini 4 Argon text tokens are 15% off at $3.4/M input and $17/M output.",
+    "benefit_zh": "Gemini 4 Argon 文本 token 85 折，输入 $3.4/M、输出 $17/M。",
+    "card_required": "unknown",
+    "payment_required": "yes",
+    "reset_bucket": "unknown",
+    "verification": "official_checked",
+    "checked_at": "2026-12-03",
+    "official_url": "https://ofox.ai/models/google",
+    "details_url_en": "https://aiymao.com/products/ofoxai-gemini-4-argon-15-off/",
+    "details_url_zh": "https://aiymao.com/zh/products/ofoxai-gemini-4-argon-15-off/",
+    "models_count": 0,
     "has_setup_steps": false
   },
   {

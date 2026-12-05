@@ -2,11 +2,11 @@
 
 > **English** | **[简体中文 (README_zh.md)](./README_zh.md)** · Live searchable directory & filter engine: **[aiymao.com](https://aiymao.com/?utm_source=github&utm_medium=referral&utm_campaign=awesome_readme_en)** · Agent-readable index: **[llms.txt](https://aiymao.com/llms.txt)**
 
-A strictly verified, continuously audited catalog of **1325 active free AI plans, LLM API tiers, coding assistants, student developer packs, and startup credit programs**—plus a **[Graveyard of 238 retired/false-free offers](./docs/expired-graveyard.md)** so developers stop wasting time on dead trials.
+A strictly verified, continuously audited catalog of **1327 active free AI plans, LLM API tiers, coding assistants, student developer packs, and startup credit programs**—plus a **[Graveyard of 238 retired/false-free offers](./docs/expired-graveyard.md)** so developers stop wasting time on dead trials.
 
 Unlike scraped directories that mix 7-day credit-card trials, expired 2023 promos, and non-AI tools, every single entry in this repository is checked directly against its provider's official pricing, documentation, or program page:
 
-- **1181 Official Terms Checked**: Exact free quota, rate limits, or credit amount verified on the official pricing/docs page.
+- **1183 Official Terms Checked**: Exact free quota, rate limits, or credit amount verified on the official pricing/docs page.
 - **144 Official Tier Confirmed**: Official free or student/startup tier verified, where exact token/point caps are dynamic or assigned inside the developer console.
 - **540 No-Credit-Card Offers**: Explicitly verified to require **no payment card** at signup.
 - **Zero Affiliate / Paid Placement**: Ordered strictly by card requirement, verification tier, and name.
@@ -63,10 +63,10 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 
 ## Contents
 
-- [LLM & Multimodal Inference APIs](#llm-api) (208)
+- [LLM & Multimodal Inference APIs](#llm-api) (209)
 - [AI Coding IDEs, CLI Agents & Cloud Sandboxes](#coding) (223)
 - [AI Search, Web Scraping, Vector DBs & Evals](#infra) (245)
-- [AI Image, Video & Creative Tools](#creative) (307)
+- [AI Image, Video & Creative Tools](#creative) (308)
 - [Voice, Speech (STT/TTS) & Audio AI](#voice) (107)
 - [Student & Academic Free AI / Developer Packs](#student) (67)
 - [Startup AI & Cloud Credit Programs](#startup) (168)
@@ -244,6 +244,7 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 | **[Modal](https://modal.com/)** | $30/month in free compute credits for serverless CPU/GPU inference, batch jobs, and Python AI deployment… | Check console | Terms checked (`2026-11-26`) | [Details](https://aiymao.com/products/modal-free-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Mythex](https://mythex.ai/pricing)** | Mythex provides a Free tier with 10 credits and up to 17% off on annual plans. | Check console | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/products/mythex-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Novita AI Referral Credits](https://blogs.novita.ai/free-llm-api-comparison-2026/)** | $10 in Serverless LLM API credits for both referrer and referred new account, up to $500 total per accou… | Check console | Terms checked (`2026-11-26`) | [Details](https://aiymao.com/products/novita-ai-free-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
+| **[OfoxAI](https://ofox.ai/models/google)** | Gemini 4 Argon text tokens are 15% off at $3.4/M input and $17/M output. | Check console | Terms checked (`2026-12-03`) | [Details](https://aiymao.com/products/ofoxai-gemini-4-argon-15-off/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Ollama](https://ollama.com/pricing)** | Unlimited free local model execution on your own hardware; $0/month Pay-as-you-go cloud (pay per token,… | Check console | Terms checked (`2026-11-26`) | [Details](https://aiymao.com/products/ollama-open-source-grant/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[OpenRouter](https://openrouter.ai/docs/api_reference/limits)** | Access to model variants marked :free, subject to per-minute and daily request limits. | Check console | Terms checked (`2026-11-06`) | [Details](https://aiymao.com/products/openrouter-free-models/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[OVHcloud AI Endpoints](https://www.ovhcloud.com/en/public-cloud/ai-endpoints/)** | First-time Public Cloud projects get US$200 free credit for 1 month; AI Endpoints offers 20+ EU-hosted o… | Yes | Terms checked (`2026-11-22`) | [Details](https://aiymao.com/products/ovhcloud-ai-endpoints-free-tier/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
@@ -975,6 +976,7 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 | **[Morph Studio](https://www.morphstudio.com/pricing)** | The free plan includes 75 credits monthly. The model table gives enough for about one Wan 2.2 5B 720p cl… | Check console | Terms checked (`2026-12-02`) | [Details](https://aiymao.com/products/morph-studio-free-ai-video/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Movireva](https://movireva.com/)** | Up to five free runs a day via check-in. | Check console | Terms checked (`2026-12-03`) | [Details](https://aiymao.com/products/movireva-free-runs/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[NanaBanana2.ai](https://nanabanana2.ai/)** | +1 free credit claimable every 24 hours; annual plans save 30% from Basic $9.90/mo (150 credits/mo), Pro… | Check console | Terms checked (`2026-11-26`) | [Details](https://aiymao.com/products/nanabanana2-ai-free-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
+| **[Nano Banana Pro](https://nanobananai.pro/pricing)** | Basic yearly is 50% off at $118.80 versus $238.80. | Check console | Terms checked (`2026-12-03`) | [Details](https://aiymao.com/products/nano-banana-pro-basic-50-off/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[NanoMaker AI](https://nanomaker.im/pricing)** | Free at $0 with up to 6 credits at signup, about one image. | Check console | Terms checked (`2026-12-03`) | [Details](https://aiymao.com/products/nanomaker-free-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Napkin](https://napkin.ai/pricing)** | $0 Free Forever plan includes 500 AI credits per week to generate visuals. | Check console | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/products/napkin-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[omni-flash.net](https://omni-flash.net/)** | +1 free credit claimable every 24 hours; annual plans save 30% across Basic $9.90/mo (150 credits/mo), P… | Check console | Terms checked (`2026-11-26`) | [Details](https://aiymao.com/products/omni-flash-net-free-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
