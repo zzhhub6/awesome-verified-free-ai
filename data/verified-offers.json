@@ -14432,33 +14432,6 @@
     "has_setup_steps": false
   },
   {
-    "slug": "adobe-firefly-pro-black-friday-2026",
-    "name": "Adobe Firefly Pro Black Friday",
-    "name_zh": "Adobe Firefly Pro 黑五",
-    "provider": "Adobe",
-    "section": "creative",
-    "plan_type": "paid_discount",
-    "use_cases": [
-      "image",
-      "video"
-    ],
-    "audiences": [
-      "creators"
-    ],
-    "benefit_en": "Eligible first-time Firefly Pro subscribers pay US$9.99/month on monthly billing or US$8.49/month on annual billed monthly for six months.",
-    "benefit_zh": "Firefly Pro 个人版首订前 6 个月，月订为每月 9.99 美元，年订按月付为每月 8.49 美元。",
-    "card_required": "unknown",
-    "payment_required": "yes",
-    "reset_bucket": "one_time",
-    "verification": "official_checked",
-    "checked_at": "2026-11-22",
-    "official_url": "https://www.adobe.com/offer-terms/ff-special-offer.html",
-    "details_url_en": "https://aiymao.com/products/adobe-firefly-pro-black-friday-2026/",
-    "details_url_zh": "https://aiymao.com/zh/products/adobe-firefly-pro-black-friday-2026/",
-    "models_count": 2,
-    "has_setup_steps": false
-  },
-  {
     "slug": "agenta-free-plan",
     "name": "Agenta",
     "name_zh": "Agenta",
@@ -17728,33 +17701,6 @@
     "has_setup_steps": false
   },
   {
-    "slug": "clipugc-deal-2026",
-    "name": "ClipUGC",
-    "name_zh": "ClipUGC",
-    "provider": "ClipUGC",
-    "section": "creative",
-    "plan_type": "paid_discount",
-    "use_cases": [
-      "video"
-    ],
-    "audiences": [
-      "creators",
-      "teams"
-    ],
-    "benefit_en": "50% off the first two billing months: US$7.49/mo for Professional or US$24.99/mo for Business.",
-    "benefit_zh": "Professional 月付前两个月 US$7.49/月，Business 月付前两个月 US$24.99/月，均享 50% 折扣。",
-    "card_required": "unknown",
-    "payment_required": "yes",
-    "reset_bucket": "one_time",
-    "verification": "official_checked",
-    "checked_at": "2026-11-26",
-    "official_url": "https://clipugc.com/pricing",
-    "details_url_en": "https://aiymao.com/products/clipugc-deal-2026/",
-    "details_url_zh": "https://aiymao.com/zh/products/clipugc-deal-2026/",
-    "models_count": 0,
-    "has_setup_steps": false
-  },
-  {
     "slug": "clipy-black-friday-2026",
     "name": "Clipy",
     "name_zh": "Clipy",
@@ -20232,33 +20178,6 @@
     "details_url_en": "https://aiymao.com/products/forma-free-3d-daily-credits/",
     "details_url_zh": "https://aiymao.com/zh/products/forma-free-3d-daily-credits/",
     "models_count": 1,
-    "has_setup_steps": false
-  },
-  {
-    "slug": "formas-black-friday-2026",
-    "name": "FORMAS",
-    "name_zh": "FORMAS",
-    "provider": "FORMAS",
-    "section": "creative",
-    "plan_type": "paid_discount",
-    "use_cases": [
-      "image"
-    ],
-    "audiences": [
-      "creators",
-      "teams"
-    ],
-    "benefit_en": "Code BLACKFRIDAY gives 30% off month one (Starter $13.30, Go $24.50, Pro $48.30, Pro Plus $90.30) or 30% off annual pricing, saving 44% vs. monthly (Starter $127.68, Go $235.20, Pro $463.68, Pro Plus $866.88).",
-    "benefit_zh": "优惠码 BLACKFRIDAY 享首月 7 折（Starter $13.30、Go $24.50、Pro $48.30、Pro Plus $90.30），或年付再减 30%（较 12 个月月付省 44%：Starter $127.68、Go $235.20、Pro $463.68、Pro Plus $866.88）。",
-    "card_required": "unknown",
-    "payment_required": "yes",
-    "reset_bucket": "one_time",
-    "verification": "official_checked",
-    "checked_at": "2026-11-26",
-    "official_url": "https://www.formas.ai/blog/formas-black-friday-save-up-to-44-on-your-first-year",
-    "details_url_en": "https://aiymao.com/products/formas-black-friday-2026/",
-    "details_url_zh": "https://aiymao.com/zh/products/formas-black-friday-2026/",
-    "models_count": 0,
     "has_setup_steps": false
   },
   {
@@ -23354,35 +23273,6 @@
     "has_setup_steps": false
   },
   {
-    "slug": "leadpages-black-friday-2026",
-    "name": "Leadpages",
-    "name_zh": "Leadpages",
-    "provider": "Leadpages",
-    "section": "startup",
-    "plan_type": "paid_discount",
-    "use_cases": [
-      "image",
-      "chat"
-    ],
-    "audiences": [
-      "startups",
-      "teams",
-      "creators"
-    ],
-    "benefit_en": "Up to 60% off first-year annual plans vs. monthly (Pro/Business 60%, Optimize 50%, Grow 40%; Pro $139 year one), plus double AI credits for the first 30 days (24,000 on Pro).",
-    "benefit_zh": "年付首年较按月计费最高减 60%（Pro/Business 减 60%、Optimize 减 50%、Grow 减 40%；Pro 首年 US$139），且前 30 天享双倍 AI 积分（Pro 首 30 天 24,000 AI 积分）。",
-    "card_required": "unknown",
-    "payment_required": "yes",
-    "reset_bucket": "one_time",
-    "verification": "official_checked",
-    "checked_at": "2026-11-26",
-    "official_url": "https://offers.leadpages.com/blackfriday",
-    "details_url_en": "https://aiymao.com/products/leadpages-black-friday-2026/",
-    "details_url_zh": "https://aiymao.com/zh/products/leadpages-black-friday-2026/",
-    "models_count": 0,
-    "has_setup_steps": false
-  },
-  {
     "slug": "letta-free-plan",
     "name": "Letta",
     "name_zh": "Letta",
@@ -24014,31 +23904,6 @@
     "official_url": "https://magiclight.ai/faq/",
     "details_url_en": "https://aiymao.com/products/magiclight-free-trial/",
     "details_url_zh": "https://aiymao.com/zh/products/magiclight-free-trial/",
-    "models_count": 0,
-    "has_setup_steps": false
-  },
-  {
-    "slug": "magicpost-black-friday-2026",
-    "name": "MagicPost",
-    "name_zh": "MagicPost",
-    "provider": "MagicPost",
-    "section": "infra",
-    "plan_type": "paid_discount",
-    "use_cases": [
-      "research",
-      "chat"
-    ],
-    "audiences": [],
-    "benefit_en": "MagicPost Creator includes AI writing at $324/year ($27/month billed yearly) or $48/month. Discount applies automatically.",
-    "benefit_zh": "MagicPost Creator 含 AI 写作，年付 $324（折合每月 $27）或月付 $48，结账自动计入优惠。",
-    "card_required": "unknown",
-    "payment_required": "yes",
-    "reset_bucket": "none",
-    "verification": "official_checked",
-    "checked_at": "2026-11-29",
-    "official_url": "https://magicpost.in/blog/magicpost-black-friday",
-    "details_url_en": "https://aiymao.com/products/magicpost-black-friday-2026/",
-    "details_url_zh": "https://aiymao.com/zh/products/magicpost-black-friday-2026/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -25170,33 +25035,6 @@
     "has_setup_steps": false
   },
   {
-    "slug": "moises-black-friday-2026",
-    "name": "Moises",
-    "name_zh": "Moises",
-    "provider": "Moises",
-    "section": "voice",
-    "plan_type": "paid_discount",
-    "use_cases": [
-      "voice"
-    ],
-    "audiences": [
-      "creators",
-      "general"
-    ],
-    "benefit_en": "50% off the first month or first year on Moises Premium and Pro; Premium users upgrading to Pro receive prorated credit plus 50% off.",
-    "benefit_zh": "Premium 与 Pro 月付首月或年付首年均享 50% 折扣；Premium 用户升级 Pro 按剩余时长折抵后同享半价。",
-    "card_required": "unknown",
-    "payment_required": "yes",
-    "reset_bucket": "one_time",
-    "verification": "official_checked",
-    "checked_at": "2026-11-26",
-    "official_url": "https://moises.ai/beat-friday/",
-    "details_url_en": "https://aiymao.com/products/moises-black-friday-2026/",
-    "details_url_zh": "https://aiymao.com/zh/products/moises-black-friday-2026/",
-    "models_count": 1,
-    "has_setup_steps": false
-  },
-  {
     "slug": "mokkup-ai-black-friday-2026",
     "name": "Mokkup.ai",
     "name_zh": "Mokkup.ai",
@@ -26076,32 +25914,6 @@
     "has_setup_steps": false
   },
   {
-    "slug": "oraclip-deal-2026",
-    "name": "Oraclip",
-    "name_zh": "Oraclip",
-    "provider": "Oraclip",
-    "section": "creative",
-    "plan_type": "paid_discount",
-    "use_cases": [
-      "video"
-    ],
-    "audiences": [
-      "creators"
-    ],
-    "benefit_en": "30% off year one on all annual tiers (Stripe auto-applies BLACKFRIDAY30, same price via PayPal): Lite $74.76 (reg. $106.80), Pro $141.96 (reg. $202.80), Ultra $276.36 (reg. $394.80).",
-    "benefit_zh": "所有年付方案首年减 30%（Stripe 自动应用码 BLACKFRIDAY30，PayPal 同价）：Lite 首年 $74.76（原 $106.80）、Pro 首年 $141.96（原 $202.80）、Ultra 首年 $276.36（原 $394.80）。",
-    "card_required": "unknown",
-    "payment_required": "yes",
-    "reset_bucket": "one_time",
-    "verification": "official_checked",
-    "checked_at": "2026-11-26",
-    "official_url": "https://oraclip.com/blog/oraclip-black-friday-2026",
-    "details_url_en": "https://aiymao.com/products/oraclip-deal-2026/",
-    "details_url_zh": "https://aiymao.com/zh/products/oraclip-deal-2026/",
-    "models_count": 0,
-    "has_setup_steps": false
-  },
-  {
     "slug": "originality-ai-free-credits",
     "name": "Originality.ai",
     "name_zh": "Originality.ai",
@@ -26772,30 +26584,6 @@
     "official_url": "https://podway.io/pricing",
     "details_url_en": "https://aiymao.com/products/podway-free-credits/",
     "details_url_zh": "https://aiymao.com/zh/products/podway-free-credits/",
-    "models_count": 0,
-    "has_setup_steps": false
-  },
-  {
-    "slug": "podwise-black-friday-2026",
-    "name": "Podwise",
-    "name_zh": "Podwise",
-    "provider": "Podwise",
-    "section": "infra",
-    "plan_type": "paid_discount",
-    "use_cases": [
-      "research"
-    ],
-    "audiences": [],
-    "benefit_en": "Use code BF2026 for 40% off your Podwise subscription, including every renewal.",
-    "benefit_zh": "使用优惠码 BF2026，Podwise 订阅首期及每次续订均减 40%。",
-    "card_required": "unknown",
-    "payment_required": "yes",
-    "reset_bucket": "none",
-    "verification": "official_checked",
-    "checked_at": "2026-11-29",
-    "official_url": "https://podwise.ai/",
-    "details_url_en": "https://aiymao.com/products/podwise-black-friday-2026/",
-    "details_url_zh": "https://aiymao.com/zh/products/podwise-black-friday-2026/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -28542,33 +28330,6 @@
     "has_setup_steps": false
   },
   {
-    "slug": "saascaffold-black-friday-2026",
-    "name": "SaaScaffold",
-    "name_zh": "SaaScaffold",
-    "provider": "SaaScaffold",
-    "section": "startup",
-    "plan_type": "paid_discount",
-    "use_cases": [
-      "coding"
-    ],
-    "audiences": [
-      "developers",
-      "startups"
-    ],
-    "benefit_en": "Early Access drops from $99 to $49 one-time for everyone through Dec 6, including 4 payment providers, 4 AI model job providers, and clean git-tag base updates.",
-    "benefit_zh": "黑五全员可享 Early Access 一次性买断 $49（原价 $99，立省 50%），免优惠码；内置 4 家支付渠道对接、4 家 AI 模型服务商任务队列与可合并 git tag 升级机制。",
-    "card_required": "unknown",
-    "payment_required": "yes",
-    "reset_bucket": "one_time",
-    "verification": "official_checked",
-    "checked_at": "2026-11-28",
-    "official_url": "https://saascaffold.com/",
-    "details_url_en": "https://aiymao.com/products/saascaffold-black-friday-2026/",
-    "details_url_zh": "https://aiymao.com/zh/products/saascaffold-black-friday-2026/",
-    "models_count": 0,
-    "has_setup_steps": false
-  },
-  {
     "slug": "safety-free-plan",
     "name": "Safety",
     "name_zh": "Safety",
@@ -28970,34 +28731,6 @@
     "official_url": "https://xiaohuanxiong.com/pricing",
     "details_url_en": "https://aiymao.com/products/sensechat-raccoon-double-11-2026/",
     "details_url_zh": "https://aiymao.com/zh/products/sensechat-raccoon-double-11-2026/",
-    "models_count": 0,
-    "has_setup_steps": false
-  },
-  {
-    "slug": "seobility-black-friday-2026",
-    "name": "Seobility",
-    "name_zh": "Seobility",
-    "provider": "Seobility",
-    "section": "startup",
-    "plan_type": "paid_discount",
-    "use_cases": [
-      "research",
-      "api"
-    ],
-    "audiences": [
-      "teams",
-      "startups"
-    ],
-    "benefit_en": "60 days free on Premium, then a permanent 15% discount at $59.41/mo (reg. $69.90/mo, plus VAT) while staying on Premium, including Seobility MCP and AI Visibility Tracking.",
-    "benefit_zh": "Premium 方案免费使用 60 天，此后保持 Premium 订阅期间永久享 15% OFF，即 $59.41/月（原 $69.90/月，另加 VAT），含 Seobility MCP 与 AI Visibility Tracking。",
-    "card_required": "unknown",
-    "payment_required": "yes",
-    "reset_bucket": "ongoing",
-    "verification": "official_checked",
-    "checked_at": "2026-11-26",
-    "official_url": "https://www.seobility.net/lp/en/blackfriday26.html",
-    "details_url_en": "https://aiymao.com/products/seobility-black-friday-2026/",
-    "details_url_zh": "https://aiymao.com/zh/products/seobility-black-friday-2026/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -30690,33 +30423,6 @@
     "has_setup_steps": false
   },
   {
-    "slug": "transcribex-black-friday-2026",
-    "name": "TranscribeX",
-    "name_zh": "TranscribeX",
-    "provider": "TranscribeX",
-    "section": "voice",
-    "plan_type": "paid_discount",
-    "use_cases": [
-      "voice"
-    ],
-    "audiences": [
-      "general",
-      "creators"
-    ],
-    "benefit_en": "Use code BLACKFRIDAY2026 on Gumroad for 30% off the Pro lifetime license ($27.30 vs $39 one-time), alongside a free forever unlimited offline transcription base tier.",
-    "benefit_zh": "在官方 Gumroad 结账页输入 BLACKFRIDAY2026，Pro 终身买断版立减 30%（由 $39 降至 $27.30）；基础离线转录功能本身永久免费。",
-    "card_required": "unknown",
-    "payment_required": "yes",
-    "reset_bucket": "one_time",
-    "verification": "official_checked",
-    "checked_at": "2026-11-28",
-    "official_url": "https://www.transcribex.io/",
-    "details_url_en": "https://aiymao.com/products/transcribex-black-friday-2026/",
-    "details_url_zh": "https://aiymao.com/zh/products/transcribex-black-friday-2026/",
-    "models_count": 2,
-    "has_setup_steps": false
-  },
-  {
     "slug": "translatemanga-black-friday-2026",
     "name": "TranslateManga",
     "name_zh": "TranslateManga",
@@ -32311,33 +32017,6 @@
     "official_url": "https://whisper-api.com/pricing",
     "details_url_en": "https://aiymao.com/products/whisper-api-free-trial/",
     "details_url_zh": "https://aiymao.com/zh/products/whisper-api-free-trial/",
-    "models_count": 1,
-    "has_setup_steps": false
-  },
-  {
-    "slug": "whisper-memos-black-friday-2026",
-    "name": "Whisper Memos",
-    "name_zh": "Whisper Memos",
-    "provider": "Whisper Memos",
-    "section": "voice",
-    "plan_type": "paid_discount",
-    "use_cases": [
-      "voice"
-    ],
-    "audiences": [
-      "general",
-      "creators"
-    ],
-    "benefit_en": "Whisper Memos Pro annual at $49.99/yr (30% off $69.99/yr), locked for as long as you stay subscribed, plus a 7-day free trial for new users.",
-    "benefit_zh": "Whisper Memos Pro 年付 $49.99/年（原价 $69.99/年，降 30%），持续订阅期间锁定该续费价；新用户另含 7 天免费试用。",
-    "card_required": "unknown",
-    "payment_required": "yes",
-    "reset_bucket": "ongoing",
-    "verification": "official_checked",
-    "checked_at": "2026-11-26",
-    "official_url": "https://whispermemos.com/changelog/2026-11-black-friday",
-    "details_url_en": "https://aiymao.com/products/whisper-memos-black-friday-2026/",
-    "details_url_zh": "https://aiymao.com/zh/products/whisper-memos-black-friday-2026/",
     "models_count": 1,
     "has_setup_steps": false
   },
