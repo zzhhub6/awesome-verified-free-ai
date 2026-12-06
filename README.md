@@ -2,13 +2,13 @@
 
 > **English** | **[简体中文 (README_zh.md)](./README_zh.md)** · Live searchable directory & filter engine: **[aiymao.com](https://aiymao.com/?utm_source=github&utm_medium=referral&utm_campaign=awesome_readme_en)** · Agent-readable index: **[llms.txt](https://aiymao.com/llms.txt)**
 
-A strictly verified, continuously audited catalog of **1333 active free AI plans, LLM API tiers, coding assistants, student developer packs, and startup credit programs**—plus a **[Graveyard of 246 retired/false-free offers](./docs/expired-graveyard.md)** so developers stop wasting time on dead trials.
+A strictly verified, continuously audited catalog of **1336 active free AI plans, LLM API tiers, coding assistants, student developer packs, and startup credit programs**—plus a **[Graveyard of 246 retired/false-free offers](./docs/expired-graveyard.md)** so developers stop wasting time on dead trials.
 
 Unlike scraped directories that mix 7-day credit-card trials, expired 2023 promos, and non-AI tools, every single entry in this repository is checked directly against its provider's official pricing, documentation, or program page:
 
-- **1184 Official Terms Checked**: Exact free quota, rate limits, or credit amount verified on the official pricing/docs page.
-- **149 Official Tier Confirmed**: Official free or student/startup tier verified, where exact token/point caps are dynamic or assigned inside the developer console.
-- **543 No-Credit-Card Offers**: Explicitly verified to require **no payment card** at signup.
+- **1185 Official Terms Checked**: Exact free quota, rate limits, or credit amount verified on the official pricing/docs page.
+- **151 Official Tier Confirmed**: Official free or student/startup tier verified, where exact token/point caps are dynamic or assigned inside the developer console.
+- **544 No-Credit-Card Offers**: Explicitly verified to require **no payment card** at signup.
 - **Zero Affiliate / Paid Placement**: Ordered strictly by card requirement, verification tier, and name.
 
 ---
@@ -63,10 +63,10 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 
 ## Contents
 
-- [LLM & Multimodal Inference APIs](#llm-api) (210)
+- [LLM & Multimodal Inference APIs](#llm-api) (212)
 - [AI Coding IDEs, CLI Agents & Cloud Sandboxes](#coding) (221)
 - [AI Search, Web Scraping, Vector DBs & Evals](#infra) (246)
-- [AI Image, Video & Creative Tools](#creative) (312)
+- [AI Image, Video & Creative Tools](#creative) (313)
 - [Voice, Speech (STT/TTS) & Audio AI](#voice) (110)
 - [Student & Academic Free AI / Developer Packs](#student) (67)
 - [Startup AI & Cloud Credit Programs](#startup) (167)
@@ -281,6 +281,7 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 | **[Zro](https://zro.moonmath.ai/)** | MoonMath's Zro inference platform has a $0 tier with free daily DeepSeek V4.1 Flash usage that resets ea… | Check console | Terms checked (`2026-12-03`) | [Details](https://aiymao.com/products/zro-free-tier/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Atomic Bot](https://atomicbot.ai/)** | Free to use with your own API key; paid plans bundle monthly AI usage. | Check console | Tier confirmed (`2026-12-03`) | [Details](https://aiymao.com/products/atomic-bot-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[DGrid AI](https://docs.dgrid.ai/ai-gateway/free-models-router)** | Use `dgridai/free` for free OpenAI-compatible chat completions with automatic model selection. | Check console | Tier confirmed (`2026-11-29`) | [Details](https://aiymao.com/products/dgrid-free-api-models/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
+| **[Kado](https://kado.so/docs)** | Create an API key on the Managed Free tier to call LLMs with built-in web search, subject to per-user li… | Check console | Tier confirmed (`2026-12-06`) | [Details](https://aiymao.com/products/kado-free-api-models/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[KRAFTON Raon-1 mini Free Preview](https://raon-mini.krafton.ai/en)** | Limited-time free Raon-1 preview API & no-signup web demo | Check console | Tier confirmed (`2026-11-30`) | [Details](https://aiymao.com/products/krafton-raon-1-mini-free-preview/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Lyzr Agent Studio](https://www.lyzr.ai/pricing/)** | Building and testing agents in Architect and Agent Studio is free forever with no time limit. | Check console | Tier confirmed (`2026-12-02`) | [Details](https://aiymao.com/products/lyzr-free-agent-builder/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[MakuluLinux Electra](https://makululinux.us/)** | Free accounts can access the Electra API; the page lists 2 models, and free-tier users may only use mode… | Check console | Tier confirmed (`2026-12-06`) | [Details](https://aiymao.com/products/electra-makululinux-free-api/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
@@ -288,6 +289,7 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 | **[Nous Portal](https://portal.nousresearch.com/)** | Free open-model inference access and Tool Gateway integration for Hermes Agent. | Check console | Tier confirmed (`2026-11-16`) | [Details](https://aiymao.com/products/nous-portal-free/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Octoparse AI](https://www.octoparse.ai/)** | A free lightweight RPA tool with core features free forever and AI-built workflows. | Check console | Tier confirmed (`2026-12-03`) | [Details](https://aiymao.com/products/octoparse-ai-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[OpenRouter](https://openrouter.ai/stealth/tinsel-alpha)** | Use the stealth/tinsel-alpha model at $0; the Stealth provider price is listed as Free. | Check console | Tier confirmed (`2026-12-05`) | [Details](https://aiymao.com/products/openrouter-tinsel-alpha-free-model/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
+| **[PLaMo API](https://plamo.preferredai.jp/api)** | Free use of PLaMo 3.1 Prime after registration, with unpublished usage limits. | Check console | Tier confirmed (`2026-12-06`) | [Details](https://aiymao.com/products/plamo-api-free-tier/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Thunderbit](https://thunderbit.com/)** | A free tier where the AI agent builds the scraper and exports to a sheet. | Check console | Tier confirmed (`2026-12-03`) | [Details](https://aiymao.com/products/thunderbit-free-tier/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 ## <a id="coding"></a>AI Coding IDEs, CLI Agents & Cloud Sandboxes
 
@@ -802,6 +804,7 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 | **[Image to Video](https://imagetovideo.io/)** | Free starter credits with no card. | No | Terms checked (`2026-12-03`) | [Details](https://aiymao.com/products/imagetovideo-free-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Image2Img Free Daily Image](https://image2img.net/)** | Free tier: 1 images recurring · no card, Nov 2026 | No | Terms checked (`2026-11-15`) | [Details](https://aiymao.com/products/image2img-free-daily-image/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[ImagineArt](https://www.imagine.art/ai-image-generator)** | The image generator page lists 100 daily credits without a card and offers multiple models. | No | Terms checked (`2026-12-02`) | [Details](https://aiymao.com/products/imagineart-free-ai-image/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
+| **[ImgCutout](https://www.imgcutout.com/)** | Unlimited free background removal with transparent PNG output; photos stay on the device, with no accoun… | No | Terms checked (`2026-12-06`) | [Details](https://aiymao.com/products/imgcutout-free-background-remover/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Interviews.chat](https://interviews.chat/pricing)** | Interviews.chat provides 30 free credits according to its official pricing page with no credit card requ… | No | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/products/interviews-chat-free-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[JIUFENG AI](https://jiufeng.ai/pricing)** | New accounts get 5 free credits with no card. | No | Terms checked (`2026-12-03`) | [Details](https://aiymao.com/products/jiufeng-ai-free-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Krea AI](https://www.krea.ai/pricing)** | $0/month Free plan includes 100 compute units per day with no credit card required. | No | Terms checked (`2026-11-21`) | [Details](https://aiymao.com/products/krea-ai-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |

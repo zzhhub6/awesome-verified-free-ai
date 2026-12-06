@@ -4770,6 +4770,30 @@
     "has_setup_steps": false
   },
   {
+    "slug": "imgcutout-free-background-remover",
+    "name": "ImgCutout",
+    "name_zh": "ImgCutout",
+    "provider": "ImgCutout",
+    "section": "creative",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "image"
+    ],
+    "audiences": [],
+    "benefit_en": "Unlimited free background removal with transparent PNG output; photos stay on the device, with no account, credits, or watermark.",
+    "benefit_zh": "免费无限次移除照片背景，输出透明 PNG；照片不上传，无需账号、无积分和水印。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-06",
+    "official_url": "https://www.imgcutout.com/",
+    "details_url_en": "https://aiymao.com/products/imgcutout-free-background-remover/",
+    "details_url_zh": "https://aiymao.com/zh/products/imgcutout-free-background-remover/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "inception-100m-free-tokens-mercury-2",
     "name": "Inception",
     "name_zh": "Inception",
@@ -33948,6 +33972,31 @@
     "has_setup_steps": false
   },
   {
+    "slug": "kado-free-api-models",
+    "name": "Kado",
+    "name_zh": "Kado",
+    "provider": "Kado",
+    "section": "llm_api",
+    "plan_type": "free_api_limits",
+    "use_cases": [
+      "api",
+      "chat"
+    ],
+    "audiences": [],
+    "benefit_en": "Create an API key on the Managed Free tier to call LLMs with built-in web search, subject to per-user limits.",
+    "benefit_zh": "在 Managed Free 层级创建 API Key 调用 LLM，并使用内置网页搜索，受按用户限额约束。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_tier_checked",
+    "checked_at": "2026-12-06",
+    "official_url": "https://kado.so/docs",
+    "details_url_en": "https://aiymao.com/products/kado-free-api-models/",
+    "details_url_zh": "https://aiymao.com/zh/products/kado-free-api-models/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "krafton-raon-1-mini-free-preview",
     "name": "KRAFTON Raon-1 mini Free Preview",
     "name_zh": "KRAFTON Raon-1 mini Free Preview",
@@ -34515,6 +34564,31 @@
     "details_url_en": "https://aiymao.com/products/photoroom-free-plan/",
     "details_url_zh": "https://aiymao.com/zh/products/photoroom-free-plan/",
     "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "plamo-api-free-tier",
+    "name": "PLaMo API",
+    "name_zh": "PLaMo API",
+    "provider": "Preferred AI",
+    "section": "llm_api",
+    "plan_type": "free_api_limits",
+    "use_cases": [
+      "api",
+      "chat"
+    ],
+    "audiences": [],
+    "benefit_en": "Free use of PLaMo 3.1 Prime after registration, with unpublished usage limits.",
+    "benefit_zh": "注册后可免费使用 PLaMo 3.1 Prime，具体用量上限未公布。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_tier_checked",
+    "checked_at": "2026-12-06",
+    "official_url": "https://plamo.preferredai.jp/api",
+    "details_url_en": "https://aiymao.com/products/plamo-api-free-tier/",
+    "details_url_zh": "https://aiymao.com/zh/products/plamo-api-free-tier/",
+    "models_count": 1,
     "has_setup_steps": false
   },
   {
