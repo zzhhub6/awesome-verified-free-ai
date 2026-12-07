@@ -29433,36 +29433,6 @@
     "has_setup_steps": false
   },
   {
-    "slug": "spicyapi-black-friday-2026",
-    "name": "SpicyAPI",
-    "name_zh": "SpicyAPI",
-    "provider": "SpicyAPI",
-    "section": "creative",
-    "plan_type": "paid_discount",
-    "use_cases": [
-      "image",
-      "api",
-      "video",
-      "voice"
-    ],
-    "audiences": [
-      "developers",
-      "creators"
-    ],
-    "benefit_en": "Earn up to 15% back daily as promotional credit on qualifying top-up spend (capped at $1,000 per account), plus 5% extra credit on crypto top-ups across 405 video, image, and audio models.",
-    "benefit_zh": "活动期间充值并消耗余额，系统按阶梯每日自动返还最高 15% 站内促销额度（单账号上限 1,000 美元）；使用加密货币充值另外加赠 5% 额度，覆盖 Studio 与 API 全站 405 个模型。",
-    "card_required": "unknown",
-    "payment_required": "yes",
-    "reset_bucket": "daily",
-    "verification": "official_checked",
-    "checked_at": "2026-11-28",
-    "official_url": "https://spicyapi.ai/black-friday",
-    "details_url_en": "https://aiymao.com/products/spicyapi-black-friday-2026/",
-    "details_url_zh": "https://aiymao.com/zh/products/spicyapi-black-friday-2026/",
-    "models_count": 0,
-    "has_setup_steps": false
-  },
-  {
     "slug": "spline-deal-2026",
     "name": "Spline",
     "name_zh": "Spline",

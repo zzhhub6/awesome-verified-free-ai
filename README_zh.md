@@ -2,11 +2,11 @@
 
 > **[English (README.md)](./README.md)** | **简体中文** · 在线多维筛选与实时目录：**[aiymao.com/zh/](https://aiymao.com/zh/?utm_source=github&utm_medium=referral&utm_campaign=awesome_readme_zh)**（[全部产品目录](https://aiymao.com/zh/products/?utm_source=github&utm_medium=referral&utm_campaign=awesome_readme_zh) · [条件筛选器](https://aiymao.com/zh/offers/?utm_source=github&utm_medium=referral&utm_campaign=awesome_readme_zh) · [免费 API 额度](https://aiymao.com/zh/api-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_readme_zh)）
 
-一份**只收录经官方定价页/开发者文档实测核验**的免费 AI 资源开源清单，当前涵盖 **1324 项在架免费大模型 API、AI 编程 IDE、Agent 云沙盒、学生教育包与初创扶持计划**，并附带 **[已失效 / 伪免费避坑墓碑榜（258 项）](./docs/expired-graveyard.md)**。
+一份**只收录经官方定价页/开发者文档实测核验**的免费 AI 资源开源清单，当前涵盖 **1323 项在架免费大模型 API、AI 编程 IDE、Agent 云沙盒、学生教育包与初创扶持计划**，并附带 **[已失效 / 伪免费避坑墓碑榜（259 项）](./docs/expired-graveyard.md)**。
 
 区别于市面上把“7 天绑卡自动扣费试用”、早已下线的历史活动甚至非 AI 软件混为一谈的采集站，本仓库所有条目均直接对照服务商官网原文核验：
 
-- **1173 项「官方条款已核验」**：官网定价或文档页明确载明具体免费额度、Token 数量或 RPM/RPD 速率上限。
+- **1172 项「官方条款已核验」**：官网定价或文档页明确载明具体免费额度、Token 数量或 RPM/RPD 速率上限。
 - **151 项「官方套餐已确认」**：已确认存在官方免费档或学生/创业计划，具体额度由控制台动态分配。
 - **544 项明确免绑卡**：确认注册与开通免费层无需绑定信用卡。
 - **零商业推广排名**：按免卡优先、核验等级与名称排序，无任何付费排位。
@@ -66,11 +66,11 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 - [大模型与多模态推理 API](#llm-api) (212)
 - [AI 编程 IDE、CLI 智能体与云端沙盒](#coding) (221)
 - [AI 搜索、网页抓取、向量数据库与评测设施](#infra) (244)
-- [AI 图像、视频与视觉创作工具](#creative) (309)
+- [AI 图像、视频与视觉创作工具](#creative) (308)
 - [AI 语音合成（TTS）、转写（ASR）与音频工具](#voice) (107)
 - [学生与高校教师免费 AI 及开发者权益](#student) (67)
 - [初创企业 AI 与云算力扶持计划](#startup) (164)
-- [已失效 / 改付费避坑墓碑榜](./docs/expired-graveyard.md) (258)
+- [已失效 / 改付费避坑墓碑榜](./docs/expired-graveyard.md) (259)
 
 ---
 
@@ -1014,7 +1014,6 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 | **[Sivi](https://sivi.ai/)** | 每月 12 积分，含 1 个品牌和 100 MB 存储。 | 见官网 | 条款已核验 (`2026-12-03`) | [详情与步骤](https://aiymao.com/zh/products/sivi-free-designs/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[SlidesAI](https://www.slidesai.io/pricing)** | $0/月 Basic 免费档含每月 200 AI 积分，每次演示支持 2,500 字符输入。 | 见官网 | 条款已核验 (`2026-11-29`) | [详情与步骤](https://aiymao.com/zh/products/slidesai-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[Snappyit](https://snappyit.ai/pricing)** | 新用户一次性 6 个免费 credits，失败生成不扣费。 | 见官网 | 条款已核验 (`2026-12-03`) | [详情与步骤](https://aiymao.com/zh/products/snappyit-free-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
-| **[SpicyAPI](https://spicyapi.ai/black-friday)** | 活动期间充值并消耗余额，系统按阶梯每日自动返还最高 15% 站内促销额度（单账号上限 1,000 美元）；使用加密货币充值另外加赠 5% 额度，覆盖 Studio 与 API 全… | 见官网 | 条款已核验 (`2026-11-28`) | [详情与步骤](https://aiymao.com/zh/products/spicyapi-black-friday-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[Spline](https://spline.design/pricing)** | 新订阅付费方案减 50%，月付覆盖前 3 个月，年付覆盖首年。 | 见官网 | 条款已核验 (`2026-11-26`) | [详情与步骤](https://aiymao.com/zh/products/spline-deal-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[StarryAI](https://starryai.com/)** | 官网确认免费账户可查看 Lumens 和奖励，生成成本随参数变化。官网海报工具页也说明有每日补充，额度按账户显示。 | 见官网 | 条款已核验 (`2026-12-02`) | [详情与步骤](https://aiymao.com/zh/products/starryai-free-ai-image/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[StoryCraftr](https://www.storycraftr.ai/)** | StoryCraftr 的 FAQ 写明可免费创建多个故事，合计最多 20 页，另提供 7 天免费试用；Starter 套餐 $8/月起。 | 见官网 | 条款已核验 (`2026-12-03`) | [详情与步骤](https://aiymao.com/zh/products/storycraftr-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |

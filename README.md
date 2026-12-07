@@ -2,11 +2,11 @@
 
 > **English** | **[简体中文 (README_zh.md)](./README_zh.md)** · Live searchable directory & filter engine: **[aiymao.com](https://aiymao.com/?utm_source=github&utm_medium=referral&utm_campaign=awesome_readme_en)** · Agent-readable index: **[llms.txt](https://aiymao.com/llms.txt)**
 
-A strictly verified, continuously audited catalog of **1324 active free AI plans, LLM API tiers, coding assistants, student developer packs, and startup credit programs**—plus a **[Graveyard of 258 retired/false-free offers](./docs/expired-graveyard.md)** so developers stop wasting time on dead trials.
+A strictly verified, continuously audited catalog of **1323 active free AI plans, LLM API tiers, coding assistants, student developer packs, and startup credit programs**—plus a **[Graveyard of 259 retired/false-free offers](./docs/expired-graveyard.md)** so developers stop wasting time on dead trials.
 
 Unlike scraped directories that mix 7-day credit-card trials, expired 2023 promos, and non-AI tools, every single entry in this repository is checked directly against its provider's official pricing, documentation, or program page:
 
-- **1173 Official Terms Checked**: Exact free quota, rate limits, or credit amount verified on the official pricing/docs page.
+- **1172 Official Terms Checked**: Exact free quota, rate limits, or credit amount verified on the official pricing/docs page.
 - **151 Official Tier Confirmed**: Official free or student/startup tier verified, where exact token/point caps are dynamic or assigned inside the developer console.
 - **544 No-Credit-Card Offers**: Explicitly verified to require **no payment card** at signup.
 - **Zero Affiliate / Paid Placement**: Ordered strictly by card requirement, verification tier, and name.
@@ -66,11 +66,11 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 - [LLM & Multimodal Inference APIs](#llm-api) (212)
 - [AI Coding IDEs, CLI Agents & Cloud Sandboxes](#coding) (221)
 - [AI Search, Web Scraping, Vector DBs & Evals](#infra) (244)
-- [AI Image, Video & Creative Tools](#creative) (309)
+- [AI Image, Video & Creative Tools](#creative) (308)
 - [Voice, Speech (STT/TTS) & Audio AI](#voice) (107)
 - [Student & Academic Free AI / Developer Packs](#student) (67)
 - [Startup AI & Cloud Credit Programs](#startup) (164)
-- [Expired & Discontinued Graveyard](./docs/expired-graveyard.md) (258)
+- [Expired & Discontinued Graveyard](./docs/expired-graveyard.md) (259)
 - [Contributing & Verification Rules](./CONTRIBUTING.md)
 
 ---
@@ -1015,7 +1015,6 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 | **[Sivi](https://sivi.ai/)** | 12 credits each month, one brand and 100 MB of storage. | Check console | Terms checked (`2026-12-03`) | [Details](https://aiymao.com/products/sivi-free-designs/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[SlidesAI](https://www.slidesai.io/pricing)** | $0/month Basic plan includes 200 AI credits/month and 2,500-character input per presentation. | Check console | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/products/slidesai-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Snappyit](https://snappyit.ai/pricing)** | New accounts get 6 free credits, and failed generations are not charged. | Check console | Terms checked (`2026-12-03`) | [Details](https://aiymao.com/products/snappyit-free-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
-| **[SpicyAPI](https://spicyapi.ai/black-friday)** | Earn up to 15% back daily as promotional credit on qualifying top-up spend (capped at $1,000 per account… | Check console | Terms checked (`2026-11-28`) | [Details](https://aiymao.com/products/spicyapi-black-friday-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Spline](https://spline.design/pricing)** | 50% off new paid subscriptions covering the first 3 months (monthly billing) or the first full year (ann… | Check console | Terms checked (`2026-11-26`) | [Details](https://aiymao.com/products/spline-deal-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[StarryAI](https://starryai.com/)** | Free users can view their Lumens balance and rewards. The poster generator page describes daily replenis… | Check console | Terms checked (`2026-12-02`) | [Details](https://aiymao.com/products/starryai-free-ai-image/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[StoryCraftr](https://www.storycraftr.ai/)** | StoryCraftr's FAQ says multiple stories can be created free up to 20 pages in total, with a 7-day free t… | Check console | Terms checked (`2026-12-03`) | [Details](https://aiymao.com/products/storycraftr-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
