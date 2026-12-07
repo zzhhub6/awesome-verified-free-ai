@@ -15742,6 +15742,31 @@
     "has_setup_steps": false
   },
   {
+    "slug": "assetfeed-free-plan",
+    "name": "AssetFeed",
+    "name_zh": "AssetFeed",
+    "provider": "AssetFeed",
+    "section": "llm_api",
+    "plan_type": "free_api_limits",
+    "use_cases": [
+      "api",
+      "chat"
+    ],
+    "audiences": [],
+    "benefit_en": "Free accounts receive 100 credits per month.",
+    "benefit_zh": "免费账号每月获得 100 credits 额度。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-08",
+    "official_url": "https://assetfeed.com/pricing",
+    "details_url_en": "https://aiymao.com/products/assetfeed-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/assetfeed-free-plan/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "atat-black-friday-2026",
     "name": "AtAt",
     "name_zh": "AtAt",
@@ -20915,6 +20940,31 @@
     "official_url": "https://www.grammarly.com/black-friday",
     "details_url_en": "https://aiymao.com/products/grammarly-pro-black-friday-2026/",
     "details_url_zh": "https://aiymao.com/zh/products/grammarly-pro-black-friday-2026/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "granola-free-plan",
+    "name": "Granola",
+    "name_zh": "Granola",
+    "provider": "Granola",
+    "section": "infra",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "research",
+      "chat"
+    ],
+    "audiences": [],
+    "benefit_en": "Access AI meeting notes, AI chat within and across meetings, shared folders, custom templates, voice typing and Slack integration, with limited meeting history.",
+    "benefit_zh": "访问 AI 会议笔记、会议内及跨会议 AI 聊天、共享文件夹、自定义模板、语音输入和 Slack 集成，但会议历史有限。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-08",
+    "official_url": "https://www.granola.ai/pricing",
+    "details_url_en": "https://aiymao.com/products/granola-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/granola-free-plan/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -32460,6 +32510,30 @@
     "official_url": "https://ahelp.com/",
     "details_url_en": "https://aiymao.com/products/ahelp-free-writing-tools/",
     "details_url_zh": "https://aiymao.com/zh/products/ahelp-free-writing-tools/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "ai-photo-detector-free-monthly-checks",
+    "name": "AI Photo Detector",
+    "name_zh": "AI Photo Detector",
+    "provider": "AI Photo Detector",
+    "section": "creative",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "image"
+    ],
+    "audiences": [],
+    "benefit_en": "Free monthly AI photo checks, with non-expiring one-time credits when you need more.",
+    "benefit_zh": "每月免费进行 AI 照片检测；需要更多时购买不过期的一次性积分。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_tier_checked",
+    "checked_at": "2026-12-08",
+    "official_url": "https://aiphotodetector.dev/pricing",
+    "details_url_en": "https://aiymao.com/products/ai-photo-detector-free-monthly-checks/",
+    "details_url_zh": "https://aiymao.com/zh/products/ai-photo-detector-free-monthly-checks/",
     "models_count": 0,
     "has_setup_steps": false
   },
