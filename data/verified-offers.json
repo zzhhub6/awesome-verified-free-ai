@@ -16713,33 +16713,6 @@
     "has_setup_steps": false
   },
   {
-    "slug": "bytemail-lifetime-deal",
-    "name": "bytemail",
-    "name_zh": "bytemail",
-    "provider": "bytemail",
-    "section": "llm_api",
-    "plan_type": "paid_discount",
-    "use_cases": [
-      "chat",
-      "api"
-    ],
-    "audiences": [
-      "general"
-    ],
-    "benefit_en": "bytemail sells a $69 lifetime licence instead of $99 until midnight Paris time on December 7 for up to 5 devices, and ships an email MCP server that lets Claude, Codex and Cursor work your inbox.",
-    "benefit_zh": "bytemail 黑五终身授权 $69（原价 $99），至巴黎时间 12 月 7 日午夜，一台授权覆盖最多 5 台设备；应用内置邮件 MCP 服务器，可让 Claude、Codex、Cursor 读写邮箱。",
-    "card_required": "unknown",
-    "payment_required": "yes",
-    "reset_bucket": "one_time",
-    "verification": "official_checked",
-    "checked_at": "2026-12-03",
-    "official_url": "https://bytemailapp.com/black-friday",
-    "details_url_en": "https://aiymao.com/products/bytemail-lifetime-deal/",
-    "details_url_zh": "https://aiymao.com/zh/products/bytemail-lifetime-deal/",
-    "models_count": 0,
-    "has_setup_steps": false
-  },
-  {
     "slug": "byteplus-free-trial",
     "name": "BytePlus ModelArk",
     "name_zh": "BytePlus ModelArk",
@@ -19483,36 +19456,6 @@
     "has_setup_steps": false
   },
   {
-    "slug": "enconvo-black-friday-2026",
-    "name": "Enconvo",
-    "name_zh": "Enconvo",
-    "provider": "Enconvo",
-    "section": "student",
-    "plan_type": "paid_discount",
-    "use_cases": [
-      "voice",
-      "chat",
-      "coding"
-    ],
-    "audiences": [
-      "general",
-      "developers",
-      "students"
-    ],
-    "benefit_en": "30% off for Black Friday: Lifetime $41.30 one-time (reg. $59, +50K Cloud points, 1yr updates; 3 Macs $83.30, 5 seats $111.30); Cloud $5.60/mo ($67.20 first year, reg. $8/mo); plus $0 Free tier (unlimited BYOK/local models, 60 min/mo recording).",
-    "benefit_zh": "黑五 7 折：Lifetime 一次性 $41.30（原 $59，含 5 万 Cloud 积分与 1 年更新；3 台 Mac $83.30、5 席 $111.30）；Cloud Plan 首年 $5.60/月（$67.20/首年，原 $8/月）；另有永久免费档（无限 BYOK 与本地模型、60 分钟/月录音）。",
-    "card_required": "unknown",
-    "payment_required": "yes",
-    "reset_bucket": "one_time",
-    "verification": "official_checked",
-    "checked_at": "2026-11-26",
-    "official_url": "https://www.enconvo.com/",
-    "details_url_en": "https://aiymao.com/products/enconvo-black-friday-2026/",
-    "details_url_zh": "https://aiymao.com/zh/products/enconvo-black-friday-2026/",
-    "models_count": 0,
-    "has_setup_steps": false
-  },
-  {
     "slug": "evalship-free-trial",
     "name": "EvalShip",
     "name_zh": "EvalShip",
@@ -19639,35 +19582,6 @@
     "official_url": "https://community.exoscale.com/platform/quick-start/",
     "details_url_en": "https://aiymao.com/products/exoscale-free-trial-credit/",
     "details_url_zh": "https://aiymao.com/zh/products/exoscale-free-trial-credit/",
-    "models_count": 0,
-    "has_setup_steps": false
-  },
-  {
-    "slug": "expandi-black-friday-2026",
-    "name": "Expandi",
-    "name_zh": "Expandi",
-    "provider": "Expandi",
-    "section": "startup",
-    "plan_type": "paid_discount",
-    "use_cases": [
-      "research",
-      "chat",
-      "api"
-    ],
-    "audiences": [
-      "teams",
-      "startups"
-    ],
-    "benefit_en": "12-month rate lock per LinkedIn seat (reg. $79 annual / $99 monthly): 1–2 seats $53/mo annual ($74 monthly), 3–24 seats $47 ($59), 25–49 seats $31 ($39), 50+ seats $23 ($29, 77% off $99), with Expandi MCP and 48h migration.",
-    "benefit_zh": "首 12 个月锁价（常规价年 $79 / 月 $99 每 LinkedIn 账号/月）：1–2 席年付 $53（月付 $74）、3–24 席 $47（$59）、25–49 席 $31（$39）、50+ 席 $23（$29，较 $99 省 77%），含 Expandi MCP 与 48 小时迁移。",
-    "card_required": "unknown",
-    "payment_required": "yes",
-    "reset_bucket": "one_time",
-    "verification": "official_checked",
-    "checked_at": "2026-11-26",
-    "official_url": "https://expandi.io/bfcm-promo/",
-    "details_url_en": "https://aiymao.com/products/expandi-black-friday-2026/",
-    "details_url_zh": "https://aiymao.com/zh/products/expandi-black-friday-2026/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -20099,34 +20013,6 @@
     "official_url": "https://fly.io/startups/",
     "details_url_en": "https://aiymao.com/products/fly-io-startup-credits/",
     "details_url_zh": "https://aiymao.com/zh/products/fly-io-startup-credits/",
-    "models_count": 0,
-    "has_setup_steps": false
-  },
-  {
-    "slug": "focusee-black-friday-2026",
-    "name": "FocuSee",
-    "name_zh": "FocuSee",
-    "provider": "FocuSee",
-    "section": "creative",
-    "plan_type": "paid_discount",
-    "use_cases": [
-      "video",
-      "voice"
-    ],
-    "audiences": [
-      "creators",
-      "teams"
-    ],
-    "benefit_en": "30% off for a 2-person team-up (code FS26BF30) or 20% off solo (FS26BF20) on Standard ($59.99/yr reg.), Advanced ($99.99/yr reg.), or Advanced Lifetime ($199.99 reg.; ~$41.99/yr or $139.99 lifetime at 30% off).",
-    "benefit_zh": "2 人拼团减 30%（码 FS26BF30），单买减 20%（码 FS26BF20）；常规价 Standard $59.99/年、Advanced $99.99/年、Advanced 终身 $199.99（拼团 7 折后约 $41.99/年、$139.99/终身）。",
-    "card_required": "unknown",
-    "payment_required": "yes",
-    "reset_bucket": "one_time",
-    "verification": "official_checked",
-    "checked_at": "2026-11-26",
-    "official_url": "https://focusee.ai/campaign/2026-blackfriday.htm",
-    "details_url_en": "https://aiymao.com/products/focusee-black-friday-2026/",
-    "details_url_zh": "https://aiymao.com/zh/products/focusee-black-friday-2026/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -24452,34 +24338,6 @@
     "has_setup_steps": false
   },
   {
-    "slug": "micronotch-black-friday-2026",
-    "name": "MicroNotch",
-    "name_zh": "MicroNotch",
-    "provider": "MicroNotch",
-    "section": "coding",
-    "plan_type": "paid_discount",
-    "use_cases": [
-      "voice",
-      "coding"
-    ],
-    "audiences": [
-      "developers",
-      "general"
-    ],
-    "benefit_en": "Use code BF50 for 50% off the one-off license (£7.50 vs £14.99), covering up to two Macs with free lifetime updates, plus a 3-day no-card trial.",
-    "benefit_zh": "结账输入 BF50，一次性买断授权由 £14.99 降至 £7.50（5 折），一份授权覆盖至多 2 台 Mac 并含免费终身更新；下载可先免绑卡试用 3 天。",
-    "card_required": "unknown",
-    "payment_required": "yes",
-    "reset_bucket": "one_time",
-    "verification": "official_checked",
-    "checked_at": "2026-11-28",
-    "official_url": "https://micronotch.app/",
-    "details_url_en": "https://aiymao.com/products/micronotch-black-friday-2026/",
-    "details_url_zh": "https://aiymao.com/zh/products/micronotch-black-friday-2026/",
-    "models_count": 0,
-    "has_setup_steps": false
-  },
-  {
     "slug": "microsoft-365-deal-2026",
     "name": "Microsoft 365",
     "name_zh": "Microsoft 365",
@@ -26463,31 +26321,6 @@
     "details_url_en": "https://aiymao.com/products/pixlr-free-ai-image/",
     "details_url_zh": "https://aiymao.com/zh/products/pixlr-free-ai-image/",
     "models_count": 0,
-    "has_setup_steps": false
-  },
-  {
-    "slug": "pixverse-black-friday-2026",
-    "name": "PixVerse",
-    "name_zh": "PixVerse",
-    "provider": "PixVerse",
-    "section": "creative",
-    "plan_type": "paid_discount",
-    "use_cases": [
-      "video",
-      "image"
-    ],
-    "audiences": [],
-    "benefit_en": "PixVerse's 2026 Black Friday sale cuts annual first-year plans by up to 59% and adds up to 50% bonus credits on packs through Dec 7.",
-    "benefit_zh": "2026 黑五：年付首年最高 59% off；积分包最高额外送 50% 积分；会员限定模型权益",
-    "card_required": "yes",
-    "payment_required": "yes",
-    "reset_bucket": "none",
-    "verification": "official_checked",
-    "checked_at": "2026-11-29",
-    "official_url": "https://pixverse.ai/",
-    "details_url_en": "https://aiymao.com/products/pixverse-black-friday-2026/",
-    "details_url_zh": "https://aiymao.com/zh/products/pixverse-black-friday-2026/",
-    "models_count": 8,
     "has_setup_steps": false
   },
   {
@@ -28735,34 +28568,6 @@
     "has_setup_steps": false
   },
   {
-    "slug": "seowriting-ai-black-friday-2026",
-    "name": "SEOwriting.ai",
-    "name_zh": "SEOwriting.ai",
-    "provider": "SEOwriting.ai",
-    "section": "infra",
-    "plan_type": "paid_discount",
-    "use_cases": [
-      "research",
-      "chat"
-    ],
-    "audiences": [
-      "creators",
-      "teams"
-    ],
-    "benefit_en": "40% off yearly plans every year (Starter $14/mo or $168/yr, Pro $59/mo billed yearly), plus a free tier with 3 articles and no credit card required.",
-    "benefit_zh": "黑五年付方案每年均享 40% OFF（Starter 年付 $14/月即 $168/年、Pro 年付 $59/月等）；另含 Free 档免费生成 3 篇文章（免信用卡）。",
-    "card_required": "unknown",
-    "payment_required": "yes",
-    "reset_bucket": "ongoing",
-    "verification": "official_checked",
-    "checked_at": "2026-11-26",
-    "official_url": "https://seowriting.ai/pricing",
-    "details_url_en": "https://aiymao.com/products/seowriting-ai-black-friday-2026/",
-    "details_url_zh": "https://aiymao.com/zh/products/seowriting-ai-black-friday-2026/",
-    "models_count": 0,
-    "has_setup_steps": false
-  },
-  {
     "slug": "septim-labs-free-plan",
     "name": "Septim Labs",
     "name_zh": "Septim Labs",
@@ -29779,34 +29584,6 @@
     "has_setup_steps": false
   },
   {
-    "slug": "synthesia-black-friday-2026",
-    "name": "Synthesia",
-    "name_zh": "Synthesia",
-    "provider": "Synthesia",
-    "section": "creative",
-    "plan_type": "paid_discount",
-    "use_cases": [
-      "video",
-      "voice"
-    ],
-    "audiences": [
-      "creators",
-      "teams"
-    ],
-    "benefit_en": "EUR T1 Pro (6,000 credits) €36/mo annual (54% off €79/mo monthly) or €19 month one; USD T1 Pro $19 month one or $44/mo annual (51% off); Starter $9 month one then $19/mo ($14/mo annual); Basic free tier offers 500 credits/mo.",
-    "benefit_zh": "EUR T1 区 Pro（6,000 credits）年付 €36/月（原月付 €79/月，省 54%）或首月 €19；USD T1 区 Pro 首月 $19、年付 $44/月（省 51%）；Starter 首月 $9 后 $19/月（年付 $14/月）；另含 Basic 免费版 500 credits/月。",
-    "card_required": "unknown",
-    "payment_required": "yes",
-    "reset_bucket": "monthly",
-    "verification": "official_checked",
-    "checked_at": "2026-11-26",
-    "official_url": "https://www.synthesia.io/pricing",
-    "details_url_en": "https://aiymao.com/products/synthesia-black-friday-2026/",
-    "details_url_zh": "https://aiymao.com/zh/products/synthesia-black-friday-2026/",
-    "models_count": 1,
-    "has_setup_steps": false
-  },
-  {
     "slug": "synthesis-tutor-free-plan",
     "name": "Synthesis Tutor",
     "name_zh": "Synthesis Tutor",
@@ -30203,35 +29980,6 @@
     "has_setup_steps": false
   },
   {
-    "slug": "tinycommand-deal-2026",
-    "name": "TinyCommand",
-    "name_zh": "TinyCommand",
-    "provider": "TinyCommand",
-    "section": "startup",
-    "plan_type": "paid_discount",
-    "use_cases": [
-      "api",
-      "coding"
-    ],
-    "audiences": [
-      "developers",
-      "teams",
-      "startups"
-    ],
-    "benefit_en": "First-year annual pricing auto-applied: Basic $19, Professional $49, or Agency $149 for 12 months.",
-    "benefit_zh": "首年年付价格：Basic 19 美元、Professional 49 美元、Agency 149 美元，折扣自动应用，覆盖 12 个月。",
-    "card_required": "yes",
-    "payment_required": "yes",
-    "reset_bucket": "one_time",
-    "verification": "official_checked",
-    "checked_at": "2026-11-26",
-    "official_url": "https://tinycommand.com/black-friday",
-    "details_url_en": "https://aiymao.com/products/tinycommand-deal-2026/",
-    "details_url_zh": "https://aiymao.com/zh/products/tinycommand-deal-2026/",
-    "models_count": 0,
-    "has_setup_steps": false
-  },
-  {
     "slug": "tinyfish-startup-credits",
     "name": "TinyFish for Startups",
     "name_zh": "TinyFish 创业计划",
@@ -30416,35 +30164,6 @@
     "official_url": "https://translatemanga.net/",
     "details_url_en": "https://aiymao.com/products/translatemanga-black-friday-2026/",
     "details_url_zh": "https://aiymao.com/zh/products/translatemanga-black-friday-2026/",
-    "models_count": 0,
-    "has_setup_steps": false
-  },
-  {
-    "slug": "translatewp-black-friday-2026",
-    "name": "TranslateWP",
-    "name_zh": "TranslateWP",
-    "provider": "TranslateWP",
-    "section": "coding",
-    "plan_type": "paid_discount",
-    "use_cases": [
-      "coding",
-      "chat"
-    ],
-    "audiences": [
-      "developers",
-      "creators",
-      "teams"
-    ],
-    "benefit_en": "50% off Orbital annual at $59/yr locked for good (reg. $119/yr) or $249 lifetime (reg. $499), covering all sites under your account with a 14-day refund guarantee; Terrestrial free tier also available.",
-    "benefit_zh": "Orbital 年付 5 折 $59/年（原价 $119/年，永久锁价续费不变）或终身买断 $249（原价 $499），覆盖账号下全部 WordPress 站点，含 14 天退款保证；另有 Terrestrial 免费版。",
-    "card_required": "unknown",
-    "payment_required": "yes",
-    "reset_bucket": "ongoing",
-    "verification": "official_checked",
-    "checked_at": "2026-11-26",
-    "official_url": "https://translatewp.ai/",
-    "details_url_en": "https://aiymao.com/products/translatewp-black-friday-2026/",
-    "details_url_zh": "https://aiymao.com/zh/products/translatewp-black-friday-2026/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -32552,35 +32271,6 @@
     "details_url_en": "https://aiymao.com/products/bigmodel-free-credits-2/",
     "details_url_zh": "https://aiymao.com/zh/products/bigmodel-free-credits-2/",
     "models_count": 6,
-    "has_setup_steps": false
-  },
-  {
-    "slug": "zipwp-black-friday-2026",
-    "name": "ZipWP",
-    "name_zh": "ZipWP",
-    "provider": "ZipWP",
-    "section": "startup",
-    "plan_type": "paid_discount",
-    "use_cases": [
-      "image",
-      "coding"
-    ],
-    "audiences": [
-      "creators",
-      "developers",
-      "startups"
-    ],
-    "benefit_en": "Up to 47% off auto-applied: Annual Starter $79/yr (reg. $149), Pro $169/yr (reg. $299), Business $249/yr (reg. $429); one-time packs for 5, 20, or 50 sites at $79, $169, or $249.",
-    "benefit_zh": "黑五自动最高减 47%：年付 Starter $79/年（原 $149）、Pro $169/年（原 $299）、Business $249/年（原 $429）；一次性买断 5/20/50 站点分别为 $79/$169/$249。",
-    "card_required": "unknown",
-    "payment_required": "yes",
-    "reset_bucket": "one_time",
-    "verification": "official_checked",
-    "checked_at": "2026-11-26",
-    "official_url": "https://zipwp.com/pricing/",
-    "details_url_en": "https://aiymao.com/products/zipwp-black-friday-2026/",
-    "details_url_zh": "https://aiymao.com/zh/products/zipwp-black-friday-2026/",
-    "models_count": 0,
     "has_setup_steps": false
   },
   {
