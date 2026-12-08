@@ -24,7 +24,7 @@ jobs:
           assert len(offers) >= 250, f"Unexpectedly few offers: {len(offers)}"
           for item in offers:
               assert item["slug"] and item["official_url"].startswith("https://"), item
-              assert item["details_url_en"].startswith("https://aiymao.com/products/"), item
+              assert item["details_url_en"].startswith("https://aiymao.com/free-ai-tools/"), item
               assert item["verification"] in ("official_checked", "official_amount_checked", "official_tier_checked"), item
           with (root / "data/verified-offers.csv").open(encoding="utf-8") as f:
               rows = list(csv.DictReader(f))
