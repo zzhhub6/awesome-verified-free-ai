@@ -14916,6 +14916,31 @@
     "has_setup_steps": false
   },
   {
+    "slug": "aivane-free-plan",
+    "name": "AIVane",
+    "name_zh": "AIVane",
+    "provider": "AIVane",
+    "section": "infra",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "research",
+      "cloud"
+    ],
+    "audiences": [],
+    "benefit_en": "Use AIVane's Free plan indefinitely, with a one-time 300 AI credits at sign-up valid for 12 months, one 10-minute AIVane Cloud trial, and up to 15 minutes per local run.",
+    "benefit_zh": "永久免费使用 AIVane 的 Free 方案，注册时一次性获得 300 AI 积分（12 个月有效）及一次 10 分钟 AIVane Cloud 试用，本机单次运行最长 15 分钟。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-08",
+    "official_url": "https://aivane.net/pricing/",
+    "details_url_en": "https://aiymao.com/products/aivane-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/products/aivane-free-plan/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "akamai-cloud-100-free-credit",
     "name": "Akamai Cloud $100 Free Credit",
     "name_zh": "Akamai Cloud $100 Free Credit",
@@ -29446,32 +29471,6 @@
     "official_url": "https://www.storycraftr.ai/",
     "details_url_en": "https://aiymao.com/products/storycraftr-free-plan/",
     "details_url_zh": "https://aiymao.com/zh/products/storycraftr-free-plan/",
-    "models_count": 0,
-    "has_setup_steps": false
-  },
-  {
-    "slug": "supayatta-black-friday-2026",
-    "name": "SupaYatta",
-    "name_zh": "SupaYatta",
-    "provider": "SupaYatta",
-    "section": "coding",
-    "plan_type": "paid_discount",
-    "use_cases": [
-      "coding"
-    ],
-    "audiences": [
-      "developers"
-    ],
-    "benefit_en": "Use code YATTABF to cut the one-time license from $19.99 to $9.99 (50% off), with a free download available to try first.",
-    "benefit_zh": "结账输入优惠码 YATTABF，一次性买断价由 $19.99 降至 $9.99（5 折），可免费下载体验。",
-    "card_required": "unknown",
-    "payment_required": "yes",
-    "reset_bucket": "one_time",
-    "verification": "official_checked",
-    "checked_at": "2026-11-28",
-    "official_url": "https://supayatta.com/",
-    "details_url_en": "https://aiymao.com/products/supayatta-black-friday-2026/",
-    "details_url_zh": "https://aiymao.com/zh/products/supayatta-black-friday-2026/",
     "models_count": 0,
     "has_setup_steps": false
   },

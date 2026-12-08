@@ -2,7 +2,7 @@
 
 > **[English (README.md)](./README.md)** | **简体中文** · 在线多维筛选与实时目录：**[aiymao.com/zh/](https://aiymao.com/zh/?utm_source=github&utm_medium=referral&utm_campaign=awesome_readme_zh)**（[全部产品目录](https://aiymao.com/zh/products/?utm_source=github&utm_medium=referral&utm_campaign=awesome_readme_zh) · [条件筛选器](https://aiymao.com/zh/offers/?utm_source=github&utm_medium=referral&utm_campaign=awesome_readme_zh) · [免费 API 额度](https://aiymao.com/zh/api-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_readme_zh)）
 
-一份**只收录经官方定价页/开发者文档实测核验**的免费 AI 资源开源清单，当前涵盖 **1315 项在架免费大模型 API、AI 编程 IDE、Agent 云沙盒、学生教育包与初创扶持计划**，并附带 **[已失效 / 伪免费避坑墓碑榜（270 项）](./docs/expired-graveyard.md)**。
+一份**只收录经官方定价页/开发者文档实测核验**的免费 AI 资源开源清单，当前涵盖 **1315 项在架免费大模型 API、AI 编程 IDE、Agent 云沙盒、学生教育包与初创扶持计划**，并附带 **[已失效 / 伪免费避坑墓碑榜（271 项）](./docs/expired-graveyard.md)**。
 
 区别于市面上把“7 天绑卡自动扣费试用”、早已下线的历史活动甚至非 AI 软件混为一谈的采集站，本仓库所有条目均直接对照服务商官网原文核验：
 
@@ -64,13 +64,13 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 ## 目录导航
 
 - [大模型与多模态推理 API](#llm-api) (212)
-- [AI 编程 IDE、CLI 智能体与云端沙盒](#coding) (219)
-- [AI 搜索、网页抓取、向量数据库与评测设施](#infra) (244)
+- [AI 编程 IDE、CLI 智能体与云端沙盒](#coding) (218)
+- [AI 搜索、网页抓取、向量数据库与评测设施](#infra) (245)
 - [AI 图像、视频与视觉创作工具](#creative) (306)
 - [AI 语音合成（TTS）、转写（ASR）与音频工具](#voice) (107)
 - [学生与高校教师免费 AI 及开发者权益](#student) (66)
 - [初创企业 AI 与云算力扶持计划](#startup) (161)
-- [已失效 / 改付费避坑墓碑榜](./docs/expired-graveyard.md) (270)
+- [已失效 / 改付费避坑墓碑榜](./docs/expired-graveyard.md) (271)
 
 ---
 
@@ -482,7 +482,6 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 | **[SessionWatcher](https://sessionwatcher.com/)** | Pro Lifetime 终身买断由 $59 直降至 $39（立省 $20），免优惠码；官网另列基础档 $4.49 起及 7 天免费试用，一站监控 Claude、Codex、Cu… | 见官网 | 条款已核验 (`2026-11-28`) | [详情与步骤](https://aiymao.com/zh/products/sessionwatcher-black-friday-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[Shopify](https://www.shopify.com/pricing)** | 3 天免费试用，随后前 3 个月 150 日元/月（日本区价格，其他地区按本地定价如美区 $1/月） | 需绑卡 | 条款已核验 (`2026-11-29`) | [详情与步骤](https://aiymao.com/zh/products/shopify-deal-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[Sourcegraph](https://sourcegraph.com/blog/credit-pricing-update)** | Deep Search 每次从 70 积分降至 50 积分，通过 MCP 调用 Code Finder 每次从 11 积分降至 3 积分。Smart Hovers 原来每次消耗… | 见官网 | 条款已核验 (`2026-12-01`) | [详情与步骤](https://aiymao.com/zh/products/sourcegraph-credit-pricing-update/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
-| **[SupaYatta](https://supayatta.com/)** | 结账输入优惠码 YATTABF，一次性买断价由 $19.99 降至 $9.99（5 折），可免费下载体验。 | 见官网 | 条款已核验 (`2026-11-28`) | [详情与步骤](https://aiymao.com/zh/products/supayatta-black-friday-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[Supermaven](https://supermaven.com/pricing)** | 30 天免费试用；Pro 每月含 $5 chat 额度 | 见官网 | 条款已核验 (`2026-11-29`) | [详情与步骤](https://aiymao.com/zh/products/supermaven-free-trial/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[Taskade](https://taskade.com/pricing)** | Free 免费档 $0/月（可部署 3 个 AI 应用并可赚取免费 credits） | 见官网 | 条款已核验 (`2026-11-29`) | [详情与步骤](https://aiymao.com/zh/products/taskade-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[Tomosu AI](https://tomosu.ai/pricing)** | Tomosu 定价页写明 Community 为完整引擎且永久免费、不限仓库与服务数量；前 200 名用户另获 Tomosu Free Credits，可在没有自有模型 key… | 见官网 | 条款已核验 (`2026-12-03`) | [详情与步骤](https://aiymao.com/zh/products/tomosu-community-free/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
@@ -626,6 +625,7 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 | **[MailMaestro](https://www.maestrolabs.com/mailmaestro-pricing)** | 每席每月 $0，可在 Outlook 和 Gmail 中每周使用 AI 处理少量邮件。 | 免绑卡 | 套餐已确认 (`2026-12-02`) | [详情与步骤](https://aiymao.com/zh/products/mailmaestro-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[Random Topic Generator Free AI Topics](https://randomtopicgenerator.net/)** | 免费套餐（已核验官方条款） | 免绑卡 | 套餐已确认 (`2026-11-30`) | [详情与步骤](https://aiymao.com/zh/products/random-topic-generator-free-ai-topics/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[ACTUALin](https://actualin.com/pricing)** | Free 方案 $0 永久，含不限分析与 1 次 Excel 下载。 | 见官网 | 条款已核验 (`2026-12-03`) | [详情与步骤](https://aiymao.com/zh/products/actualin-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
+| **[AIVane](https://aivane.net/pricing/)** | 永久免费使用 AIVane 的 Free 方案，注册时一次性获得 300 AI 积分（12 个月有效）及一次 10 分钟 AIVane Cloud 试用，本机单次运行最长 15… | 见官网 | 条款已核验 (`2026-12-08`) | [详情与步骤](https://aiymao.com/zh/products/aivane-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[Akiflow](https://akiflow.com/)** | 结账输入优惠码 BLACKFRIDAY26 立减 63%，并附带 7 天免费试用；常规 Pro 月付 34 美元/月、年付 228 美元/年（19 美元/月）。 | 见官网 | 条款已核验 (`2026-11-26`) | [详情与步骤](https://aiymao.com/zh/products/akiflow-black-friday-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[Anyword](https://www.anyword.com/pricing)** | 年付立省 20%：Starter 年付折合 39 美元/月（原月付 49 美元/月），Data-Driven 年付折合 79 美元/月（原月付 99 美元/月），均提供 7 天免… | 见官网 | 条款已核验 (`2026-11-26`) | [详情与步骤](https://aiymao.com/zh/products/anyword-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[Aomni](https://aomni.com/pricing)** | 新账户送 $5 额度 | 见官网 | 条款已核验 (`2026-11-29`) | [详情与步骤](https://aiymao.com/zh/products/aomni-free-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |

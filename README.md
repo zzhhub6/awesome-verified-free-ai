@@ -2,7 +2,7 @@
 
 > **English** | **[简体中文 (README_zh.md)](./README_zh.md)** · Live searchable directory & filter engine: **[aiymao.com](https://aiymao.com/?utm_source=github&utm_medium=referral&utm_campaign=awesome_readme_en)** · Agent-readable index: **[llms.txt](https://aiymao.com/llms.txt)**
 
-A strictly verified, continuously audited catalog of **1315 active free AI plans, LLM API tiers, coding assistants, student developer packs, and startup credit programs**—plus a **[Graveyard of 270 retired/false-free offers](./docs/expired-graveyard.md)** so developers stop wasting time on dead trials.
+A strictly verified, continuously audited catalog of **1315 active free AI plans, LLM API tiers, coding assistants, student developer packs, and startup credit programs**—plus a **[Graveyard of 271 retired/false-free offers](./docs/expired-graveyard.md)** so developers stop wasting time on dead trials.
 
 Unlike scraped directories that mix 7-day credit-card trials, expired 2023 promos, and non-AI tools, every single entry in this repository is checked directly against its provider's official pricing, documentation, or program page:
 
@@ -64,13 +64,13 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 ## Contents
 
 - [LLM & Multimodal Inference APIs](#llm-api) (212)
-- [AI Coding IDEs, CLI Agents & Cloud Sandboxes](#coding) (219)
-- [AI Search, Web Scraping, Vector DBs & Evals](#infra) (244)
+- [AI Coding IDEs, CLI Agents & Cloud Sandboxes](#coding) (218)
+- [AI Search, Web Scraping, Vector DBs & Evals](#infra) (245)
 - [AI Image, Video & Creative Tools](#creative) (306)
 - [Voice, Speech (STT/TTS) & Audio AI](#voice) (107)
 - [Student & Academic Free AI / Developer Packs](#student) (66)
 - [Startup AI & Cloud Credit Programs](#startup) (161)
-- [Expired & Discontinued Graveyard](./docs/expired-graveyard.md) (270)
+- [Expired & Discontinued Graveyard](./docs/expired-graveyard.md) (271)
 - [Contributing & Verification Rules](./CONTRIBUTING.md)
 
 ---
@@ -483,7 +483,6 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 | **[SessionWatcher](https://sessionwatcher.com/)** | Pro Lifetime drops $20 from $59 to $39 one-time with no code needed, plus a 7-day free trial and lower-t… | Check console | Terms checked (`2026-11-28`) | [Details](https://aiymao.com/products/sessionwatcher-black-friday-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Shopify](https://www.shopify.com/pricing)** | Shopify offers a 3-day free trial followed by 3 discounted intro months (JPY 150/mo in Japan; localized… | Yes | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/products/shopify-deal-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Sourcegraph](https://sourcegraph.com/blog/credit-pricing-update)** | Deep Search drops from 70 to 50 credits per search, and Code Finder via MCP drops from 11 to 3 credits p… | Check console | Terms checked (`2026-12-01`) | [Details](https://aiymao.com/products/sourcegraph-credit-pricing-update/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
-| **[SupaYatta](https://supayatta.com/)** | Use code YATTABF to cut the one-time license from $19.99 to $9.99 (50% off), with a free download availa… | Check console | Terms checked (`2026-11-28`) | [Details](https://aiymao.com/products/supayatta-black-friday-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Supermaven](https://supermaven.com/pricing)** | Supermaven offers a 30-day free trial on its official pricing page. | Check console | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/products/supermaven-free-trial/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Taskade](https://taskade.com/pricing)** | Taskade publishes a $0 Free plan on its official pricing page. | Check console | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/products/taskade-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Tomosu AI](https://tomosu.ai/pricing)** | Tomosu's pricing page says Community is the full engine, free forever with unlimited repositories and se… | Check console | Terms checked (`2026-12-03`) | [Details](https://aiymao.com/products/tomosu-community-free/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
@@ -627,6 +626,7 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 | **[MailMaestro](https://www.maestrolabs.com/mailmaestro-pricing)** | AI help with a few emails each week in Outlook and Gmail at $0 per seat per month. | No | Tier confirmed (`2026-12-02`) | [Details](https://aiymao.com/products/mailmaestro-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Random Topic Generator Free AI Topics](https://randomtopicgenerator.net/)** | Free speaking topic generator & timer · unlimited AI topics with free login | No | Tier confirmed (`2026-11-30`) | [Details](https://aiymao.com/products/random-topic-generator-free-ai-topics/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[ACTUALin](https://actualin.com/pricing)** | Free is $0 forever with unlimited analyses and one Excel download. | Check console | Terms checked (`2026-12-03`) | [Details](https://aiymao.com/products/actualin-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
+| **[AIVane](https://aivane.net/pricing/)** | Use AIVane's Free plan indefinitely, with a one-time 300 AI credits at sign-up valid for 12 months, one… | Check console | Terms checked (`2026-12-08`) | [Details](https://aiymao.com/products/aivane-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Akiflow](https://akiflow.com/)** | 63% off at checkout using code BLACKFRIDAY26 plus a 7-day free trial; regular Pro pricing is $34/mo mont… | Check console | Terms checked (`2026-11-26`) | [Details](https://aiymao.com/products/akiflow-black-friday-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Anyword](https://www.anyword.com/pricing)** | Save 20% on yearly billing: Starter $39/mo billed yearly (vs $49/mo monthly) and Data-Driven $79/mo bill… | Check console | Terms checked (`2026-11-26`) | [Details](https://aiymao.com/products/anyword-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Aomni](https://aomni.com/pricing)** | Aomni offers $5 in free credits on its official pricing page. | Check console | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/products/aomni-free-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
