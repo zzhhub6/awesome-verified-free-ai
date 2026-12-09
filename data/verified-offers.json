@@ -4744,6 +4744,30 @@
     "has_setup_steps": false
   },
   {
+    "slug": "imageupscale",
+    "name": "ImageUpscale",
+    "name_zh": "ImageUpscale",
+    "provider": "ImageUpscale",
+    "section": "creative",
+    "plan_type": "free_credits",
+    "use_cases": [
+      "image"
+    ],
+    "audiences": [],
+    "benefit_en": "30 one-time free credits for new accounts, usable for 2x or 4x AI image upscaling; no credit card required for the free credits.",
+    "benefit_zh": "新账户一次性获得 30 免费积分，可用于 2× 或 4× AI 图片放大；免费积分无需信用卡。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-09",
+    "official_url": "https://www.imageupscale.com/",
+    "details_url_en": "https://aiymao.com/free-ai-tools/imageupscale/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/imageupscale/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "imagineart-free-ai-image",
     "name": "ImagineArt",
     "name_zh": "ImagineArt",
@@ -30105,6 +30129,31 @@
     "has_setup_steps": false
   },
   {
+    "slug": "tripo3d-up-to-60-off-bonus-credits",
+    "name": "Tripo AI",
+    "name_zh": "Tripo AI",
+    "provider": "Tripo AI",
+    "section": "creative",
+    "plan_type": "paid_discount",
+    "use_cases": [
+      "image",
+      "api"
+    ],
+    "audiences": [],
+    "benefit_en": "Annual Tripo Studio subscriptions are discounted 55% (the banner claims up to 60%) and stack with up to 50,000 bonus credits.",
+    "benefit_zh": "以年付方式订阅 Tripo Studio 付费套餐可享 55% 折扣（横幅称最高 60%），并叠加最高 50,000 赠额积分。",
+    "card_required": "unknown",
+    "payment_required": "yes",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-09",
+    "official_url": "https://www.tripo3d.ai/pricing",
+    "details_url_en": "https://aiymao.com/free-ai-tools/tripo3d-up-to-60-off-bonus-credits/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/tripo3d-up-to-60-off-bonus-credits/",
+    "models_count": 5,
+    "has_setup_steps": false
+  },
+  {
     "slug": "ucloud-astraflow-deal-2026",
     "name": "UCloud AstraFlow",
     "name_zh": "UCloud 星图 (AstraFlow)",
@@ -30731,6 +30780,31 @@
     "details_url_en": "https://aiymao.com/free-ai-tools/venturekit-free-plan/",
     "details_url_zh": "https://aiymao.com/zh/free-ai-tools/venturekit-free-plan/",
     "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "vercel-ai-gateway-muse-ember-free",
+    "name": "Vercel AI Gateway",
+    "name_zh": "Vercel AI Gateway",
+    "provider": "Vercel",
+    "section": "infra",
+    "plan_type": "free_api_limits",
+    "use_cases": [
+      "coding",
+      "api"
+    ],
+    "audiences": [],
+    "benefit_en": "Free access to meta/muse-ember-1.1 through December 15, 2026; standard billing starts automatically afterward.",
+    "benefit_zh": "在 Vercel AI Gateway 免费使用 meta/muse-ember-1.1 至 2026 年 12 月 15 日，之后自动按标准价格计费。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-09",
+    "official_url": "https://vercel.com/changelog/muse-ember-1-1-now-available-on-ai-gateway-for-free",
+    "details_url_en": "https://aiymao.com/free-ai-tools/vercel-ai-gateway-muse-ember-free/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/vercel-ai-gateway-muse-ember-free/",
+    "models_count": 1,
     "has_setup_steps": false
   },
   {

@@ -2,13 +2,13 @@
 
 > **English** | **[简体中文 (README_zh.md)](./README_zh.md)** · Live searchable directory & filter engine: **[aiymao.com](https://aiymao.com/?utm_source=github&utm_medium=referral&utm_campaign=awesome_readme_en)** · Agent-readable index: **[llms.txt](https://aiymao.com/llms.txt)**
 
-A strictly verified, continuously audited catalog of **1309 active free AI plans, LLM API tiers, coding assistants, student developer packs, and startup credit programs**—plus a **[Graveyard of 277 retired/false-free offers](./docs/expired-graveyard.md)** so developers stop wasting time on dead trials.
+A strictly verified, continuously audited catalog of **1312 active free AI plans, LLM API tiers, coding assistants, student developer packs, and startup credit programs**—plus a **[Graveyard of 277 retired/false-free offers](./docs/expired-graveyard.md)** so developers stop wasting time on dead trials.
 
 Unlike scraped directories that mix 7-day credit-card trials, expired 2023 promos, and non-AI tools, every single entry in this repository is checked directly against its provider's official pricing, documentation, or program page:
 
-- **1157 Official Terms Checked**: Exact free quota, rate limits, or credit amount verified on the official pricing/docs page.
+- **1160 Official Terms Checked**: Exact free quota, rate limits, or credit amount verified on the official pricing/docs page.
 - **152 Official Tier Confirmed**: Official free or student/startup tier verified, where exact token/point caps are dynamic or assigned inside the developer console.
-- **544 No-Credit-Card Offers**: Explicitly verified to require **no payment card** at signup.
+- **545 No-Credit-Card Offers**: Explicitly verified to require **no payment card** at signup.
 - **Zero Affiliate / Paid Placement**: Ordered strictly by card requirement, verification tier, and name.
 
 ---
@@ -65,8 +65,8 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 
 - [LLM & Multimodal Inference APIs](#llm-api) (211)
 - [AI Coding IDEs, CLI Agents & Cloud Sandboxes](#coding) (218)
-- [AI Search, Web Scraping, Vector DBs & Evals](#infra) (245)
-- [AI Image, Video & Creative Tools](#creative) (303)
+- [AI Search, Web Scraping, Vector DBs & Evals](#infra) (246)
+- [AI Image, Video & Creative Tools](#creative) (305)
 - [Voice, Speech (STT/TTS) & Audio AI](#voice) (106)
 - [Student & Academic Free AI / Developer Packs](#student) (66)
 - [Startup AI & Cloud Credit Programs](#startup) (160)
@@ -734,6 +734,7 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 | **[VellumUp](https://vellumup.com/en/pricing)** | Grow plan at $29/mo for 3 months (regularly $79/mo) with up to 35 SEO articles/mo, 350 credits, and 1 si… | Check console | Terms checked (`2026-11-26`) | [Details](https://aiymao.com/free-ai-tools/vellumup-free-trial/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Venice](https://venice.ai/)** | Black Friday: get an annual plan with access to all AI models and features for $90, down from $180 (50%… | Check console | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/free-ai-tools/venice-black-friday-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Venturekit](https://www.venturekit.ai/pricing)** | A $0 free-forever plan with unlimited light plans and 3 full business plans a month. | Check console | Terms checked (`2026-12-02`) | [Details](https://aiymao.com/free-ai-tools/venturekit-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
+| **[Vercel AI Gateway](https://vercel.com/changelog/muse-ember-1-1-now-available-on-ai-gateway-for-free)** | Free access to meta/muse-ember-1.1 through December 15, 2026; standard billing starts automatically afte… | Check console | Terms checked (`2026-12-09`) | [Details](https://aiymao.com/free-ai-tools/vercel-ai-gateway-muse-ember-free/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Vercel × Parallel web search](https://vercel.com/changelog/parallel-web-search-is-free-on-ai-gateway-and-eve-through-january-31)** | Parallel Fast web search is free on AI Gateway and eve during the promotion and works with any Gateway m… | Check console | Terms checked (`2026-11-20`) | [Details](https://aiymao.com/free-ai-tools/vercel-parallel-fast-web-search-free/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Volcengine Ark Web Search](https://www.volcengine.com/docs/82379/1099320)** | Volcengine Ark real-time internet web search includes 20,000 free calls per month for China accounts. | Check console | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/free-ai-tools/volcengine-ark-web-search-deal-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Wordfully](https://www.wordfully.ai/blog/wordfully-black-friday)** | 50% off Pro monthly or the first year of the yearly plan with promo code BLACKFRIDAY2026, backed by a 7-… | Check console | Terms checked (`2026-11-26`) | [Details](https://aiymao.com/free-ai-tools/wordfully-black-friday-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
@@ -798,6 +799,7 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 | **[Ideogram](https://docs.ideogram.ai/quick-start-guide)** | Free Ideogram accounts using Google or Apple sign-in receive 30 weekly credits. Quick Start states Micro… | No | Terms checked (`2026-11-22`) | [Details](https://aiymao.com/free-ai-tools/ideogram-free/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Image to Video](https://imagetovideo.io/)** | Free starter credits with no card. | No | Terms checked (`2026-12-03`) | [Details](https://aiymao.com/free-ai-tools/imagetovideo-free-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Image2Img Free Daily Image](https://image2img.net/)** | Free tier: 1 images recurring · no card, Nov 2026 | No | Terms checked (`2026-11-15`) | [Details](https://aiymao.com/free-ai-tools/image2img-free-daily-image/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
+| **[ImageUpscale](https://www.imageupscale.com/)** | 30 one-time free credits for new accounts, usable for 2x or 4x AI image upscaling; no credit card requir… | No | Terms checked (`2026-12-09`) | [Details](https://aiymao.com/free-ai-tools/imageupscale/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[ImagineArt](https://www.imagine.art/ai-image-generator)** | The image generator page lists 100 daily credits without a card and offers multiple models. | No | Terms checked (`2026-12-02`) | [Details](https://aiymao.com/free-ai-tools/imagineart-free-ai-image/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[ImgCutout](https://www.imgcutout.com/)** | Unlimited free background removal with transparent PNG output; photos stay on the device, with no accoun… | No | Terms checked (`2026-12-06`) | [Details](https://aiymao.com/free-ai-tools/imgcutout-free-background-remover/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Interviews.chat](https://interviews.chat/pricing)** | Interviews.chat provides 30 free credits according to its official pricing page with no credit card requ… | No | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/free-ai-tools/interviews-chat-free-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
@@ -1019,6 +1021,7 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 | **[The Brief (formerly Creatopy)](https://www.thebrief.ai/pricing/)** | 40% off the first 3 months on monthly plans or the first year on annual plans for Pro (reg. $39/mo), Ult… | Check console | Terms checked (`2026-11-26`) | [Details](https://aiymao.com/free-ai-tools/the-brief-deal-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Topaz Labs Black Friday](https://www.topazlabs.com/sale)** | Black Friday discounts on Topaz Studio Collection, Gigapixel, Photo Desktop, Filmmaker Pro, and Topaz fo… | Check console | Terms checked (`2026-11-25`) | [Details](https://aiymao.com/free-ai-tools/topaz-labs-black-friday-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[TranslateManga](https://translatemanga.net/)** | 20 free trial translations with no signup; Annual Black Friday -40%: $4/mo (500 credits), $6/mo (3,000 c… | Check console | Terms checked (`2026-11-26`) | [Details](https://aiymao.com/free-ai-tools/translatemanga-black-friday-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
+| **[Tripo AI](https://www.tripo3d.ai/pricing)** | Annual Tripo Studio subscriptions are discounted 55% (the banner claims up to 60%) and stack with up to… | Check console | Terms checked (`2026-12-09`) | [Details](https://aiymao.com/free-ai-tools/tripo3d-up-to-60-off-bonus-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Uncrop AI](https://uncropai.pro/)** | New accounts receive 15 free credits for AI image expansion; Fast costs 10 credits and Pro costs 20. | Check console | Terms checked (`2026-12-05`) | [Details](https://aiymao.com/free-ai-tools/uncrop-ai-free-signup-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[UniFab](https://unifab.ai/promotion.htm)** | 26-tool All-In-One lifetime license for 5 computers at $299.99 (reg $499.99, 40% off) plus a $30 Amazon… | Check console | Terms checked (`2026-11-26`) | [Details](https://aiymao.com/free-ai-tools/unifab-lifetime-deal/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Upsampler](https://upsampler.com/free-tools)** | Free guest generations are available daily. The text-to-image tool lists Z-Image Turbo and FLUX.2 Klein… | Check console | Terms checked (`2026-12-02`) | [Details](https://aiymao.com/free-ai-tools/upsampler-free-ai-image/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
