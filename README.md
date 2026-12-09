@@ -2,11 +2,11 @@
 
 > **English** | **[简体中文 (README_zh.md)](./README_zh.md)** · Live searchable directory & filter engine: **[aiymao.com](https://aiymao.com/?utm_source=github&utm_medium=referral&utm_campaign=awesome_readme_en)** · Agent-readable index: **[llms.txt](https://aiymao.com/llms.txt)**
 
-A strictly verified, continuously audited catalog of **1312 active free AI plans, LLM API tiers, coding assistants, student developer packs, and startup credit programs**—plus a **[Graveyard of 277 retired/false-free offers](./docs/expired-graveyard.md)** so developers stop wasting time on dead trials.
+A strictly verified, continuously audited catalog of **1313 active free AI plans, LLM API tiers, coding assistants, student developer packs, and startup credit programs**—plus a **[Graveyard of 277 retired/false-free offers](./docs/expired-graveyard.md)** so developers stop wasting time on dead trials.
 
 Unlike scraped directories that mix 7-day credit-card trials, expired 2023 promos, and non-AI tools, every single entry in this repository is checked directly against its provider's official pricing, documentation, or program page:
 
-- **1160 Official Terms Checked**: Exact free quota, rate limits, or credit amount verified on the official pricing/docs page.
+- **1161 Official Terms Checked**: Exact free quota, rate limits, or credit amount verified on the official pricing/docs page.
 - **152 Official Tier Confirmed**: Official free or student/startup tier verified, where exact token/point caps are dynamic or assigned inside the developer console.
 - **545 No-Credit-Card Offers**: Explicitly verified to require **no payment card** at signup.
 - **Zero Affiliate / Paid Placement**: Ordered strictly by card requirement, verification tier, and name.
@@ -65,7 +65,7 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 
 - [LLM & Multimodal Inference APIs](#llm-api) (211)
 - [AI Coding IDEs, CLI Agents & Cloud Sandboxes](#coding) (218)
-- [AI Search, Web Scraping, Vector DBs & Evals](#infra) (246)
+- [AI Search, Web Scraping, Vector DBs & Evals](#infra) (247)
 - [AI Image, Video & Creative Tools](#creative) (305)
 - [Voice, Speech (STT/TTS) & Audio AI](#voice) (106)
 - [Student & Academic Free AI / Developer Packs](#student) (66)
@@ -647,6 +647,7 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 | **[Cloudflare AI Search](https://blog.cloudflare.com/ai-search-ga/)** | Ingest and store indexed data and run semantic and full-text queries within the free monthly allowance. | Check console | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/free-ai-tools/cloudflare-ai-search-pricing/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Cohesive](https://cohesive.so/pricing/)** | Free forever, with unlimited words and access to 200+ Cohesive templates. | Check console | Terms checked (`2026-12-02`) | [Details](https://aiymao.com/free-ai-tools/cohesive-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[ContentPod](https://www.contentpod.co/products/article-writer/)** | 50% off any annual plan with code GROW50; regular tiers start at Starter $9.99/mo (50 credits/mo), Creat… | Check console | Terms checked (`2026-11-26`) | [Details](https://aiymao.com/free-ai-tools/contentpod-free-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
+| **[Convex](https://www.convex.dev/pricing)** | Free use of Convex's backend cloud with 1M function calls, 20 GB-hours of action compute and 0.5 GB data… | Check console | Terms checked (`2026-12-10`) | [Details](https://aiymao.com/free-ai-tools/convex-free-tier/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Craft](https://www.craft.do/pricing)** | 40% off annual billing with code BLACKFRIDAY26-A (China pricing snapshot shows Plus at CNY 419.4/yr vs C… | Check console | Terms checked (`2026-11-26`) | [Details](https://aiymao.com/free-ai-tools/craft-black-friday-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[CUCloud](https://www.cucloud.cn/bwnnov.html)** | CUCloud's campaign page offers new customers a free one-month AI cloud desktop (4C8G, 80GB SSD, list pri… | Check console | Terms checked (`2026-12-03`) | [Details](https://aiymao.com/free-ai-tools/cucloud-ai-desktop-trial/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Cykel](https://cykel.ai/pricing)** | Cykel offers a free trial on its official pricing page, plus 20% off on eligible billing. | Check console | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/free-ai-tools/cykel-free-trial/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |

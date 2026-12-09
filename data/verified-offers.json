@@ -18170,6 +18170,30 @@
     "has_setup_steps": false
   },
   {
+    "slug": "convex-free-tier",
+    "name": "Convex",
+    "name_zh": "Convex",
+    "provider": "Convex",
+    "section": "infra",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "cloud"
+    ],
+    "audiences": [],
+    "benefit_en": "Free use of Convex's backend cloud with 1M function calls, 20 GB-hours of action compute and 0.5 GB database storage, subject to hard resource caps.",
+    "benefit_zh": "免费使用 Convex 后端云，含 100 万次函数调用、20 GB-小时 action 计算与 0.5 GB 数据库存储，但有硬性资源上限。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-10",
+    "official_url": "https://www.convex.dev/pricing",
+    "details_url_en": "https://aiymao.com/free-ai-tools/convex-free-tier/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/convex-free-tier/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "craft-black-friday-2026",
     "name": "Craft",
     "name_zh": "Craft",

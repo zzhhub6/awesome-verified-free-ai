@@ -2,11 +2,11 @@
 
 > **[English (README.md)](./README.md)** | **简体中文** · 在线多维筛选与实时目录：**[aiymao.com/zh/](https://aiymao.com/zh/?utm_source=github&utm_medium=referral&utm_campaign=awesome_readme_zh)**（[全部产品目录](https://aiymao.com/zh/free-ai-tools/?utm_source=github&utm_medium=referral&utm_campaign=awesome_readme_zh) · [条件筛选器](https://aiymao.com/zh/offers/?utm_source=github&utm_medium=referral&utm_campaign=awesome_readme_zh) · [免费 API 额度](https://aiymao.com/zh/free-ai-api/?utm_source=github&utm_medium=referral&utm_campaign=awesome_readme_zh)）
 
-一份**只收录经官方定价页/开发者文档实测核验**的免费 AI 资源开源清单，当前涵盖 **1312 项在架免费大模型 API、AI 编程 IDE、Agent 云沙盒、学生教育包与初创扶持计划**，并附带 **[已失效 / 伪免费避坑墓碑榜（277 项）](./docs/expired-graveyard.md)**。
+一份**只收录经官方定价页/开发者文档实测核验**的免费 AI 资源开源清单，当前涵盖 **1313 项在架免费大模型 API、AI 编程 IDE、Agent 云沙盒、学生教育包与初创扶持计划**，并附带 **[已失效 / 伪免费避坑墓碑榜（277 项）](./docs/expired-graveyard.md)**。
 
 区别于市面上把“7 天绑卡自动扣费试用”、早已下线的历史活动甚至非 AI 软件混为一谈的采集站，本仓库所有条目均直接对照服务商官网原文核验：
 
-- **1160 项「官方条款已核验」**：官网定价或文档页明确载明具体免费额度、Token 数量或 RPM/RPD 速率上限。
+- **1161 项「官方条款已核验」**：官网定价或文档页明确载明具体免费额度、Token 数量或 RPM/RPD 速率上限。
 - **152 项「官方套餐已确认」**：已确认存在官方免费档或学生/创业计划，具体额度由控制台动态分配。
 - **545 项明确免绑卡**：确认注册与开通免费层无需绑定信用卡。
 - **零商业推广排名**：按免卡优先、核验等级与名称排序，无任何付费排位。
@@ -65,7 +65,7 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 
 - [大模型与多模态推理 API](#llm-api) (211)
 - [AI 编程 IDE、CLI 智能体与云端沙盒](#coding) (218)
-- [AI 搜索、网页抓取、向量数据库与评测设施](#infra) (246)
+- [AI 搜索、网页抓取、向量数据库与评测设施](#infra) (247)
 - [AI 图像、视频与视觉创作工具](#creative) (305)
 - [AI 语音合成（TTS）、转写（ASR）与音频工具](#voice) (106)
 - [学生与高校教师免费 AI 及开发者权益](#student) (66)
@@ -646,6 +646,7 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 | **[Cloudflare AI Search](https://blog.cloudflare.com/ai-search-ga/)** | 免费摄入和存储索引数据，并运行语义查询和全文查询，适用每月额度。 | 见官网 | 条款已核验 (`2026-11-29`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/cloudflare-ai-search-pricing/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[Cohesive](https://cohesive.so/pricing/)** | 永久免费，不限字数，可访问 200 多个 Cohesive 模板。 | 见官网 | 条款已核验 (`2026-12-02`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/cohesive-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[ContentPod](https://www.contentpod.co/products/article-writer/)** | 使用优惠码 GROW50 享任意年付方案 5 折；原价档位含 Starter $9.99/月（50 积分/月）、Creator $29.99/月（200 积分/月）、Pro（80… | 见官网 | 条款已核验 (`2026-11-26`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/contentpod-free-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
+| **[Convex](https://www.convex.dev/pricing)** | 免费使用 Convex 后端云，含 100 万次函数调用、20 GB-小时 action 计算与 0.5 GB 数据库存储，但有硬性资源上限。 | 见官网 | 条款已核验 (`2026-12-10`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/convex-free-tier/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[Craft](https://www.craft.do/pricing)** | 年付用码 BLACKFRIDAY26-A 享 6 折（中国区快照显示 Plus 为 CN¥419.4/年，原价 CN¥699/年），月付用码 BLACKFRIDAY26-M 享… | 见官网 | 条款已核验 (`2026-11-26`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/craft-black-friday-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[联通云 CUCloud](https://www.cucloud.cn/bwnnov.html)** | 联通云双 11 活动页写明新客可 0 元试用 AI 云桌面 1 个月（标准 4C8G、80GB SSD，原价 ¥164.67），预置千问办公智能体并随镜像赠送 Token Pla… | 见官网 | 条款已核验 (`2026-12-03`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/cucloud-ai-desktop-trial/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[Cykel](https://cykel.ai/pricing)** | 年付省 20% | 见官网 | 条款已核验 (`2026-11-29`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/cykel-free-trial/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
