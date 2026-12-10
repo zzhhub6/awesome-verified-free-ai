@@ -3836,6 +3836,32 @@
     "has_setup_steps": false
   },
   {
+    "slug": "google-nano-banana-3-gemini-free",
+    "name": "Gemini App (Nano Banana 3)",
+    "name_zh": "Gemini App（Nano Banana 3）",
+    "provider": "Google",
+    "section": "creative",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "image"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "Users 18+ can use Nano Banana 3 free in the Gemini app, with limits that vary by plan.",
+    "benefit_zh": "18+ Gemini 用户可在 App 内免费使用 Nano Banana 3，额度随订阅等级变化。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "unknown",
+    "verification": "official_checked",
+    "checked_at": "2026-12-10",
+    "official_url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/",
+    "details_url_en": "https://aiymao.com/free-ai-tools/google-nano-banana-3-gemini-free/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/google-nano-banana-3-gemini-free/",
+    "models_count": 2,
+    "has_setup_steps": false
+  },
+  {
     "slug": "gen-image-free-ai-image",
     "name": "Gen-Image",
     "name_zh": "Gen-Image",
@@ -5394,19 +5420,19 @@
       "video"
     ],
     "audiences": [
-      "general"
+      "creators"
     ],
-    "benefit_en": "$0/month Free plan includes 100 compute units per day with no credit card required.",
-    "benefit_zh": "$0/月 Free 套餐包含每日 100 compute units，支持 Krea 3 与实时创作基础体验，无需绑卡。",
+    "benefit_en": "The $0/month Free plan includes 100 units per day with no card, and Nano Banana 3 is live on the model page.",
+    "benefit_zh": "Free 套餐 $0/月、每日 100 units、无需绑卡，Nano Banana 3 已在模型页上线。",
     "card_required": "no",
     "payment_required": "no",
     "reset_bucket": "daily",
     "verification": "official_checked",
-    "checked_at": "2026-11-21",
-    "official_url": "https://www.krea.ai/pricing",
+    "checked_at": "2026-12-10",
+    "official_url": "https://www.krea.ai/models/nano-banana-3",
     "details_url_en": "https://aiymao.com/free-ai-tools/krea-ai-free-plan/",
     "details_url_zh": "https://aiymao.com/zh/free-ai-tools/krea-ai-free-plan/",
-    "models_count": 2,
+    "models_count": 3,
     "has_setup_steps": false
   },
   {
@@ -11670,6 +11696,33 @@
     "has_setup_steps": false
   },
   {
+    "slug": "wavespeed-nano-banana-3-free-credits",
+    "name": "WaveSpeedAI",
+    "name_zh": "WaveSpeedAI",
+    "provider": "WaveSpeedAI",
+    "section": "creative",
+    "plan_type": "free_credits",
+    "use_cases": [
+      "image",
+      "api"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "Eligible new accounts get $1 in free credits with no card; Nano Banana 3 is $0.045 per 1K image (was $0.05).",
+    "benefit_zh": "免绑卡新账号获 $1 免费 credits；Nano Banana 3 1K 输出 $0.045（原 $0.05，10% OFF）。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "unknown",
+    "verification": "official_checked",
+    "checked_at": "2026-12-10",
+    "official_url": "https://wavespeed.ai/pricing",
+    "details_url_en": "https://aiymao.com/free-ai-tools/wavespeed-nano-banana-3-free-credits/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/wavespeed-nano-banana-3-free-credits/",
+    "models_count": 2,
+    "has_setup_steps": false
+  },
+  {
     "slug": "we-inc-free-plan",
     "name": "We.Inc",
     "name_zh": "We.Inc",
@@ -16917,6 +16970,32 @@
     "has_setup_steps": false
   },
   {
+    "slug": "capcut-nano-banana-3-40-off",
+    "name": "CapCut",
+    "name_zh": "CapCut",
+    "provider": "CapCut",
+    "section": "creative",
+    "plan_type": "paid_discount",
+    "use_cases": [
+      "image"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "Nano Banana 3 tool page: monthly plans up to 40% off and yearly up to 30% off, with a $0 tier including 800 AI credits monthly.",
+    "benefit_zh": "Nano Banana 3 工具页月付最高 40% off、年付最高 30% off；免费档 $0 含 800 每月 AI credits。",
+    "card_required": "unknown",
+    "payment_required": "yes",
+    "reset_bucket": "unknown",
+    "verification": "official_checked",
+    "checked_at": "2026-12-10",
+    "official_url": "https://www.capcut.com/tools/nano-banana-3",
+    "details_url_en": "https://aiymao.com/free-ai-tools/capcut-nano-banana-3-40-off/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/capcut-nano-banana-3-40-off/",
+    "models_count": 1,
+    "has_setup_steps": false
+  },
+  {
     "slug": "capcut-black-friday-2026",
     "name": "CapCut PC Black Friday",
     "name_zh": "CapCut PC 黑五",
@@ -21304,6 +21383,32 @@
     "has_setup_steps": false
   },
   {
+    "slug": "higgsfield-nano-banana-3-free-credits",
+    "name": "Higgsfield AI",
+    "name_zh": "Higgsfield AI",
+    "provider": "Higgsfield",
+    "section": "creative",
+    "plan_type": "free_credits",
+    "use_cases": [
+      "image"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "10 free credits once at signup for other image models such as Nano Banana Pro; Nano Banana 3 itself is limited to paid plans billed by resolution.",
+    "benefit_zh": "新账号一次性送 10 credits，可用于 Nano Banana Pro 等其他图像模型；Nano Banana 3 本身仅限付费方案，按分辨率扣 credits。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "unknown",
+    "verification": "official_checked",
+    "checked_at": "2026-12-10",
+    "official_url": "https://higgsfield.ai/nano-banana/3",
+    "details_url_en": "https://aiymao.com/free-ai-tools/higgsfield-nano-banana-3-free-credits/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/higgsfield-nano-banana-3-free-credits/",
+    "models_count": 2,
+    "has_setup_steps": false
+  },
+  {
     "slug": "hindsight-cloud-vectorize-startup-credits",
     "name": "Hindsight Cloud (Vectorize)",
     "name_zh": "Hindsight Cloud (Vectorize)",
@@ -22434,6 +22539,33 @@
     "details_url_en": "https://aiymao.com/free-ai-tools/keywords-ai-deal-2026/",
     "details_url_zh": "https://aiymao.com/zh/free-ai-tools/keywords-ai-deal-2026/",
     "models_count": 15,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "kie-nano-banana-3-api-discount",
+    "name": "Kie.ai",
+    "name_zh": "Kie.ai",
+    "provider": "Kie.ai",
+    "section": "creative",
+    "plan_type": "paid_discount",
+    "use_cases": [
+      "image",
+      "api"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "Nano Banana 3 API is 40% below official at 1K/2K, 60% at 4K, and 73% at 8K, with free test credits for new users.",
+    "benefit_zh": "Nano Banana 3 API 1K/2K 低官方 40%、4K 低 60%、8K 低 73%，新用户有免费测试 credits。",
+    "card_required": "unknown",
+    "payment_required": "yes",
+    "reset_bucket": "unknown",
+    "verification": "official_checked",
+    "checked_at": "2026-12-10",
+    "official_url": "https://kie.ai/nano-banana-3",
+    "details_url_en": "https://aiymao.com/free-ai-tools/kie-nano-banana-3-api-discount/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/kie-nano-banana-3-api-discount/",
+    "models_count": 3,
     "has_setup_steps": false
   },
   {
@@ -25329,24 +25461,24 @@
     "name_zh": "NanoMaker AI",
     "provider": "NanoMaker AI",
     "section": "creative",
-    "plan_type": "free_credits",
+    "plan_type": "paid_discount",
     "use_cases": [
       "image"
     ],
     "audiences": [
       "creators"
     ],
-    "benefit_en": "Free at $0 with up to 6 credits at signup, about one image.",
-    "benefit_zh": "免费方案 $0，首次注册最多 6 credits，约 1 张图片。",
+    "benefit_en": "Yearly plans are 50% off, from Lite at $7/month ($84 a year with 4,500 credits), with Nano Banana 3 priced like 2.1.",
+    "benefit_zh": "年付 50% OFF：Lite $7/月（$84/年，4,500 credits）起，Nano Banana 3 与 2.1 同 credits 价。",
     "card_required": "unknown",
-    "payment_required": "no",
-    "reset_bucket": "one_time",
+    "payment_required": "yes",
+    "reset_bucket": "unknown",
     "verification": "official_checked",
-    "checked_at": "2026-12-03",
-    "official_url": "https://nanomaker.im/pricing",
+    "checked_at": "2026-12-10",
+    "official_url": "https://nanomaker.im/nano-banana-3",
     "details_url_en": "https://aiymao.com/free-ai-tools/nanomaker-free-credits/",
     "details_url_zh": "https://aiymao.com/zh/free-ai-tools/nanomaker-free-credits/",
-    "models_count": 0,
+    "models_count": 2,
     "has_setup_steps": false
   },
   {
@@ -25726,6 +25858,32 @@
     "details_url_en": "https://aiymao.com/free-ai-tools/omni-flash-net-free-credits/",
     "details_url_zh": "https://aiymao.com/zh/free-ai-tools/omni-flash-net-free-credits/",
     "models_count": 7,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "openart-nano-banana-3-annual-27-off",
+    "name": "OpenArt",
+    "name_zh": "OpenArt",
+    "provider": "OpenArt",
+    "section": "creative",
+    "plan_type": "paid_discount",
+    "use_cases": [
+      "image"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "Nano Banana 3 is live with up to 27% off yearly plans for a limited time, plus 40 free credits for new accounts.",
+    "benefit_zh": "Nano Banana 3 已上线，年付方案限时最高 27% OFF；新账号另有 40 免费 credits。",
+    "card_required": "unknown",
+    "payment_required": "yes",
+    "reset_bucket": "unknown",
+    "verification": "official_checked",
+    "checked_at": "2026-12-10",
+    "official_url": "https://openart.ai/ai-model/nano-banana-3/",
+    "details_url_en": "https://aiymao.com/free-ai-tools/openart-nano-banana-3-annual-27-off/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/openart-nano-banana-3-annual-27-off/",
+    "models_count": 3,
     "has_setup_steps": false
   },
   {
@@ -26454,6 +26612,32 @@
     "details_url_en": "https://aiymao.com/free-ai-tools/podway-free-credits/",
     "details_url_zh": "https://aiymao.com/zh/free-ai-tools/podway-free-credits/",
     "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "pollo-nano-banana-3-40-off",
+    "name": "Pollo AI",
+    "name_zh": "Pollo AI",
+    "provider": "Pollo",
+    "section": "creative",
+    "plan_type": "paid_discount",
+    "use_cases": [
+      "image"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "Nano Banana 3 is 40% off during launch, and new users can start with free credits.",
+    "benefit_zh": "Nano Banana 3 上线活动 40% OFF，新用户可用免费 credits 试用。",
+    "card_required": "unknown",
+    "payment_required": "yes",
+    "reset_bucket": "unknown",
+    "verification": "official_checked",
+    "checked_at": "2026-12-10",
+    "official_url": "https://pollo.ai/im/nano-banana-3",
+    "details_url_en": "https://aiymao.com/free-ai-tools/pollo-nano-banana-3-40-off/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/pollo-nano-banana-3-40-off/",
+    "models_count": 1,
     "has_setup_steps": false
   },
   {
@@ -28028,18 +28212,20 @@
       "video",
       "api"
     ],
-    "audiences": [],
-    "benefit_en": "RunComfy offers up to 77% off selected model APIs, and Pro includes 20%+ off all GPUs, 20 CPU hrs/mo ($10), and $10 monthly credits.",
-    "benefit_zh": "Pro 档享全部 GPU 20%+ off + 每月 20 CPU 小时（$10）+ $10 额度（年付送 4 个月）；模型 API 最高 77% OFF（如 Nano Banana Pro）",
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "Pro yearly is $19.99/month ($239.92 with four months free) with $10 monthly credits, and Nano Banana 3 runs at $0.04 per image.",
+    "benefit_zh": "Pro 年付 $19.99/月（年付 $239.92，含 4 个月免费）并每月送 $10 credits；Nano Banana 3 API $0.04/张。",
     "card_required": "yes",
     "payment_required": "yes",
-    "reset_bucket": "none",
+    "reset_bucket": "unknown",
     "verification": "official_checked",
-    "checked_at": "2026-11-29",
+    "checked_at": "2026-12-10",
     "official_url": "https://www.runcomfy.com/pricing",
     "details_url_en": "https://aiymao.com/free-ai-tools/runcomfy-deal-2026/",
     "details_url_zh": "https://aiymao.com/zh/free-ai-tools/runcomfy-deal-2026/",
-    "models_count": 15,
+    "models_count": 16,
     "has_setup_steps": false
   },
   {
