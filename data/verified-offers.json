@@ -5422,8 +5422,8 @@
     "audiences": [
       "creators"
     ],
-    "benefit_en": "The $0/month Free plan includes 100 units per day with no card, and Nano Banana 3 is live on the model page.",
-    "benefit_zh": "Free 套餐 $0/月、每日 100 units、无需绑卡，Nano Banana 3 已在模型页上线。",
+    "benefit_en": "The $0/month Free plan includes 100 units per day with no card and covers Nano Banana 3, Kling 4.0, Seedance 2.5, Wan 3.0, and FLUX 3.1.",
+    "benefit_zh": "Free 套餐 $0/月、每日 100 units、无需绑卡；已上线 Nano Banana 3、Kling 4.0、Seedance 2.5、Wan 3.0 与 FLUX 3.1。",
     "card_required": "no",
     "payment_required": "no",
     "reset_bucket": "daily",
@@ -5432,7 +5432,7 @@
     "official_url": "https://www.krea.ai/models/nano-banana-3",
     "details_url_en": "https://aiymao.com/free-ai-tools/krea-ai-free-plan/",
     "details_url_zh": "https://aiymao.com/zh/free-ai-tools/krea-ai-free-plan/",
-    "models_count": 3,
+    "models_count": 11,
     "has_setup_steps": false
   },
   {
@@ -11723,6 +11723,33 @@
     "has_setup_steps": false
   },
   {
+    "slug": "wavespeed-video-models-10-off",
+    "name": "WaveSpeedAI",
+    "name_zh": "WaveSpeedAI",
+    "provider": "WaveSpeedAI",
+    "section": "creative",
+    "plan_type": "paid_discount",
+    "use_cases": [
+      "video",
+      "api"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "Kling 4.0, Seedance 2.5, and Wan 3.0 are 10% off, and eligible new accounts get $1 in credits with no card.",
+    "benefit_zh": "Kling 4.0、Seedance 2.5、Wan 3.0 全档 10% OFF；免卡新账号另可领 $1 credits。",
+    "card_required": "no",
+    "payment_required": "yes",
+    "reset_bucket": "unknown",
+    "verification": "official_checked",
+    "checked_at": "2026-12-10",
+    "official_url": "https://wavespeed.ai/models/bytedance/seedance-2.5/text-to-video",
+    "details_url_en": "https://aiymao.com/free-ai-tools/wavespeed-video-models-10-off/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/wavespeed-video-models-10-off/",
+    "models_count": 6,
+    "has_setup_steps": false
+  },
+  {
     "slug": "we-inc-free-plan",
     "name": "We.Inc",
     "name_zh": "We.Inc",
@@ -15281,6 +15308,61 @@
     "has_setup_steps": false
   },
   {
+    "slug": "alibaba-model-studio-qwen4-max-quota",
+    "name": "Alibaba Cloud Model Studio (qwen4-max)",
+    "name_zh": "Alibaba Cloud Model Studio（qwen4-max）",
+    "provider": "Alibaba Cloud",
+    "section": "llm_api",
+    "plan_type": "free_credits",
+    "use_cases": [
+      "api",
+      "coding",
+      "research"
+    ],
+    "audiences": [
+      "developers"
+    ],
+    "benefit_en": "New Singapore-region accounts receive 1 million free qwen4-max tokens, and Batch Chat runs at 50% off, or $0.707 input and $2.12 output per million tokens.",
+    "benefit_zh": "首次开通 Model Studio 新加坡地域可获 qwen4-max 100 万 tokens 免费额度；Batch Chat 限时 5 折，按 $0.707/$2.12 每百万 tokens 计费。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "one_time",
+    "verification": "official_checked",
+    "checked_at": "2026-12-10",
+    "official_url": "https://www.alibabacloud.com/help/en/model-studio/qwen4-max",
+    "details_url_en": "https://aiymao.com/free-ai-tools/alibaba-model-studio-qwen4-max-quota/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/alibaba-model-studio-qwen4-max-quota/",
+    "models_count": 2,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "alibaba-cloud-wan-3-free-quota",
+    "name": "Alibaba Cloud Model Studio (Wan 3.0)",
+    "name_zh": "Alibaba Cloud Model Studio（Wan 3.0）",
+    "provider": "Alibaba Cloud",
+    "section": "creative",
+    "plan_type": "free_api_limits",
+    "use_cases": [
+      "video",
+      "api"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "New Singapore-region users get 30 free Wan 3.0 video seconds, counting input plus output duration.",
+    "benefit_zh": "新加坡区新用户获 30 秒 Wan 3.0 视频免费额度（输入+输出时长合计）。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "unknown",
+    "verification": "official_checked",
+    "checked_at": "2026-12-10",
+    "official_url": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+    "details_url_en": "https://aiymao.com/free-ai-tools/alibaba-cloud-wan-3-free-quota/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/alibaba-cloud-wan-3-free-quota/",
+    "models_count": 3,
+    "has_setup_steps": false
+  },
+  {
     "slug": "alibaba-model-studio-free-credits-2",
     "name": "Alibaba Cloud Model Studio Multimodal Kit",
     "name_zh": "阿里云百炼 · 多模态交互开发套件",
@@ -16504,20 +16586,21 @@
     "plan_type": "paid_discount",
     "use_cases": [
       "image",
+      "video",
       "api"
     ],
     "audiences": [],
-    "benefit_en": "A time-limited 50% reduction on FLUX 3.1 Image Fast per-image pricing, from $0.0075 at 1K to $0.055 at 4K.",
-    "benefit_zh": "FLUX 3.1 Image Fast 按张生成价格限时减半，1K 为 $0.0075/张，4K 为 $0.055/张。",
+    "benefit_en": "FLUX 3.1 Image is 50% off at $0.0075 per 1K image; FLUX 3.1 Video Quality is 50% off from $0.06/s at HD.",
+    "benefit_zh": "FLUX 3.1 Image 1K 限时 5 折 $0.0075/张；FLUX 3.1 Video Quality 限时 5 折，HD $0.06/s 起。",
     "card_required": "unknown",
     "payment_required": "yes",
     "reset_bucket": "none",
     "verification": "official_checked",
-    "checked_at": "2026-12-04",
+    "checked_at": "2026-12-10",
     "official_url": "https://bfl.ai/pricing",
     "details_url_en": "https://aiymao.com/free-ai-tools/bfl-flux-50-off-december-2026/",
     "details_url_zh": "https://aiymao.com/zh/free-ai-tools/bfl-flux-50-off-december-2026/",
-    "models_count": 1,
+    "models_count": 5,
     "has_setup_steps": false
   },
   {
@@ -22542,6 +22625,33 @@
     "has_setup_steps": false
   },
   {
+    "slug": "kie-kling-4-api-10-off",
+    "name": "Kie.ai",
+    "name_zh": "Kie.ai",
+    "provider": "Kie.ai",
+    "section": "creative",
+    "plan_type": "paid_discount",
+    "use_cases": [
+      "video",
+      "api"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "High-tier top-ups add 10% bonus credits, about 10% lower effective pricing, with free test credits for new users.",
+    "benefit_zh": "Kling 4.0 API 高额充值 +10% 赠金，等效单价约低 10%；新用户可领免费测试 credits。",
+    "card_required": "unknown",
+    "payment_required": "yes",
+    "reset_bucket": "unknown",
+    "verification": "official_checked",
+    "checked_at": "2026-12-10",
+    "official_url": "https://kie.ai/kling-4-0",
+    "details_url_en": "https://aiymao.com/free-ai-tools/kie-kling-4-api-10-off/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/kie-kling-4-api-10-off/",
+    "models_count": 4,
+    "has_setup_steps": false
+  },
+  {
     "slug": "kie-nano-banana-3-api-discount",
     "name": "Kie.ai",
     "name_zh": "Kie.ai",
@@ -22566,6 +22676,60 @@
     "details_url_en": "https://aiymao.com/free-ai-tools/kie-nano-banana-3-api-discount/",
     "details_url_zh": "https://aiymao.com/zh/free-ai-tools/kie-nano-banana-3-api-discount/",
     "models_count": 3,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "kie-seedance-2-5-free-credits",
+    "name": "Kie.ai",
+    "name_zh": "Kie.ai",
+    "provider": "Kie.ai",
+    "section": "creative",
+    "plan_type": "free_credits",
+    "use_cases": [
+      "video",
+      "api"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "New users get 80 free credits to test Seedance 2.5, plus 10% bonus credits on high-tier top-ups.",
+    "benefit_zh": "新用户送 80 免费 credits 可测 Seedance 2.5；高额充值 +10% 赠金。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "unknown",
+    "verification": "official_checked",
+    "checked_at": "2026-12-10",
+    "official_url": "https://kie.ai/seedance-2-5",
+    "details_url_en": "https://aiymao.com/free-ai-tools/kie-seedance-2-5-free-credits/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/kie-seedance-2-5-free-credits/",
+    "models_count": 3,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "kie-wan-3-0-20-off",
+    "name": "Kie.ai",
+    "name_zh": "Kie.ai",
+    "provider": "Kie.ai",
+    "section": "creative",
+    "plan_type": "paid_discount",
+    "use_cases": [
+      "video",
+      "api"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "Wan 3.0 is 20% below official at $0.04/s (480P), $0.08/s (720P), and $0.16/s (1080P), with 80 new-user credits.",
+    "benefit_zh": "Wan 3.0 按秒价低官方 20%：480P $0.04/s、720P $0.08/s、1080P $0.16/s；新用户 80 credits。",
+    "card_required": "unknown",
+    "payment_required": "yes",
+    "reset_bucket": "unknown",
+    "verification": "official_checked",
+    "checked_at": "2026-12-10",
+    "official_url": "https://kie.ai/wan3.0-video",
+    "details_url_en": "https://aiymao.com/free-ai-tools/kie-wan-3-0-20-off/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/kie-wan-3-0-20-off/",
+    "models_count": 2,
     "has_setup_steps": false
   },
   {
@@ -24743,6 +24907,66 @@
     "has_setup_steps": false
   },
   {
+    "slug": "minimax-m-plan-cn",
+    "name": "MiniMax M Plan (China)",
+    "name_zh": "MiniMax M Plan（国内站）",
+    "provider": "MiniMax",
+    "section": "coding",
+    "plan_type": "paid_discount",
+    "use_cases": [
+      "coding",
+      "chat",
+      "video",
+      "image"
+    ],
+    "audiences": [
+      "developers",
+      "general"
+    ],
+    "benefit_en": "Annual billing skips two months of fees with Go at CNY 49/month; MiniMax Code subscribers burn 0.5x quota off-peak, and M4 and H3 are exempt from the 5-hour cap.",
+    "benefit_zh": "连续包年立省 2 个月费用，Go 档 ￥49/月；MiniMax Code 订阅用户使用语言模型享闲时 0.5× 消耗，M4 与 H3 系列不受 5 小时限额约束。",
+    "card_required": "unknown",
+    "payment_required": "yes",
+    "reset_bucket": "monthly",
+    "verification": "official_checked",
+    "checked_at": "2026-12-10",
+    "official_url": "https://www.minimax.cn/m-plan",
+    "details_url_en": "https://aiymao.com/free-ai-tools/minimax-m-plan-cn/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/minimax-m-plan-cn/",
+    "models_count": 4,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "minimax-m-plan-annual",
+    "name": "MiniMax M Plan (Global)",
+    "name_zh": "MiniMax M Plan（国际站）",
+    "provider": "MiniMax",
+    "section": "creative",
+    "plan_type": "paid_discount",
+    "use_cases": [
+      "coding",
+      "chat",
+      "api",
+      "video"
+    ],
+    "audiences": [
+      "developers",
+      "general"
+    ],
+    "benefit_en": "Annual billing charges 10 months for 12. From $22/month on Go, M4 and H3 count only toward the weekly quota with no 5-hour cap, and off-peak text calls burn 0.5x quota.",
+    "benefit_zh": "连续包年只需支付 10 个月费用即可用满 12 个月；Go 档 $22/月起，M4 与 H3 系列仅计入周额度、不受 5 小时限额约束；闲时文本模型按 0.5× 额度消耗。",
+    "card_required": "unknown",
+    "payment_required": "yes",
+    "reset_bucket": "monthly",
+    "verification": "official_checked",
+    "checked_at": "2026-12-10",
+    "official_url": "https://www.minimax.io/m-plan",
+    "details_url_en": "https://aiymao.com/free-ai-tools/minimax-m-plan-annual/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/minimax-m-plan-annual/",
+    "models_count": 4,
+    "has_setup_steps": false
+  },
+  {
     "slug": "minimax-deal-2026",
     "name": "MiniMax Open Platform",
     "name_zh": "MiniMax 开放平台",
@@ -24999,17 +25223,17 @@
     "audiences": [
       "developers"
     ],
-    "benefit_en": "$30/month in free compute credits for serverless CPU/GPU inference, batch jobs, and Python AI deployments.",
-    "benefit_zh": "所有注册用户每月享 $30 免费算力额度，可用于 Modal Serverless CPU/GPU 推理、批处理与 AI 容器部署。",
+    "benefit_en": "Starter starts at $0 with $30/month in free compute, and Model APIs list GLM 5.4 at $1.40 input, $0.18 cached and $4.40 output, plus Qwen4 35B A3B at $0.06, $0.003 and $0.36.",
+    "benefit_zh": "Modal Starter 套餐 $0 起步，每月附 $30 免费算力；Model APIs 目录已上架 GLM 5.4（$1.40 输入 / $0.18 缓存 / $4.40 输出）与 Qwen4 35B A3B（$0.06 输入 / $0.003 缓存 / $0.36 输出）。",
     "card_required": "unknown",
     "payment_required": "no",
     "reset_bucket": "monthly",
     "verification": "official_checked",
-    "checked_at": "2026-11-26",
-    "official_url": "https://modal.com/",
+    "checked_at": "2026-12-10",
+    "official_url": "https://modal.com/pricing",
     "details_url_en": "https://aiymao.com/free-ai-tools/modal-free-credits/",
     "details_url_zh": "https://aiymao.com/zh/free-ai-tools/modal-free-credits/",
-    "models_count": 0,
+    "models_count": 5,
     "has_setup_steps": false
   },
   {
@@ -25861,6 +26085,32 @@
     "has_setup_steps": false
   },
   {
+    "slug": "openart-flux-3-1-annual-27-off",
+    "name": "OpenArt",
+    "name_zh": "OpenArt",
+    "provider": "OpenArt",
+    "section": "creative",
+    "plan_type": "paid_discount",
+    "use_cases": [
+      "image"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "FLUX 3.1 Image is live, and yearly plans are up to 27% off for a limited time.",
+    "benefit_zh": "FLUX 3.1 Image 已上线，年付方案限时最高 27% OFF。",
+    "card_required": "unknown",
+    "payment_required": "yes",
+    "reset_bucket": "unknown",
+    "verification": "official_checked",
+    "checked_at": "2026-12-10",
+    "official_url": "https://openart.ai/ai-model/flux-3-1-image/",
+    "details_url_en": "https://aiymao.com/free-ai-tools/openart-flux-3-1-annual-27-off/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/openart-flux-3-1-annual-27-off/",
+    "models_count": 2,
+    "has_setup_steps": false
+  },
+  {
     "slug": "openart-nano-banana-3-annual-27-off",
     "name": "OpenArt",
     "name_zh": "OpenArt",
@@ -25883,6 +26133,32 @@
     "official_url": "https://openart.ai/ai-model/nano-banana-3/",
     "details_url_en": "https://aiymao.com/free-ai-tools/openart-nano-banana-3-annual-27-off/",
     "details_url_zh": "https://aiymao.com/zh/free-ai-tools/openart-nano-banana-3-annual-27-off/",
+    "models_count": 3,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "openart-seedance-2-5-50-off",
+    "name": "OpenArt",
+    "name_zh": "OpenArt",
+    "provider": "OpenArt",
+    "section": "creative",
+    "plan_type": "paid_discount",
+    "use_cases": [
+      "video"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "Up to 50% off all Seedance models on Wonder and Pro plans for a limited time.",
+    "benefit_zh": "Wonder 与 Pro 方案上全部 Seedance 模型限时最高 50% OFF。",
+    "card_required": "unknown",
+    "payment_required": "yes",
+    "reset_bucket": "unknown",
+    "verification": "official_checked",
+    "checked_at": "2026-12-10",
+    "official_url": "https://openart.ai/ai-model/seedance-2-5/",
+    "details_url_en": "https://aiymao.com/free-ai-tools/openart-seedance-2-5-50-off/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/openart-seedance-2-5-50-off/",
     "models_count": 3,
     "has_setup_steps": false
   },
@@ -28215,8 +28491,8 @@
     "audiences": [
       "creators"
     ],
-    "benefit_en": "Pro yearly is $19.99/month ($239.92 with four months free) with $10 monthly credits, and Nano Banana 3 runs at $0.04 per image.",
-    "benefit_zh": "Pro 年付 $19.99/月（年付 $239.92，含 4 个月免费）并每月送 $10 credits；Nano Banana 3 API $0.04/张。",
+    "benefit_en": "Pro yearly is $19.99/month ($239.92 with four months free) plus $10 monthly credits, with Seedance 2.5 at 33% off, Seedance 2.5 Flash at 34% off, and Wan 3.0 Prime up to 13% off.",
+    "benefit_zh": "Pro 年付 $19.99/月（$239.92/年，含 4 个月免费）+ 每月 $10 credits；Seedance 2.5 33% OFF、Seedance 2.5 Flash 34% OFF、Wan 3.0 Prime 最高 13% OFF。",
     "card_required": "yes",
     "payment_required": "yes",
     "reset_bucket": "unknown",
@@ -28225,7 +28501,7 @@
     "official_url": "https://www.runcomfy.com/pricing",
     "details_url_en": "https://aiymao.com/free-ai-tools/runcomfy-deal-2026/",
     "details_url_zh": "https://aiymao.com/zh/free-ai-tools/runcomfy-deal-2026/",
-    "models_count": 16,
+    "models_count": 18,
     "has_setup_steps": false
   },
   {
@@ -32329,6 +32605,32 @@
     "has_setup_steps": false
   },
   {
+    "slug": "z-ai-glm-coding-plan-5-4",
+    "name": "Z.AI GLM Coding Plan",
+    "name_zh": "Z.AI GLM Coding Plan",
+    "provider": "Z.AI",
+    "section": "coding",
+    "plan_type": "paid_discount",
+    "use_cases": [
+      "coding"
+    ],
+    "audiences": [
+      "developers"
+    ],
+    "benefit_en": "Every GLM Coding Plan user can call GLM-5.4 from their preferred coding tools, and weekly-quota plans grant 1.5x the GLM-5.3 allowance for it.",
+    "benefit_zh": "GLM Coding Plan 全档用户可直接在常用编程工具中调用 GLM-5.4；按周额度计费的套餐里，GLM-5.4 可用额度为 GLM-5.3 的 1.5 倍。",
+    "card_required": "unknown",
+    "payment_required": "yes",
+    "reset_bucket": "weekly",
+    "verification": "official_checked",
+    "checked_at": "2026-12-10",
+    "official_url": "https://docs.z.ai/guides/llm/glm-5.4",
+    "details_url_en": "https://aiymao.com/free-ai-tools/z-ai-glm-coding-plan-5-4/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/z-ai-glm-coding-plan-5-4/",
+    "models_count": 3,
+    "has_setup_steps": false
+  },
+  {
     "slug": "zapier-nonprofit-grant",
     "name": "Zapier",
     "name_zh": "Zapier",
@@ -32398,17 +32700,17 @@
       "developers",
       "general"
     ],
-    "benefit_en": "200M tokens (valued at CNY 120) on signup for China-edition new users; Coding Plan subscribers receive 150% GLM 5.3 quota and monthly login credits (Lite 5,000 / Pro 10,000 / Max 26,000).",
-    "benefit_zh": "国内版新用户注册领 2 亿 tokens（官方标注价值 120 元）；Coding Plan 订阅用户体验 GLM 5.3 享 150% 额度，每月登录领积分 Lite 5,000 / Pro 10,000 / Max 26,000。",
+    "benefit_en": "New China-edition registrants claim 200M tokens valued at CNY 120, and Coding Plan individual and team subscribers can switch to GLM 5.4 with a 150% quota.",
+    "benefit_zh": "国内站新用户注册领 2 亿 tokens（官方标注价值 120 元）；已订阅 Coding Plan 的个人版与团队版用户可切换 GLM 5.4，并享 150% 额度。",
     "card_required": "unknown",
     "payment_required": "no",
     "reset_bucket": "one_time",
     "verification": "official_checked",
-    "checked_at": "2026-11-26",
+    "checked_at": "2026-12-10",
     "official_url": "https://autoclaw.zhipuai.cn/",
     "details_url_en": "https://aiymao.com/free-ai-tools/autoclaw-deal-2026/",
     "details_url_zh": "https://aiymao.com/zh/free-ai-tools/autoclaw-deal-2026/",
-    "models_count": 1,
+    "models_count": 3,
     "has_setup_steps": false
   },
   {
