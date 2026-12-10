@@ -2,13 +2,13 @@
 
 > **English** | **[简体中文 (README_zh.md)](./README_zh.md)** · Live searchable directory & filter engine: **[aiymao.com](https://aiymao.com/?utm_source=github&utm_medium=referral&utm_campaign=awesome_readme_en)** · Agent-readable index: **[llms.txt](https://aiymao.com/llms.txt)**
 
-A strictly verified, continuously audited catalog of **1313 active free AI plans, LLM API tiers, coding assistants, student developer packs, and startup credit programs**—plus a **[Graveyard of 277 retired/false-free offers](./docs/expired-graveyard.md)** so developers stop wasting time on dead trials.
+A strictly verified, continuously audited catalog of **1314 active free AI plans, LLM API tiers, coding assistants, student developer packs, and startup credit programs**—plus a **[Graveyard of 278 retired/false-free offers](./docs/expired-graveyard.md)** so developers stop wasting time on dead trials.
 
 Unlike scraped directories that mix 7-day credit-card trials, expired 2023 promos, and non-AI tools, every single entry in this repository is checked directly against its provider's official pricing, documentation, or program page:
 
-- **1161 Official Terms Checked**: Exact free quota, rate limits, or credit amount verified on the official pricing/docs page.
+- **1162 Official Terms Checked**: Exact free quota, rate limits, or credit amount verified on the official pricing/docs page.
 - **152 Official Tier Confirmed**: Official free or student/startup tier verified, where exact token/point caps are dynamic or assigned inside the developer console.
-- **545 No-Credit-Card Offers**: Explicitly verified to require **no payment card** at signup.
+- **547 No-Credit-Card Offers**: Explicitly verified to require **no payment card** at signup.
 - **Zero Affiliate / Paid Placement**: Ordered strictly by card requirement, verification tier, and name.
 
 ---
@@ -64,13 +64,13 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 ## Contents
 
 - [LLM & Multimodal Inference APIs](#llm-api) (211)
-- [AI Coding IDEs, CLI Agents & Cloud Sandboxes](#coding) (218)
+- [AI Coding IDEs, CLI Agents & Cloud Sandboxes](#coding) (217)
 - [AI Search, Web Scraping, Vector DBs & Evals](#infra) (247)
 - [AI Image, Video & Creative Tools](#creative) (305)
-- [Voice, Speech (STT/TTS) & Audio AI](#voice) (106)
+- [Voice, Speech (STT/TTS) & Audio AI](#voice) (108)
 - [Student & Academic Free AI / Developer Packs](#student) (66)
 - [Startup AI & Cloud Credit Programs](#startup) (160)
-- [Expired & Discontinued Graveyard](./docs/expired-graveyard.md) (277)
+- [Expired & Discontinued Graveyard](./docs/expired-graveyard.md) (278)
 - [Contributing & Verification Rules](./CONTRIBUTING.md)
 
 ---
@@ -418,7 +418,6 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 | **[Cutfac](https://cutfac.com/pricing)** | Code BF2026 (auto-applied at checkout) takes 40% off new one-time licenses: $29.40 for 1 Mac (reg. $49),… | Check console | Terms checked (`2026-11-26`) | [Details](https://aiymao.com/free-ai-tools/cutfac-black-friday-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Darting](https://darting.dev/pricing)** | Darting offers $10 in free credits on its official pricing page. | Check console | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/free-ai-tools/darting-free-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Deepnote](https://deepnote.com/pricing)** | Deepnote offers a Free forever plan (up to 3 editors, 5 projects, basic machines) plus a 14-day free Tea… | Check console | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/free-ai-tools/deepnote-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
-| **[DevWorkspace Pro](https://devworkspacepro.com/#pricing)** | Apply code BLACKFRIDAY40OFF at checkout for 40% off all tiers: Monthly ($9/mo regular), Yearly ($95/yr r… | Check console | Terms checked (`2026-11-28`) | [Details](https://aiymao.com/free-ai-tools/devworkspace-pro-black-friday-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Doforu](https://doforu.ai/pricing)** | Doforu publishes a $0 Free plan on its official pricing page. | Check console | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/free-ai-tools/doforu-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Dosu](https://dosu.dev/pricing)** | Dosu provides a Free tier with 200 credits. | Check console | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/free-ai-tools/dosu-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Dot](https://getdot.ai/pricing)** | Save 10% on annual billing. | Check console | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/free-ai-tools/dot-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
@@ -1104,9 +1103,11 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 | **[Sonix](https://sonix.ai/)** | 30 minutes of free AI transcription and translation for new users (usage-based with no time limit, no cr… | No | Terms checked (`2026-11-26`) | [Details](https://aiymao.com/free-ai-tools/sonix-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Speechara](https://speechara.ai/pricing)** | Speechara publishes free starter credits on its official pricing page with no credit card required. | No | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/free-ai-tools/speechara-free-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Speechmatics $100 Free Credit](https://speechmatics.com/pricing)** | Free credits: $100 · no card, Nov 2026 | No | Terms checked (`2026-11-15`) | [Details](https://aiymao.com/free-ai-tools/speechmatics-free-credit/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
+| **[Sum](https://sumtranscribe.com/pricing)** | One free transcription file per day, up to 30 minutes and 20 MB, with no account required. | No | Terms checked (`2026-12-10`) | [Details](https://aiymao.com/free-ai-tools/sum-free-daily-transcription/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Suno Free Plan](https://suno.com/pricing)** | Free tier: 50 credits recurring · no card, Nov 2026 | No | Terms checked (`2026-11-15`) | [Details](https://aiymao.com/free-ai-tools/suno-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[TransGate](https://transgate.ai/pricing)** | TransGate offers a free trial on its official pricing page with no credit card required. | No | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/free-ai-tools/transgate-free-trial/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Twig](https://twig.so/pricing)** | Twig offers a 15-day free trial on its official pricing page with no credit card required. | No | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/free-ai-tools/twig-free-trial/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
+| **[Video2Text](https://video2text.co/)** | 60 free transcription minutes each month; up to three files or video links per day using free minutes; n… | No | Terms checked (`2026-12-10`) | [Details](https://aiymao.com/free-ai-tools/video2text-free-monthly-minutes/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Vocal Separator Free Daily Jobs](https://vocalseparator.com/pricing)** | Up to 2 free vocal separation jobs per browser per UTC day at $0 with no signup required (updated from a… | No | Terms checked (`2026-11-15`) | [Details](https://aiymao.com/free-ai-tools/vocal-separator-free-daily/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[VocalRemoverApp](https://vocalremoverapp.com/pricing)** | Free browser mode with no account, plus two HQ minutes. | No | Terms checked (`2026-12-03`) | [Details](https://aiymao.com/free-ai-tools/vocalremoverapp-free-mode/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Voice Cursor](https://voicecursor.ai/)** | Free is $0 a month with 2,000 words a week and no card. | No | Terms checked (`2026-12-03`) | [Details](https://aiymao.com/free-ai-tools/voice-cursor-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |

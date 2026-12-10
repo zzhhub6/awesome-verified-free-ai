@@ -1,4 +1,4 @@
-# Free AI Coding Tools, IDEs, CLI Agents & Cloud Sandboxes (325 Verified)
+# Free AI Coding Tools, IDEs, CLI Agents & Cloud Sandboxes (324 Verified)
 
 > Back to **[Main README](../README.md)** · **[简体中文](../README_zh.md)** · Full comparison guide: **[Free AI Coding Tools, IDEs & Cloud Sandboxes (aiymao.com)](https://aiymao.com/guides/free-ai-coding-tools-ides-guide/)** ([中文指南](https://aiymao.com/zh/guides/free-ai-coding-tools-ides-guide/))
 
@@ -237,7 +237,6 @@ Verified free tiers across AI code editors, VS Code / JetBrains extensions, term
 | **[Cutfac](https://cutfac.com/pricing)** | Code BF2026 (auto-applied at checkout) takes 40% off new one-time licenses: $29.40 for 1 Mac (reg. $49),… | Check console | Terms checked (`2026-11-26`) | [Details](https://aiymao.com/free-ai-tools/cutfac-black-friday-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Darting](https://darting.dev/pricing)** | Darting offers $10 in free credits on its official pricing page. | Check console | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/free-ai-tools/darting-free-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Deepnote](https://deepnote.com/pricing)** | Deepnote offers a Free forever plan (up to 3 editors, 5 projects, basic machines) plus a 14-day free Tea… | Check console | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/free-ai-tools/deepnote-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
-| **[DevWorkspace Pro](https://devworkspacepro.com/#pricing)** | Apply code BLACKFRIDAY40OFF at checkout for 40% off all tiers: Monthly ($9/mo regular), Yearly ($95/yr r… | Check console | Terms checked (`2026-11-28`) | [Details](https://aiymao.com/free-ai-tools/devworkspace-pro-black-friday-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Doforu](https://doforu.ai/pricing)** | Doforu publishes a $0 Free plan on its official pricing page. | Check console | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/free-ai-tools/doforu-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Dosu](https://dosu.dev/pricing)** | Dosu provides a Free tier with 200 credits. | Check console | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/free-ai-tools/dosu-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Dot](https://getdot.ai/pricing)** | Save 10% on annual billing. | Check console | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/free-ai-tools/dot-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |

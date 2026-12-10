@@ -9918,6 +9918,30 @@
     "has_setup_steps": false
   },
   {
+    "slug": "sum-free-daily-transcription",
+    "name": "Sum",
+    "name_zh": "Sum",
+    "provider": "Sum",
+    "section": "voice",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "voice"
+    ],
+    "audiences": [],
+    "benefit_en": "One free transcription file per day, up to 30 minutes and 20 MB, with no account required.",
+    "benefit_zh": "每天免费转写 1 个文件，单次最长 30 分钟、20 MB，无需账号。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-10",
+    "official_url": "https://sumtranscribe.com/pricing",
+    "details_url_en": "https://aiymao.com/free-ai-tools/sum-free-daily-transcription/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/sum-free-daily-transcription/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "suno-free-plan",
     "name": "Suno Free Plan",
     "name_zh": "Suno Free Plan",
@@ -11249,6 +11273,31 @@
     "details_url_en": "https://aiymao.com/free-ai-tools/vibld-free-plan/",
     "details_url_zh": "https://aiymao.com/zh/free-ai-tools/vibld-free-plan/",
     "models_count": 1,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "video2text-free-monthly-minutes",
+    "name": "Video2Text",
+    "name_zh": "Video2Text",
+    "provider": "Video2Text",
+    "section": "voice",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "voice",
+      "research"
+    ],
+    "audiences": [],
+    "benefit_en": "60 free transcription minutes each month; up to three files or video links per day using free minutes; no payment card is needed for the free plan.",
+    "benefit_zh": "每月 60 分钟免费转写；每天最多可用免费分钟处理 3 个文件或视频链接；免费计划无需付款卡。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-10",
+    "official_url": "https://video2text.co/",
+    "details_url_en": "https://aiymao.com/free-ai-tools/video2text-free-monthly-minutes/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/video2text-free-monthly-minutes/",
+    "models_count": 0,
     "has_setup_steps": false
   },
   {
@@ -18906,33 +18955,6 @@
     "official_url": "https://devswarm.ai/startups/",
     "details_url_en": "https://aiymao.com/free-ai-tools/devswarm-startup-credits/",
     "details_url_zh": "https://aiymao.com/zh/free-ai-tools/devswarm-startup-credits/",
-    "models_count": 0,
-    "has_setup_steps": false
-  },
-  {
-    "slug": "devworkspace-pro-black-friday-2026",
-    "name": "DevWorkspace Pro",
-    "name_zh": "DevWorkspace Pro",
-    "provider": "DevWorkspace Pro",
-    "section": "coding",
-    "plan_type": "paid_discount",
-    "use_cases": [
-      "coding"
-    ],
-    "audiences": [
-      "developers",
-      "teams"
-    ],
-    "benefit_en": "Apply code BLACKFRIDAY40OFF at checkout for 40% off all tiers: Monthly ($9/mo regular), Yearly ($95/yr regular), and Lifetime ($149 regular).",
-    "benefit_zh": "结账输入 BLACKFRIDAY40OFF，月付（常规 $9/月）、年付（常规 $95/年）及 Lifetime 买断（常规 $149 起）全部享受 40% 折扣。",
-    "card_required": "unknown",
-    "payment_required": "yes",
-    "reset_bucket": "one_time",
-    "verification": "official_checked",
-    "checked_at": "2026-11-28",
-    "official_url": "https://devworkspacepro.com/#pricing",
-    "details_url_en": "https://aiymao.com/free-ai-tools/devworkspace-pro-black-friday-2026/",
-    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/devworkspace-pro-black-friday-2026/",
     "models_count": 0,
     "has_setup_steps": false
   },
