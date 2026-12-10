@@ -3250,6 +3250,32 @@
     "has_setup_steps": false
   },
   {
+    "slug": "elevenreader-student-free-year",
+    "name": "ElevenReader student free year",
+    "name_zh": "ElevenReader 学生免费 1 年",
+    "provider": "ElevenLabs",
+    "section": "student",
+    "plan_type": "student_access",
+    "use_cases": [
+      "voice"
+    ],
+    "audiences": [
+      "students"
+    ],
+    "benefit_en": "One free year of ElevenReader ($99 value) that turns PDFs, papers, lecture notes and web pages into natural speech.",
+    "benefit_zh": "在校学生免费获得 1 年 ElevenReader（价值 $99），可不限次把 PDF、论文、讲义与网页转成自然语音朗读。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "one_time",
+    "verification": "official_checked",
+    "checked_at": "2026-12-10",
+    "official_url": "https://elevenreader.io/students",
+    "details_url_en": "https://aiymao.com/free-ai-tools/elevenreader-student-free-year/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/elevenreader-student-free-year/",
+    "models_count": 1,
+    "has_setup_steps": false
+  },
+  {
     "slug": "ellora-free-plan",
     "name": "Ellora",
     "name_zh": "Ellora",
@@ -3669,6 +3695,32 @@
     "details_url_en": "https://aiymao.com/free-ai-tools/formula-foundry-free-plan/",
     "details_url_zh": "https://aiymao.com/zh/free-ai-tools/formula-foundry-free-plan/",
     "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "framer-student-plan",
+    "name": "Framer student plan",
+    "name_zh": "Framer 学生计划",
+    "provider": "Framer",
+    "section": "student",
+    "plan_type": "student_access",
+    "use_cases": [
+      "image"
+    ],
+    "audiences": [
+      "students"
+    ],
+    "benefit_en": "A free Basic plan worth $120/year for enrolled students, with the full design canvas, CMS, templates and 1,000 AI credits per month.",
+    "benefit_zh": "在读学生免费获得 Basic 方案（价值 $120/年），含完整设计画布、CMS、模板库与每月 1000 个 AI credits。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "one_time",
+    "verification": "official_checked",
+    "checked_at": "2026-12-10",
+    "official_url": "https://www.framer.com/education/students/",
+    "details_url_en": "https://aiymao.com/free-ai-tools/framer-student-plan/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/framer-student-plan/",
+    "models_count": 1,
     "has_setup_steps": false
   },
   {
@@ -9429,6 +9481,32 @@
     "has_setup_steps": false
   },
   {
+    "slug": "sketch-education-free",
+    "name": "Sketch Education plan",
+    "name_zh": "Sketch 教育版",
+    "provider": "Sketch",
+    "section": "student",
+    "plan_type": "student_access",
+    "use_cases": [
+      "image"
+    ],
+    "audiences": [
+      "students"
+    ],
+    "benefit_en": "A free one-year Sketch Education workspace with 50 GB of storage, one Editor seat and full Mac app access.",
+    "benefit_zh": "学生与教师免费获得 1 年 Sketch Education 工作区：50 GB 存储、1 个 Editor 席位与 Mac 应用完整功能。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "one_time",
+    "verification": "official_checked",
+    "checked_at": "2026-12-10",
+    "official_url": "https://www.sketch.com/education/",
+    "details_url_en": "https://aiymao.com/free-ai-tools/sketch-education-free/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/sketch-education-free/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "smart-clerk-free-plan",
     "name": "Smart Clerk",
     "name_zh": "Smart Clerk",
@@ -14446,6 +14524,32 @@
     "has_setup_steps": false
   },
   {
+    "slug": "ableton-live-education-discount",
+    "name": "Ableton Live education discount",
+    "name_zh": "Ableton Live 教育折扣",
+    "provider": "Ableton",
+    "section": "student",
+    "plan_type": "paid_discount",
+    "use_cases": [
+      "voice"
+    ],
+    "audiences": [
+      "students"
+    ],
+    "benefit_en": "50% off new Ableton Live Intro, Standard or Suite licenses for students and teachers, including Live with Push bundles and a free upgrade to Live 13.",
+    "benefit_zh": "在读学生与教师购买 Ableton Live Intro、Standard 或 Suite 新许可享 50% 折扣，与 Push 同购亦适用，并含免费升级到 Live 13。",
+    "card_required": "yes",
+    "payment_required": "yes",
+    "reset_bucket": "one_time",
+    "verification": "official_checked",
+    "checked_at": "2026-12-10",
+    "official_url": "https://www.ableton.com/en/shop/education/",
+    "details_url_en": "https://aiymao.com/free-ai-tools/ableton-live-education-discount/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/ableton-live-education-discount/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "actualin-free-plan",
     "name": "ACTUALin",
     "name_zh": "ACTUALin",
@@ -17963,6 +18067,33 @@
     "has_setup_steps": false
   },
   {
+    "slug": "cloudflare-for-students",
+    "name": "Cloudflare",
+    "name_zh": "Cloudflare",
+    "provider": "Cloudflare",
+    "section": "student",
+    "plan_type": "student_access",
+    "use_cases": [
+      "coding",
+      "cloud"
+    ],
+    "audiences": [
+      "students"
+    ],
+    "benefit_en": "Students verified with a US .edu email get 12 months of Workers Paid with the $5 monthly fee waived, plus higher request, script and build quotas.",
+    "benefit_zh": "美国高校 .edu 邮箱验证通过的学生可免 12 个月 Workers Paid 月费（$5/月），并用上更高的请求、脚本与构建配额。",
+    "card_required": "yes",
+    "payment_required": "no",
+    "reset_bucket": "one_time",
+    "verification": "official_checked",
+    "checked_at": "2026-12-10",
+    "official_url": "https://www.cloudflare.com/students/",
+    "details_url_en": "https://aiymao.com/free-ai-tools/cloudflare-for-students/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/cloudflare-for-students/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "cloudflare-ai-gateway-free-tier",
     "name": "Cloudflare AI Gateway",
     "name_zh": "Cloudflare AI Gateway",
@@ -18936,6 +19067,33 @@
     "has_setup_steps": false
   },
   {
+    "slug": "deepnote-education",
+    "name": "Deepnote",
+    "name_zh": "Deepnote",
+    "provider": "Deepnote",
+    "section": "student",
+    "plan_type": "student_access",
+    "use_cases": [
+      "coding",
+      "research"
+    ],
+    "audiences": [
+      "students"
+    ],
+    "benefit_en": "Students, teachers and researchers who connect their account to a school email address get the Deepnote Education plan 100% free, covering most Team features for browser-based Python notebooks and classrooms.",
+    "benefit_zh": "学生、教师与研究者把账号连接到学校邮箱后，可 100% 免费使用 Deepnote 教育版，开放大部分 Team 方案功能，用于浏览器内的 Python/Jupyter 协作与课堂环境。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "ongoing",
+    "verification": "official_checked",
+    "checked_at": "2026-12-10",
+    "official_url": "https://deepnote.com/docs/edu-overview",
+    "details_url_en": "https://aiymao.com/free-ai-tools/deepnote-education/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/deepnote-education/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "deepnote-free-plan",
     "name": "Deepnote",
     "name_zh": "Deepnote",
@@ -19596,13 +19754,13 @@
     "audiences": [
       "students"
     ],
-    "benefit_en": "3 months free access to the ElevenLabs Creator plan for verified students.",
-    "benefit_zh": "经验证的学生可免费获得 3 个月 ElevenLabs Creator 计划权益。",
+    "benefit_en": "Students and educators get expanded access to ElevenLabs free plans and one free year of ElevenReader Ultra with a school email.",
+    "benefit_zh": "学生与教育者获得扩容的 ElevenLabs 免费方案访问权，并可用学校邮箱领取 ElevenReader Ultra 免费 1 年。",
     "card_required": "unknown",
     "payment_required": "no",
     "reset_bucket": "one_time",
     "verification": "official_checked",
-    "checked_at": "2026-11-26",
+    "checked_at": "2026-12-10",
     "official_url": "https://elevenlabs.io/students",
     "details_url_en": "https://aiymao.com/free-ai-tools/elevenlabs-student-offer/",
     "details_url_zh": "https://aiymao.com/zh/free-ai-tools/elevenlabs-student-offer/",
@@ -20986,6 +21144,33 @@
     "has_setup_steps": false
   },
   {
+    "slug": "google-cloud-skills-students",
+    "name": "Google Cloud",
+    "name_zh": "Google Cloud",
+    "provider": "Google Cloud",
+    "section": "student",
+    "plan_type": "student_access",
+    "use_cases": [
+      "cloud",
+      "research"
+    ],
+    "audiences": [
+      "students"
+    ],
+    "benefit_en": "Students can request 200 free Google Skills credits to redeem for Google Cloud hands-on labs, skill badges and courses without paying for a project first.",
+    "benefit_zh": "学生可申请 200 个免费 Google Skills 学分，用于兑换 Google Cloud 动手实验、技能徽章与课程，无需先自建付费项目。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "one_time",
+    "verification": "official_checked",
+    "checked_at": "2026-12-10",
+    "official_url": "https://cloud.google.com/edu/students",
+    "details_url_en": "https://aiymao.com/free-ai-tools/google-cloud-skills-students/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/google-cloud-skills-students/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "google-cloud-free-program",
     "name": "Google Cloud Free Program",
     "name_zh": "Google Cloud Free Program",
@@ -21409,6 +21594,33 @@
     "official_url": "https://www.helicone.ai/pricing",
     "details_url_en": "https://aiymao.com/free-ai-tools/helicone-free-plan/",
     "details_url_zh": "https://aiymao.com/zh/free-ai-tools/helicone-free-plan/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "heroku-github-students",
+    "name": "Heroku",
+    "name_zh": "Heroku",
+    "provider": "Salesforce (Heroku)",
+    "section": "student",
+    "plan_type": "student_access",
+    "use_cases": [
+      "coding",
+      "cloud"
+    ],
+    "audiences": [
+      "students"
+    ],
+    "benefit_en": "$13 per month in Heroku platform credits for 24 months, $312 total, spendable on Heroku Dynos, Heroku Postgres and Key-Value Store.",
+    "benefit_zh": "通过 GitHub Student Developer Pack 验证的学生可获每月 $13 平台额度，持续 24 个月、合计 $312，用于 Heroku Dynos、Heroku Postgres 与 Key-Value Store。",
+    "card_required": "yes",
+    "payment_required": "no",
+    "reset_bucket": "monthly",
+    "verification": "official_checked",
+    "checked_at": "2026-12-10",
+    "official_url": "https://www.heroku.com/github-students/",
+    "details_url_en": "https://aiymao.com/free-ai-tools/heroku-github-students/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/heroku-github-students/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -25088,13 +25300,13 @@
     "audiences": [
       "general"
     ],
-    "benefit_en": "Miro's education page gives students two years free with 10 members and unlimited boards, and educators free forever with 100 members, both including 100 Miro AI credits a month.",
-    "benefit_zh": "Miro 教育页写明学生可免费使用 2 年（10 名成员、无限白板），教育者免费长期（100 名成员），两者均含每月 100 个 Miro AI credits。",
+    "benefit_en": "Free two-year student plan with unlimited boards and external visitors plus 100 Miro AI credits per team monthly; educators get 100 members free forever.",
+    "benefit_zh": "学生版免费 2 年（无限白板、无限外部访客、每团队每月 100 个 Miro AI credits），教育者版 100 名成员长期免费。",
     "card_required": "unknown",
     "payment_required": "no",
     "reset_bucket": "one_time",
     "verification": "official_checked",
-    "checked_at": "2026-12-03",
+    "checked_at": "2026-12-10",
     "official_url": "https://miro.com/education-whiteboard/",
     "details_url_en": "https://aiymao.com/free-ai-tools/miro-education-free/",
     "details_url_zh": "https://aiymao.com/zh/free-ai-tools/miro-education-free/",
@@ -25205,6 +25417,35 @@
     "official_url": "https://mixpanel.com/startups",
     "details_url_en": "https://aiymao.com/free-ai-tools/mixpanel-startup-program/",
     "details_url_zh": "https://aiymao.com/zh/free-ai-tools/mixpanel-startup-program/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "modal-academic-credits",
+    "name": "Modal",
+    "name_zh": "Modal",
+    "provider": "Modal Labs",
+    "section": "student",
+    "plan_type": "student_access",
+    "use_cases": [
+      "cloud",
+      "research",
+      "api"
+    ],
+    "audiences": [
+      "students",
+      "researchers"
+    ],
+    "benefit_en": "Graduate students, labs and academic researchers can apply for up to $10,000 in free Modal compute credits for per-second GPUs, CPUs and serverless containers.",
+    "benefit_zh": "研究生、实验室与学术研究者可申请最高 $10,000 的 Modal 免费算力额度，用于按秒计费的 GPU、CPU 与 Serverless 容器。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "one_time",
+    "verification": "official_checked",
+    "checked_at": "2026-12-10",
+    "official_url": "https://modal.com/pricing",
+    "details_url_en": "https://aiymao.com/free-ai-tools/modal-academic-credits/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/modal-academic-credits/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -26322,6 +26563,33 @@
     "official_url": "https://otter.ai/pricing",
     "details_url_en": "https://aiymao.com/free-ai-tools/otter-ai-black-friday-2026/",
     "details_url_zh": "https://aiymao.com/zh/free-ai-tools/otter-ai-black-friday-2026/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "otter-ai-student-discount",
+    "name": "Otter.ai Pro student and teacher discount",
+    "name_zh": "Otter.ai Pro 学生与教师折扣",
+    "provider": "Otter.ai",
+    "section": "student",
+    "plan_type": "paid_discount",
+    "use_cases": [
+      "voice",
+      "research"
+    ],
+    "audiences": [
+      "students"
+    ],
+    "benefit_en": "Students and teachers with a .edu email get 20% off Otter Pro: $6.67/month billed annually ($79.99/year) or $13.59/month billed monthly.",
+    "benefit_zh": "持 .edu 邮箱的个人学生与教师订阅 Otter Pro 可享 20% 折扣：年付折后 $6.67/月（$79.99/年），月付折后 $13.59/月，含每月 300 分钟会议转录与 10 个导入文件额度。",
+    "card_required": "yes",
+    "payment_required": "yes",
+    "reset_bucket": "one_time",
+    "verification": "official_checked",
+    "checked_at": "2026-12-10",
+    "official_url": "https://otter.ai/pricing",
+    "details_url_en": "https://aiymao.com/free-ai-tools/otter-ai-student-discount/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/otter-ai-student-discount/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -27782,6 +28050,32 @@
     "official_url": "https://www.rask.ai/pricing",
     "details_url_en": "https://aiymao.com/free-ai-tools/rask-ai-black-friday-2026/",
     "details_url_zh": "https://aiymao.com/zh/free-ai-tools/rask-ai-black-friday-2026/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "readwise-student-discount",
+    "name": "Readwise student and academic discount",
+    "name_zh": "Readwise 学生与学术折扣",
+    "provider": "Readwise",
+    "section": "student",
+    "plan_type": "paid_discount",
+    "use_cases": [
+      "research"
+    ],
+    "audiences": [
+      "students"
+    ],
+    "benefit_en": "50% off Readwise and Reader subscriptions for students and academia, covering highlight sync, OCR, text-to-speech and Ghostreader.",
+    "benefit_zh": "学生与学术人员订阅 Readwise 与 Reader 可享 50% 折扣，覆盖高亮同步、OCR、文字转语音与 Ghostreader。",
+    "card_required": "yes",
+    "payment_required": "yes",
+    "reset_bucket": "one_time",
+    "verification": "official_checked",
+    "checked_at": "2026-12-10",
+    "official_url": "https://readwise.io/pricing",
+    "details_url_en": "https://aiymao.com/free-ai-tools/readwise-student-discount/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/readwise-student-discount/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -29858,13 +30152,13 @@
     "audiences": [
       "creators"
     ],
-    "benefit_en": "50% off new licenses, updates, upgrades, and crossgrades for SpectraLayers 13 (Pro and Elements) plus the new HALion instrument Chromaspheres completely free.",
-    "benefit_zh": "SpectraLayers 13（Pro / Elements 新购、更新、升级、跨级许可）直降 50%，并免费赠送全新 HALion 乐器 Chromaspheres（同活动涵盖 Dorico 6、WaveLab 13 等）。",
+    "benefit_en": "50% off new licenses, updates, upgrades and crossgrades for Dorico 6, WaveLab 13, SpectraLayers 13, Absolute 7 and VST Live 3, plus the Chromaspheres instrument free.",
+    "benefit_zh": "Dorico 6、WaveLab 13、SpectraLayers 13、Absolute 7 与 VST Live 3 的新购、更新、升级与跨级许可 5 折，并免费赠送 HALion 乐器 Chromaspheres。",
     "card_required": "unknown",
     "payment_required": "yes",
     "reset_bucket": "one_time",
     "verification": "official_checked",
-    "checked_at": "2026-11-26",
+    "checked_at": "2026-12-10",
     "official_url": "https://www.steinberg.net/promotion/",
     "details_url_en": "https://aiymao.com/free-ai-tools/steinberg-spectralayers-13-student-offer/",
     "details_url_zh": "https://aiymao.com/zh/free-ai-tools/steinberg-spectralayers-13-student-offer/",
@@ -32362,6 +32656,32 @@
     "official_url": "https://www.wordfully.ai/blog/wordfully-black-friday",
     "details_url_en": "https://aiymao.com/free-ai-tools/wordfully-black-friday-2026/",
     "details_url_zh": "https://aiymao.com/zh/free-ai-tools/wordfully-black-friday-2026/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "wordtune-student-discount",
+    "name": "Wordtune student and academic discount",
+    "name_zh": "Wordtune 学生与学术折扣",
+    "provider": "Wordtune (AI21 Labs)",
+    "section": "student",
+    "plan_type": "paid_discount",
+    "use_cases": [
+      "chat"
+    ],
+    "audiences": [
+      "students"
+    ],
+    "benefit_en": "30% off monthly or annual Wordtune plans for students, educators and non-profit staff.",
+    "benefit_zh": "学生、教师与非营利人员订阅 Wordtune 月付或年付方案享 30% 折扣，用于改写、润色与学术写作辅助。",
+    "card_required": "yes",
+    "payment_required": "yes",
+    "reset_bucket": "one_time",
+    "verification": "official_checked",
+    "checked_at": "2026-12-10",
+    "official_url": "https://www.wordtune.com/plans",
+    "details_url_en": "https://aiymao.com/free-ai-tools/wordtune-student-discount/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/wordtune-student-discount/",
     "models_count": 0,
     "has_setup_steps": false
   },
