@@ -8650,6 +8650,30 @@
     "has_setup_steps": false
   },
   {
+    "slug": "renderalpha-transparent-video-remover",
+    "name": "RenderAlpha",
+    "name_zh": "RenderAlpha",
+    "provider": "RenderAlpha",
+    "section": "creative",
+    "plan_type": "free_credits",
+    "use_cases": [
+      "video"
+    ],
+    "audiences": [],
+    "benefit_en": "5 sign-up credits for a watermark-free 5-second Standard transparent video export; no card required.",
+    "benefit_zh": "注册赠送 5 积分，可导出无水印的 5 秒 Standard 透明视频；无需信用卡。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-11",
+    "official_url": "https://renderalpha.com/",
+    "details_url_en": "https://aiymao.com/free-ai-tools/renderalpha-transparent-video-remover/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/renderalpha-transparent-video-remover/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "renderforest-free-ai-video",
     "name": "Renderforest",
     "name_zh": "Renderforest",
@@ -19792,6 +19816,30 @@
     "official_url": "https://dify.ai/pricing",
     "details_url_en": "https://aiymao.com/free-ai-tools/dify-free-credits/",
     "details_url_zh": "https://aiymao.com/zh/free-ai-tools/dify-free-credits/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "dnd-map-maker",
+    "name": "DnD Map Maker",
+    "name_zh": "DnD Map Maker",
+    "provider": "DnD Map Maker",
+    "section": "creative",
+    "plan_type": "free_credits",
+    "use_cases": [
+      "image"
+    ],
+    "audiences": [],
+    "benefit_en": "2 free credits after sign-in for 1 AI map and 1 region edit on one project; layout and exports are free.",
+    "benefit_zh": "登录后可获得 2 免费积分，用于同一项目中的 1 张 AI 地图和 1 次区域编辑；布局与导出免费。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-11",
+    "official_url": "https://dndmapmaker.com/",
+    "details_url_en": "https://aiymao.com/free-ai-tools/dnd-map-maker/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/dnd-map-maker/",
     "models_count": 0,
     "has_setup_steps": false
   },

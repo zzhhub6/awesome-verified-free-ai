@@ -2,13 +2,13 @@
 
 > **[English (README.md)](./README.md)** | **简体中文** · 在线多维筛选与实时目录：**[aiymao.com/zh/](https://aiymao.com/zh/?utm_source=github&utm_medium=referral&utm_campaign=awesome_readme_zh)**（[全部产品目录](https://aiymao.com/zh/free-ai-tools/?utm_source=github&utm_medium=referral&utm_campaign=awesome_readme_zh) · [条件筛选器](https://aiymao.com/zh/offers/?utm_source=github&utm_medium=referral&utm_campaign=awesome_readme_zh) · [免费 API 额度](https://aiymao.com/zh/free-ai-api/?utm_source=github&utm_medium=referral&utm_campaign=awesome_readme_zh)）
 
-一份**只收录经官方定价页/开发者文档实测核验**的免费 AI 资源开源清单，当前涵盖 **1373 项在架免费大模型 API、AI 编程 IDE、Agent 云沙盒、学生教育包与初创扶持计划**，并附带 **[已失效 / 伪免费避坑墓碑榜（281 项）](./docs/expired-graveyard.md)**。
+一份**只收录经官方定价页/开发者文档实测核验**的免费 AI 资源开源清单，当前涵盖 **1375 项在架免费大模型 API、AI 编程 IDE、Agent 云沙盒、学生教育包与初创扶持计划**，并附带 **[已失效 / 伪免费避坑墓碑榜（281 项）](./docs/expired-graveyard.md)**。
 
 区别于市面上把“7 天绑卡自动扣费试用”、早已下线的历史活动甚至非 AI 软件混为一谈的采集站，本仓库所有条目均直接对照服务商官网原文核验：
 
-- **1221 项「官方条款已核验」**：官网定价或文档页明确载明具体免费额度、Token 数量或 RPM/RPD 速率上限。
+- **1223 项「官方条款已核验」**：官网定价或文档页明确载明具体免费额度、Token 数量或 RPM/RPD 速率上限。
 - **152 项「官方套餐已确认」**：已确认存在官方免费档或学生/创业计划，具体额度由控制台动态分配。
-- **562 项明确免绑卡**：确认注册与开通免费层无需绑定信用卡。
+- **563 项明确免绑卡**：确认注册与开通免费层无需绑定信用卡。
 - **零商业推广排名**：按免卡优先、核验等级与名称排序，无任何付费排位。
 
 ---
@@ -66,7 +66,7 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 - [大模型与多模态推理 API](#llm-api) (212)
 - [AI 编程 IDE、CLI 智能体与云端沙盒](#coding) (220)
 - [AI 搜索、网页抓取、向量数据库与评测设施](#infra) (256)
-- [AI 图像、视频与视觉创作工具](#creative) (331)
+- [AI 图像、视频与视觉创作工具](#creative) (333)
 - [AI 语音合成（TTS）、转写（ASR）与音频工具](#voice) (107)
 - [学生与高校教师免费 AI 及开发者权益](#student) (88)
 - [初创企业 AI 与云算力扶持计划](#startup) (159)
@@ -855,6 +855,7 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 | **[Reelfo](https://reelfo.com/en/products/free/free-ai-image-generator)** | Google 注册一次送 100 积分，邮箱链接注册送 25 积分，免绑卡。GPT Image 2.5 示例每张 6 积分，可分别生成约 16 张或 4 张。 | 免绑卡 | 条款已核验 (`2026-12-02`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/reelfo-free-ai-image/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[RELTO](https://relto.app/free)** | 新账户一次性免费生成 3 张 AI 虚拟软装效果图，导出规格与付费版完全一致，无需信用卡且无试用倒计时。 | 免绑卡 | 条款已核验 (`2026-11-26`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/relto-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[Remix the Trend](https://remixthetrend.com/free-background-remover)** | AI 背景移除永久 0 美元，不限张数、无水印且通过 WebGPU/CPU 在本地设备运行；页眉同期展示感恩节促销，Starter 视频模板 7 折（6.99 美元，原价 9.9… | 免绑卡 | 条款已核验 (`2026-11-26`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/remix-the-trend-free-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
+| **[RenderAlpha](https://renderalpha.com/)** | 注册赠送 5 积分，可导出无水印的 5 秒 Standard 透明视频；无需信用卡。 | 免绑卡 | 条款已核验 (`2026-12-11`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/renderalpha-transparent-video-remover/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[Renderforest](https://help.renderforest.com/support/solutions/articles/72000662238/)** | 免费档可用 Renderforest 自家模型生成带水印 HD 视频，免绑卡。Fast 模式的 0 积分无限生成适用于 Pro 和 Business。 | 免绑卡 | 条款已核验 (`2026-12-02`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/renderforest-free-ai-video/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[Retouchia](https://retouchia.com/pricing)** | 购买首个付费包前，每天 5 个免费 credits，约可生成 2 张 SparkPix 1K 图片或 1 张高级模型 1K 图片。 | 免绑卡 | 条款已核验 (`2026-12-04`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/retouchia-free-daily-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[Revid.ai](https://www.revid.ai/pricing)** | 新账号获赠免费积分，可在无需信用卡的情况下试用 AI 短视频生成。 | 免绑卡 | 条款已核验 (`2026-12-11`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/revid-ai-free-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
@@ -938,6 +939,7 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 | **[Deep Dream Generator](https://deepdreamgenerator.com/)** | 官方 FAQ 确认可免注册开始生图，免费用户有 Energy，未承诺固定点数。 | 见官网 | 条款已核验 (`2026-12-02`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/deep-dream-generator-free-ai-image/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[DeeVid](https://deevid.ai/pricing)** | 官方定价 FAQ 列新账号赠 20 积分，支持文生或图生视频。官网估算低积分规格约 4 条，实际按所选模型扣点。 | 见官网 | 条款已核验 (`2026-12-02`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/deevid-free-ai-video/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[Dezgo](https://dezgo.com/info/faq)** | 官方 FAQ 确认免注册免费版，有限流、分辨率及采样步数限制。 | 见官网 | 条款已核验 (`2026-12-02`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/dezgo-free-ai-image/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
+| **[DnD Map Maker](https://dndmapmaker.com/)** | 登录后可获得 2 免费积分，用于同一项目中的 1 张 AI 地图和 1 次区域编辑；布局与导出免费。 | 见官网 | 条款已核验 (`2026-12-11`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/dnd-map-maker/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[Dzine](https://www.dzine.ai/black-friday-2026/)** | 个人年付首年用码 BF40 减 40%：Beginner $50.40/年、Creator $144/年、Master $360/年（原 $600）、Master Pro $86… | 见官网 | 条款已核验 (`2026-11-26`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/dzine-black-friday-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[Elai](https://elai.io/pricing/)** | 定价表确认免费档含 1 分钟数字人视频、1 席位。免费卡片未说明重置周期。 | 见官网 | 条款已核验 (`2026-12-02`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/elai-free-ai-video/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[ElevenLabs](https://elevenlabs.io/pricing)** | Starter 月付首月 1 美元，之后每月 6 美元；Creator 首月 11 美元，之后每月 22 美元。 | 需绑卡 | 条款已核验 (`2026-12-04`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/elevenlabs-first-month-1-dollar/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
