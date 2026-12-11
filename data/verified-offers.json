@@ -3309,7 +3309,8 @@
     "section": "student",
     "plan_type": "permanent_free_tier",
     "use_cases": [
-      "chat"
+      "chat",
+      "study"
     ],
     "audiences": [
       "students",
@@ -4645,7 +4646,8 @@
     "plan_type": "permanent_free_tier",
     "use_cases": [
       "research",
-      "chat"
+      "chat",
+      "ai-detector"
     ],
     "audiences": [
       "everyone",
@@ -7846,7 +7848,8 @@
     "section": "creative",
     "plan_type": "permanent_free_tier",
     "use_cases": [
-      "image"
+      "image",
+      "ai-detector"
     ],
     "audiences": [
       "everyone",
@@ -14835,35 +14838,6 @@
     "has_setup_steps": false
   },
   {
-    "slug": "ai-schema-gen-black-friday-2026",
-    "name": "AI Schema Gen",
-    "name_zh": "AI Schema Gen",
-    "provider": "AI Schema Gen",
-    "section": "startup",
-    "plan_type": "paid_discount",
-    "use_cases": [
-      "research",
-      "coding"
-    ],
-    "audiences": [
-      "developers",
-      "teams",
-      "startups"
-    ],
-    "benefit_en": "50% off the first year on Pro, Premium, and Agency yearly plans (Pro starts at $114/yr vs $19/mo regular), auto-applied, plus a permanent Free tier for 1 site up to 25 pages.",
-    "benefit_zh": "Pro、Premium 与 Agency 全部年付方案首年 5 折（Pro 常规 $19/月，首年折后 $114），免优惠码自动生效；另设永久免费档（1 个站点、一键修复最多 25 页）。",
-    "card_required": "unknown",
-    "payment_required": "yes",
-    "reset_bucket": "ongoing",
-    "verification": "official_checked",
-    "checked_at": "2026-11-28",
-    "official_url": "https://www.aischemagen.com/black-friday",
-    "details_url_en": "https://aiymao.com/free-ai-tools/ai-schema-gen-black-friday-2026/",
-    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/ai-schema-gen-black-friday-2026/",
-    "models_count": 0,
-    "has_setup_steps": false
-  },
-  {
     "slug": "ai-song-maker-deal-2026",
     "name": "AI Song Maker",
     "name_zh": "AI Song Maker",
@@ -18142,6 +18116,31 @@
     "has_setup_steps": false
   },
   {
+    "slug": "cloudflare-artifacts-free-tier",
+    "name": "Cloudflare Artifacts",
+    "name_zh": "Cloudflare Artifacts",
+    "provider": "Cloudflare",
+    "section": "coding",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "cloud",
+      "coding"
+    ],
+    "audiences": [],
+    "benefit_en": "A free Artifacts tier with 1,000 operations per day and 100 MB of total storage, capped at 32 MB per repository.",
+    "benefit_zh": "每天 1,000 次操作和 100 MB 总存储的 Artifacts 免费层，单仓库上限 32 MB。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-11",
+    "official_url": "https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/",
+    "details_url_en": "https://aiymao.com/free-ai-tools/cloudflare-artifacts-free-tier/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/cloudflare-artifacts-free-tier/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "cloudflare-for-startups",
     "name": "Cloudflare for Startups",
     "name_zh": "Cloudflare for Startups",
@@ -20816,36 +20815,6 @@
     "official_url": "https://getmcp.com/black-friday-2026/",
     "details_url_en": "https://aiymao.com/free-ai-tools/getmcp-black-friday-2026/",
     "details_url_zh": "https://aiymao.com/zh/free-ai-tools/getmcp-black-friday-2026/",
-    "models_count": 0,
-    "has_setup_steps": false
-  },
-  {
-    "slug": "getyoutubetranscript-black-friday-2026",
-    "name": "GetYouTubeTranscript",
-    "name_zh": "GetYouTubeTranscript",
-    "provider": "GetYouTubeTranscript",
-    "section": "creative",
-    "plan_type": "paid_discount",
-    "use_cases": [
-      "video",
-      "research",
-      "api"
-    ],
-    "audiences": [
-      "developers",
-      "creators",
-      "general"
-    ],
-    "benefit_en": "Lifetime one-time $149 for 3,000 credits every month forever (36,000/yr), or 30% off the first year of Annual (reg. $54/yr) with code BF26GYT.",
-    "benefit_zh": "Lifetime 一次性付费 $149 永久享每月 3,000 积分（每年 36,000 积分）；Annual 年付首年使用优惠码 BF26GYT 减 30%（常规年付 $54/年）。",
-    "card_required": "unknown",
-    "payment_required": "yes",
-    "reset_bucket": "monthly",
-    "verification": "official_checked",
-    "checked_at": "2026-11-26",
-    "official_url": "https://getyoutubetranscript.com/pricing",
-    "details_url_en": "https://aiymao.com/free-ai-tools/getyoutubetranscript-black-friday-2026/",
-    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/getyoutubetranscript-black-friday-2026/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -23988,6 +23957,30 @@
     "official_url": "https://lissin.com/",
     "details_url_en": "https://aiymao.com/free-ai-tools/lissin-free-ai-audio-50-min-week/",
     "details_url_zh": "https://aiymao.com/zh/free-ai-tools/lissin-free-ai-audio-50-min-week/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "live-face-swap-free-guest-trial",
+    "name": "Live Face Swap",
+    "name_zh": "Live Face Swap",
+    "provider": "Live Face Swap",
+    "section": "creative",
+    "plan_type": "free_trial",
+    "use_cases": [
+      "video"
+    ],
+    "audiences": [],
+    "benefit_en": "Try 20 seconds of real-time webcam face swapping without signing in; the site claims under-500ms latency and no local GPU.",
+    "benefit_zh": "免登录体验 20 秒实时摄像头换脸；官方称延迟低于 500ms 且无需本地 GPU。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-11",
+    "official_url": "https://livefaceswap.online/",
+    "details_url_en": "https://aiymao.com/free-ai-tools/live-face-swap-free-guest-trial/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/live-face-swap-free-guest-trial/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -30136,32 +30129,6 @@
     "official_url": "https://starryai.com/",
     "details_url_en": "https://aiymao.com/free-ai-tools/starryai-free-ai-image/",
     "details_url_zh": "https://aiymao.com/zh/free-ai-tools/starryai-free-ai-image/",
-    "models_count": 0,
-    "has_setup_steps": false
-  },
-  {
-    "slug": "steinberg-spectralayers-13-student-offer",
-    "name": "Steinberg SpectraLayers 13",
-    "name_zh": "Steinberg SpectraLayers 13",
-    "provider": "Steinberg",
-    "section": "voice",
-    "plan_type": "paid_discount",
-    "use_cases": [
-      "voice"
-    ],
-    "audiences": [
-      "creators"
-    ],
-    "benefit_en": "50% off new licenses, updates, upgrades and crossgrades for Dorico 6, WaveLab 13, SpectraLayers 13, Absolute 7 and VST Live 3, plus the Chromaspheres instrument free.",
-    "benefit_zh": "Dorico 6、WaveLab 13、SpectraLayers 13、Absolute 7 与 VST Live 3 的新购、更新、升级与跨级许可 5 折，并免费赠送 HALion 乐器 Chromaspheres。",
-    "card_required": "unknown",
-    "payment_required": "yes",
-    "reset_bucket": "one_time",
-    "verification": "official_checked",
-    "checked_at": "2026-12-10",
-    "official_url": "https://www.steinberg.net/promotion/",
-    "details_url_en": "https://aiymao.com/free-ai-tools/steinberg-spectralayers-13-student-offer/",
-    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/steinberg-spectralayers-13-student-offer/",
     "models_count": 0,
     "has_setup_steps": false
   },
