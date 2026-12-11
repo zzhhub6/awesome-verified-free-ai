@@ -2,11 +2,11 @@
 
 > **English** | **[简体中文 (README_zh.md)](./README_zh.md)** · Live searchable directory & filter engine: **[aiymao.com](https://aiymao.com/?utm_source=github&utm_medium=referral&utm_campaign=awesome_readme_en)** · Agent-readable index: **[llms.txt](https://aiymao.com/llms.txt)**
 
-A strictly verified, continuously audited catalog of **1374 active free AI plans, LLM API tiers, coding assistants, student developer packs, and startup credit programs**—plus a **[Graveyard of 285 retired/false-free offers](./docs/expired-graveyard.md)** so developers stop wasting time on dead trials.
+A strictly verified, continuously audited catalog of **1375 active free AI plans, LLM API tiers, coding assistants, student developer packs, and startup credit programs**—plus a **[Graveyard of 285 retired/false-free offers](./docs/expired-graveyard.md)** so developers stop wasting time on dead trials.
 
 Unlike scraped directories that mix 7-day credit-card trials, expired 2023 promos, and non-AI tools, every single entry in this repository is checked directly against its provider's official pricing, documentation, or program page:
 
-- **1221 Official Terms Checked**: Exact free quota, rate limits, or credit amount verified on the official pricing/docs page.
+- **1222 Official Terms Checked**: Exact free quota, rate limits, or credit amount verified on the official pricing/docs page.
 - **153 Official Tier Confirmed**: Official free or student/startup tier verified, where exact token/point caps are dynamic or assigned inside the developer console.
 - **565 No-Credit-Card Offers**: Explicitly verified to require **no payment card** at signup.
 - **Zero Affiliate / Paid Placement**: Ordered strictly by card requirement, verification tier, and name.
@@ -65,7 +65,7 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 
 - [LLM & Multimodal Inference APIs](#llm-api) (212)
 - [AI Coding IDEs, CLI Agents & Cloud Sandboxes](#coding) (219)
-- [AI Search, Web Scraping, Vector DBs & Evals](#infra) (256)
+- [AI Search, Web Scraping, Vector DBs & Evals](#infra) (257)
 - [AI Image, Video & Creative Tools](#creative) (332)
 - [Voice, Speech (STT/TTS) & Audio AI](#voice) (107)
 - [Student & Academic Free AI / Developer Packs](#student) (88)
@@ -741,6 +741,7 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 | **[Taplio](https://taplio.com/pricing)** | Taplio offers a free trial on its official pricing page. | Check console | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/free-ai-tools/taplio-free-trial/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Textero](https://textero.io/pricing)** | 5 AI credits a day, with one essay page costing one credit. | Check console | Terms checked (`2026-12-03`) | [Details](https://aiymao.com/free-ai-tools/textero-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[ThreadVault](https://threadvault.app/)** | Free exports up to 25 chats. | Check console | Terms checked (`2026-12-03`) | [Details](https://aiymao.com/free-ai-tools/threadvault-free-tier/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
+| **[Together AI](https://www.together.ai/pricing)** | 31–90 day H100 reservations at $3.28 per GPU-hour (listed at $3.45), with the promo rate applied for the… | Check console | Terms checked (`2026-12-12`) | [Details](https://aiymao.com/free-ai-tools/together-ai-gpu-reservation-discount/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Undetectable AI](https://undetectable.ai/pricing)** | 50% off annual billing across tiers ($5/mo for 10K words, $9.50/mo for 20K, $15.75/mo for 35K, $21.25/mo… | Check console | Terms checked (`2026-11-26`) | [Details](https://aiymao.com/free-ai-tools/undetectable-ai-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[VellumUp](https://vellumup.com/en/pricing)** | Grow plan at $29/mo for 3 months (regularly $79/mo) with up to 35 SEO articles/mo, 350 credits, and 1 si… | Check console | Terms checked (`2026-11-26`) | [Details](https://aiymao.com/free-ai-tools/vellumup-free-trial/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Venice](https://venice.ai/)** | Black Friday: get an annual plan with access to all AI models and features for $90, down from $180 (50%… | Check console | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/free-ai-tools/venice-black-friday-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |

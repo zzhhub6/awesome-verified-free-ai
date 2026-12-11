@@ -31454,6 +31454,30 @@
     "has_setup_steps": false
   },
   {
+    "slug": "together-ai-gpu-reservation-discount",
+    "name": "Together AI",
+    "name_zh": "Together AI",
+    "provider": "Together AI",
+    "section": "infra",
+    "plan_type": "paid_discount",
+    "use_cases": [
+      "cloud"
+    ],
+    "audiences": [],
+    "benefit_en": "31–90 day H100 reservations at $3.28 per GPU-hour (listed at $3.45), with the promo rate applied for the full reservation term.",
+    "benefit_zh": "31–90 天 H100 预留按 $3.28/GPU-小时计价（页面标注原价 $3.45/GPU-小时），促销价适用于整个预留周期。",
+    "card_required": "unknown",
+    "payment_required": "yes",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-12",
+    "official_url": "https://www.together.ai/pricing",
+    "details_url_en": "https://aiymao.com/free-ai-tools/together-ai-gpu-reservation-discount/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/together-ai-gpu-reservation-discount/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "tomosu-community-free",
     "name": "Tomosu AI",
     "name_zh": "Tomosu AI",
