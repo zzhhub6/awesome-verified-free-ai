@@ -5853,6 +5853,58 @@
     "has_setup_steps": false
   },
   {
+    "slug": "ltx-studio-free-ai-video",
+    "name": "LTX Studio",
+    "name_zh": "LTX Studio",
+    "provider": "Lightricks",
+    "section": "creative",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "video"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "The Free tier is $0 forever with 800 one-time credits, usable for LTX-2.5 and LTX-2.3 text-to-video, image-to-video and audio-to-video generation.",
+    "benefit_zh": "Free 档 $0 永久免费，含一次性 800 积分，可用于 LTX-2.5、LTX-2.3 文生视频、图生视频与音频转视频。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "one_time",
+    "verification": "official_checked",
+    "checked_at": "2026-12-11",
+    "official_url": "https://ltx.studio/pricing",
+    "details_url_en": "https://aiymao.com/free-ai-tools/ltx-studio-free-ai-video/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/ltx-studio-free-ai-video/",
+    "models_count": 2,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "lumen5-free-plan",
+    "name": "Lumen5",
+    "name_zh": "Lumen5",
+    "provider": "Lumen5",
+    "section": "creative",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "video"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "The Free plan is $0 forever with 5 videos per month and a 2-minute limit per video.",
+    "benefit_zh": "Free 档 0 美元永久免费：每月 5 条视频、单条最长 2 分钟。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "monthly",
+    "verification": "official_checked",
+    "checked_at": "2026-12-11",
+    "official_url": "https://lumen5.com/pricing/",
+    "details_url_en": "https://aiymao.com/free-ai-tools/lumen5-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/lumen5-free-plan/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "luminixai-free-plan",
     "name": "LuminixAI",
     "name_zh": "LuminixAI",
@@ -6030,6 +6082,32 @@
     "official_url": "https://mathgptpro.com/pricing",
     "details_url_en": "https://aiymao.com/free-ai-tools/mathgptpro-free-plan/",
     "details_url_zh": "https://aiymao.com/zh/free-ai-tools/mathgptpro-free-plan/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "mathos-ai-free-math-tutor",
+    "name": "Mathos AI",
+    "name_zh": "Mathos AI",
+    "provider": "Mathos AI",
+    "section": "student",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "study"
+    ],
+    "audiences": [
+      "students"
+    ],
+    "benefit_en": "Free needs no card and includes six video minutes a day plus flashcards, quizzes and auto-drawn graphs.",
+    "benefit_zh": "免费档无需绑卡，每天可用 6 分钟视频讲解，并含闪卡、测验与自动绘图。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "daily",
+    "verification": "official_checked",
+    "checked_at": "2026-12-11",
+    "official_url": "https://mathos.ai/pricing",
+    "details_url_en": "https://aiymao.com/free-ai-tools/mathos-ai-free-math-tutor/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/mathos-ai-free-math-tutor/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -8624,6 +8702,32 @@
     "has_setup_steps": false
   },
   {
+    "slug": "revid-ai-free-credits",
+    "name": "Revid.ai",
+    "name_zh": "Revid.ai",
+    "provider": "Revid.ai",
+    "section": "creative",
+    "plan_type": "free_credits",
+    "use_cases": [
+      "video"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "New accounts receive free credits to try AI short-video generation without a credit card.",
+    "benefit_zh": "新账号获赠免费积分，可在无需信用卡的情况下试用 AI 短视频生成。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "one_time",
+    "verification": "official_checked",
+    "checked_at": "2026-12-11",
+    "official_url": "https://www.revid.ai/pricing",
+    "details_url_en": "https://aiymao.com/free-ai-tools/revid-ai-free-credits/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/revid-ai-free-credits/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "rhino-voice-free-plan",
     "name": "Rhino Voice",
     "name_zh": "Rhino Voice",
@@ -9039,6 +9143,32 @@
     "official_url": "https://samuraimemory.com/pricing",
     "details_url_en": "https://aiymao.com/free-ai-tools/samurai-memory-free-plan/",
     "details_url_zh": "https://aiymao.com/zh/free-ai-tools/samurai-memory-free-plan/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "sapling-free-ai-detector",
+    "name": "Sapling AI Detector",
+    "name_zh": "Sapling AI Detector",
+    "provider": "Sapling",
+    "section": "infra",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "ai-detector"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "The free tier checks 5,000 characters per run, 10 runs a day, with no credit card required.",
+    "benefit_zh": "免费档每次可检测 5,000 字符、每天 10 次，注册无需信用卡。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "daily",
+    "verification": "official_checked",
+    "checked_at": "2026-12-11",
+    "official_url": "https://sapling.ai/pricing",
+    "details_url_en": "https://aiymao.com/free-ai-tools/sapling-free-ai-detector/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/sapling-free-ai-detector/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -10418,6 +10548,32 @@
     "has_setup_steps": false
   },
   {
+    "slug": "thea-study-free-plan",
+    "name": "Thea Study",
+    "name_zh": "Thea Study",
+    "provider": "Thea Study",
+    "section": "student",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "study"
+    ],
+    "audiences": [
+      "students"
+    ],
+    "benefit_en": "Free access to Thea's study tools with no card, building quizzes and flashcards from course material.",
+    "benefit_zh": "免费使用 Thea 学习工具，无需绑卡，可直接上传课程材料生成测验与闪卡。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "unknown",
+    "verification": "official_checked",
+    "checked_at": "2026-12-11",
+    "official_url": "https://www.theastudy.com/pricing",
+    "details_url_en": "https://aiymao.com/free-ai-tools/thea-study-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/thea-study-free-plan/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "thumbnail-ai-free-tier",
     "name": "Thumbnail AI",
     "name_zh": "Thumbnail AI",
@@ -11751,6 +11907,32 @@
     "has_setup_steps": false
   },
   {
+    "slug": "vozo-free-ai-points",
+    "name": "Vozo",
+    "name_zh": "Vozo",
+    "provider": "Vozo",
+    "section": "creative",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "video"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "The Free plan is $0 and includes 20 AI points to try dubbing, lip sync and visual translation across the AI tools.",
+    "benefit_zh": "Free 档 0 美元，含 20 AI 积分，可试用配音、口型同步与视觉翻译等全部 AI 工具。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "one_time",
+    "verification": "official_checked",
+    "checked_at": "2026-12-11",
+    "official_url": "https://www.vozo.ai/pricing",
+    "details_url_en": "https://aiymao.com/free-ai-tools/vozo-free-ai-points/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/vozo-free-ai-points/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "wallaby-free-credits",
     "name": "Wallaby",
     "name_zh": "Wallaby",
@@ -12434,6 +12616,32 @@
     "official_url": "https://www.zenrows.com/pricing",
     "details_url_en": "https://aiymao.com/free-ai-tools/zenrows-free-plan/",
     "details_url_zh": "https://aiymao.com/zh/free-ai-tools/zenrows-free-plan/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "zerogpt-free-ai-detector",
+    "name": "ZeroGPT",
+    "name_zh": "ZeroGPT",
+    "provider": "ZeroGPT",
+    "section": "student",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "ai-detector"
+    ],
+    "audiences": [
+      "students"
+    ],
+    "benefit_en": "The Free plan is $0 forever with no credit card and detects AI text at document, paragraph and sentence level.",
+    "benefit_zh": "免费档 $0 永久使用，无需信用卡，可在文档、段落与句子层面检测 AI 生成内容。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "unknown",
+    "verification": "official_checked",
+    "checked_at": "2026-12-11",
+    "official_url": "https://www.zerogpt.com/pricing",
+    "details_url_en": "https://aiymao.com/free-ai-tools/zerogpt-free-ai-detector/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/zerogpt-free-ai-detector/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -14527,6 +14735,32 @@
     "has_setup_steps": false
   },
   {
+    "slug": "2short-free-ai-clips",
+    "name": "2short.ai",
+    "name_zh": "2short.ai",
+    "provider": "2short.ai",
+    "section": "creative",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "video"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "The free Starter plan includes 30 minutes of AI video analysis per month and export of the generated vertical clips.",
+    "benefit_zh": "免费 Starter 档每月 30 分钟 AI 视频分析，可导出已生成的横竖屏短片。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "monthly",
+    "verification": "official_checked",
+    "checked_at": "2026-12-11",
+    "official_url": "https://2short.ai/pricing",
+    "details_url_en": "https://aiymao.com/free-ai-tools/2short-free-ai-clips/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/2short-free-ai-clips/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "ableton-live-education-discount",
     "name": "Ableton Live education discount",
     "name_zh": "Ableton Live 教育折扣",
@@ -14834,6 +15068,32 @@
     "official_url": "https://aiimage.com/",
     "details_url_en": "https://aiymao.com/free-ai-tools/ai-image-black-friday-2026/",
     "details_url_zh": "https://aiymao.com/zh/free-ai-tools/ai-image-black-friday-2026/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "aiornot-free-ai-detector",
+    "name": "AI or Not",
+    "name_zh": "AI or Not",
+    "provider": "AI or Not",
+    "section": "infra",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "ai-detector"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "Free includes 1M words of AI text detection, 20 AI image checks and $5 in credits each month.",
+    "benefit_zh": "免费档每月 100 万词 AI 文本检测 + 20 次 AI 图像检测 + $5 额度。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "monthly",
+    "verification": "official_checked",
+    "checked_at": "2026-12-11",
+    "official_url": "https://aiornot.com/pricing",
+    "details_url_en": "https://aiymao.com/free-ai-tools/aiornot-free-ai-detector/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/aiornot-free-ai-detector/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -16603,6 +16863,32 @@
     "has_setup_steps": false
   },
   {
+    "slug": "beyond-presence-free-ai-avatar",
+    "name": "Beyond Presence",
+    "name_zh": "Beyond Presence",
+    "provider": "Beyond Presence",
+    "section": "creative",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "video"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "The Free plan grants 2K credits per month, about 40 API minutes or 20 agent minutes of avatar video.",
+    "benefit_zh": "Free 档每月 2K 积分，可生成约 40 分钟 API 或 20 分钟 agent 数字人视频。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "monthly",
+    "verification": "official_checked",
+    "checked_at": "2026-12-11",
+    "official_url": "https://www.beyondpresence.ai/pricing",
+    "details_url_en": "https://aiymao.com/free-ai-tools/beyond-presence-free-ai-avatar/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/beyond-presence-free-ai-avatar/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "bigmodel-glm-5-3-flash-half-off",
     "name": "BigModel GLM-5.3-Flash Promo",
     "name_zh": "智谱 GLM-5.3-Flash 促销",
@@ -18196,6 +18482,32 @@
     "has_setup_steps": false
   },
   {
+    "slug": "coconote-free-study-notes",
+    "name": "Coconote",
+    "name_zh": "Coconote",
+    "provider": "Coconote",
+    "section": "student",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "study"
+    ],
+    "audiences": [
+      "students"
+    ],
+    "benefit_en": "Free to download and use, turning lecture recordings into notes and study material; unlimited notes need Unlimited Pass.",
+    "benefit_zh": "免费下载使用，把课堂录音转成笔记与学习材料，无限笔记需升级 Unlimited Pass。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "unknown",
+    "verification": "official_checked",
+    "checked_at": "2026-12-11",
+    "official_url": "https://coconote.app/",
+    "details_url_en": "https://aiymao.com/free-ai-tools/coconote-free-study-notes/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/coconote-free-study-notes/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "codeflash-free-trial",
     "name": "CodeFlash",
     "name_zh": "CodeFlash",
@@ -18531,6 +18843,32 @@
     "official_url": "https://www.convex.dev/pricing",
     "details_url_en": "https://aiymao.com/free-ai-tools/convex-free-tier/",
     "details_url_zh": "https://aiymao.com/zh/free-ai-tools/convex-free-tier/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "copyleaks-free-ai-detector",
+    "name": "Copyleaks",
+    "name_zh": "Copyleaks",
+    "provider": "Copyleaks",
+    "section": "infra",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "ai-detector"
+    ],
+    "audiences": [
+      "educators"
+    ],
+    "benefit_en": "The free scan covers up to 25,000 characters, and a free account adds more monthly scan credits.",
+    "benefit_zh": "免费扫描最多 25,000 字符，注册免费账号可获更多月度扫描额度。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "unknown",
+    "verification": "official_checked",
+    "checked_at": "2026-12-11",
+    "official_url": "https://copyleaks.com/ai-content-detector",
+    "details_url_en": "https://aiymao.com/free-ai-tools/copyleaks-free-ai-detector/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/copyleaks-free-ai-detector/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -18956,6 +19294,32 @@
     "official_url": "https://www.decktopus.com/pricing",
     "details_url_en": "https://aiymao.com/free-ai-tools/decktopus-ai-black-friday-2026/",
     "details_url_zh": "https://aiymao.com/zh/free-ai-tools/decktopus-ai-black-friday-2026/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "decopy-free-ai-image-detector",
+    "name": "Decopy",
+    "name_zh": "Decopy",
+    "provider": "Decopy",
+    "section": "infra",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "ai-detector"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "The Free plan covers 10 monthly quotas for AI image detection and basic tools.",
+    "benefit_zh": "免费档每月 10 次配额，可用于 AI 图片检测与基础功能。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "monthly",
+    "verification": "official_checked",
+    "checked_at": "2026-12-11",
+    "official_url": "https://decopy.ai/pricing",
+    "details_url_en": "https://aiymao.com/free-ai-tools/decopy-free-ai-image-detector/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/decopy-free-ai-image-detector/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -21249,6 +21613,32 @@
     "has_setup_steps": false
   },
   {
+    "slug": "gptzero-free-ai-detector",
+    "name": "GPTZero",
+    "name_zh": "GPTZero",
+    "provider": "GPTZero",
+    "section": "infra",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "ai-detector"
+    ],
+    "audiences": [
+      "educators"
+    ],
+    "benefit_en": "The free plan covers 10,000 words per month with sentence-level highlighting for ChatGPT, GPT-6 and Gemini text.",
+    "benefit_zh": "免费方案每月 10,000 词，含句级高亮与置信度，可用于 ChatGPT、GPT-6、Gemini 等文本检测。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "monthly",
+    "verification": "official_checked",
+    "checked_at": "2026-12-11",
+    "official_url": "https://gptzero.me/pricing",
+    "details_url_en": "https://aiymao.com/free-ai-tools/gptzero-free-ai-detector/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/gptzero-free-ai-detector/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "grackerai-black-friday-2026",
     "name": "GrackerAI",
     "name_zh": "GrackerAI",
@@ -22806,6 +23196,32 @@
     "has_setup_steps": false
   },
   {
+    "slug": "khanmigo-free-for-teachers",
+    "name": "Khanmigo",
+    "name_zh": "Khanmigo",
+    "provider": "Khan Academy",
+    "section": "infra",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "study"
+    ],
+    "audiences": [
+      "educators"
+    ],
+    "benefit_en": "Teachers use Khanmigo free; learners and parents pay $4 a month.",
+    "benefit_zh": "教师账号免费使用 Khanmigo 教学工具，学生与家长为每月 4 美元。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "unknown",
+    "verification": "official_checked",
+    "checked_at": "2026-12-11",
+    "official_url": "https://www.khanmigo.ai/pricing",
+    "details_url_en": "https://aiymao.com/free-ai-tools/khanmigo-free-for-teachers/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/khanmigo-free-for-teachers/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "kie-kling-4-api-10-off",
     "name": "Kie.ai",
     "name_zh": "Kie.ai",
@@ -23276,6 +23692,32 @@
     "official_url": "https://knotr.ai/chat",
     "details_url_en": "https://aiymao.com/free-ai-tools/knotr-hosted-chat-free-plan/",
     "details_url_zh": "https://aiymao.com/zh/free-ai-tools/knotr-hosted-chat-free-plan/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "knowt-free-study-tools",
+    "name": "Knowt",
+    "name_zh": "Knowt",
+    "provider": "Knowt",
+    "section": "student",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "study"
+    ],
+    "audiences": [
+      "students"
+    ],
+    "benefit_en": "Create and study flashcards free with unlimited learn mode, practice tests and games, plus AI flashcards from PDFs and videos.",
+    "benefit_zh": "免费创建与学习闪卡，含无限 learn mode、练习测试与游戏，并可用 AI 从 PDF/视频生成闪卡。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "unknown",
+    "verification": "official_checked",
+    "checked_at": "2026-12-11",
+    "official_url": "https://knowt.com/",
+    "details_url_en": "https://aiymao.com/free-ai-tools/knowt-free-study-tools/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/knowt-free-study-tools/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -24331,6 +24773,32 @@
     "has_setup_steps": false
   },
   {
+    "slug": "magicschool-free-teacher-tools",
+    "name": "MagicSchool",
+    "name_zh": "MagicSchool",
+    "provider": "MagicSchool",
+    "section": "infra",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "study"
+    ],
+    "audiences": [
+      "educators"
+    ],
+    "benefit_en": "Teachers get 80+ tools, the Raina assistant, quizzes and writing feedback for free.",
+    "benefit_zh": "教师免费使用 80+ 教学工具、Raina 助手、测验与作文反馈。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "unknown",
+    "verification": "official_checked",
+    "checked_at": "2026-12-11",
+    "official_url": "https://www.magicschool.ai/pricing",
+    "details_url_en": "https://aiymao.com/free-ai-tools/magicschool-free-teacher-tools/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/magicschool-free-teacher-tools/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "magnific-freepik-free-plan",
     "name": "Magnific",
     "name_zh": "Magnific",
@@ -24638,6 +25106,32 @@
     "official_url": "https://www.mazassist.com/for-startups",
     "details_url_en": "https://aiymao.com/free-ai-tools/maz-assist-startup-credits/",
     "details_url_zh": "https://aiymao.com/zh/free-ai-tools/maz-assist-startup-credits/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "medeo-free-ai-video",
+    "name": "Medeo",
+    "name_zh": "Medeo",
+    "provider": "Medeo",
+    "section": "creative",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "video"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "The Free tier is US$0 per month and covers chat-driven creation, AI generative features and collaborative editing.",
+    "benefit_zh": "Free 档 0 美元/月，可用对话式生成与 AI 生成功能制作视频，并支持协作剪辑。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "unknown",
+    "verification": "official_checked",
+    "checked_at": "2026-12-11",
+    "official_url": "https://www.medeo.app/pricing",
+    "details_url_en": "https://aiymao.com/free-ai-tools/medeo-free-ai-video/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/medeo-free-ai-video/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -27841,6 +28335,32 @@
     "has_setup_steps": false
   },
   {
+    "slug": "quillbot-free-ai-detector",
+    "name": "QuillBot AI Detector",
+    "name_zh": "QuillBot AI Detector",
+    "provider": "QuillBot",
+    "section": "student",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "ai-detector"
+    ],
+    "audiences": [
+      "students"
+    ],
+    "benefit_en": "The free tier scans 1,200 words per run, 6 runs a day, returning an AI score with sentence-level highlights.",
+    "benefit_zh": "免费档每次可检测 1,200 词、每天 6 次，并给出 AI 分数与句级高亮。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "daily",
+    "verification": "official_checked",
+    "checked_at": "2026-12-11",
+    "official_url": "https://quillbot.com/ai-content-detector",
+    "details_url_en": "https://aiymao.com/free-ai-tools/quillbot-free-ai-detector/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/quillbot-free-ai-detector/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "quizgecko-free-plan",
     "name": "Quizgecko",
     "name_zh": "Quizgecko",
@@ -29197,6 +29717,32 @@
     "has_setup_steps": false
   },
   {
+    "slug": "scholarcy-free-article-summarizer",
+    "name": "Scholarcy",
+    "name_zh": "Scholarcy",
+    "provider": "Scholarcy",
+    "section": "student",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "study"
+    ],
+    "audiences": [
+      "students"
+    ],
+    "benefit_en": "The free summarizer allows 10 summaries in total, one a day, with flashcard export.",
+    "benefit_zh": "免费摘要工具共 10 篇额度，每天 1 篇，可导出闪卡与关键要点。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "daily",
+    "verification": "official_checked",
+    "checked_at": "2026-12-11",
+    "official_url": "https://www.scholarcy.com/pricing",
+    "details_url_en": "https://aiymao.com/free-ai-tools/scholarcy-free-article-summarizer/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/scholarcy-free-article-summarizer/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "scite-free-trial",
     "name": "Scite",
     "name_zh": "Scite",
@@ -29247,6 +29793,32 @@
     "details_url_en": "https://aiymao.com/free-ai-tools/scnet-double-11-2026/",
     "details_url_zh": "https://aiymao.com/zh/free-ai-tools/scnet-double-11-2026/",
     "models_count": 1,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "scribbr-free-ai-detector",
+    "name": "Scribbr AI Detector",
+    "name_zh": "Scribbr AI Detector",
+    "provider": "Scribbr",
+    "section": "student",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "ai-detector"
+    ],
+    "audiences": [
+      "students"
+    ],
+    "benefit_en": "Free AI detection with no account: paste text and see AI, AI-refined and human-written shares.",
+    "benefit_zh": "免费检测 AI 生成内容，无需账号即可粘贴文本查看 AI、AI 润色与人工写作比例。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "unknown",
+    "verification": "official_checked",
+    "checked_at": "2026-12-11",
+    "official_url": "https://www.scribbr.com/ai-detector/",
+    "details_url_en": "https://aiymao.com/free-ai-tools/scribbr-free-ai-detector/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/scribbr-free-ai-detector/",
+    "models_count": 0,
     "has_setup_steps": false
   },
   {
@@ -29552,6 +30124,32 @@
     "official_url": "https://shyeditor.com/pricing",
     "details_url_en": "https://aiymao.com/free-ai-tools/shyeditor-free-plan/",
     "details_url_zh": "https://aiymao.com/zh/free-ai-tools/shyeditor-free-plan/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "sightengine-free-ai-detection-api",
+    "name": "Sightengine",
+    "name_zh": "Sightengine",
+    "provider": "Sightengine",
+    "section": "infra",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "ai-detector"
+    ],
+    "audiences": [
+      "developers"
+    ],
+    "benefit_en": "The Free Tier covers 2,000 operations a month for AI image detection and basic moderation via API.",
+    "benefit_zh": "免费档每月 2,000 次操作，可用于 AI 生成图像检测与基础内容审核 API。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "monthly",
+    "verification": "official_checked",
+    "checked_at": "2026-12-11",
+    "official_url": "https://sightengine.com/pricing",
+    "details_url_en": "https://aiymao.com/free-ai-tools/sightengine-free-ai-detection-api/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/sightengine-free-ai-detection-api/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -30159,6 +30757,32 @@
     "has_setup_steps": false
   },
   {
+    "slug": "studyx-free-study-tools",
+    "name": "StudyX",
+    "name_zh": "StudyX",
+    "provider": "StudyX",
+    "section": "student",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "study"
+    ],
+    "audiences": [
+      "students"
+    ],
+    "benefit_en": "Free access to StudyX study tools: upload problems or material for step-by-step solutions, notes, flashcards and quizzes.",
+    "benefit_zh": "免费使用 StudyX 学习工具，上传题目或资料即可获得分步解答、笔记、闪卡与测验。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "unknown",
+    "verification": "official_checked",
+    "checked_at": "2026-12-11",
+    "official_url": "https://studyx.ai/",
+    "details_url_en": "https://aiymao.com/free-ai-tools/studyx-free-study-tools/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/studyx-free-study-tools/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "superhands-free-plan",
     "name": "Superhands",
     "name_zh": "Superhands",
@@ -30472,6 +31096,32 @@
     "details_url_en": "https://aiymao.com/free-ai-tools/tavily-startup-credits/",
     "details_url_zh": "https://aiymao.com/zh/free-ai-tools/tavily-startup-credits/",
     "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "tavus-free-ai-video",
+    "name": "Tavus",
+    "name_zh": "Tavus",
+    "provider": "Tavus",
+    "section": "creative",
+    "plan_type": "free_credits",
+    "use_cases": [
+      "video"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "The developer Basic plan is free: 5 minutes of AI video generation, 25 minutes of conversational video and 25 stock replicas.",
+    "benefit_zh": "开发者 Basic 档免费：5 分钟 AI 视频生成 + 25 分钟 AI 对话视频 + 25 个公共数字人。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "unknown",
+    "verification": "official_checked",
+    "checked_at": "2026-12-11",
+    "official_url": "https://www.tavus.io/pricing",
+    "details_url_en": "https://aiymao.com/free-ai-tools/tavus-free-ai-video/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/tavus-free-ai-video/",
+    "models_count": 1,
     "has_setup_steps": false
   },
   {
@@ -30920,6 +31570,32 @@
     "details_url_en": "https://aiymao.com/free-ai-tools/tripo3d-up-to-60-off-bonus-credits/",
     "details_url_zh": "https://aiymao.com/zh/free-ai-tools/tripo3d-up-to-60-off-bonus-credits/",
     "models_count": 5,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "turbolearn-free-study-tools",
+    "name": "Turbolearn",
+    "name_zh": "Turbolearn",
+    "provider": "Turbolearn",
+    "section": "student",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "study"
+    ],
+    "audiences": [
+      "students"
+    ],
+    "benefit_en": "The free tier generates notes, flashcards and quizzes from PDFs, videos and recordings.",
+    "benefit_zh": "免费档含笔记生成、闪卡与测验，可把 PDF、视频与录音转成学习材料。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "unknown",
+    "verification": "official_checked",
+    "checked_at": "2026-12-11",
+    "official_url": "https://www.turbolearn.ai/",
+    "details_url_en": "https://aiymao.com/free-ai-tools/turbolearn-free-study-tools/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/turbolearn-free-study-tools/",
+    "models_count": 0,
     "has_setup_steps": false
   },
   {
@@ -31710,6 +32386,32 @@
     "has_setup_steps": false
   },
   {
+    "slug": "vidful-free-ai-video",
+    "name": "Vidful.ai",
+    "name_zh": "Vidful.ai",
+    "provider": "Vidful.ai",
+    "section": "creative",
+    "plan_type": "free_credits",
+    "use_cases": [
+      "video"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "Free accounts can create standard text-to-video and image-to-video clips with Vidful Turbo using free credits.",
+    "benefit_zh": "免费账号可用 Vidful Turbo 模型做标准文生视频与图生视频，消耗免费积分。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "unknown",
+    "verification": "official_checked",
+    "checked_at": "2026-12-11",
+    "official_url": "https://vidful.ai/pricing",
+    "details_url_en": "https://aiymao.com/free-ai-tools/vidful-free-ai-video/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/vidful-free-ai-video/",
+    "models_count": 1,
+    "has_setup_steps": false
+  },
+  {
     "slug": "vidnix-free-credits",
     "name": "Vidnix.AI",
     "name_zh": "Vidnix.AI",
@@ -31811,6 +32513,32 @@
     "official_url": "https://www.visionstory.ai/",
     "details_url_en": "https://aiymao.com/free-ai-tools/visionstory-free-credits/",
     "details_url_zh": "https://aiymao.com/zh/free-ai-tools/visionstory-free-credits/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "visla-free-plan",
+    "name": "Visla",
+    "name_zh": "Visla",
+    "provider": "Visla",
+    "section": "creative",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "video"
+    ],
+    "audiences": [
+      "creators"
+    ],
+    "benefit_en": "The Free tier covers 1080p exports, 3 voices and 150 public avatars for trying AI video creation.",
+    "benefit_zh": "Free 档支持 1080p 导出、3 个声音与 150 个公共数字人，适合先试用 AI 视频生成。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "unknown",
+    "verification": "official_checked",
+    "checked_at": "2026-12-11",
+    "official_url": "https://www.visla.us/pricing",
+    "details_url_en": "https://aiymao.com/free-ai-tools/visla-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/visla-free-plan/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -32463,6 +33191,32 @@
     "details_url_en": "https://aiymao.com/free-ai-tools/whisper-api-free-trial/",
     "details_url_zh": "https://aiymao.com/zh/free-ai-tools/whisper-api-free-trial/",
     "models_count": 1,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "winston-ai-free-trial",
+    "name": "Winston AI",
+    "name_zh": "Winston AI",
+    "provider": "Winston AI",
+    "section": "infra",
+    "plan_type": "free_trial",
+    "use_cases": [
+      "ai-detector"
+    ],
+    "audiences": [
+      "educators"
+    ],
+    "benefit_en": "The free 14-day trial includes 2,000 credits for AI text and AI image/deepfake detection.",
+    "benefit_zh": "免费试用 14 天、2,000 积分，可同时检测 AI 文本与 AI 图像/深伪。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "one_time",
+    "verification": "official_checked",
+    "checked_at": "2026-12-11",
+    "official_url": "https://gowinston.ai/pricing",
+    "details_url_en": "https://aiymao.com/free-ai-tools/winston-ai-free-trial/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/winston-ai-free-trial/",
+    "models_count": 0,
     "has_setup_steps": false
   },
   {
