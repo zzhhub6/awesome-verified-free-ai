@@ -10934,6 +10934,30 @@
     "has_setup_steps": false
   },
   {
+    "slug": "tunely-free-plan",
+    "name": "Tunely",
+    "name_zh": "Tunely",
+    "provider": "Tunely",
+    "section": "voice",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "voice"
+    ],
+    "audiences": [],
+    "benefit_en": "Generate 4 watermark-free AI songs a day with a free account; the first song needs no account.",
+    "benefit_zh": "免费账户每天可生成 4 首无水印 AI 歌曲；未注册用户可免费生成第一首。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-12",
+    "official_url": "https://tunelyai.com/en/pricing",
+    "details_url_en": "https://aiymao.com/free-ai-tools/tunely-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/tunely-free-plan/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "turnstone-free-plan",
     "name": "Turnstone",
     "name_zh": "Turnstone",
@@ -14229,6 +14253,32 @@
     "has_setup_steps": false
   },
   {
+    "slug": "salfars-free-plan",
+    "name": "Salfars",
+    "name_zh": "Salfars",
+    "provider": "Salfars",
+    "section": "creative",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "image",
+      "video",
+      "chat"
+    ],
+    "audiences": [],
+    "benefit_en": "Try Salfars creative workflows at $0 on your own store and ad accounts, with no credit card and monthly quota resets.",
+    "benefit_zh": "以 $0 在自己的店铺与广告账户中试用 Salfars 的创意工作流，无需信用卡，生成额度按月重置。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_tier_checked",
+    "checked_at": "2026-12-12",
+    "official_url": "https://salfars.com/pricing",
+    "details_url_en": "https://aiymao.com/free-ai-tools/salfars-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/salfars-free-plan/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "sarvam-ai-startup-program",
     "name": "Sarvam AI Startup Program",
     "name_zh": "Sarvam AI Startup Program",
@@ -17415,6 +17465,31 @@
     "has_setup_steps": false
   },
   {
+    "slug": "callin-startup-grant",
+    "name": "Callin.io",
+    "name_zh": "Callin.io",
+    "provider": "Callin.io",
+    "section": "startup",
+    "plan_type": "startup_credits",
+    "use_cases": [
+      "voice",
+      "api"
+    ],
+    "audiences": [],
+    "benefit_en": "$3,000 in usage credit valid for three months, used at $0.16 per minute for AI phone agents.",
+    "benefit_zh": "$3,000 使用额度，有效期 3 个月，按每分钟 $0.16 的按量付费价格用于 AI 电话代理。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-12",
+    "official_url": "https://callin.io/startup-grant",
+    "details_url_en": "https://aiymao.com/free-ai-tools/callin-startup-grant/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/callin-startup-grant/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "calmo-free-trial",
     "name": "Calmo",
     "name_zh": "Calmo",
@@ -17516,33 +17591,6 @@
     "official_url": "https://www.capcut.com/tools/capcut-black-friday-sale",
     "details_url_en": "https://aiymao.com/free-ai-tools/capcut-black-friday-2026/",
     "details_url_zh": "https://aiymao.com/zh/free-ai-tools/capcut-black-friday-2026/",
-    "models_count": 0,
-    "has_setup_steps": false
-  },
-  {
-    "slug": "captivate-black-friday-2026",
-    "name": "Captivate",
-    "name_zh": "Captivate",
-    "provider": "Captivate",
-    "section": "voice",
-    "plan_type": "paid_discount",
-    "use_cases": [
-      "voice",
-      "chat"
-    ],
-    "audiences": [
-      "creators"
-    ],
-    "benefit_en": "Captivate's Black Friday offer gives 15 months for the price of 12 on annual plans until 11 December 2026, with AI tools such as Captivate Assistant included on every plan and a 30-day trial.",
-    "benefit_zh": "Captivate 黑五年付买 12 个月送 3 个月，有效期至 2026-12-11；所有方案自第一天起含 Captivate Assistant 等 AI 工具，另有 30 天试用。",
-    "card_required": "unknown",
-    "payment_required": "yes",
-    "reset_bucket": "one_time",
-    "verification": "official_checked",
-    "checked_at": "2026-12-03",
-    "official_url": "https://www.captivate.fm/black-friday-2026",
-    "details_url_en": "https://aiymao.com/free-ai-tools/captivate-black-friday-2026/",
-    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/captivate-black-friday-2026/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -19312,36 +19360,6 @@
     "official_url": "https://deapi.ai/",
     "details_url_en": "https://aiymao.com/free-ai-tools/deapi-free-signup-credits/",
     "details_url_zh": "https://aiymao.com/zh/free-ai-tools/deapi-free-signup-credits/",
-    "models_count": 0,
-    "has_setup_steps": false
-  },
-  {
-    "slug": "decktopus-ai-black-friday-2026",
-    "name": "Decktopus AI",
-    "name_zh": "Decktopus AI",
-    "provider": "Decktopus AI",
-    "section": "creative",
-    "plan_type": "paid_discount",
-    "use_cases": [
-      "research",
-      "image",
-      "chat"
-    ],
-    "audiences": [
-      "creators",
-      "teams",
-      "general"
-    ],
-    "benefit_en": "66% off annual plans with code BF26: Pro drops to $9.99/mo ($119.88/yr vs. $24.99/mo, saving $180/yr), including 750 AI credits/mo and the Loop AI rehearsal coach.",
-    "benefit_zh": "结账填码 BF26 享年付减 66%：Pro 年付折合 $9.99/月（$119.88/年，原 $24.99/月，年省 $180），含每月 750 AI 积分与 Loop AI 演讲排练教练。",
-    "card_required": "unknown",
-    "payment_required": "yes",
-    "reset_bucket": "monthly",
-    "verification": "official_checked",
-    "checked_at": "2026-11-26",
-    "official_url": "https://www.decktopus.com/pricing",
-    "details_url_en": "https://aiymao.com/free-ai-tools/decktopus-ai-black-friday-2026/",
-    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/decktopus-ai-black-friday-2026/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -22159,33 +22177,6 @@
     "official_url": "https://vectorize.io/startups",
     "details_url_en": "https://aiymao.com/free-ai-tools/hindsight-cloud-vectorize-startup-credits/",
     "details_url_zh": "https://aiymao.com/zh/free-ai-tools/hindsight-cloud-vectorize-startup-credits/",
-    "models_count": 0,
-    "has_setup_steps": false
-  },
-  {
-    "slug": "hitpaw-edimakor-black-friday-2026",
-    "name": "HitPaw Edimakor",
-    "name_zh": "HitPaw Edimakor",
-    "provider": "HitPaw",
-    "section": "creative",
-    "plan_type": "paid_discount",
-    "use_cases": [
-      "video",
-      "voice"
-    ],
-    "audiences": [
-      "creators"
-    ],
-    "benefit_en": "Perpetual VIP $48.97 (65% off $139.95, 10,000 + 2,000 bonus AI Credits), 1-Year VIP $34.97 (reg. $99.95), 100,000 AI Credits annual pack $191.99 (67% off $585.99), plus a $41.97 page easter-egg offer.",
-    "benefit_zh": "Perpetual VIP $48.97（原价 $139.95，减 65%，含 10,000+2,000 赠额 AI Credits）；1 年 VIP $34.97（原价 $99.95）；100,000 AI 积分年包 $191.99（原价 $585.99，减 67%）；页面另设隐藏彩蛋价 $41.97。",
-    "card_required": "unknown",
-    "payment_required": "yes",
-    "reset_bucket": "one_time",
-    "verification": "official_checked",
-    "checked_at": "2026-11-26",
-    "official_url": "https://edimakor.hitpaw.com/sales-promotion.html",
-    "details_url_en": "https://aiymao.com/free-ai-tools/hitpaw-edimakor-black-friday-2026/",
-    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/hitpaw-edimakor-black-friday-2026/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -25622,34 +25613,6 @@
     "official_url": "https://mindmap.io/pricing",
     "details_url_en": "https://aiymao.com/free-ai-tools/mindmap-deal-2026/",
     "details_url_zh": "https://aiymao.com/zh/free-ai-tools/mindmap-deal-2026/",
-    "models_count": 0,
-    "has_setup_steps": false
-  },
-  {
-    "slug": "mindpal-black-friday-2026",
-    "name": "MindPal",
-    "name_zh": "MindPal",
-    "provider": "MindPal",
-    "section": "coding",
-    "plan_type": "paid_discount",
-    "use_cases": [
-      "coding",
-      "chat"
-    ],
-    "audiences": [
-      "creators",
-      "developers"
-    ],
-    "benefit_en": "Use BLACKFRIDAY2026 for 60% off the first year of a MindPal annual plan. Pro costs US$187.20 upfront for year one.",
-    "benefit_zh": "MindPal 年付方案首年 4 折。使用 BLACKFRIDAY2026，Pro 首年一次支付 187.20 美元。",
-    "card_required": "unknown",
-    "payment_required": "yes",
-    "reset_bucket": "none",
-    "verification": "official_checked",
-    "checked_at": "2026-11-23",
-    "official_url": "https://mindpal.space/pricing",
-    "details_url_en": "https://aiymao.com/free-ai-tools/mindpal-black-friday-2026/",
-    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/mindpal-black-friday-2026/",
     "models_count": 0,
     "has_setup_steps": false
   },
