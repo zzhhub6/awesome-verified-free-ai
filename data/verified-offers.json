@@ -3195,6 +3195,30 @@
     "has_setup_steps": false
   },
   {
+    "slug": "echolearn-free-video-subtitles",
+    "name": "EchoLearn",
+    "name_zh": "EchoLearn",
+    "provider": "EchoLearn",
+    "section": "creative",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "video"
+    ],
+    "audiences": [],
+    "benefit_en": "Generate subtitles for up to 3 videos per day, each up to 5 minutes, with SRT or burned-in subtitle downloads; no credit card required.",
+    "benefit_zh": "每天 3 个视频、每个最长 5 分钟的视频字幕生成，支持 SRT 与烧录字幕；无需信用卡。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-11",
+    "official_url": "https://www.echolearn.co.il/guides/free-video-subtitles",
+    "details_url_en": "https://aiymao.com/free-ai-tools/echolearn-free-video-subtitles/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/echolearn-free-video-subtitles/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "elevenlabs-free-plan",
     "name": "ElevenLabs Free Plan",
     "name_zh": "ElevenLabs Free Plan",

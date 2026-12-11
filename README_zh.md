@@ -2,13 +2,13 @@
 
 > **[English (README.md)](./README.md)** | **简体中文** · 在线多维筛选与实时目录：**[aiymao.com/zh/](https://aiymao.com/zh/?utm_source=github&utm_medium=referral&utm_campaign=awesome_readme_zh)**（[全部产品目录](https://aiymao.com/zh/free-ai-tools/?utm_source=github&utm_medium=referral&utm_campaign=awesome_readme_zh) · [条件筛选器](https://aiymao.com/zh/offers/?utm_source=github&utm_medium=referral&utm_campaign=awesome_readme_zh) · [免费 API 额度](https://aiymao.com/zh/free-ai-api/?utm_source=github&utm_medium=referral&utm_campaign=awesome_readme_zh)）
 
-一份**只收录经官方定价页/开发者文档实测核验**的免费 AI 资源开源清单，当前涵盖 **1372 项在架免费大模型 API、AI 编程 IDE、Agent 云沙盒、学生教育包与初创扶持计划**，并附带 **[已失效 / 伪免费避坑墓碑榜（281 项）](./docs/expired-graveyard.md)**。
+一份**只收录经官方定价页/开发者文档实测核验**的免费 AI 资源开源清单，当前涵盖 **1373 项在架免费大模型 API、AI 编程 IDE、Agent 云沙盒、学生教育包与初创扶持计划**，并附带 **[已失效 / 伪免费避坑墓碑榜（281 项）](./docs/expired-graveyard.md)**。
 
 区别于市面上把“7 天绑卡自动扣费试用”、早已下线的历史活动甚至非 AI 软件混为一谈的采集站，本仓库所有条目均直接对照服务商官网原文核验：
 
-- **1220 项「官方条款已核验」**：官网定价或文档页明确载明具体免费额度、Token 数量或 RPM/RPD 速率上限。
+- **1221 项「官方条款已核验」**：官网定价或文档页明确载明具体免费额度、Token 数量或 RPM/RPD 速率上限。
 - **152 项「官方套餐已确认」**：已确认存在官方免费档或学生/创业计划，具体额度由控制台动态分配。
-- **561 项明确免绑卡**：确认注册与开通免费层无需绑定信用卡。
+- **562 项明确免绑卡**：确认注册与开通免费层无需绑定信用卡。
 - **零商业推广排名**：按免卡优先、核验等级与名称排序，无任何付费排位。
 
 ---
@@ -66,7 +66,7 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 - [大模型与多模态推理 API](#llm-api) (212)
 - [AI 编程 IDE、CLI 智能体与云端沙盒](#coding) (220)
 - [AI 搜索、网页抓取、向量数据库与评测设施](#infra) (256)
-- [AI 图像、视频与视觉创作工具](#creative) (330)
+- [AI 图像、视频与视觉创作工具](#creative) (331)
 - [AI 语音合成（TTS）、转写（ASR）与音频工具](#voice) (107)
 - [学生与高校教师免费 AI 及开发者权益](#student) (88)
 - [初创企业 AI 与云算力扶持计划](#startup) (159)
@@ -801,6 +801,7 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 | **[DubbingMate](https://dubbingmate.com/pricing/)** | DubbingMate 写明 72 小时免费试用，从第一次配音开始计时，试用期间无需填写任何付款信息；试用后 Chrome 扩展每天仍有 30 分钟免费额度。 | 免绑卡 | 条款已核验 (`2026-12-03`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/dubbingmate-free-trial/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[Easy-Peasy.AI](https://easy-peasy.ai/)** | $0 永久免费，每月提供 2,000 个词和 3 个图像与视频共用积分，并提供 1 个 AI 智能体。 | 免绑卡 | 条款已核验 (`2026-12-02`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/easy-peasy-ai-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[EazyStudio](https://www.eazystudio.com/pricing)** | 80+ 免费工具永久可用，无需注册。 | 免绑卡 | 条款已核验 (`2026-12-03`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/eazystudio-free-tools/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
+| **[EchoLearn](https://www.echolearn.co.il/guides/free-video-subtitles)** | 每天 3 个视频、每个最长 5 分钟的视频字幕生成，支持 SRT 与烧录字幕；无需信用卡。 | 免绑卡 | 条款已核验 (`2026-12-11`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/echolearn-free-video-subtitles/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[Fabbo](https://fabbo.ai/)** | 新账号获启动积分，免绑卡。官方称额度足够试用低成本视频模型，具体点数未公布。 | 免绑卡 | 条款已核验 (`2026-12-02`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/fabbo-free-ai-video/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[fal.ai MiniMax H3 Max Free Runs](https://fal.ai/minimax-h3-max)** | 免费套餐（已核验官方条款） | 免绑卡 | 条款已核验 (`2026-11-15`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/fal-minimax-h3-max-free/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[Gemini App（Nano Banana 3）](https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/)** | 18+ Gemini 用户可在 App 内免费使用 Nano Banana 3，额度随订阅等级变化。 | 免绑卡 | 条款已核验 (`2026-12-10`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/google-nano-banana-3-gemini-free/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
