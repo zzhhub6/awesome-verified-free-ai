@@ -2,13 +2,13 @@
 
 > **[English (README.md)](./README.md)** | **简体中文** · 在线多维筛选与实时目录：**[aiymao.com/zh/](https://aiymao.com/zh/?utm_source=github&utm_medium=referral&utm_campaign=awesome_readme_zh)**（[全部产品目录](https://aiymao.com/zh/free-ai-tools/?utm_source=github&utm_medium=referral&utm_campaign=awesome_readme_zh) · [条件筛选器](https://aiymao.com/zh/offers/?utm_source=github&utm_medium=referral&utm_campaign=awesome_readme_zh) · [免费 API 额度](https://aiymao.com/zh/free-ai-api/?utm_source=github&utm_medium=referral&utm_campaign=awesome_readme_zh)）
 
-一份**只收录经官方定价页/开发者文档实测核验**的免费 AI 资源开源清单，当前涵盖 **1390 项在架免费大模型 API、AI 编程 IDE、Agent 云沙盒、学生教育包与初创扶持计划**，并附带 **[已失效 / 伪免费避坑墓碑榜（285 项）](./docs/expired-graveyard.md)**。
+一份**只收录经官方定价页/开发者文档实测核验**的免费 AI 资源开源清单，当前涵盖 **1392 项在架免费大模型 API、AI 编程 IDE、Agent 云沙盒、学生教育包与初创扶持计划**，并附带 **[已失效 / 伪免费避坑墓碑榜（285 项）](./docs/expired-graveyard.md)**。
 
 区别于市面上把“7 天绑卡自动扣费试用”、早已下线的历史活动甚至非 AI 软件混为一谈的采集站，本仓库所有条目均直接对照服务商官网原文核验：
 
-- **1235 项「官方条款已核验」**：官网定价或文档页明确载明具体免费额度、Token 数量或 RPM/RPD 速率上限。
+- **1237 项「官方条款已核验」**：官网定价或文档页明确载明具体免费额度、Token 数量或 RPM/RPD 速率上限。
 - **155 项「官方套餐已确认」**：已确认存在官方免费档或学生/创业计划，具体额度由控制台动态分配。
-- **568 项明确免绑卡**：确认注册与开通免费层无需绑定信用卡。
+- **569 项明确免绑卡**：确认注册与开通免费层无需绑定信用卡。
 - **零商业推广排名**：按免卡优先、核验等级与名称排序，无任何付费排位。
 
 ---
@@ -65,11 +65,11 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 
 - [大模型与多模态推理 API](#llm-api) (214)
 - [AI 编程 IDE、CLI 智能体与云端沙盒](#coding) (219)
-- [AI 搜索、网页抓取、向量数据库与评测设施](#infra) (260)
+- [AI 搜索、网页抓取、向量数据库与评测设施](#infra) (261)
 - [AI 图像、视频与视觉创作工具](#creative) (334)
 - [AI 语音合成（TTS）、转写（ASR）与音频工具](#voice) (107)
 - [学生与高校教师免费 AI 及开发者权益](#student) (88)
-- [初创企业 AI 与云算力扶持计划](#startup) (168)
+- [初创企业 AI 与云算力扶持计划](#startup) (169)
 - [已失效 / 改付费避坑墓碑榜](./docs/expired-graveyard.md) (285)
 
 ---
@@ -616,6 +616,7 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 | **[Uplup](https://uplup.com/)** | 每月可发送 10 条 Ask Uplup 消息并收集 10 份答卷，另可免费使用 AI 生成 1 次测验初稿。 | 免绑卡 | 条款已核验 (`2026-12-02`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/uplup-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[Userforge](https://userforge.com/)** | Free（$0）永久免费免卡：3 个带肖像与场景的用户画像、3 个页面、每月 5 次画像反馈评审、10 个上下文来源与协作分享。 | 免绑卡 | 条款已核验 (`2026-11-26`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/userforge-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[Venbit](https://venbit.com/products/ai-visibility)** | 每天免费检查 1 次业务在 ChatGPT、Claude、Grok 和 Gemini 中的可见度；无需注册或绑卡。 | 免绑卡 | 条款已核验 (`2026-12-13`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/venbit-ai-visibility/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
+| **[Venbit Zip Targeting](https://venbit.com/products/zip-targeting)** | 每天 3 次免费邮编定向分析，无需账号或邮箱；当天首次包含 AI 分组和策略。 | 免绑卡 | 条款已核验 (`2026-12-13`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/venbit-zip-targeting/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[Voilà](https://www.getvoila.ai/pricing)** | $0 试用包含 250 次 AI 请求，支持摘要和网页问答，无需绑卡。 | 免绑卡 | 条款已核验 (`2026-12-02`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/voila-250-free-requests/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[WPS AI Email Writer](https://www.wps.com/tools/ai-email-writer/)** | 该邮件写作工具免费且不限次、无需注册、无广告。 | 免绑卡 | 条款已核验 (`2026-12-03`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/wps-ai-email-writer-free/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[Zaprep](https://zaprep.com/pricing)** | Free 方案 $0，含 1 个账号与每月 1,000 活跃联系人。 | 免绑卡 | 条款已核验 (`2026-12-03`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/zaprep-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
@@ -1486,6 +1487,7 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 | **[Vultr Free Tier 免费云主机](https://www.vultr.com/free-tier-program/)** | 审核获批即可免费部署 1 vCPU、512 MB 内存、10 GB SSD 与 2 TB 流量的云主机（可选迈阿密/西雅图/法兰克福）。 | 需绑卡 | 条款已核验 (`2026-11-27`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/vultr-free-tier-program/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[Vultr 新用户促销额度](https://www.vultr.com/coupons/)** | Vultr 2026 年 11 月优惠码页提供新用户最高 $300 免费额度（代码 FLY300VULTR、250VULTRFLY $250、FLYTWOHUNDRED $200… | 需绑卡 | 条款已核验 (`2026-11-22`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/vultr-free-trial-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[Xiu.ai](https://xiu.ai/)** | 46 款模型按量计费直降（每百万 Token）：GPT-6.2 Sol 减 93%（$0.14/$0.70）、Gemini 4 Argon 减 80%（$0.40/$2.00）、… | 见官网 | 条款已核验 (`2026-11-26`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/xiu-ai-free-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
+| **[Z.ai](https://startup.z.ai/)** | 最高 10 亿 tokens 的免费 API 额度，以及 GLM 用量定价。 | 见官网 | 条款已核验 (`2026-12-13`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/z-ai-startups/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[Zoom AI Launchpad](https://www.zoom.ai/ai-launchpad)** | Zoom AI Launchpad 为获批团队提供最高 150,000 美元的 Zoom AI Services 额度，无需出让股权。名额有限，额度自发放起有效 12 个月。 | 见官网 | 条款已核验 (`2026-11-23`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/zoom-ai-launchpad/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[Huawei Cloud Free Packages for New Us…](https://activity.huaweicloud.com/intl/en-us/free_packages/ME.html)** | 免费试用（已核验官方条款） | 需绑卡 | 套餐已确认 (`2026-11-15`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/huawei-cloud-free-packages/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[Modal for Startups](https://modal.com/startups#apply)** | 初创企业计划（已核验官方条款） | 需绑卡 | 套餐已确认 (`2026-11-15`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/modal-startup-program/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |

@@ -11527,6 +11527,30 @@
     "has_setup_steps": false
   },
   {
+    "slug": "venbit-zip-targeting",
+    "name": "Venbit Zip Targeting",
+    "name_zh": "Venbit Zip Targeting",
+    "provider": "Venbit",
+    "section": "infra",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "research"
+    ],
+    "audiences": [],
+    "benefit_en": "Three free ZIP-targeting analyses a day with no account or email; the first run each day includes AI grouping and strategy.",
+    "benefit_zh": "每天 3 次免费邮编定向分析，无需账号或邮箱；当天首次包含 AI 分组和策略。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-13",
+    "official_url": "https://venbit.com/products/zip-targeting",
+    "details_url_en": "https://aiymao.com/free-ai-tools/venbit-zip-targeting/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/venbit-zip-targeting/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "venice-ai-free-tier",
     "name": "Venice AI",
     "name_zh": "Venice AI",
@@ -34021,6 +34045,32 @@
     "details_url_en": "https://aiymao.com/free-ai-tools/z-ai-free-api-tier/",
     "details_url_zh": "https://aiymao.com/zh/free-ai-tools/z-ai-free-api-tier/",
     "models_count": 3,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "z-ai-startups",
+    "name": "Z.ai",
+    "name_zh": "Z.ai",
+    "provider": "Z.ai",
+    "section": "startup",
+    "plan_type": "startup_credits",
+    "use_cases": [
+      "api",
+      "coding",
+      "chat"
+    ],
+    "audiences": [],
+    "benefit_en": "Up to 1 billion free API tokens, plus GLM volume pricing.",
+    "benefit_zh": "最高 10 亿 tokens 的免费 API 额度，以及 GLM 用量定价。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-13",
+    "official_url": "https://startup.z.ai/",
+    "details_url_en": "https://aiymao.com/free-ai-tools/z-ai-startups/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/z-ai-startups/",
+    "models_count": 0,
     "has_setup_steps": false
   },
   {
