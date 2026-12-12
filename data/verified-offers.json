@@ -2323,6 +2323,30 @@
     "has_setup_steps": false
   },
   {
+    "slug": "comicstory-ai",
+    "name": "ComicStory AI",
+    "name_zh": "ComicStory AI",
+    "provider": "ComicStory AI",
+    "section": "creative",
+    "plan_type": "free_credits",
+    "use_cases": [
+      "image"
+    ],
+    "audiences": [],
+    "benefit_en": "50 one-time credits at signup with no card required, usable for character-consistent AI comics; GPT Image 2 costs 16 credits per panel, Nano Banana 12, and manual editing uses no credits.",
+    "benefit_zh": "注册即得 50 个一次性积分且无需银行卡，可用于生成角色一致的 AI 漫画；GPT Image 2 每格 16 积分，Nano Banana 每格 12 积分，手工编辑不消耗积分。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-13",
+    "official_url": "https://comicstoryai.com/pricing",
+    "details_url_en": "https://aiymao.com/free-ai-tools/comicstory-ai/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/comicstory-ai/",
+    "models_count": 2,
+    "has_setup_steps": false
+  },
+  {
     "slug": "conch-free-plan",
     "name": "Conch",
     "name_zh": "Conch",
@@ -6081,6 +6105,31 @@
     "official_url": "https://mapify.so/pricing",
     "details_url_en": "https://aiymao.com/free-ai-tools/mapify-free-plan/",
     "details_url_zh": "https://aiymao.com/zh/free-ai-tools/mapify-free-plan/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "math-ai",
+    "name": "Math AI",
+    "name_zh": "Math AI",
+    "provider": "Math AI",
+    "section": "infra",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "study",
+      "chat"
+    ],
+    "audiences": [],
+    "benefit_en": "3 permanent credits (3 conversations) with Basic Mode for math questions.",
+    "benefit_zh": "免费获得 3 个永久积分（3 次对话），可使用基础模式进行数学问答。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-13",
+    "official_url": "https://mathai.chat/",
+    "details_url_en": "https://aiymao.com/free-ai-tools/math-ai/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/math-ai/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -11454,6 +11503,30 @@
     "has_setup_steps": false
   },
   {
+    "slug": "venbit-ai-visibility",
+    "name": "Venbit",
+    "name_zh": "Venbit",
+    "provider": "Venbit",
+    "section": "infra",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "research"
+    ],
+    "audiences": [],
+    "benefit_en": "One free daily check of how a business appears in ChatGPT, Claude, Grok and Gemini, with no sign-up or card.",
+    "benefit_zh": "每天免费检查 1 次业务在 ChatGPT、Claude、Grok 和 Gemini 中的可见度；无需注册或绑卡。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-13",
+    "official_url": "https://venbit.com/products/ai-visibility",
+    "details_url_en": "https://aiymao.com/free-ai-tools/venbit-ai-visibility/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/venbit-ai-visibility/",
+    "models_count": 4,
+    "has_setup_steps": false
+  },
+  {
     "slug": "venice-ai-free-tier",
     "name": "Venice AI",
     "name_zh": "Venice AI",
@@ -15504,6 +15577,30 @@
     "has_setup_steps": false
   },
   {
+    "slug": "akamai-cloud-rise-startup-program",
+    "name": "Akamai Cloud",
+    "name_zh": "Akamai Cloud",
+    "provider": "Akamai",
+    "section": "startup",
+    "plan_type": "startup_credits",
+    "use_cases": [
+      "cloud"
+    ],
+    "audiences": [],
+    "benefit_en": "Up to US$120,000 in first-year cloud credits, plus cloud-service discounts in years two and three.",
+    "benefit_zh": "首年最高 US$120,000 云额度，第二、三年继续提供云服务折扣。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-13",
+    "official_url": "https://www.akamai.com/cloud/start-ups/rise",
+    "details_url_en": "https://aiymao.com/free-ai-tools/akamai-cloud-rise-startup-program/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/akamai-cloud-rise-startup-program/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "akamai-cloud-100-free-credit",
     "name": "Akamai Cloud $100 Free Credit",
     "name_zh": "Akamai Cloud $100 Free Credit",
@@ -15606,6 +15703,31 @@
     "official_url": "https://getalai.com/pricing",
     "details_url_en": "https://aiymao.com/free-ai-tools/alai-free-plan/",
     "details_url_zh": "https://aiymao.com/zh/free-ai-tools/alai-free-plan/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "alibaba-cloud-ai-catalyst-program",
+    "name": "Alibaba Cloud",
+    "name_zh": "Alibaba Cloud",
+    "provider": "Alibaba Cloud",
+    "section": "startup",
+    "plan_type": "startup_credits",
+    "use_cases": [
+      "cloud",
+      "api"
+    ],
+    "audiences": [],
+    "benefit_en": "Up to $120,000 in cloud credits, up to 2B Model Studio tokens and POC coupons.",
+    "benefit_zh": "最高 $120,000 云额度、最高 20 亿 Model Studio tokens 及 POC 优惠券。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-13",
+    "official_url": "https://www.alibabacloud.com/en/startup/ai",
+    "details_url_en": "https://aiymao.com/free-ai-tools/alibaba-cloud-ai-catalyst-program/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/alibaba-cloud-ai-catalyst-program/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -19677,6 +19799,32 @@
     "official_url": "https://deftform.com/pricing",
     "details_url_en": "https://aiymao.com/free-ai-tools/deftform-free-plan/",
     "details_url_zh": "https://aiymao.com/zh/free-ai-tools/deftform-free-plan/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "denvr-ai-ascend-credits",
+    "name": "Denvr AI",
+    "name_zh": "Denvr AI",
+    "provider": "Denvr AI",
+    "section": "startup",
+    "plan_type": "startup_credits",
+    "use_cases": [
+      "cloud",
+      "research",
+      "coding"
+    ],
+    "audiences": [],
+    "benefit_en": "Free access to Denvr AI Compute Services plus $1,000–$25,000 in initial credits and up to $500,000 in additional reward credits based on compute spend.",
+    "benefit_zh": "免费访问 Denvr AI Compute Services，并获得 1,000–25,000 美元初始额度；按算力支出最高可解锁 500,000 美元额外奖励额度。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-13",
+    "official_url": "https://www.denvr.com/ai-ascend",
+    "details_url_en": "https://aiymao.com/free-ai-tools/denvr-ai-ascend-credits/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/denvr-ai-ascend-credits/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -27027,6 +27175,32 @@
     "has_setup_steps": false
   },
   {
+    "slug": "oracle-ai-smb-bundle",
+    "name": "Oracle AI SMB Bundle",
+    "name_zh": "Oracle AI SMB Bundle",
+    "provider": "Oracle",
+    "section": "startup",
+    "plan_type": "startup_credits",
+    "use_cases": [
+      "cloud",
+      "coding",
+      "chat"
+    ],
+    "audiences": [],
+    "benefit_en": "US$12,000 in OCI credits per year for up to three years; a one-time US$50 ChatGPT credit per user for up to five users; free tiers for NetSuite QuickStart and Oracle App Composer.",
+    "benefit_zh": "US$12,000 in OCI credits per year for up to three years; a one-time US$50 ChatGPT credit per user for up to five users; free tiers for NetSuite QuickStart and Oracle App Composer.",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-13",
+    "official_url": "https://www.oracle.com/artificial-intelligence/smb-bundle/",
+    "details_url_en": "https://aiymao.com/free-ai-tools/oracle-ai-smb-bundle/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/oracle-ai-smb-bundle/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "oracle-cloud-free-tier",
     "name": "Oracle Cloud Free Tier",
     "name_zh": "Oracle Cloud Free Tier",
@@ -29824,6 +29998,30 @@
     "has_setup_steps": false
   },
   {
+    "slug": "scaleway-startup-program",
+    "name": "Scaleway",
+    "name_zh": "Scaleway",
+    "provider": "Scaleway",
+    "section": "startup",
+    "plan_type": "startup_credits",
+    "use_cases": [
+      "cloud"
+    ],
+    "audiences": [],
+    "benefit_en": "Staged cloud credits of up to €36,000 for Scaleway public cloud services.",
+    "benefit_zh": "分阶段云额度：最高 36,000 欧元，用于 Scaleway 公有云服务。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-13",
+    "official_url": "https://www.scaleway.com/en/startup-program/",
+    "details_url_en": "https://aiymao.com/free-ai-tools/scaleway-startup-program/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/scaleway-startup-program/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "scholarcy-free-article-summarizer",
     "name": "Scholarcy",
     "name_zh": "Scholarcy",
@@ -32309,6 +32507,31 @@
     "has_setup_steps": false
   },
   {
+    "slug": "venbit-content-agent",
+    "name": "Venbit Content Agent",
+    "name_zh": "Venbit Content Agent",
+    "provider": "Venbit",
+    "section": "creative",
+    "plan_type": "free_trial",
+    "use_cases": [
+      "research",
+      "image"
+    ],
+    "audiences": [],
+    "benefit_en": "One free finished article about your business, including a hero image.",
+    "benefit_zh": "免费获得一篇关于你业务的成品文章，包含头图。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-13",
+    "official_url": "https://venbit.com/products/content-agent",
+    "details_url_en": "https://aiymao.com/free-ai-tools/venbit-content-agent/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/venbit-content-agent/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "venice-black-friday-2026",
     "name": "Venice",
     "name_zh": "Venice",
@@ -33138,6 +33361,30 @@
     "official_url": "https://vulk.dev/pricing",
     "details_url_en": "https://aiymao.com/free-ai-tools/vulk-deal-2026/",
     "details_url_zh": "https://aiymao.com/zh/free-ai-tools/vulk-deal-2026/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "vultr-digital-startup-program",
+    "name": "Vultr",
+    "name_zh": "Vultr",
+    "provider": "Vultr",
+    "section": "startup",
+    "plan_type": "startup_credits",
+    "use_cases": [
+      "cloud"
+    ],
+    "audiences": [],
+    "benefit_en": "Up to $100K in cloud credits, 35% long-term discounts, plus executive sponsorship, architecture reviews and dedicated management.",
+    "benefit_zh": "最高 $100K 云额度、35% 长期折扣，以及高管赞助、架构评审和专属管理。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-13",
+    "official_url": "https://discover.vultr.com/startup-program",
+    "details_url_en": "https://aiymao.com/free-ai-tools/vultr-digital-startup-program/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/vultr-digital-startup-program/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -35333,6 +35580,30 @@
     "official_url": "https://murmurcast.com/pricing",
     "details_url_en": "https://aiymao.com/free-ai-tools/murmurcast-free-plan/",
     "details_url_zh": "https://aiymao.com/zh/free-ai-tools/murmurcast-free-plan/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "neysa-ai-velocity-program",
+    "name": "Neysa",
+    "name_zh": "Neysa",
+    "provider": "Neysa",
+    "section": "startup",
+    "plan_type": "startup_credits",
+    "use_cases": [
+      "cloud"
+    ],
+    "audiences": [],
+    "benefit_en": "A 21-month program: cloud-consumption credits in the first 3 months, an 18-month credit reimbursement stage after the first 10+ customers, plus technical partnership and milestone discounts; the credit amount is not disclosed.",
+    "benefit_zh": "21 个月项目：前 3 个月云消费 credit，达到首批 10+ 客户后进入 18 个月 credit reimbursement，并包含技术合作与里程碑折扣；具体 credit 金额未公布。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_tier_checked",
+    "checked_at": "2026-12-13",
+    "official_url": "https://neysa.ai/startup-program/",
+    "details_url_en": "https://aiymao.com/free-ai-tools/neysa-ai-velocity-program/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/neysa-ai-velocity-program/",
     "models_count": 0,
     "has_setup_steps": false
   },
