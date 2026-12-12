@@ -24629,6 +24629,30 @@
     "has_setup_steps": false
   },
   {
+    "slug": "logits-startup-program",
+    "name": "Logits",
+    "name_zh": "Logits",
+    "provider": "Logits",
+    "section": "startup",
+    "plan_type": "startup_credits",
+    "use_cases": [
+      "api"
+    ],
+    "audiences": [],
+    "benefit_en": "Up to $100,000 in inference credit; Scale and Partner match spend dollar for dollar and include custom-model engineering help.",
+    "benefit_zh": "最高 $100,000 推理额度；Scale 和 Partner 按 $1 支出匹配 $1 额度，并提供自定义模型工程支持。",
+    "card_required": "yes",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-12",
+    "official_url": "https://logits.com/startups",
+    "details_url_en": "https://aiymao.com/free-ai-tools/logits-startup-program/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/logits-startup-program/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "loom-free-plan",
     "name": "Loom",
     "name_zh": "Loom",

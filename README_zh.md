@@ -2,11 +2,11 @@
 
 > **[English (README.md)](./README.md)** | **简体中文** · 在线多维筛选与实时目录：**[aiymao.com/zh/](https://aiymao.com/zh/?utm_source=github&utm_medium=referral&utm_campaign=awesome_readme_zh)**（[全部产品目录](https://aiymao.com/zh/free-ai-tools/?utm_source=github&utm_medium=referral&utm_campaign=awesome_readme_zh) · [条件筛选器](https://aiymao.com/zh/offers/?utm_source=github&utm_medium=referral&utm_campaign=awesome_readme_zh) · [免费 API 额度](https://aiymao.com/zh/free-ai-api/?utm_source=github&utm_medium=referral&utm_campaign=awesome_readme_zh)）
 
-一份**只收录经官方定价页/开发者文档实测核验**的免费 AI 资源开源清单，当前涵盖 **1375 项在架免费大模型 API、AI 编程 IDE、Agent 云沙盒、学生教育包与初创扶持计划**，并附带 **[已失效 / 伪免费避坑墓碑榜（285 项）](./docs/expired-graveyard.md)**。
+一份**只收录经官方定价页/开发者文档实测核验**的免费 AI 资源开源清单，当前涵盖 **1376 项在架免费大模型 API、AI 编程 IDE、Agent 云沙盒、学生教育包与初创扶持计划**，并附带 **[已失效 / 伪免费避坑墓碑榜（285 项）](./docs/expired-graveyard.md)**。
 
 区别于市面上把“7 天绑卡自动扣费试用”、早已下线的历史活动甚至非 AI 软件混为一谈的采集站，本仓库所有条目均直接对照服务商官网原文核验：
 
-- **1222 项「官方条款已核验」**：官网定价或文档页明确载明具体免费额度、Token 数量或 RPM/RPD 速率上限。
+- **1223 项「官方条款已核验」**：官网定价或文档页明确载明具体免费额度、Token 数量或 RPM/RPD 速率上限。
 - **153 项「官方套餐已确认」**：已确认存在官方免费档或学生/创业计划，具体额度由控制台动态分配。
 - **565 项明确免绑卡**：确认注册与开通免费层无需绑定信用卡。
 - **零商业推广排名**：按免卡优先、核验等级与名称排序，无任何付费排位。
@@ -69,7 +69,7 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 - [AI 图像、视频与视觉创作工具](#creative) (332)
 - [AI 语音合成（TTS）、转写（ASR）与音频工具](#voice) (107)
 - [学生与高校教师免费 AI 及开发者权益](#student) (88)
-- [初创企业 AI 与云算力扶持计划](#startup) (160)
+- [初创企业 AI 与云算力扶持计划](#startup) (161)
 - [已失效 / 改付费避坑墓碑榜](./docs/expired-graveyard.md) (285)
 
 ---
@@ -1433,6 +1433,7 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 | **[Liner API](https://build.liner.com/blog/liner-startup-grant-program)** | 最高 US$1,000 Liner API 额度，覆盖 Search API、Quick Answer Agent、Search Agent 与 Deep Research Ag… | 见官网 | 条款已核验 (`2026-11-26`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/liner-api-startup-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[Linkup](https://www.linkup.so/pricing)** | 按量付费入口提供 4,000 次免费查询体验；符合条件的初创项目另可申请最高 5,000 美元免费额度。 | 见官网 | 条款已核验 (`2026-11-21`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/linkup-free-api-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[LiveKit](https://livekit.com/startups)** | 总计 $23,000 额度（12 个月有效）：1 年 Scale 套餐免月费（值 $6,000）+ $10,000 额外 LiveKit Cloud 额度 + $7,000 合作… | 需绑卡 | 条款已核验 (`2026-11-26`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/livekit-startup-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
+| **[Logits](https://logits.com/startups)** | 最高 $100,000 推理额度；Scale 和 Partner 按 $1 支出匹配 $1 额度，并提供自定义模型工程支持。 | 需绑卡 | 条款已核验 (`2026-12-12`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/logits-startup-program/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[Luxor Agent Cloud](https://luxor.ai/startups)** | 获批即赠最高 US$10,000 免费额度（适用于沙箱、GitHub Runners 与 AI Code Reviewer），另加购额度按 1:1 匹配最高 US$40,000，… | 见官网 | 条款已核验 (`2026-11-26`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/luxor-agent-cloud-startup-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[Mawio](https://mawio.dev/startups)** | US$10,000 免费 API 额度，外加前 6 个月 $0 Startup Tier（每月 10,000 sandbox-minutes、最多 10 个并发沙箱）。 | 见官网 | 条款已核验 (`2026-11-26`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/mawio-startup-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[MAZ Assist](https://www.mazassist.com/for-startups)** | 任选 1 个 AI Employee（Sales Chat/Voice 或 Hiring Employee）Starter 套餐前 3 个月 $0，加赠 1,000 条国际决策人… | 见官网 | 条款已核验 (`2026-11-26`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/maz-assist-startup-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
