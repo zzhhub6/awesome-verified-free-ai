@@ -19838,6 +19838,30 @@
     "has_setup_steps": false
   },
   {
+    "slug": "digital-love-letter-free-drafting",
+    "name": "Digital Love Letter",
+    "name_zh": "Digital Love Letter",
+    "provider": "Digital Love Letter",
+    "section": "infra",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "research"
+    ],
+    "audiences": [],
+    "benefit_en": "Create and keep a local draft, preview the envelope and try AI writing for free; sending requires a one-time credit pack.",
+    "benefit_zh": "免费创建并保留本地草稿、预览开信封并试用 AI 写作；发送需购买一次性点数包。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-12",
+    "official_url": "https://digitalloveletter.online/pricing",
+    "details_url_en": "https://aiymao.com/free-ai-tools/digital-love-letter-free-drafting/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/digital-love-letter-free-drafting/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "dnd-map-maker",
     "name": "DnD Map Maker",
     "name_zh": "DnD Map Maker",
@@ -28472,6 +28496,30 @@
     "has_setup_steps": false
   },
   {
+    "slug": "qwen-ambassador-api-credits",
+    "name": "Qwen",
+    "name_zh": "Qwen",
+    "provider": "Qwen",
+    "section": "llm_api",
+    "plan_type": "free_credits",
+    "use_cases": [
+      "api"
+    ],
+    "audiences": [],
+    "benefit_en": "Selected ambassadors receive $50-$100 in Qwen API credits per month; developer ambassadors producing at least 4 pieces of content monthly can receive $100.",
+    "benefit_zh": "获选大使可获得每月 $50-$100 的 Qwen API 额度；开发者大使每月至少 4 篇内容产出可获 $100。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-12",
+    "official_url": "https://qwen.ai/ambassador",
+    "details_url_en": "https://aiymao.com/free-ai-tools/qwen-ambassador-api-credits/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/qwen-ambassador-api-credits/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "raccoon-ai-free-plan",
     "name": "Raccoon AI",
     "name_zh": "Raccoon AI",
@@ -35183,6 +35231,30 @@
     "details_url_en": "https://aiymao.com/free-ai-tools/miso-one-free-credits/",
     "details_url_zh": "https://aiymao.com/zh/free-ai-tools/miso-one-free-credits/",
     "models_count": 1,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "mistral-ai-ambassadors-credits",
+    "name": "Mistral AI",
+    "name_zh": "Mistral AI",
+    "provider": "Mistral AI",
+    "section": "llm_api",
+    "plan_type": "free_credits",
+    "use_cases": [
+      "api"
+    ],
+    "audiences": [],
+    "benefit_en": "Selected ambassadors receive free Studio API credits and feature previews.",
+    "benefit_zh": "获选大使可获得 Studio 免费 API 额度，并提前体验新功能。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_tier_checked",
+    "checked_at": "2026-12-12",
+    "official_url": "https://docs.mistral.ai/resources/ambassadors",
+    "details_url_en": "https://aiymao.com/free-ai-tools/mistral-ai-ambassadors-credits/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/mistral-ai-ambassadors-credits/",
+    "models_count": 0,
     "has_setup_steps": false
   },
   {

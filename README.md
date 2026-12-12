@@ -2,12 +2,12 @@
 
 > **English** | **[简体中文 (README_zh.md)](./README_zh.md)** · Live searchable directory & filter engine: **[aiymao.com](https://aiymao.com/?utm_source=github&utm_medium=referral&utm_campaign=awesome_readme_en)** · Agent-readable index: **[llms.txt](https://aiymao.com/llms.txt)**
 
-A strictly verified, continuously audited catalog of **1376 active free AI plans, LLM API tiers, coding assistants, student developer packs, and startup credit programs**—plus a **[Graveyard of 285 retired/false-free offers](./docs/expired-graveyard.md)** so developers stop wasting time on dead trials.
+A strictly verified, continuously audited catalog of **1379 active free AI plans, LLM API tiers, coding assistants, student developer packs, and startup credit programs**—plus a **[Graveyard of 285 retired/false-free offers](./docs/expired-graveyard.md)** so developers stop wasting time on dead trials.
 
 Unlike scraped directories that mix 7-day credit-card trials, expired 2023 promos, and non-AI tools, every single entry in this repository is checked directly against its provider's official pricing, documentation, or program page:
 
-- **1223 Official Terms Checked**: Exact free quota, rate limits, or credit amount verified on the official pricing/docs page.
-- **153 Official Tier Confirmed**: Official free or student/startup tier verified, where exact token/point caps are dynamic or assigned inside the developer console.
+- **1225 Official Terms Checked**: Exact free quota, rate limits, or credit amount verified on the official pricing/docs page.
+- **154 Official Tier Confirmed**: Official free or student/startup tier verified, where exact token/point caps are dynamic or assigned inside the developer console.
 - **565 No-Credit-Card Offers**: Explicitly verified to require **no payment card** at signup.
 - **Zero Affiliate / Paid Placement**: Ordered strictly by card requirement, verification tier, and name.
 
@@ -63,9 +63,9 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 
 ## Contents
 
-- [LLM & Multimodal Inference APIs](#llm-api) (212)
+- [LLM & Multimodal Inference APIs](#llm-api) (214)
 - [AI Coding IDEs, CLI Agents & Cloud Sandboxes](#coding) (219)
-- [AI Search, Web Scraping, Vector DBs & Evals](#infra) (257)
+- [AI Search, Web Scraping, Vector DBs & Evals](#infra) (258)
 - [AI Image, Video & Creative Tools](#creative) (332)
 - [Voice, Speech (STT/TTS) & Audio AI](#voice) (107)
 - [Student & Academic Free AI / Developer Packs](#student) (88)
@@ -251,6 +251,7 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 | **[Podway](https://podway.io/pricing)** | Podway offers $15 in free credits on its official pricing page. | Yes | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/free-ai-tools/podway-free-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Postman](https://www.postman.com/pricing/)** | A $0 plan for individual API work with 100 AI credits. | Check console | Terms checked (`2026-12-02`) | [Details](https://aiymao.com/free-ai-tools/postman-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[PPIO Cloud GPU](https://ppio.com/)** | PPIO Cloud GPU Spot instances start at 50% off with RTX 4090 from CNY 1.16/hr, H20 at CNY 3.4/hr, and H1… | Yes | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/free-ai-tools/ppio-cloud-gpu-deal-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
+| **[Qwen](https://qwen.ai/ambassador)** | Selected ambassadors receive $50-$100 in Qwen API credits per month; developer ambassadors producing at… | Check console | Terms checked (`2026-12-12`) | [Details](https://aiymao.com/free-ai-tools/qwen-ambassador-api-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Reducto](https://reducto.ai/)** | 15,000 free credits ($0) for first-time users from a unique domain via studio.reducto.ai for Document AI… | Check console | Terms checked (`2026-11-26`) | [Details](https://aiymao.com/free-ai-tools/reducto-student-offer/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Respan](https://respan.ai/pricing)** | 1,000+ models at a 0% fee, up to 50% off with credits. | Check console | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/free-ai-tools/respan-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Runcrate](https://www.runcrate.ai/inference/free)** | Weekly Monday-reset free inference across DeepSeek V4.1 Flash, GLM 5.3 Flash, GLM 5.3, gpt-oss 120B, and… | Check console | Terms checked (`2026-11-26`) | [Details](https://aiymao.com/free-ai-tools/runcrate-open-source-grant/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
@@ -285,6 +286,7 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 | **[KRAFTON Raon-1 mini Free Preview](https://raon-mini.krafton.ai/en)** | Limited-time free Raon-1 preview API & no-signup web demo | Check console | Tier confirmed (`2026-11-30`) | [Details](https://aiymao.com/free-ai-tools/krafton-raon-1-mini-free-preview/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Lyzr Agent Studio](https://www.lyzr.ai/pricing/)** | Building and testing agents in Architect and Agent Studio is free forever with no time limit. | Check console | Tier confirmed (`2026-12-02`) | [Details](https://aiymao.com/free-ai-tools/lyzr-free-agent-builder/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[MakuluLinux Electra](https://makululinux.us/)** | Free accounts can access the Electra API; the page lists 2 models, and free-tier users may only use mode… | Check console | Tier confirmed (`2026-12-06`) | [Details](https://aiymao.com/free-ai-tools/electra-makululinux-free-api/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
+| **[Mistral AI](https://docs.mistral.ai/resources/ambassadors)** | Selected ambassadors receive free Studio API credits and feature previews. | Check console | Tier confirmed (`2026-12-12`) | [Details](https://aiymao.com/free-ai-tools/mistral-ai-ambassadors-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Munito AI](https://munito.ai/pricing)** | Free is $0 and runs on spare capacity. | Check console | Tier confirmed (`2026-12-03`) | [Details](https://aiymao.com/free-ai-tools/munito-ai-free-tier/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Nous Portal](https://portal.nousresearch.com/)** | Free open-model inference access and Tool Gateway integration for Hermes Agent. | Check console | Tier confirmed (`2026-11-16`) | [Details](https://aiymao.com/free-ai-tools/nous-portal-free/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Octoparse AI](https://www.octoparse.ai/)** | A free lightweight RPA tool with core features free forever and AI-built workflows. | Check console | Tier confirmed (`2026-12-03`) | [Details](https://aiymao.com/free-ai-tools/octoparse-ai-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
@@ -658,6 +660,7 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 | **[Cykel](https://cykel.ai/pricing)** | Cykel offers a free trial on its official pricing page, plus 20% off on eligible billing. | Check console | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/free-ai-tools/cykel-free-trial/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Dabble](https://www.dabblewriter.com/pricing)** | Dabble offers a 14-day card-free trial, 20% off Lifetime for Black Friday, and an extra 30% off for stud… | Check console | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/free-ai-tools/dabble-black-friday-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Decopy](https://decopy.ai/pricing)** | The Free plan covers 10 monthly quotas for AI image detection and basic tools. | Check console | Terms checked (`2026-12-11`) | [Details](https://aiymao.com/free-ai-tools/decopy-free-ai-image-detector/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
+| **[Digital Love Letter](https://digitalloveletter.online/pricing)** | Create and keep a local draft, preview the envelope and try AI writing for free; sending requires a one-… | Check console | Terms checked (`2026-12-12`) | [Details](https://aiymao.com/free-ai-tools/digital-love-letter-free-drafting/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[DuoTyping](https://duotyping.com/)** | 50% off your first Pro payment with code BFCM2026 (regularly $9.90/mo or $89.90/yr), plus a $0 BYOK free… | Check console | Terms checked (`2026-11-28`) | [Details](https://aiymao.com/free-ai-tools/duotyping-black-friday-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[EditGPT](https://editgpt.app/pricing)** | EditGPT's Black Friday sale cuts annual plans by up to 60% (Pro $6/mo vs $8/mo, Elite $12/mo vs $15/mo). | Yes | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/free-ai-tools/editgpt-black-friday-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[EkLine](https://ekline.io/pricing)** | A free report plus $20 in credits. | Check console | Terms checked (`2026-12-03`) | [Details](https://aiymao.com/free-ai-tools/ekline-free-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
