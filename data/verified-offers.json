@@ -16341,6 +16341,30 @@
     "has_setup_steps": false
   },
   {
+    "slug": "apollo-for-startups-discount",
+    "name": "Apollo",
+    "name_zh": "Apollo",
+    "provider": "Apollo",
+    "section": "infra",
+    "plan_type": "paid_discount",
+    "use_cases": [
+      "research"
+    ],
+    "audiences": [],
+    "benefit_en": "50% off the Basic or Professional plan for one year, up to five seats.",
+    "benefit_zh": "50% off the Basic or Professional plan for one year, up to five seats.",
+    "card_required": "unknown",
+    "payment_required": "yes",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-14",
+    "official_url": "https://www.apollo.io/startups",
+    "details_url_en": "https://aiymao.com/free-ai-tools/apollo-for-startups-discount/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/apollo-for-startups-discount/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "apollo-ai-assistant-free-plan",
     "name": "Apollo AI Assistant",
     "name_zh": "Apollo AI Assistant",
@@ -20228,34 +20252,6 @@
     "has_setup_steps": false
   },
   {
-    "slug": "duotyping-black-friday-2026",
-    "name": "DuoTyping",
-    "name_zh": "DuoTyping",
-    "provider": "DuoTyping",
-    "section": "infra",
-    "plan_type": "paid_discount",
-    "use_cases": [
-      "research",
-      "chat"
-    ],
-    "audiences": [
-      "general",
-      "creators"
-    ],
-    "benefit_en": "50% off your first Pro payment with code BFCM2026 (regularly $9.90/mo or $89.90/yr), plus a $0 BYOK free tier on Mac, Windows, Chrome, and Edge.",
-    "benefit_zh": "结账输入优惠码 BFCM2026 享 Pro 首次付款减 50%（常规价 $9.90/月或 $89.90/年）；另提供免费账号档（自备 OpenAI/Anthropic 密钥无限使用）。",
-    "card_required": "unknown",
-    "payment_required": "yes",
-    "reset_bucket": "monthly",
-    "verification": "official_checked",
-    "checked_at": "2026-11-28",
-    "official_url": "https://duotyping.com/",
-    "details_url_en": "https://aiymao.com/free-ai-tools/duotyping-black-friday-2026/",
-    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/duotyping-black-friday-2026/",
-    "models_count": 0,
-    "has_setup_steps": false
-  },
-  {
     "slug": "durable-free-plan",
     "name": "Durable",
     "name_zh": "Durable",
@@ -21481,34 +21477,6 @@
     "official_url": "https://genei.io/pricing",
     "details_url_en": "https://aiymao.com/free-ai-tools/genei-deal-2026/",
     "details_url_zh": "https://aiymao.com/zh/free-ai-tools/genei-deal-2026/",
-    "models_count": 0,
-    "has_setup_steps": false
-  },
-  {
-    "slug": "getgenie-ai-black-friday-2026",
-    "name": "GetGenie AI",
-    "name_zh": "GetGenie AI",
-    "provider": "GetGenie AI",
-    "section": "infra",
-    "plan_type": "paid_discount",
-    "use_cases": [
-      "research",
-      "chat"
-    ],
-    "audiences": [
-      "creators",
-      "teams"
-    ],
-    "benefit_en": "Up to 50% off GetGenie AI paid plans automatically applied at checkout without a coupon code (per-tier dollar amounts shown at checkout).",
-    "benefit_zh": "官方活动页核实 GetGenie 最高享 50% OFF，无需输入优惠码（博客页未单列各档具体美元金额）。",
-    "card_required": "unknown",
-    "payment_required": "yes",
-    "reset_bucket": "one_time",
-    "verification": "official_checked",
-    "checked_at": "2026-11-26",
-    "official_url": "https://getgenie.ai/best-black-friday-deals/",
-    "details_url_en": "https://aiymao.com/free-ai-tools/getgenie-ai-black-friday-2026/",
-    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/getgenie-ai-black-friday-2026/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -23050,6 +23018,31 @@
     "official_url": "https://instacharts.io/pricing",
     "details_url_en": "https://aiymao.com/free-ai-tools/instacharts-free-plan/",
     "details_url_zh": "https://aiymao.com/zh/free-ai-tools/instacharts-free-plan/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "intercom-fin-ai-agent-credits",
+    "name": "Intercom",
+    "name_zh": "Intercom",
+    "provider": "Intercom",
+    "section": "startup",
+    "plan_type": "startup_credits",
+    "use_cases": [
+      "chat",
+      "voice"
+    ],
+    "audiences": [],
+    "benefit_en": "100% off Intercom in year one, with 300 Fin AI Agent outcomes and 100 Fin Voice outcomes per month included; 50% off in year two and 25% off in year three.",
+    "benefit_zh": "首年 Intercom 100% 折扣，并在每月额度内包含 300 次 Fin AI Agent outcomes 与 100 次 Fin Voice outcomes；第二年 50% 折扣，第三年 25% 折扣。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-14",
+    "official_url": "https://www.intercom.com/startups-program",
+    "details_url_en": "https://aiymao.com/free-ai-tools/intercom-fin-ai-agent-credits/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/intercom-fin-ai-agent-credits/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -34166,6 +34159,30 @@
     "has_setup_steps": false
   },
   {
+    "slug": "yotta-rudra-gpu-cloud-credits",
+    "name": "Yotta Rudra",
+    "name_zh": "Yotta Rudra",
+    "provider": "Yotta",
+    "section": "startup",
+    "plan_type": "startup_credits",
+    "use_cases": [
+      "cloud"
+    ],
+    "audiences": [],
+    "benefit_en": "Up to USD 50,000 in free GPU cloud credits, with NVIDIA infrastructure and expert support.",
+    "benefit_zh": "最高 USD 50,000 的免费 GPU 云积分，配套 NVIDIA 基础设施与专家支持。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-14",
+    "official_url": "https://yotta.com/",
+    "details_url_en": "https://aiymao.com/free-ai-tools/yotta-rudra-gpu-cloud-credits/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/yotta-rudra-gpu-cloud-credits/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "yovid-free-ai-video",
     "name": "Yovid",
     "name_zh": "Yovid",
@@ -35009,6 +35026,30 @@
     "official_url": "https://circleback.ai/",
     "details_url_en": "https://aiymao.com/free-ai-tools/circleback-free-plan/",
     "details_url_zh": "https://aiymao.com/zh/free-ai-tools/circleback-free-plan/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "civo-startup-program-credits",
+    "name": "Civo",
+    "name_zh": "Civo",
+    "provider": "Civo",
+    "section": "startup",
+    "plan_type": "startup_credits",
+    "use_cases": [
+      "cloud"
+    ],
+    "audiences": [],
+    "benefit_en": "Apply by startup stage for up to $1,000, $10,000 or $50,000 in Civo cloud credits, plus technical support.",
+    "benefit_zh": "按创业阶段申请最高 $1,000、$10,000 或 $50,000 的 Civo 云 credits，并获得技术支持。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_tier_checked",
+    "checked_at": "2026-12-14",
+    "official_url": "https://www.civo.com/startup-program",
+    "details_url_en": "https://aiymao.com/free-ai-tools/civo-startup-program-credits/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/civo-startup-program-credits/",
     "models_count": 0,
     "has_setup_steps": false
   },
