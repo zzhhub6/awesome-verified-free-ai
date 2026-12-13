@@ -7991,6 +7991,30 @@
     "has_setup_steps": false
   },
   {
+    "slug": "pitchly-australia-free-plan",
+    "name": "Pitchly",
+    "name_zh": "Pitchly",
+    "provider": "Pitchly",
+    "section": "infra",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "research"
+    ],
+    "audiences": [],
+    "benefit_en": "Job discovery and job intelligence at no cost, with 1 resume tailoring per month.",
+    "benefit_zh": "免费使用职位发现与职位情报，并每月获得 1 次简历定制。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-13",
+    "official_url": "https://pitchly.au/pricing",
+    "details_url_en": "https://aiymao.com/free-ai-tools/pitchly-australia-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/pitchly-australia-free-plan/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "pixai-free-ai-image",
     "name": "PixAI",
     "name_zh": "PixAI",
@@ -13869,6 +13893,30 @@
     "has_setup_steps": false
   },
   {
+    "slug": "loopcv-free-plan",
+    "name": "LoopCV",
+    "name_zh": "LoopCV",
+    "provider": "LoopCV",
+    "section": "infra",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "research"
+    ],
+    "audiences": [],
+    "benefit_en": "AI auto-apply across 20+ job boards on the free plan; the exact number of applications is not published.",
+    "benefit_zh": "免费使用 AI 自动投递，覆盖 20+ 招聘网站；自动投递次数有限，官方未公布确切额度。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_tier_checked",
+    "checked_at": "2026-12-13",
+    "official_url": "https://www.loopcv.pro/pricing/",
+    "details_url_en": "https://aiymao.com/free-ai-tools/loopcv-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/loopcv-free-plan/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "mailmaestro-free-plan",
     "name": "MailMaestro",
     "name_zh": "MailMaestro",
@@ -18511,6 +18559,30 @@
     "details_url_en": "https://aiymao.com/free-ai-tools/clay-free-trial/",
     "details_url_zh": "https://aiymao.com/zh/free-ai-tools/clay-free-trial/",
     "models_count": 2,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "clickhouse-startup-credits-5000",
+    "name": "ClickHouse",
+    "name_zh": "ClickHouse",
+    "provider": "ClickHouse",
+    "section": "startup",
+    "plan_type": "startup_credits",
+    "use_cases": [
+      "cloud"
+    ],
+    "audiences": [],
+    "benefit_en": "Receive $5,000 in ClickHouse Cloud credits valid for 12 months, with Basic Support included.",
+    "benefit_zh": "获得 $5,000 ClickHouse Cloud 积分，有效期 12 个月，含 Basic Support。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-13",
+    "official_url": "https://clickhouse.com/startup-offer",
+    "details_url_en": "https://aiymao.com/free-ai-tools/clickhouse-startup-credits-5000/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/clickhouse-startup-credits-5000/",
+    "models_count": 0,
     "has_setup_steps": false
   },
   {
@@ -27142,6 +27214,30 @@
     "has_setup_steps": false
   },
   {
+    "slug": "ona-open-source-ai-credits",
+    "name": "Ona",
+    "name_zh": "Ona",
+    "provider": "Ona",
+    "section": "coding",
+    "plan_type": "free_credits",
+    "use_cases": [
+      "coding"
+    ],
+    "audiences": [],
+    "benefit_en": "Up to $200 per month in free AI credits for open-source maintainers and contributors.",
+    "benefit_zh": "为开源维护者和贡献者提供每月最高 200 美元的免费 AI credits。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-13",
+    "official_url": "https://ona.com/stories/ona-for-open-source",
+    "details_url_en": "https://aiymao.com/free-ai-tools/ona-open-source-ai-credits/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/ona-open-source-ai-credits/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "openart-flux-3-1-annual-27-off",
     "name": "OpenArt",
     "name_zh": "OpenArt",
@@ -34816,6 +34912,30 @@
     "has_setup_steps": false
   },
   {
+    "slug": "capy-open-source-free-access",
+    "name": "Capy",
+    "name_zh": "Capy",
+    "provider": "Capy",
+    "section": "coding",
+    "plan_type": "free_credits",
+    "use_cases": [
+      "coding"
+    ],
+    "audiences": [],
+    "benefit_en": "Approved public open source projects receive daily Capy credits for agents, Review and supported models and integrations.",
+    "benefit_zh": "通过审核的公开开源项目可按天获得 Capy 积分，用于 agents、Review 与平台支持的模型和集成。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_tier_checked",
+    "checked_at": "2026-12-13",
+    "official_url": "https://capy.ai/open-source",
+    "details_url_en": "https://aiymao.com/free-ai-tools/capy-open-source-free-access/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/capy-open-source-free-access/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "chatbot-app-free-plan",
     "name": "Chatbot App",
     "name_zh": "Chatbot App",
@@ -35806,6 +35926,31 @@
     "official_url": "https://www.octoparse.ai/",
     "details_url_en": "https://aiymao.com/free-ai-tools/octoparse-ai-free-plan/",
     "details_url_zh": "https://aiymao.com/zh/free-ai-tools/octoparse-ai-free-plan/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "openai-codex-for-open-source",
+    "name": "OpenAI Codex for Open Source",
+    "name_zh": "OpenAI Codex for Open Source",
+    "provider": "OpenAI",
+    "section": "coding",
+    "plan_type": "free_credits",
+    "use_cases": [
+      "coding",
+      "api"
+    ],
+    "audiences": [],
+    "benefit_en": "Eligible open-source maintainers can apply for API credits, six months of ChatGPT Pro with Codex, and conditional Codex Security access.",
+    "benefit_zh": "符合条件的开源维护者可申请 API 额度、6 个月 ChatGPT Pro（含 Codex），以及视条件开放的 Codex Security 访问权限。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_tier_checked",
+    "checked_at": "2026-12-13",
+    "official_url": "https://developers.openai.com/community/codex-for-oss",
+    "details_url_en": "https://aiymao.com/free-ai-tools/openai-codex-for-open-source/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/openai-codex-for-open-source/",
     "models_count": 0,
     "has_setup_steps": false
   },
