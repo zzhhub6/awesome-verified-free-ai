@@ -5800,6 +5800,31 @@
     "has_setup_steps": false
   },
   {
+    "slug": "lightcanvas-free-image-api",
+    "name": "LightCanvas AI",
+    "name_zh": "LightCanvas AI",
+    "provider": "LightCanvas AI",
+    "section": "creative",
+    "plan_type": "free_api_limits",
+    "use_cases": [
+      "image",
+      "api"
+    ],
+    "audiences": [],
+    "benefit_en": "10 free standard API images per UTC day for verified email or Google accounts, with API access.",
+    "benefit_zh": "10 free standard API images per UTC day for verified email or Google accounts, with API access.",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-13",
+    "official_url": "https://lightcanvasai.com/en/image-generation-api/",
+    "details_url_en": "https://aiymao.com/free-ai-tools/lightcanvas-free-image-api/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/lightcanvas-free-image-api/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "lightning-ai-free-plan",
     "name": "Lightning AI Free Plan",
     "name_zh": "Lightning AI Free Plan",
@@ -23146,6 +23171,30 @@
     "has_setup_steps": false
   },
   {
+    "slug": "jetbrains-startup-program",
+    "name": "JetBrains",
+    "name_zh": "JetBrains",
+    "provider": "JetBrains",
+    "section": "coding",
+    "plan_type": "paid_discount",
+    "use_cases": [
+      "coding"
+    ],
+    "audiences": [],
+    "benefit_en": "Eligible companies can get 50% off all JetBrains Tools; the page does not state a subscription cap or renewal price.",
+    "benefit_zh": "符合条件的公司可以 50% 折扣获取全部 JetBrains Tools；具体可购数量和续费价格未说明。",
+    "card_required": "unknown",
+    "payment_required": "yes",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-13",
+    "official_url": "https://www.jetbrains.com/shop/eform/startup/",
+    "details_url_en": "https://aiymao.com/free-ai-tools/jetbrains-startup-program/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/jetbrains-startup-program/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "jolene-free-monthly-credits",
     "name": "Jolene.pro",
     "name_zh": "Jolene.pro",
@@ -24233,6 +24282,31 @@
     "official_url": "https://kveeky.com/blog/best-black-friday-ai-voiceover-deals",
     "details_url_en": "https://aiymao.com/free-ai-tools/kveeky-black-friday-2026/",
     "details_url_zh": "https://aiymao.com/zh/free-ai-tools/kveeky-black-friday-2026/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "lambda-nvidia-inception-credits",
+    "name": "Lambda Cloud",
+    "name_zh": "Lambda Cloud",
+    "provider": "Lambda",
+    "section": "startup",
+    "plan_type": "startup_credits",
+    "use_cases": [
+      "cloud",
+      "research"
+    ],
+    "audiences": [],
+    "benefit_en": "$1,000 in Lambda Cloud credits for Lambda-designated eligible on-demand GPU instances, valid for 12 months.",
+    "benefit_zh": "$1,000 Lambda Cloud 云积分，可用于 Lambda 指定的符合条件的按需 GPU 实例，有效期 12 个月。",
+    "card_required": "yes",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-13",
+    "official_url": "https://lambda.com/nvidia-inception",
+    "details_url_en": "https://aiymao.com/free-ai-tools/lambda-nvidia-inception-credits/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/lambda-nvidia-inception-credits/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -36428,6 +36502,31 @@
     "official_url": "https://vidtechy.com/pricing",
     "details_url_en": "https://aiymao.com/free-ai-tools/vidtechy-free-plan/",
     "details_url_zh": "https://aiymao.com/zh/free-ai-tools/vidtechy-free-plan/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "volcengine-ark-free-inference-quota",
+    "name": "Volcengine Ark",
+    "name_zh": "火山方舟（火山引擎）",
+    "provider": "Volcengine",
+    "section": "llm_api",
+    "plan_type": "free_credits",
+    "use_cases": [
+      "api",
+      "chat"
+    ],
+    "audiences": [],
+    "benefit_en": "New users get a free inference quota that offsets pay-as-you-go online inference billed by token, counted per model and shared under the main account.",
+    "benefit_zh": "新用户注册后可获得免费推理额度，用于抵扣按 token 后付费的在线推理费用，按模型分别计算并在主账号下共享。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_tier_checked",
+    "checked_at": "2026-12-13",
+    "official_url": "https://docs.volcengine.com/docs/ark/free-inference-quota?lang=zh",
+    "details_url_en": "https://aiymao.com/free-ai-tools/volcengine-ark-free-inference-quota/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/volcengine-ark-free-inference-quota/",
     "models_count": 0,
     "has_setup_steps": false
   },

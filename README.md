@@ -2,13 +2,13 @@
 
 > **English** | **[简体中文 (README_zh.md)](./README_zh.md)** · Live searchable directory & filter engine: **[aiymao.com](https://aiymao.com/?utm_source=github&utm_medium=referral&utm_campaign=awesome_readme_en)** · Agent-readable index: **[llms.txt](https://aiymao.com/llms.txt)**
 
-A strictly verified, continuously audited catalog of **1392 active free AI plans, LLM API tiers, coding assistants, student developer packs, and startup credit programs**—plus a **[Graveyard of 285 retired/false-free offers](./docs/expired-graveyard.md)** so developers stop wasting time on dead trials.
+A strictly verified, continuously audited catalog of **1396 active free AI plans, LLM API tiers, coding assistants, student developer packs, and startup credit programs**—plus a **[Graveyard of 285 retired/false-free offers](./docs/expired-graveyard.md)** so developers stop wasting time on dead trials.
 
 Unlike scraped directories that mix 7-day credit-card trials, expired 2023 promos, and non-AI tools, every single entry in this repository is checked directly against its provider's official pricing, documentation, or program page:
 
-- **1237 Official Terms Checked**: Exact free quota, rate limits, or credit amount verified on the official pricing/docs page.
-- **155 Official Tier Confirmed**: Official free or student/startup tier verified, where exact token/point caps are dynamic or assigned inside the developer console.
-- **569 No-Credit-Card Offers**: Explicitly verified to require **no payment card** at signup.
+- **1240 Official Terms Checked**: Exact free quota, rate limits, or credit amount verified on the official pricing/docs page.
+- **156 Official Tier Confirmed**: Official free or student/startup tier verified, where exact token/point caps are dynamic or assigned inside the developer console.
+- **570 No-Credit-Card Offers**: Explicitly verified to require **no payment card** at signup.
 - **Zero Affiliate / Paid Placement**: Ordered strictly by card requirement, verification tier, and name.
 
 ---
@@ -63,13 +63,13 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 
 ## Contents
 
-- [LLM & Multimodal Inference APIs](#llm-api) (214)
-- [AI Coding IDEs, CLI Agents & Cloud Sandboxes](#coding) (219)
+- [LLM & Multimodal Inference APIs](#llm-api) (215)
+- [AI Coding IDEs, CLI Agents & Cloud Sandboxes](#coding) (220)
 - [AI Search, Web Scraping, Vector DBs & Evals](#infra) (261)
-- [AI Image, Video & Creative Tools](#creative) (334)
+- [AI Image, Video & Creative Tools](#creative) (335)
 - [Voice, Speech (STT/TTS) & Audio AI](#voice) (107)
 - [Student & Academic Free AI / Developer Packs](#student) (88)
-- [Startup AI & Cloud Credit Programs](#startup) (169)
+- [Startup AI & Cloud Credit Programs](#startup) (170)
 - [Expired & Discontinued Graveyard](./docs/expired-graveyard.md) (285)
 - [Contributing & Verification Rules](./CONTRIBUTING.md)
 
@@ -293,6 +293,7 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 | **[OpenRouter](https://openrouter.ai/stealth/tinsel-alpha)** | Use the stealth/tinsel-alpha model at $0; the Stealth provider price is listed as Free. | Check console | Tier confirmed (`2026-12-05`) | [Details](https://aiymao.com/free-ai-tools/openrouter-tinsel-alpha-free-model/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[PLaMo API](https://plamo.preferredai.jp/api)** | Free use of PLaMo 3.1 Prime after registration, with unpublished usage limits. | Check console | Tier confirmed (`2026-12-06`) | [Details](https://aiymao.com/free-ai-tools/plamo-api-free-tier/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Thunderbit](https://thunderbit.com/)** | A free tier where the AI agent builds the scraper and exports to a sheet. | Check console | Tier confirmed (`2026-12-03`) | [Details](https://aiymao.com/free-ai-tools/thunderbit-free-tier/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
+| **[Volcengine Ark](https://docs.volcengine.com/docs/ark/free-inference-quota?lang=zh)** | New users get a free inference quota that offsets pay-as-you-go online inference billed by token, counte… | Check console | Tier confirmed (`2026-12-13`) | [Details](https://aiymao.com/free-ai-tools/volcengine-ark-free-inference-quota/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 ## <a id="coding"></a>AI Coding IDEs, CLI Agents & Cloud Sandboxes
 
 | Product | Verified Free Tier / Allowance | Card Required | Status & Checked | Specs & Setup |
@@ -437,6 +438,7 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 | **[Gumloop](https://www.gumloop.com/pricing)** | 14-day free trial to build and test visual AI automation pipelines. | Check console | Terms checked (`2026-11-16`) | [Details](https://aiymao.com/free-ai-tools/gumloop-starter-free/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[HTML Pub](https://htmlpub.com/pricing)** | Free is $0 forever with 5,000 AI credits and five pages. | Check console | Terms checked (`2026-12-03`) | [Details](https://aiymao.com/free-ai-tools/htmlpub-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[InstaBox](https://instabox.sh/docs/account/limits.md)** | Free plan includes 1 Linux machine (up to 4 vCPU / 8 GiB RAM, 20 GiB fixed disk), 5 snapshots, and 100 G… | Check console | Terms checked (`2026-11-21`) | [Details](https://aiymao.com/free-ai-tools/instabox-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
+| **[JetBrains](https://www.jetbrains.com/shop/eform/startup/)** | Eligible companies can get 50% off all JetBrains Tools; the page does not state a subscription cap or re… | Check console | Terms checked (`2026-12-13`) | [Details](https://aiymao.com/free-ai-tools/jetbrains-startup-program/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[KanbanMCP](https://kanbanmcp.com/pricing)** | Up to 59% off launch prices on every plan while spots last or until January 1, 2027. | Check console | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/free-ai-tools/kanbanmcp-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Kilo](https://kilo.ai/oss)** | Premier (25 Enterprise seats + up to $200/mo credits), Growth (15 seats + $20–$100/mo credits), or Seed… | Check console | Terms checked (`2026-11-26`) | [Details](https://aiymao.com/free-ai-tools/kilo-open-source-grant/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Kilo AI Gateway](https://kilo.ai/docs/getting-started/using-kilo-for-free)** | $0 personal Free plan with Auto Free (kilo-auto/free) and partner `(free)` models on Kilo Gateway. | Check console | Terms checked (`2026-11-21`) | [Details](https://aiymao.com/free-ai-tools/kilo-ai-gateway-free-models/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
@@ -830,6 +832,7 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 | **[KreatorFlow](https://kreatorflow.ai/free-ai-image-generator)** | Signup gives 10 credits, and linking Discord adds 100. No card is required. At the listed Seedream 4.5 r… | No | Terms checked (`2026-12-02`) | [Details](https://aiymao.com/free-ai-tools/kreatorflow-free-ai-image/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Leonardo.Ai](https://leonardo.ai/pricing)** | Leonardo.Ai Free ($0/month) provides 150 Fast Tokens per day with Auto Only model access, Basic quality… | No | Terms checked (`2026-11-22`) | [Details](https://aiymao.com/free-ai-tools/leonardo-ai-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Let's Enhance](https://letsenhance.io/pricing)** | Get 10 AI image processing credits at signup with no card or payment required. Images processed with fre… | No | Terms checked (`2026-12-02`) | [Details](https://aiymao.com/free-ai-tools/lets-enhance-free-image-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
+| **[LightCanvas AI](https://lightcanvasai.com/en/image-generation-api/)** | 10 free standard API images per UTC day for verified email or Google accounts, with API access. | No | Terms checked (`2026-12-13`) | [Details](https://aiymao.com/free-ai-tools/lightcanvas-free-image-api/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[LoveImage](https://loveimage.ai/pricing)** | Free starter credits with no card and watermark-free images. | No | Terms checked (`2026-12-03`) | [Details](https://aiymao.com/free-ai-tools/loveimage-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[LTX Studio](https://ltx.studio/pricing)** | The Free tier is $0 forever with 800 one-time credits, usable for LTX-2.5 and LTX-2.3 text-to-video, ima… | No | Terms checked (`2026-12-11`) | [Details](https://aiymao.com/free-ai-tools/ltx-studio-free-ai-video/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Lumen5](https://lumen5.com/pricing/)** | The Free plan is $0 forever with 5 videos per month and a 2-minute limit per video. | No | Terms checked (`2026-12-11`) | [Details](https://aiymao.com/free-ai-tools/lumen5-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
@@ -1442,6 +1445,7 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 | **[Kindclerk](https://kindclerk.com/)** | 30% off first 3 months auto-applied at checkout: Starter $14/mo (reg $20), Business $34.30/mo (reg $49),… | Check console | Terms checked (`2026-11-26`) | [Details](https://aiymao.com/free-ai-tools/kindclerk-black-friday-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Kiro for Startups](https://kiro.dev/startups/)** | Up to 1 year of free Kiro Pro+ credits issued to your AWS account in three tiers: Starter (up to 2 seats… | Check console | Terms checked (`2026-11-26`) | [Details](https://aiymao.com/free-ai-tools/kiro-startup-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Koyeb](https://www.koyeb.com/docs/faqs/pricing)** | Koyeb includes 1 permanently free web service (512 MB RAM, 0.1 vCPU, 2 GB SSD), 1 free PostgreSQL databa… | Yes | Terms checked (`2026-11-22`) | [Details](https://aiymao.com/free-ai-tools/koyeb-free-tier/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
+| **[Lambda Cloud](https://lambda.com/nvidia-inception)** | $1,000 in Lambda Cloud credits for Lambda-designated eligible on-demand GPU instances, valid for 12 mont… | Yes | Terms checked (`2026-12-13`) | [Details](https://aiymao.com/free-ai-tools/lambda-nvidia-inception-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Liner API](https://build.liner.com/blog/liner-startup-grant-program)** | Up to US$1,000 in non-dilutive Liner API credits covering Search API, Quick Answer Agent, Search Agent,… | Check console | Terms checked (`2026-11-26`) | [Details](https://aiymao.com/free-ai-tools/liner-api-startup-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Linkup](https://www.linkup.so/pricing)** | Start with 4,000 free queries on pay-as-you-go signup; eligible startups can separately apply for $5,000… | Check console | Terms checked (`2026-11-21`) | [Details](https://aiymao.com/free-ai-tools/linkup-free-api-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[LiveKit](https://livekit.com/startups)** | $23,000 over 12 months: 1 year of Scale plan waived ($6,000 value) + $10,000 additional LiveKit Cloud cr… | Yes | Terms checked (`2026-11-26`) | [Details](https://aiymao.com/free-ai-tools/livekit-startup-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
