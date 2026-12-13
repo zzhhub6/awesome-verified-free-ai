@@ -22442,6 +22442,31 @@
     "has_setup_steps": false
   },
   {
+    "slug": "homesage-ai-free-sandbox",
+    "name": "Homesage",
+    "name_zh": "Homesage",
+    "provider": "Homesage",
+    "section": "infra",
+    "plan_type": "paid_discount",
+    "use_cases": [
+      "research",
+      "chat"
+    ],
+    "audiences": [],
+    "benefit_en": "A stated 25% discount for life on the paid AI real estate assistant; eligible plans are not specified.",
+    "benefit_zh": "AI 房产助手相关付费方案的标示折扣为终身 25%；具体适用套餐未说明。",
+    "card_required": "unknown",
+    "payment_required": "yes",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-14",
+    "official_url": "https://homesage.ai/",
+    "details_url_en": "https://aiymao.com/free-ai-tools/homesage-ai-free-sandbox/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/homesage-ai-free-sandbox/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "honeycomb-free-plan",
     "name": "Honeycomb",
     "name_zh": "Honeycomb",
@@ -31509,6 +31534,31 @@
     "official_url": "https://tagshop.ai/pricing",
     "details_url_en": "https://aiymao.com/free-ai-tools/tagshop-ai-black-friday-2026/",
     "details_url_zh": "https://aiymao.com/zh/free-ai-tools/tagshop-ai-black-friday-2026/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "tamarind-bio-free-credits",
+    "name": "Tamarind Bio",
+    "name_zh": "Tamarind Bio",
+    "provider": "Tamarind Bio",
+    "section": "infra",
+    "plan_type": "free_credits",
+    "use_cases": [
+      "research",
+      "cloud"
+    ],
+    "audiences": [],
+    "benefit_en": "10 jobs and $10 of Tamarind agent compute per month, with all models, unlimited job data storage and email support.",
+    "benefit_zh": "每月 10 个任务和 $10 的 Tamarind agent 计算额度，可使用全部模型、无限任务数据存储与邮件支持。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-14",
+    "official_url": "https://www.tamarind.bio/pricing",
+    "details_url_en": "https://aiymao.com/free-ai-tools/tamarind-bio-free-credits/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/tamarind-bio-free-credits/",
     "models_count": 0,
     "has_setup_steps": false
   },

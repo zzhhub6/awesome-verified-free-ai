@@ -2,11 +2,11 @@
 
 > **English** | **[简体中文 (README_zh.md)](./README_zh.md)** · Live searchable directory & filter engine: **[aiymao.com](https://aiymao.com/?utm_source=github&utm_medium=referral&utm_campaign=awesome_readme_en)** · Agent-readable index: **[llms.txt](https://aiymao.com/llms.txt)**
 
-A strictly verified, continuously audited catalog of **1404 active free AI plans, LLM API tiers, coding assistants, student developer packs, and startup credit programs**—plus a **[Graveyard of 287 retired/false-free offers](./docs/expired-graveyard.md)** so developers stop wasting time on dead trials.
+A strictly verified, continuously audited catalog of **1406 active free AI plans, LLM API tiers, coding assistants, student developer packs, and startup credit programs**—plus a **[Graveyard of 287 retired/false-free offers](./docs/expired-graveyard.md)** so developers stop wasting time on dead trials.
 
 Unlike scraped directories that mix 7-day credit-card trials, expired 2023 promos, and non-AI tools, every single entry in this repository is checked directly against its provider's official pricing, documentation, or program page:
 
-- **1244 Official Terms Checked**: Exact free quota, rate limits, or credit amount verified on the official pricing/docs page.
+- **1246 Official Terms Checked**: Exact free quota, rate limits, or credit amount verified on the official pricing/docs page.
 - **160 Official Tier Confirmed**: Official free or student/startup tier verified, where exact token/point caps are dynamic or assigned inside the developer console.
 - **572 No-Credit-Card Offers**: Explicitly verified to require **no payment card** at signup.
 - **Zero Affiliate / Paid Placement**: Ordered strictly by card requirement, verification tier, and name.
@@ -65,7 +65,7 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 
 - [LLM & Multimodal Inference APIs](#llm-api) (215)
 - [AI Coding IDEs, CLI Agents & Cloud Sandboxes](#coding) (223)
-- [AI Search, Web Scraping, Vector DBs & Evals](#infra) (262)
+- [AI Search, Web Scraping, Vector DBs & Evals](#infra) (264)
 - [AI Image, Video & Creative Tools](#creative) (335)
 - [Voice, Speech (STT/TTS) & Audio AI](#voice) (107)
 - [Student & Academic Free AI / Developer Packs](#student) (88)
@@ -690,6 +690,7 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 | **[Grammarly Pro Black Friday](https://www.grammarly.com/black-friday)** | Take 50% off your first Grammarly Pro billing term automatically with no promo code. | Check console | Terms checked (`2026-11-25`) | [Details](https://aiymao.com/free-ai-tools/grammarly-pro-black-friday-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Granola](https://www.granola.ai/pricing)** | Access AI meeting notes, AI chat within and across meetings, shared folders, custom templates, voice typ… | Check console | Terms checked (`2026-12-08`) | [Details](https://aiymao.com/free-ai-tools/granola-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Helicone](https://www.helicone.ai/pricing)** | Helicone Hobby Free includes 10,000 free requests and 1 GB storage per month, plus a 7-day Pro trial. | Check console | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/free-ai-tools/helicone-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
+| **[Homesage](https://homesage.ai/)** | A stated 25% discount for life on the paid AI real estate assistant; eligible plans are not specified. | Check console | Terms checked (`2026-12-14`) | [Details](https://aiymao.com/free-ai-tools/homesage-ai-free-sandbox/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Honeycomb](https://www.honeycomb.io/pricing)** | Honeycomb's free plan is free forever with 20M spans and 100M data points a month, two triggers, Canvas… | Check console | Terms checked (`2026-12-03`) | [Details](https://aiymao.com/free-ai-tools/honeycomb-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Hyperbound](https://www.hyperbound.ai/pricing-b)** | Free access to 45 prebuilt AI roleplay scenarios and prebuilt example scorecards. | Check console | Terms checked (`2026-12-02`) | [Details](https://aiymao.com/free-ai-tools/hyperbound-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[HyperWrite](https://hyperwriteai.com/pricing)** | HyperWrite offers 20% off on annual billing as listed on its official pricing page. | Yes | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/free-ai-tools/hyperwrite-deal-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
@@ -750,6 +751,7 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 | **[Superhands](https://superhands.ai/)** | Free is $0 a month with 100 credits and no seat limit. | Check console | Terms checked (`2026-12-03`) | [Details](https://aiymao.com/free-ai-tools/superhands-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Superhuman Mail](https://superhuman.com/plans/mail)** | Annual billing for Mail Starter works out to US$25/seat/month (US$300/seat/year), saving roughly 17% ver… | Check console | Terms checked (`2026-11-26`) | [Details](https://aiymao.com/free-ai-tools/superhuman-mail-deal-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Surfer](https://surfer.ai/pricing/)** | Save up to ~17% on annual billing (no promo code): Discovery $49/mo (save $120/yr), Standard $99/mo (sav… | Check console | Terms checked (`2026-11-26`) | [Details](https://aiymao.com/free-ai-tools/surfer-deal-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
+| **[Tamarind Bio](https://www.tamarind.bio/pricing)** | 10 jobs and $10 of Tamarind agent compute per month, with all models, unlimited job data storage and ema… | Check console | Terms checked (`2026-12-14`) | [Details](https://aiymao.com/free-ai-tools/tamarind-bio-free-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Taplio](https://taplio.com/pricing)** | Taplio offers a free trial on its official pricing page. | Check console | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/free-ai-tools/taplio-free-trial/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Textero](https://textero.io/pricing)** | 5 AI credits a day, with one essay page costing one credit. | Check console | Terms checked (`2026-12-03`) | [Details](https://aiymao.com/free-ai-tools/textero-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[ThreadVault](https://threadvault.app/)** | Free exports up to 25 chats. | Check console | Terms checked (`2026-12-03`) | [Details](https://aiymao.com/free-ai-tools/threadvault-free-tier/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |

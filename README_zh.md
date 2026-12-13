@@ -2,11 +2,11 @@
 
 > **[English (README.md)](./README.md)** | **简体中文** · 在线多维筛选与实时目录：**[aiymao.com/zh/](https://aiymao.com/zh/?utm_source=github&utm_medium=referral&utm_campaign=awesome_readme_zh)**（[全部产品目录](https://aiymao.com/zh/free-ai-tools/?utm_source=github&utm_medium=referral&utm_campaign=awesome_readme_zh) · [条件筛选器](https://aiymao.com/zh/offers/?utm_source=github&utm_medium=referral&utm_campaign=awesome_readme_zh) · [免费 API 额度](https://aiymao.com/zh/free-ai-api/?utm_source=github&utm_medium=referral&utm_campaign=awesome_readme_zh)）
 
-一份**只收录经官方定价页/开发者文档实测核验**的免费 AI 资源开源清单，当前涵盖 **1404 项在架免费大模型 API、AI 编程 IDE、Agent 云沙盒、学生教育包与初创扶持计划**，并附带 **[已失效 / 伪免费避坑墓碑榜（287 项）](./docs/expired-graveyard.md)**。
+一份**只收录经官方定价页/开发者文档实测核验**的免费 AI 资源开源清单，当前涵盖 **1406 项在架免费大模型 API、AI 编程 IDE、Agent 云沙盒、学生教育包与初创扶持计划**，并附带 **[已失效 / 伪免费避坑墓碑榜（287 项）](./docs/expired-graveyard.md)**。
 
 区别于市面上把“7 天绑卡自动扣费试用”、早已下线的历史活动甚至非 AI 软件混为一谈的采集站，本仓库所有条目均直接对照服务商官网原文核验：
 
-- **1244 项「官方条款已核验」**：官网定价或文档页明确载明具体免费额度、Token 数量或 RPM/RPD 速率上限。
+- **1246 项「官方条款已核验」**：官网定价或文档页明确载明具体免费额度、Token 数量或 RPM/RPD 速率上限。
 - **160 项「官方套餐已确认」**：已确认存在官方免费档或学生/创业计划，具体额度由控制台动态分配。
 - **572 项明确免绑卡**：确认注册与开通免费层无需绑定信用卡。
 - **零商业推广排名**：按免卡优先、核验等级与名称排序，无任何付费排位。
@@ -65,7 +65,7 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 
 - [大模型与多模态推理 API](#llm-api) (215)
 - [AI 编程 IDE、CLI 智能体与云端沙盒](#coding) (223)
-- [AI 搜索、网页抓取、向量数据库与评测设施](#infra) (262)
+- [AI 搜索、网页抓取、向量数据库与评测设施](#infra) (264)
 - [AI 图像、视频与视觉创作工具](#creative) (335)
 - [AI 语音合成（TTS）、转写（ASR）与音频工具](#voice) (107)
 - [学生与高校教师免费 AI 及开发者权益](#student) (88)
@@ -689,6 +689,7 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 | **[Grammarly Pro 黑五活动](https://www.grammarly.com/black-friday)** | Grammarly Pro 首期订阅享 50% 折扣，解锁全套 AI 写作 Agents、查重与 AI 检测工具。 | 见官网 | 条款已核验 (`2026-11-25`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/grammarly-pro-black-friday-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[Granola](https://www.granola.ai/pricing)** | 访问 AI 会议笔记、会议内及跨会议 AI 聊天、共享文件夹、自定义模板、语音输入和 Slack 集成，但会议历史有限。 | 见官网 | 条款已核验 (`2026-12-08`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/granola-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[Helicone](https://www.helicone.ai/pricing)** | 免费档每月 10,000 次请求；Pro 7 天试用 | 见官网 | 条款已核验 (`2026-11-29`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/helicone-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
+| **[Homesage](https://homesage.ai/)** | AI 房产助手相关付费方案的标示折扣为终身 25%；具体适用套餐未说明。 | 见官网 | 条款已核验 (`2026-12-14`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/homesage-ai-free-sandbox/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[Honeycomb](https://www.honeycomb.io/pricing)** | Honeycomb 定价页把入门计划标为免费永久，含每月 20M spans、100M data points、2 个 Trigger、Canvas 与 Personal Age… | 见官网 | 条款已核验 (`2026-12-03`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/honeycomb-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[Hyperbound](https://www.hyperbound.ai/pricing-b)** | 免费访问 45 个预设 AI 角色扮演场景和预设示例评分表。 | 见官网 | 条款已核验 (`2026-12-02`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/hyperbound-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[HyperWrite](https://hyperwriteai.com/pricing)** | 年付省 20% | 需绑卡 | 条款已核验 (`2026-11-29`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/hyperwrite-deal-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
@@ -749,6 +750,7 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 | **[Superhands](https://superhands.ai/)** | Free 方案 $0/月，含 100 credits 与不限人数。 | 见官网 | 条款已核验 (`2026-12-03`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/superhands-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[Superhuman Mail](https://superhuman.com/plans/mail)** | Mail Starter 年付每席位折合 US$25/月（一次性付 US$300/席位/年），较常规月付 US$30/月节省约 17%。 | 见官网 | 条款已核验 (`2026-11-26`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/superhuman-mail-deal-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[Surfer](https://surfer.ai/pricing/)** | 自助方案切为年付最高省约 17%（无需优惠码）：Discovery $49/月（省 $120/年）、Standard $99/月（省 $240/年）、Pro $182/月（省 $… | 见官网 | 条款已核验 (`2026-11-26`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/surfer-deal-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
+| **[Tamarind Bio](https://www.tamarind.bio/pricing)** | 每月 10 个任务和 $10 的 Tamarind agent 计算额度，可使用全部模型、无限任务数据存储与邮件支持。 | 见官网 | 条款已核验 (`2026-12-14`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/tamarind-bio-free-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[Taplio](https://taplio.com/pricing)** | 提供免费试用 | 见官网 | 条款已核验 (`2026-11-29`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/taplio-free-trial/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[Textero](https://textero.io/pricing)** | 免费方案每天 5 个 AI credits，1 页论文 = 1 credit。 | 见官网 | 条款已核验 (`2026-12-03`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/textero-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[ThreadVault](https://threadvault.app/)** | 免费档可导出最多 25 个对话。 | 见官网 | 条款已核验 (`2026-12-03`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/threadvault-free-tier/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
