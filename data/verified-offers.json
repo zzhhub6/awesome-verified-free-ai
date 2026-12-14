@@ -22643,36 +22643,6 @@
     "has_setup_steps": false
   },
   {
-    "slug": "hostinger-ai-builder-black-friday-2026",
-    "name": "Hostinger AI Builder",
-    "name_zh": "Hostinger AI Builder",
-    "provider": "Hostinger",
-    "section": "startup",
-    "plan_type": "paid_discount",
-    "use_cases": [
-      "cloud",
-      "coding",
-      "image"
-    ],
-    "audiences": [
-      "creators",
-      "startups",
-      "general"
-    ],
-    "benefit_en": "48-month upfront promo (auto-applied): Premium $1.99/mo ($95.52 total, reg. $12.99/mo, 2x 500 credits), Unlimited $2.79/mo ($133.92, 1,000 credits), Cloud Startup $7.99/mo ($383.52, 2,000 credits), plus a free 1st-year domain.",
-    "benefit_zh": "48 个月首期结账自动减免：Premium $1.99/月（共付 $95.52，原 $12.99/月，送双倍 500 积分）、Unlimited $2.79/月（$133.92，送 1,000 积分）、Cloud Startup $7.99/月（$383.52，送 2,000 积分），均含首年免费域名。",
-    "card_required": "unknown",
-    "payment_required": "yes",
-    "reset_bucket": "one_time",
-    "verification": "official_checked",
-    "checked_at": "2026-11-26",
-    "official_url": "https://www.hostinger.com/black-friday-ai-builder-deals",
-    "details_url_en": "https://aiymao.com/free-ai-tools/hostinger-ai-builder-black-friday-2026/",
-    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/hostinger-ai-builder-black-friday-2026/",
-    "models_count": 0,
-    "has_setup_steps": false
-  },
-  {
     "slug": "htmlpub-free-plan",
     "name": "HTML Pub",
     "name_zh": "HTML Pub",
@@ -26577,6 +26547,33 @@
     "official_url": "https://modelfy.art/",
     "details_url_en": "https://aiymao.com/free-ai-tools/modelfy-3d/",
     "details_url_zh": "https://aiymao.com/zh/free-ai-tools/modelfy-3d/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "modelslab-free-api-credits",
+    "name": "ModelsLab",
+    "name_zh": "ModelsLab",
+    "provider": "ModelsLab",
+    "section": "creative",
+    "plan_type": "free_credits",
+    "use_cases": [
+      "api",
+      "image",
+      "video",
+      "voice"
+    ],
+    "audiences": [],
+    "benefit_en": "10 free generations through a unified API, with paid plans starting at $21/month.",
+    "benefit_zh": "通过统一 API 获得 10 次免费生成，之后可选择每月 21 美元起的付费计划。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-15",
+    "official_url": "https://modelslab.com/",
+    "details_url_en": "https://aiymao.com/free-ai-tools/modelslab-free-api-credits/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/modelslab-free-api-credits/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -33410,6 +33407,31 @@
     "has_setup_steps": false
   },
   {
+    "slug": "voicegain-free-platform-credits",
+    "name": "Voicegain",
+    "name_zh": "Voicegain",
+    "provider": "Voicegain",
+    "section": "voice",
+    "plan_type": "free_credits",
+    "use_cases": [
+      "voice",
+      "api"
+    ],
+    "audiences": [],
+    "benefit_en": "Receive $50 in free platform credit for streaming STT, telephony and analytics voice AI services.",
+    "benefit_zh": "获得 $50 平台免费信用额度，用于流式 STT、电话语音与分析等语音 AI 服务。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-15",
+    "official_url": "https://www.voicegain.ai/",
+    "details_url_en": "https://aiymao.com/free-ai-tools/voicegain-free-platform-credits/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/voicegain-free-platform-credits/",
+    "models_count": 1,
+    "has_setup_steps": false
+  },
+  {
     "slug": "voicestudio-free-trial",
     "name": "VoiceStudio",
     "name_zh": "VoiceStudio",
@@ -35378,6 +35400,31 @@
     "has_setup_steps": false
   },
   {
+    "slug": "domoai-free-credits",
+    "name": "DomoAI",
+    "name_zh": "DomoAI",
+    "provider": "DomoAI",
+    "section": "creative",
+    "plan_type": "free_credits",
+    "use_cases": [
+      "video",
+      "image"
+    ],
+    "audiences": [],
+    "benefit_en": "A free plan with credits to create AI videos and images, with no upfront cost.",
+    "benefit_zh": "A free plan with credits to create AI videos and images, with no upfront cost.",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_tier_checked",
+    "checked_at": "2026-12-15",
+    "official_url": "https://www.domoai.app/",
+    "details_url_en": "https://aiymao.com/free-ai-tools/domoai-free-credits/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/domoai-free-credits/",
+    "models_count": 2,
+    "has_setup_steps": false
+  },
+  {
     "slug": "faceblur-free-private-mode",
     "name": "FaceBlur",
     "name_zh": "FaceBlur",
@@ -36478,6 +36525,30 @@
     "has_setup_steps": false
   },
   {
+    "slug": "removal-ai-free-credits",
+    "name": "Removal.AI",
+    "name_zh": "Removal.AI",
+    "provider": "Removal.AI",
+    "section": "creative",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "image"
+    ],
+    "audiences": [],
+    "benefit_en": "Free online automated background removal with 1000 px preview downloads; free-use counts and high-resolution terms are not stated.",
+    "benefit_zh": "免费在线自动移除图片背景，并可下载 1000px 预览图；免费次数与高分辨率下载条件未说明。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_tier_checked",
+    "checked_at": "2026-12-15",
+    "official_url": "https://removal.ai/",
+    "details_url_en": "https://aiymao.com/free-ai-tools/removal-ai-free-credits/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/removal-ai-free-credits/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "runpod-referral-bonus-credits",
     "name": "RunPod Referral Bonus Credits",
     "name_zh": "RunPod Referral Bonus Credits",
@@ -36502,6 +36573,31 @@
     "details_url_en": "https://aiymao.com/free-ai-tools/runpod-referral-bonus-credits/",
     "details_url_zh": "https://aiymao.com/zh/free-ai-tools/runpod-referral-bonus-credits/",
     "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "segmind-free-tier",
+    "name": "Segmind Pixi",
+    "name_zh": "Segmind Pixi",
+    "provider": "Segmind",
+    "section": "creative",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "research",
+      "image"
+    ],
+    "audiences": [],
+    "benefit_en": "Pixi's thinking on DeepSeek V4.1 Flash (planning, reading files and writing prompts) has a daily free allowance that resets at 00:00 UTC; models Pixi runs are billed at Segmind's normal API prices.",
+    "benefit_zh": "Pixi 在 DeepSeek V4.1 Flash 上的思考（规划、读取文件与撰写提示词）享有每日免费额度，00:00 UTC 重置；Pixi 调用的模型按 Segmind 正常 API 价格计费。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_tier_checked",
+    "checked_at": "2026-12-15",
+    "official_url": "https://www.segmind.com/pricing",
+    "details_url_en": "https://aiymao.com/free-ai-tools/segmind-free-tier/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/segmind-free-tier/",
+    "models_count": 1,
     "has_setup_steps": false
   },
   {
