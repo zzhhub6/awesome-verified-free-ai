@@ -2,13 +2,13 @@
 
 > **English** | **[简体中文 (README_zh.md)](./README_zh.md)** · Live searchable directory & filter engine: **[aiymao.com](https://aiymao.com/?utm_source=github&utm_medium=referral&utm_campaign=awesome_readme_en)** · Agent-readable index: **[llms.txt](https://aiymao.com/llms.txt)**
 
-A strictly verified, continuously audited catalog of **1416 active free AI plans, LLM API tiers, coding assistants, student developer packs, and startup credit programs**—plus a **[Graveyard of 288 retired/false-free offers](./docs/expired-graveyard.md)** so developers stop wasting time on dead trials.
+A strictly verified, continuously audited catalog of **1418 active free AI plans, LLM API tiers, coding assistants, student developer packs, and startup credit programs**—plus a **[Graveyard of 288 retired/false-free offers](./docs/expired-graveyard.md)** so developers stop wasting time on dead trials.
 
 Unlike scraped directories that mix 7-day credit-card trials, expired 2023 promos, and non-AI tools, every single entry in this repository is checked directly against its provider's official pricing, documentation, or program page:
 
-- **1252 Official Terms Checked**: Exact free quota, rate limits, or credit amount verified on the official pricing/docs page.
+- **1254 Official Terms Checked**: Exact free quota, rate limits, or credit amount verified on the official pricing/docs page.
 - **164 Official Tier Confirmed**: Official free or student/startup tier verified, where exact token/point caps are dynamic or assigned inside the developer console.
-- **577 No-Credit-Card Offers**: Explicitly verified to require **no payment card** at signup.
+- **578 No-Credit-Card Offers**: Explicitly verified to require **no payment card** at signup.
 - **Zero Affiliate / Paid Placement**: Ordered strictly by card requirement, verification tier, and name.
 
 ---
@@ -65,7 +65,7 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 
 - [LLM & Multimodal Inference APIs](#llm-api) (215)
 - [AI Coding IDEs, CLI Agents & Cloud Sandboxes](#coding) (223)
-- [AI Search, Web Scraping, Vector DBs & Evals](#infra) (265)
+- [AI Search, Web Scraping, Vector DBs & Evals](#infra) (267)
 - [AI Image, Video & Creative Tools](#creative) (343)
 - [Voice, Speech (STT/TTS) & Audio AI](#voice) (109)
 - [Student & Academic Free AI / Developer Packs](#student) (88)
@@ -582,6 +582,7 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 | **[Nanonets Resume Builder](https://resume.nanonets.com/)** | No signup, no payments, unlimited free resume building. | No | Terms checked (`2026-12-03`) | [Details](https://aiymao.com/free-ai-tools/nanonets-resume-builder-free/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Neogenio](https://seo.neogenio.ai/en)** | Neogenio offers a free trial with no credit card required, with Starter at EUR 35 a month and coverage f… | No | Terms checked (`2026-12-03`) | [Details](https://aiymao.com/free-ai-tools/neogenio-free-trial/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[NexaLink](https://nexalink.co/pricing)** | Free is $0 forever with 50 receipts and no card. | No | Terms checked (`2026-12-03`) | [Details](https://aiymao.com/free-ai-tools/nexalink-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
+| **[NotFair](https://notfair.co/pricing?nf_pricing_assignment_attempted=1)** | 7 days of unlimited access to every feature, then 300 NotFair operations per month; includes 2 shared ad… | No | Terms checked (`2026-12-15`) | [Details](https://aiymao.com/free-ai-tools/notfair-free-ads-mcp/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Nyrion](https://nyrion.ai/pricing)** | $0 Free plan (no card needed) covers 1 complete coding interview problem across every stage. | No | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/free-ai-tools/nyrion-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Parsio](https://parsio.io/pricing/)** | Get 30 free credits per month for template, AI OCR, AI, or GPT-powered parsing. | No | Terms checked (`2026-12-02`) | [Details](https://aiymao.com/free-ai-tools/parsio-sandbox-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Perfect Wiki](https://perfectwikiforteams.com/pricing/)** | Use every feature free for 14 days, including AI Q&A for your team's knowledge base. | No | Terms checked (`2026-12-02`) | [Details](https://aiymao.com/free-ai-tools/perfect-wiki-14-day-free-trial/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
@@ -733,6 +734,7 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 | **[Rank Math PRO](https://rankmath.com/offer/)** | First-year annual billing (ex VAT): Agency $25.99/mo (ROTW $22.99/mo, reg $64.99, 60% off), Business $12… | Check console | Terms checked (`2026-11-26`) | [Details](https://aiymao.com/free-ai-tools/rank-math-pro-black-friday-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Recall](https://getrecall.ai/pricing)** | $0 Free plan includes 10 AI summaries per month and unlimited saved content. | Check console | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/free-ai-tools/recall-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Reclaim](https://reclaim.ai/pricing)** | Free basic calendar scheduling with 5 AI agents and limited integrations. | Check console | Terms checked (`2026-12-02`) | [Details](https://aiymao.com/free-ai-tools/reclaim-lite-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
+| **[Reevo](https://reevo.ai/startups)** | Qualifying startups receive discounted access to Reevo's GTM tools for the first year, up to 10 seats. | Check console | Terms checked (`2026-12-15`) | [Details](https://aiymao.com/free-ai-tools/reevo-startup-program/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Rember](https://rember.com)** | Rember publishes a $0 Free plan on its official pricing page. | Check console | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/free-ai-tools/rember-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Remio](https://remio.ai/pricing)** | Remio offers 30% off annual plans during its Black Friday Sale. | Yes | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/free-ai-tools/remio-black-friday-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Ridian](https://getridian.com/pricing/)** | Free is always free with unlimited bookings. | Check console | Terms checked (`2026-12-03`) | [Details](https://aiymao.com/free-ai-tools/ridian-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |

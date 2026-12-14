@@ -7149,6 +7149,30 @@
     "has_setup_steps": false
   },
   {
+    "slug": "notfair-free-ads-mcp",
+    "name": "NotFair",
+    "name_zh": "NotFair",
+    "provider": "NotFair",
+    "section": "infra",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "research"
+    ],
+    "audiences": [],
+    "benefit_en": "7 days of unlimited access to every feature, then 300 NotFair operations per month; includes 2 shared ad-account spots.",
+    "benefit_zh": "7 天无限使用全部功能，之后每月 300 次 NotFair 操作；包含 2 个共享广告账户名额。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-15",
+    "official_url": "https://notfair.co/pricing?nf_pricing_assignment_attempted=1",
+    "details_url_en": "https://aiymao.com/free-ai-tools/notfair-free-ads-mcp/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/notfair-free-ads-mcp/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "notion-for-startups",
     "name": "Notion for Startups",
     "name_zh": "Notion for Startups",
@@ -29331,6 +29355,30 @@
     "details_url_en": "https://aiymao.com/free-ai-tools/reducto-student-offer/",
     "details_url_zh": "https://aiymao.com/zh/free-ai-tools/reducto-student-offer/",
     "models_count": 1,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "reevo-startup-program",
+    "name": "Reevo",
+    "name_zh": "Reevo",
+    "provider": "Reevo",
+    "section": "infra",
+    "plan_type": "paid_discount",
+    "use_cases": [
+      "research"
+    ],
+    "audiences": [],
+    "benefit_en": "Qualifying startups receive discounted access to Reevo's GTM tools for the first year, up to 10 seats.",
+    "benefit_zh": "符合条件的创业公司首年可获 GTM 工具折扣访问，最多 10 个席位。",
+    "card_required": "unknown",
+    "payment_required": "yes",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-15",
+    "official_url": "https://reevo.ai/startups",
+    "details_url_en": "https://aiymao.com/free-ai-tools/reevo-startup-program/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/reevo-startup-program/",
+    "models_count": 0,
     "has_setup_steps": false
   },
   {
