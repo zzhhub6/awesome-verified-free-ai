@@ -3773,6 +3773,31 @@
     "has_setup_steps": false
   },
   {
+    "slug": "frank-ai-free-plan",
+    "name": "Frank AI Researcher",
+    "name_zh": "Frank AI Researcher",
+    "provider": "Frank AI",
+    "section": "voice",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "voice",
+      "research"
+    ],
+    "audiences": [],
+    "benefit_en": "60 voice minutes (600 credits) per month for AI voice interviews, including 225 signup credits.",
+    "benefit_zh": "每月 60 分钟（600 credits）AI 语音访谈额度，包含 225 个注册赠送 credits。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-14",
+    "official_url": "https://www.hifrank.ai/pricing",
+    "details_url_en": "https://aiymao.com/free-ai-tools/frank-ai-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/frank-ai-free-plan/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "frase-free-plan",
     "name": "Frase",
     "name_zh": "Frase",
@@ -4039,6 +4064,30 @@
     "official_url": "https://www.getxapi.com/twitter-free-api",
     "details_url_en": "https://aiymao.com/free-ai-tools/getxapi-free-credits/",
     "details_url_zh": "https://aiymao.com/zh/free-ai-tools/getxapi-free-credits/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "gif-background-remover-free",
+    "name": "GIF Background Remover",
+    "name_zh": "GIF Background Remover",
+    "provider": "gifbackgroundremover.org",
+    "section": "creative",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "image"
+    ],
+    "audiences": [],
+    "benefit_en": "Remove GIF backgrounds free in the browser for up to 60 frames, 512px and 25 MB, with no account, watermark or daily cap.",
+    "benefit_zh": "在浏览器本地免费移除 GIF 背景，最多 60 帧、512px、25 MB，无需账号、无水印且无每日上限。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-14",
+    "official_url": "https://gifbackgroundremover.org/",
+    "details_url_en": "https://aiymao.com/free-ai-tools/gif-background-remover-free/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/gif-background-remover-free/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -5507,6 +5556,30 @@
     "official_url": "https://knowbase.ai/pricing/",
     "details_url_en": "https://aiymao.com/free-ai-tools/knowbase-free-plan/",
     "details_url_zh": "https://aiymao.com/zh/free-ai-tools/knowbase-free-plan/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "kommunicate-free-plan",
+    "name": "Kommunicate",
+    "name_zh": "Kommunicate",
+    "provider": "Kommunicate",
+    "section": "infra",
+    "plan_type": "free_trial",
+    "use_cases": [
+      "chat"
+    ],
+    "audiences": [],
+    "benefit_en": "Try Kommunicate's AI customer-support automation for 30 days; the official page states no credit card is required.",
+    "benefit_zh": "体验 Kommunicate 的 AI 客服自动化功能 30 天，官方页面标注无需信用卡。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-14",
+    "official_url": "https://www.kommunicate.io/",
+    "details_url_en": "https://aiymao.com/free-ai-tools/kommunicate-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/kommunicate-free-plan/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -14921,6 +14994,32 @@
     "details_url_en": "https://aiymao.com/free-ai-tools/warp-ai-free/",
     "details_url_zh": "https://aiymao.com/zh/free-ai-tools/warp-ai-free/",
     "models_count": 9,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "wavespeed-free-tools",
+    "name": "WaveSpeedAI",
+    "name_zh": "WaveSpeedAI",
+    "provider": "WaveSpeedAI",
+    "section": "creative",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "image",
+      "video",
+      "voice"
+    ],
+    "audiences": [],
+    "benefit_en": "Free browser-based tools for image, video, voice, PDF and more, including AI background removal, image upscaling, AI pose and face references, and a local AI image generator; no sign-up, no credits and no watermark.",
+    "benefit_zh": "免费使用浏览器端的图像、视频、语音及 PDF 等在线工具，其中包含 AI 背景移除、图像放大、AI 姿势/人脸参考和本地 AI 图像生成等功能；无需注册、无需额度、无水印。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_tier_checked",
+    "checked_at": "2026-12-14",
+    "official_url": "https://wavespeed.ai/free-tools",
+    "details_url_en": "https://aiymao.com/free-ai-tools/wavespeed-free-tools/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/wavespeed-free-tools/",
+    "models_count": 0,
     "has_setup_steps": false
   },
   {
