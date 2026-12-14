@@ -2,13 +2,13 @@
 
 > **English** | **[简体中文 (README_zh.md)](./README_zh.md)** · Live searchable directory & filter engine: **[aiymao.com](https://aiymao.com/?utm_source=github&utm_medium=referral&utm_campaign=awesome_readme_en)** · Agent-readable index: **[llms.txt](https://aiymao.com/llms.txt)**
 
-A strictly verified, continuously audited catalog of **1410 active free AI plans, LLM API tiers, coding assistants, student developer packs, and startup credit programs**—plus a **[Graveyard of 287 retired/false-free offers](./docs/expired-graveyard.md)** so developers stop wasting time on dead trials.
+A strictly verified, continuously audited catalog of **1412 active free AI plans, LLM API tiers, coding assistants, student developer packs, and startup credit programs**—plus a **[Graveyard of 287 retired/false-free offers](./docs/expired-graveyard.md)** so developers stop wasting time on dead trials.
 
 Unlike scraped directories that mix 7-day credit-card trials, expired 2023 promos, and non-AI tools, every single entry in this repository is checked directly against its provider's official pricing, documentation, or program page:
 
-- **1249 Official Terms Checked**: Exact free quota, rate limits, or credit amount verified on the official pricing/docs page.
+- **1251 Official Terms Checked**: Exact free quota, rate limits, or credit amount verified on the official pricing/docs page.
 - **161 Official Tier Confirmed**: Official free or student/startup tier verified, where exact token/point caps are dynamic or assigned inside the developer console.
-- **576 No-Credit-Card Offers**: Explicitly verified to require **no payment card** at signup.
+- **577 No-Credit-Card Offers**: Explicitly verified to require **no payment card** at signup.
 - **Zero Affiliate / Paid Placement**: Ordered strictly by card requirement, verification tier, and name.
 
 ---
@@ -66,7 +66,7 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 - [LLM & Multimodal Inference APIs](#llm-api) (215)
 - [AI Coding IDEs, CLI Agents & Cloud Sandboxes](#coding) (223)
 - [AI Search, Web Scraping, Vector DBs & Evals](#infra) (265)
-- [AI Image, Video & Creative Tools](#creative) (337)
+- [AI Image, Video & Creative Tools](#creative) (339)
 - [Voice, Speech (STT/TTS) & Audio AI](#voice) (108)
 - [Student & Academic Free AI / Developer Packs](#student) (88)
 - [Startup AI & Cloud Credit Programs](#startup) (174)
@@ -885,6 +885,7 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 | **[SharkFoto](https://sharkfoto.com/pricing/)** | Free plan at $0/month with 10 free credits for AI image generation and editing, plus a commercial licens… | No | Terms checked (`2026-12-04`) | [Details](https://aiymao.com/free-ai-tools/sharkfoto-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[ShortMake](https://www.shortmake.com/ai-series-generator/pricing)** | Create 1 AI video series for free with no credit card or payment required. | No | Terms checked (`2026-12-02`) | [Details](https://aiymao.com/free-ai-tools/shortmake-free-first-series/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Shorts Generator AI](https://shortsgenerator.ai/)** | New accounts can use signup credits to create captioned vertical clips and publish them to YouTube at $0. | No | Terms checked (`2026-12-02`) | [Details](https://aiymao.com/free-ai-tools/shorts-generator-ai-free-clipping-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
+| **[Simli](https://www.simli.com/)** | A recurring 50-minute monthly allowance for real-time AI avatars, with no credit card required. | No | Terms checked (`2026-12-14`) | [Details](https://aiymao.com/free-ai-tools/simli-free-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[SmartTaxReceipt](https://smarttaxreceipt.com/)** | 10 free pages of AI invoice and expense receipt processing on signup with no credit card required; paid… | No | Terms checked (`2026-11-26`) | [Details](https://aiymao.com/free-ai-tools/smarttaxreceipt-free-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Snaptrude](https://www.snaptrude.com/pricing)** | A $0 plan with no card, 200 starting credits and one free project. | No | Terms checked (`2026-12-02`) | [Details](https://aiymao.com/free-ai-tools/snaptrude-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Stability AI 25 Free API Credits](https://platform.stability.ai/)** | Free credits: 25 credits · no card, Nov 2026 | No | Terms checked (`2026-11-15`) | [Details](https://aiymao.com/free-ai-tools/stability-ai-free-api-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
@@ -937,6 +938,7 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 | **[Alibaba Cloud Model Studio (Wan 3.0)](https://www.alibabacloud.com/help/en/model-studio/model-pricing)** | New Singapore-region users get 30 free Wan 3.0 video seconds, counting input plus output duration. | Check console | Terms checked (`2026-12-10`) | [Details](https://aiymao.com/free-ai-tools/alibaba-cloud-wan-3-free-quota/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Alibaba Cloud Model Studio Multimodal Kit](https://help.aliyun.com/zh/model-studio/product-billing)** | One-time 10 CNY free trial credit for postpaid usage across ASR, TTS, intent recognition, LLM chat, and… | Check console | Terms checked (`2026-11-26`) | [Details](https://aiymao.com/free-ai-tools/alibaba-model-studio-free-credits-2/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Animazer](https://www.animazer.com/pricing)** | Free is $0 forever with unlimited projects and previews, paying only per download. | Check console | Terms checked (`2026-12-03`) | [Details](https://aiymao.com/free-ai-tools/animazer-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
+| **[Audo](https://audo.ai/)** | Use browser-based audio and video cleanup without sign-up: noise removal, voice enhancement and transcri… | Check console | Terms checked (`2026-12-14`) | [Details](https://aiymao.com/free-ai-tools/audo-free-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[BackgroundCut](https://backgroundcut.co/pricing/)** | Free is $0 a month with 5 credits, and new accounts get 10 more. | Check console | Terms checked (`2026-12-03`) | [Details](https://aiymao.com/free-ai-tools/backgroundcut-free-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Baidu AI Cloud Free API Quota](https://cloud.baidu.com/)** | Baidu AI Cloud grants 2,000 free general OCR calls and 500 free face verification calls for verified Chi… | Check console | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/free-ai-tools/baidu-ai-cloud-free-api-quota-deal-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[BareFilm](https://barefilm.com/pricing)** | 20 free credits to try the AI photo workflow. | Check console | Terms checked (`2026-12-03`) | [Details](https://aiymao.com/free-ai-tools/barefilm-free-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |

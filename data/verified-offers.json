@@ -9833,6 +9833,31 @@
     "has_setup_steps": false
   },
   {
+    "slug": "simli-free-credits",
+    "name": "Simli",
+    "name_zh": "Simli",
+    "provider": "Simli",
+    "section": "creative",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "video",
+      "api"
+    ],
+    "audiences": [],
+    "benefit_en": "A recurring 50-minute monthly allowance for real-time AI avatars, with no credit card required.",
+    "benefit_zh": "每月获得 50 分钟免费实时数字人额度，且无需信用卡。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-14",
+    "official_url": "https://www.simli.com/",
+    "details_url_en": "https://aiymao.com/free-ai-tools/simli-free-credits/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/simli-free-credits/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "sketch-education-free",
     "name": "Sketch Education plan",
     "name_zh": "Sketch 教育版",
@@ -16851,6 +16876,31 @@
     "official_url": "https://www.audionotes.app/pricing",
     "details_url_en": "https://aiymao.com/free-ai-tools/audionotes-black-friday-2026/",
     "details_url_zh": "https://aiymao.com/zh/free-ai-tools/audionotes-black-friday-2026/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "audo-free-credits",
+    "name": "Audo",
+    "name_zh": "Audo",
+    "provider": "Audo",
+    "section": "creative",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "voice",
+      "video"
+    ],
+    "audiences": [],
+    "benefit_en": "Use browser-based audio and video cleanup without sign-up: noise removal, voice enhancement and transcription are free for the first minute of each file, and convert/cut/join for the first 3 minutes, a few times a day.",
+    "benefit_zh": "免注册使用浏览器音频/视频清理：降噪、人声增强和转写每个文件首分钟免费，转换、剪切、合并前 3 分钟免费，每天可用数次。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-14",
+    "official_url": "https://audo.ai/",
+    "details_url_en": "https://aiymao.com/free-ai-tools/audo-free-credits/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/audo-free-credits/",
     "models_count": 0,
     "has_setup_steps": false
   },
