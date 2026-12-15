@@ -16826,34 +16826,6 @@
     "has_setup_steps": false
   },
   {
-    "slug": "atat-black-friday-2026",
-    "name": "AtAt",
-    "name_zh": "AtAt",
-    "provider": "AtAt",
-    "section": "coding",
-    "plan_type": "paid_discount",
-    "use_cases": [
-      "coding",
-      "chat"
-    ],
-    "audiences": [
-      "developers",
-      "general"
-    ],
-    "benefit_en": "Save $20 on year one ($39 first year, then $59/yr) or $80 on Lifetime ($89 one-time vs $169), no code needed, plus a 14-day no-account free trial.",
-    "benefit_zh": "两档黑五直降无需优惠码：年付首年 $39（减 $20，次年 $59/年）；终身买断 $89（原价 $169，立省 $80）。另支持免账号 14 天免费试用。",
-    "card_required": "unknown",
-    "payment_required": "yes",
-    "reset_bucket": "one_time",
-    "verification": "official_checked",
-    "checked_at": "2026-11-28",
-    "official_url": "https://atatapp.com/",
-    "details_url_en": "https://aiymao.com/free-ai-tools/atat-black-friday-2026/",
-    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/atat-black-friday-2026/",
-    "models_count": 0,
-    "has_setup_steps": false
-  },
-  {
     "slug": "atelier-social-black-friday-2026",
     "name": "Atelier Social",
     "name_zh": "Atelier Social",
@@ -20656,32 +20628,6 @@
     "has_setup_steps": false
   },
   {
-    "slug": "elevenlabs-first-month-1-dollar",
-    "name": "ElevenLabs",
-    "name_zh": "ElevenLabs",
-    "provider": "ElevenLabs",
-    "section": "creative",
-    "plan_type": "paid_discount",
-    "use_cases": [
-      "voice",
-      "image",
-      "video"
-    ],
-    "audiences": [],
-    "benefit_en": "Starter costs $1 for the first month, then $6/month; Creator costs $11 for the first month, then $22/month.",
-    "benefit_zh": "Starter 月付首月 1 美元，之后每月 6 美元；Creator 首月 11 美元，之后每月 22 美元。",
-    "card_required": "yes",
-    "payment_required": "yes",
-    "reset_bucket": "none",
-    "verification": "official_checked",
-    "checked_at": "2026-12-04",
-    "official_url": "https://elevenlabs.io/pricing",
-    "details_url_en": "https://aiymao.com/free-ai-tools/elevenlabs-first-month-1-dollar/",
-    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/elevenlabs-first-month-1-dollar/",
-    "models_count": 6,
-    "has_setup_steps": false
-  },
-  {
     "slug": "elevenlabs-student-offer",
     "name": "ElevenLabs for Students",
     "name_zh": "ElevenLabs 学生计划",
@@ -21730,34 +21676,6 @@
     "has_setup_steps": false
   },
   {
-    "slug": "getmcp-black-friday-2026",
-    "name": "GetMCP",
-    "name_zh": "GetMCP",
-    "provider": "GetMCP",
-    "section": "llm_api",
-    "plan_type": "paid_discount",
-    "use_cases": [
-      "coding",
-      "api"
-    ],
-    "audiences": [
-      "developers",
-      "teams"
-    ],
-    "benefit_en": "One-time lifetime licenses from $79: Starter (1 install) $79, Pro (10) $179, Scale (150) $449, plus Studio (20), Agency (50), and Unlimited tiers with 3/6/12-month installments and 30-day refund; plus a permanent free Solo tier (1 server, 10 tools, 1,000 calls/mo).",
-    "benefit_zh": "黑五全档转为一次性终身买断：Starter（1 站）$79、Pro（10 站）$179、Scale（150 站）$449，另有 Studio（20 站）、Agency（50 站）与 Unlimited 档，支持 3/6/12 期分期与 30 天退款；另有永久免费 Solo 档（1 服务/10 工具/1,000 次/月）。",
-    "card_required": "unknown",
-    "payment_required": "yes",
-    "reset_bucket": "one_time",
-    "verification": "official_checked",
-    "checked_at": "2026-11-26",
-    "official_url": "https://getmcp.com/black-friday-2026/",
-    "details_url_en": "https://aiymao.com/free-ai-tools/getmcp-black-friday-2026/",
-    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/getmcp-black-friday-2026/",
-    "models_count": 0,
-    "has_setup_steps": false
-  },
-  {
     "slug": "github-copilot-free",
     "name": "GitHub Copilot",
     "name_zh": "GitHub Copilot",
@@ -22136,34 +22054,6 @@
     "has_setup_steps": false
   },
   {
-    "slug": "gorby-black-friday-2026",
-    "name": "Gorby",
-    "name_zh": "Gorby",
-    "provider": "Gorby",
-    "section": "infra",
-    "plan_type": "paid_discount",
-    "use_cases": [
-      "chat",
-      "research"
-    ],
-    "audiences": [
-      "creators",
-      "general"
-    ],
-    "benefit_en": "30% off with code GORBYBF26: 1-year license $52.50 (reg. $75, 50,000 AI credits) or Lifetime license $105 (reg. $150, 100,000 AI credits); one-time payment with no auto-renewal.",
-    "benefit_zh": "结账输入码 GORBYBF26 享 30% OFF：1 年授权 $52.50（原价 $75，含 50,000 AI 积分）、终身授权 $105（原价 $150，含 100,000 AI 积分），一次性付款无自动续费。",
-    "card_required": "unknown",
-    "payment_required": "yes",
-    "reset_bucket": "one_time",
-    "verification": "official_checked",
-    "checked_at": "2026-11-26",
-    "official_url": "https://gorby.app/blog/black-friday-writing-software-deals/",
-    "details_url_en": "https://aiymao.com/free-ai-tools/gorby-black-friday-2026/",
-    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/gorby-black-friday-2026/",
-    "models_count": 0,
-    "has_setup_steps": false
-  },
-  {
     "slug": "gpthelp-free-plan",
     "name": "GPTHelp",
     "name_zh": "GPTHelp",
@@ -22210,33 +22100,6 @@
     "official_url": "https://gptzero.me/pricing",
     "details_url_en": "https://aiymao.com/free-ai-tools/gptzero-free-ai-detector/",
     "details_url_zh": "https://aiymao.com/zh/free-ai-tools/gptzero-free-ai-detector/",
-    "models_count": 0,
-    "has_setup_steps": false
-  },
-  {
-    "slug": "grackerai-black-friday-2026",
-    "name": "GrackerAI",
-    "name_zh": "GrackerAI",
-    "provider": "GrackerAI",
-    "section": "startup",
-    "plan_type": "paid_discount",
-    "use_cases": [
-      "research"
-    ],
-    "audiences": [
-      "teams",
-      "startups"
-    ],
-    "benefit_en": "20% off plans with code BF2026 at checkout (regular plans listed from $99/mo; exact annual tier figures shown at checkout).",
-    "benefit_zh": "结账输入优惠码 BF2026 享 20% OFF（页面列常规套餐 $99/月起，未单独列出各年付档具体金额）。",
-    "card_required": "unknown",
-    "payment_required": "yes",
-    "reset_bucket": "one_time",
-    "verification": "official_checked",
-    "checked_at": "2026-11-26",
-    "official_url": "https://gracker.ai/blog/black-friday-deals",
-    "details_url_en": "https://aiymao.com/free-ai-tools/grackerai-black-friday-2026/",
-    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/grackerai-black-friday-2026/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -24543,33 +24406,6 @@
     "has_setup_steps": false
   },
   {
-    "slug": "kveeky-black-friday-2026",
-    "name": "Kveeky",
-    "name_zh": "Kveeky",
-    "provider": "Kveeky",
-    "section": "voice",
-    "plan_type": "paid_discount",
-    "use_cases": [
-      "voice"
-    ],
-    "audiences": [
-      "creators",
-      "teams"
-    ],
-    "benefit_en": "35% off the first payment on any monthly or annual paid plan using code BF2026 (auto-applied when claimed via the promo page).",
-    "benefit_zh": "任意付费套餐（月付或年付）首次付款立减 35%，结账使用优惠码 BF2026（通过活动页点击领取可自动应用）。",
-    "card_required": "unknown",
-    "payment_required": "yes",
-    "reset_bucket": "one_time",
-    "verification": "official_checked",
-    "checked_at": "2026-11-26",
-    "official_url": "https://kveeky.com/blog/best-black-friday-ai-voiceover-deals",
-    "details_url_en": "https://aiymao.com/free-ai-tools/kveeky-black-friday-2026/",
-    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/kveeky-black-friday-2026/",
-    "models_count": 0,
-    "has_setup_steps": false
-  },
-  {
     "slug": "lambda-nvidia-inception-credits",
     "name": "Lambda Cloud",
     "name_zh": "Lambda Cloud",
@@ -25150,35 +24986,6 @@
     "official_url": "https://logbrew.co/pricing",
     "details_url_en": "https://aiymao.com/free-ai-tools/logbrew-free-plan/",
     "details_url_zh": "https://aiymao.com/zh/free-ai-tools/logbrew-free-plan/",
-    "models_count": 0,
-    "has_setup_steps": false
-  },
-  {
-    "slug": "logicballs-deal-2026",
-    "name": "LogicBalls",
-    "name_zh": "LogicBalls",
-    "provider": "LogicBalls",
-    "section": "creative",
-    "plan_type": "paid_discount",
-    "use_cases": [
-      "image",
-      "chat",
-      "research"
-    ],
-    "audiences": [
-      "creators",
-      "general"
-    ],
-    "benefit_en": "50% off the first payment on any paid tier, covering the full first year on annual billing; banner states auto-applied while the pricing block shows code BF2026.",
-    "benefit_zh": "任意付费档位首次付款减 50%，选择年付可覆盖完整首年；官网横幅标注自动应用，价格区亦展示优惠码 BF2026。",
-    "card_required": "unknown",
-    "payment_required": "yes",
-    "reset_bucket": "one_time",
-    "verification": "official_checked",
-    "checked_at": "2026-11-26",
-    "official_url": "https://logicballs.com/pricing",
-    "details_url_en": "https://aiymao.com/free-ai-tools/logicballs-deal-2026/",
-    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/logicballs-deal-2026/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -33087,31 +32894,6 @@
     "details_url_en": "https://aiymao.com/free-ai-tools/venturekit-free-plan/",
     "details_url_zh": "https://aiymao.com/zh/free-ai-tools/venturekit-free-plan/",
     "models_count": 0,
-    "has_setup_steps": false
-  },
-  {
-    "slug": "vercel-ai-gateway-muse-ember-free",
-    "name": "Vercel AI Gateway",
-    "name_zh": "Vercel AI Gateway",
-    "provider": "Vercel",
-    "section": "infra",
-    "plan_type": "free_api_limits",
-    "use_cases": [
-      "coding",
-      "api"
-    ],
-    "audiences": [],
-    "benefit_en": "Free access to meta/muse-ember-1.1 through December 15, 2026; standard billing starts automatically afterward.",
-    "benefit_zh": "在 Vercel AI Gateway 免费使用 meta/muse-ember-1.1 至 2026 年 12 月 15 日，之后自动按标准价格计费。",
-    "card_required": "unknown",
-    "payment_required": "no",
-    "reset_bucket": "none",
-    "verification": "official_checked",
-    "checked_at": "2026-12-09",
-    "official_url": "https://vercel.com/changelog/muse-ember-1-1-now-available-on-ai-gateway-for-free",
-    "details_url_en": "https://aiymao.com/free-ai-tools/vercel-ai-gateway-muse-ember-free/",
-    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/vercel-ai-gateway-muse-ember-free/",
-    "models_count": 1,
     "has_setup_steps": false
   },
   {
