@@ -1426,6 +1426,31 @@
     "has_setup_steps": false
   },
   {
+    "slug": "bria-developer-free-credits",
+    "name": "Bria",
+    "name_zh": "Bria",
+    "provider": "Bria",
+    "section": "creative",
+    "plan_type": "free_trial",
+    "use_cases": [
+      "image",
+      "api"
+    ],
+    "audiences": [],
+    "benefit_en": "Get 100 free API calls/image generations with access to the full Bria platform and all API services; no credit card required.",
+    "benefit_zh": "免费获得 100 次 API 调用/图像生成，可访问完整 Bria 平台和全部 API 服务，无需信用卡。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-15",
+    "official_url": "https://bria.ai/pricing",
+    "details_url_en": "https://aiymao.com/free-ai-tools/bria-developer-free-credits/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/bria-developer-free-credits/",
+    "models_count": 4,
+    "has_setup_steps": false
+  },
+  {
     "slug": "bright-data-free-tier",
     "name": "Bright Data",
     "name_zh": "Bright Data",
@@ -21219,6 +21244,32 @@
     "has_setup_steps": false
   },
   {
+    "slug": "flaq-christmas-topup-2026",
+    "name": "Flaq AI",
+    "name_zh": "Flaq AI",
+    "provider": "Flaq AI",
+    "section": "creative",
+    "plan_type": "paid_discount",
+    "use_cases": [
+      "image",
+      "video",
+      "api"
+    ],
+    "audiences": [],
+    "benefit_en": "Eligible top-ups receive 20% extra balance for Flaq AI models and developer APIs; the balance never expires.",
+    "benefit_zh": "符合条件的充值可获得额外 20% 额度，用于 Flaq AI 的 AI 模型与开发者 API；余额不会过期。",
+    "card_required": "unknown",
+    "payment_required": "yes",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-15",
+    "official_url": "https://flaq.ai/pricing/",
+    "details_url_en": "https://aiymao.com/free-ai-tools/flaq-christmas-topup-2026/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/flaq-christmas-topup-2026/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "floatboat-free-ai-video",
     "name": "Floatboat",
     "name_zh": "Floatboat",
@@ -27637,6 +27688,32 @@
     "has_setup_steps": false
   },
   {
+    "slug": "orkas-free-plan",
+    "name": "Orkas",
+    "name_zh": "Orkas",
+    "provider": "Orkas",
+    "section": "coding",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "chat",
+      "coding",
+      "research"
+    ],
+    "audiences": [],
+    "benefit_en": "Use the local-first Orkas desktop app for free with bring-your-own-provider support; free accounts include 5 shared projects with up to 5 members each and 100 MB of cloud storage.",
+    "benefit_zh": "免费使用本地优先的 Orkas 桌面应用并接入自有模型服务；免费账户含 5 个共享项目（每个最多 5 名成员）和 100 MB 云存储。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-15",
+    "official_url": "https://orkas.ai/",
+    "details_url_en": "https://aiymao.com/free-ai-tools/orkas-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/orkas-free-plan/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "orwellix-black-friday-2026",
     "name": "Orwellix",
     "name_zh": "Orwellix",
@@ -33145,6 +33222,30 @@
     "has_setup_steps": false
   },
   {
+    "slug": "video-extend-free-tier",
+    "name": "Video Extend",
+    "name_zh": "Video Extend",
+    "provider": "Video Extend",
+    "section": "creative",
+    "plan_type": "free_trial",
+    "use_cases": [
+      "video"
+    ],
+    "audiences": [],
+    "benefit_en": "New accounts can try one free Pixverse V6 extension preview, subject to limited daily spots.",
+    "benefit_zh": "新账号可免费试用 1 次 Pixverse V6 视频延长预览，每日名额有限。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-15",
+    "official_url": "https://video-extend.com/pricing",
+    "details_url_en": "https://aiymao.com/free-ai-tools/video-extend-free-tier/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/video-extend-free-tier/",
+    "models_count": 1,
+    "has_setup_steps": false
+  },
+  {
     "slug": "videoweb-free-ai-video",
     "name": "Videoweb",
     "name_zh": "Videoweb",
@@ -35495,6 +35596,30 @@
     "details_url_en": "https://aiymao.com/free-ai-tools/faceblur-free-private-mode/",
     "details_url_zh": "https://aiymao.com/zh/free-ai-tools/faceblur-free-private-mode/",
     "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "flaq-free-chatgpt-images-2-5",
+    "name": "Flaq.ai",
+    "name_zh": "Flaq.ai",
+    "provider": "Flaq.ai",
+    "section": "creative",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "image"
+    ],
+    "audiences": [],
+    "benefit_en": "Free text-to-image generation and single-reference-image editing with ChatGPT Images 2.5 (GPT Image 2.5); the page states no signup is required and no generation limit applies.",
+    "benefit_zh": "免费使用 ChatGPT Images 2.5（GPT Image 2.5）进行文生图和单张参考图编辑，页面标注无需注册且不限生成次数。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_tier_checked",
+    "checked_at": "2026-12-15",
+    "official_url": "https://flaq.ai/free-chatgpt-images-2-5/",
+    "details_url_en": "https://aiymao.com/free-ai-tools/flaq-free-chatgpt-images-2-5/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/flaq-free-chatgpt-images-2-5/",
+    "models_count": 1,
     "has_setup_steps": false
   },
   {
