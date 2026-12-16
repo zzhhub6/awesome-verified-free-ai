@@ -5823,6 +5823,31 @@
     "has_setup_steps": false
   },
   {
+    "slug": "legalnaut-free-trial",
+    "name": "Legalnaut",
+    "name_zh": "Legalnaut",
+    "provider": "Legalnaut",
+    "section": "infra",
+    "plan_type": "free_trial",
+    "use_cases": [
+      "research",
+      "chat"
+    ],
+    "audiences": [],
+    "benefit_en": "A 7-day free trial with no credit card and unlimited users, starting with one case file to explore AI case analysis, chronologies, and contradiction checks.",
+    "benefit_zh": "7 天免费试用，无需信用卡、不限用户；从一个案件文件开始体验 AI 案件分析、时间线和矛盾核对。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-17",
+    "official_url": "https://legalnaut.com/",
+    "details_url_en": "https://aiymao.com/free-ai-tools/legalnaut-free-trial/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/legalnaut-free-trial/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "leonardo-ai-free-plan",
     "name": "Leonardo.Ai",
     "name_zh": "Leonardo.Ai",
@@ -34120,33 +34145,6 @@
     "official_url": "https://www.wordtune.com/plans",
     "details_url_en": "https://aiymao.com/free-ai-tools/wordtune-student-discount/",
     "details_url_zh": "https://aiymao.com/zh/free-ai-tools/wordtune-student-discount/",
-    "models_count": 0,
-    "has_setup_steps": false
-  },
-  {
-    "slug": "wovo-black-friday-2026",
-    "name": "Wovo",
-    "name_zh": "Wovo",
-    "provider": "Wovo",
-    "section": "llm_api",
-    "plan_type": "paid_discount",
-    "use_cases": [
-      "coding",
-      "api"
-    ],
-    "audiences": [
-      "developers"
-    ],
-    "benefit_en": "50% off Pro ($6/mo instead of $12/mo) locked for as long as you remain subscribed, auto-applied with no code needed, plus a $0/mo Free tier.",
-    "benefit_zh": "黑五期间订阅 Pro 享 50% 折扣（$6/月，原 $12/月），且只要保持连续订阅即可永久维持 5 折价，无需优惠码；另提供 $0/月免费起步档。",
-    "card_required": "unknown",
-    "payment_required": "yes",
-    "reset_bucket": "monthly",
-    "verification": "official_checked",
-    "checked_at": "2026-11-28",
-    "official_url": "https://wovo.one/",
-    "details_url_en": "https://aiymao.com/free-ai-tools/wovo-black-friday-2026/",
-    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/wovo-black-friday-2026/",
     "models_count": 0,
     "has_setup_steps": false
   },

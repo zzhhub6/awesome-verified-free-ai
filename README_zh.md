@@ -2,13 +2,13 @@
 
 > **[English (README.md)](./README.md)** | **简体中文** · 在线多维筛选与实时目录：**[aiymao.com/zh/](https://aiymao.com/zh/?utm_source=github&utm_medium=referral&utm_campaign=awesome_readme_zh)**（[全部产品目录](https://aiymao.com/zh/free-ai-tools/?utm_source=github&utm_medium=referral&utm_campaign=awesome_readme_zh) · [条件筛选器](https://aiymao.com/zh/offers/?utm_source=github&utm_medium=referral&utm_campaign=awesome_readme_zh) · [免费 API 额度](https://aiymao.com/zh/free-ai-api/?utm_source=github&utm_medium=referral&utm_campaign=awesome_readme_zh)）
 
-一份**只收录经官方定价页/开发者文档实测核验**的免费 AI 资源开源清单，当前涵盖 **1415 项在架免费大模型 API、AI 编程 IDE、Agent 云沙盒、学生教育包与初创扶持计划**，并附带 **[已失效 / 伪免费避坑墓碑榜（296 项）](./docs/expired-graveyard.md)**。
+一份**只收录经官方定价页/开发者文档实测核验**的免费 AI 资源开源清单，当前涵盖 **1415 项在架免费大模型 API、AI 编程 IDE、Agent 云沙盒、学生教育包与初创扶持计划**，并附带 **[已失效 / 伪免费避坑墓碑榜（297 项）](./docs/expired-graveyard.md)**。
 
 区别于市面上把“7 天绑卡自动扣费试用”、早已下线的历史活动甚至非 AI 软件混为一谈的采集站，本仓库所有条目均直接对照服务商官网原文核验：
 
 - **1250 项「官方条款已核验」**：官网定价或文档页明确载明具体免费额度、Token 数量或 RPM/RPD 速率上限。
 - **165 项「官方套餐已确认」**：已确认存在官方免费档或学生/创业计划，具体额度由控制台动态分配。
-- **579 项明确免绑卡**：确认注册与开通免费层无需绑定信用卡。
+- **580 项明确免绑卡**：确认注册与开通免费层无需绑定信用卡。
 - **零商业推广排名**：按免卡优先、核验等级与名称排序，无任何付费排位。
 
 ---
@@ -63,14 +63,14 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 
 ## 目录导航
 
-- [大模型与多模态推理 API](#llm-api) (214)
+- [大模型与多模态推理 API](#llm-api) (213)
 - [AI 编程 IDE、CLI 智能体与云端沙盒](#coding) (223)
-- [AI 搜索、网页抓取、向量数据库与评测设施](#infra) (265)
+- [AI 搜索、网页抓取、向量数据库与评测设施](#infra) (266)
 - [AI 图像、视频与视觉创作工具](#creative) (345)
 - [AI 语音合成（TTS）、转写（ASR）与音频工具](#voice) (108)
 - [学生与高校教师免费 AI 及开发者权益](#student) (88)
 - [初创企业 AI 与云算力扶持计划](#startup) (172)
-- [已失效 / 改付费避坑墓碑榜](./docs/expired-graveyard.md) (296)
+- [已失效 / 改付费避坑墓碑榜](./docs/expired-graveyard.md) (297)
 
 ---
 
@@ -272,7 +272,6 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 | **[火山方舟 Managed Agents](https://www.volcengine.com/docs/82379/1099320)** | 首开送 30 小时 Agent 运行时 + 500 次 web_search 调用，有效期 2 年 | 见官网 | 条款已核验 (`2026-11-29`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/volcengine-ark-managed-agents-free-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[火山方舟月度省钱钱包](https://www.volcengine.com/activity/ark)** | 新老同享节省计划月度钱包 98 折（1 个月有效）：49 元（面值 50 元）、196 元（面值 200 元）、294 元（面值 300 元）、490 元（面值 500 元）。 | 见官网 | 条款已核验 (`2026-11-26`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/volcengine-ark-deal-2026-4/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[Weights & Biases](https://wandb.ai/site/pricing/)** | 个人免费档 $0/月（含 AI 应用评估、追踪与评分）；团队付费档提供 30 天免费试用 | 见官网 | 条款已核验 (`2026-11-29`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/weights-biases-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
-| **[Wovo](https://wovo.one/)** | 黑五期间订阅 Pro 享 50% 折扣（$6/月，原 $12/月），且只要保持连续订阅即可永久维持 5 折价，无需优惠码；另提供 $0/月免费起步档。 | 见官网 | 条款已核验 (`2026-11-28`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/wovo-black-friday-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[Z.AI](https://docs.z.ai/guides/overview/pricing)** | GLM-4.7-Flash、GLM-4.5-Flash 和 GLM-4.6V-Flash 仍列为免费。GLM-5.3-Flash 的输入和输出按量收费。 | 见官网 | 条款已核验 (`2026-11-22`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/z-ai-free-api-tier/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[Zapier](https://zapier.com/pricing)** | 永久免费版含 100 次任务/月、Agents 400 次活动/月及 Chatbots；14 天 Pro 免卡试用；MCP 工具调用免费至 2027-01-05；非营利组织享付费… | 见官网 | 条款已核验 (`2026-11-26`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/zapier-nonprofit-grant/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[Zep](https://www.getzep.com/pricing)** | Agent Skills 免费至 2027-01-04；年付省 17% | 见官网 | 条款已核验 (`2026-11-29`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/zep-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
@@ -569,6 +568,7 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 | **[Knowbase.ai](https://knowbase.ai/pricing/)** | 免费使用 1 个 AI 助手，包含 25 次查询、50 MB 存储和 10 次文件上传。 | 免绑卡 | 条款已核验 (`2026-12-02`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/knowbase-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[Kommunicate](https://www.kommunicate.io/)** | 体验 Kommunicate 的 AI 客服自动化功能 30 天，官方页面标注无需信用卡。 | 免绑卡 | 条款已核验 (`2026-12-14`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/kommunicate-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[LaunchLemonade](https://launchlemonade.app/pricing)** | Free 方案 $0，含 2,000 credits 与全部 AI 模型，免绑卡。 | 免绑卡 | 条款已核验 (`2026-12-03`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/launchlemonade-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
+| **[Legalnaut](https://legalnaut.com/)** | 7 天免费试用，无需信用卡、不限用户；从一个案件文件开始体验 AI 案件分析、时间线和矛盾核对。 | 免绑卡 | 条款已核验 (`2026-12-17`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/legalnaut-free-trial/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[Lido](https://www.lido.app/pricing)** | 免费使用 AI 提取最多 50 页文档中的字段，并将结果导出为 Excel 或 CSV。 | 免绑卡 | 条款已核验 (`2026-12-02`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/lido-50-free-pages/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[LuminixAI](https://www.useluminix.com/)** | 新用户首份 AI 深度研究报告完全免费，无需信用卡；平台编排调度 Claude、Grok 与 Gemini 多模型协作生成。 | 免绑卡 | 条款已核验 (`2026-11-26`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/luminixai-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[Math AI](https://mathai.chat/)** | 免费获得 3 个永久积分（3 次对话），可使用基础模式进行数学问答。 | 免绑卡 | 条款已核验 (`2026-12-13`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/math-ai/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |

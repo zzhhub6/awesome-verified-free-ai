@@ -2,13 +2,13 @@
 
 > **English** | **[简体中文 (README_zh.md)](./README_zh.md)** · Live searchable directory & filter engine: **[aiymao.com](https://aiymao.com/?utm_source=github&utm_medium=referral&utm_campaign=awesome_readme_en)** · Agent-readable index: **[llms.txt](https://aiymao.com/llms.txt)**
 
-A strictly verified, continuously audited catalog of **1415 active free AI plans, LLM API tiers, coding assistants, student developer packs, and startup credit programs**—plus a **[Graveyard of 296 retired/false-free offers](./docs/expired-graveyard.md)** so developers stop wasting time on dead trials.
+A strictly verified, continuously audited catalog of **1415 active free AI plans, LLM API tiers, coding assistants, student developer packs, and startup credit programs**—plus a **[Graveyard of 297 retired/false-free offers](./docs/expired-graveyard.md)** so developers stop wasting time on dead trials.
 
 Unlike scraped directories that mix 7-day credit-card trials, expired 2023 promos, and non-AI tools, every single entry in this repository is checked directly against its provider's official pricing, documentation, or program page:
 
 - **1250 Official Terms Checked**: Exact free quota, rate limits, or credit amount verified on the official pricing/docs page.
 - **165 Official Tier Confirmed**: Official free or student/startup tier verified, where exact token/point caps are dynamic or assigned inside the developer console.
-- **579 No-Credit-Card Offers**: Explicitly verified to require **no payment card** at signup.
+- **580 No-Credit-Card Offers**: Explicitly verified to require **no payment card** at signup.
 - **Zero Affiliate / Paid Placement**: Ordered strictly by card requirement, verification tier, and name.
 
 ---
@@ -63,14 +63,14 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 
 ## Contents
 
-- [LLM & Multimodal Inference APIs](#llm-api) (214)
+- [LLM & Multimodal Inference APIs](#llm-api) (213)
 - [AI Coding IDEs, CLI Agents & Cloud Sandboxes](#coding) (223)
-- [AI Search, Web Scraping, Vector DBs & Evals](#infra) (265)
+- [AI Search, Web Scraping, Vector DBs & Evals](#infra) (266)
 - [AI Image, Video & Creative Tools](#creative) (345)
 - [Voice, Speech (STT/TTS) & Audio AI](#voice) (108)
 - [Student & Academic Free AI / Developer Packs](#student) (88)
 - [Startup AI & Cloud Credit Programs](#startup) (172)
-- [Expired & Discontinued Graveyard](./docs/expired-graveyard.md) (296)
+- [Expired & Discontinued Graveyard](./docs/expired-graveyard.md) (297)
 - [Contributing & Verification Rules](./CONTRIBUTING.md)
 
 ---
@@ -273,7 +273,6 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 | **[Volcengine Ark Managed Agents](https://www.volcengine.com/docs/82379/1099320)** | First-time Volcengine Ark Managed Agents activation grants 30 free Agent runtime hours and 500 web_searc… | Check console | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/free-ai-tools/volcengine-ark-managed-agents-free-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Volcengine Ark Monthly Wallet](https://www.volcengine.com/activity/ark)** | 2% off 1-month Savings Plan wallet packs for new and existing users: CNY 49 (for CNY 50), CNY 196 (for C… | Check console | Terms checked (`2026-11-26`) | [Details](https://aiymao.com/free-ai-tools/volcengine-ark-deal-2026-4/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Weights & Biases](https://wandb.ai/site/pricing/)** | Weights & Biases offers a $0/mo personal Free plan with AI evals, tracing, and scorers, plus a 30-day te… | Check console | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/free-ai-tools/weights-biases-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
-| **[Wovo](https://wovo.one/)** | 50% off Pro ($6/mo instead of $12/mo) locked for as long as you remain subscribed, auto-applied with no… | Check console | Terms checked (`2026-11-28`) | [Details](https://aiymao.com/free-ai-tools/wovo-black-friday-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Z.AI](https://docs.z.ai/guides/overview/pricing)** | GLM-4.7-Flash, GLM-4.5-Flash and GLM-4.6V-Flash are listed as free. GLM-5.3-Flash charges for input and… | Check console | Terms checked (`2026-11-22`) | [Details](https://aiymao.com/free-ai-tools/z-ai-free-api-tier/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Zapier](https://zapier.com/pricing)** | $0/mo Free forever (100 tasks/mo, Agents 400 activities/mo, Chatbots Free), 14-day no-card Professional… | Check console | Terms checked (`2026-11-26`) | [Details](https://aiymao.com/free-ai-tools/zapier-nonprofit-grant/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Zep](https://www.getzep.com/pricing)** | Zep Cloud offers Agent Skills free through January 4, 2027, plus 17% savings on annual billing. | Check console | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/free-ai-tools/zep-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
@@ -570,6 +569,7 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 | **[Knowbase.ai](https://knowbase.ai/pricing/)** | Free access to 1 AI assistant with 25 queries, 50 MB of storage and 10 file uploads. | No | Terms checked (`2026-12-02`) | [Details](https://aiymao.com/free-ai-tools/knowbase-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Kommunicate](https://www.kommunicate.io/)** | Try Kommunicate's AI customer-support automation for 30 days; the official page states no credit card is… | No | Terms checked (`2026-12-14`) | [Details](https://aiymao.com/free-ai-tools/kommunicate-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[LaunchLemonade](https://launchlemonade.app/pricing)** | Free is $0 forever with 2,000 credits and every AI model. | No | Terms checked (`2026-12-03`) | [Details](https://aiymao.com/free-ai-tools/launchlemonade-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
+| **[Legalnaut](https://legalnaut.com/)** | A 7-day free trial with no credit card and unlimited users, starting with one case file to explore AI ca… | No | Terms checked (`2026-12-17`) | [Details](https://aiymao.com/free-ai-tools/legalnaut-free-trial/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Lido](https://www.lido.app/pricing)** | Use AI to extract fields from up to 50 pages for free and export the results to Excel or CSV. | No | Terms checked (`2026-12-02`) | [Details](https://aiymao.com/free-ai-tools/lido-50-free-pages/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[LuminixAI](https://www.useluminix.com/)** | First AI deep research report is free for new users with no credit card required, orchestrating Claude,… | No | Terms checked (`2026-11-26`) | [Details](https://aiymao.com/free-ai-tools/luminixai-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Math AI](https://mathai.chat/)** | 3 permanent credits (3 conversations) with Basic Mode for math questions. | No | Terms checked (`2026-12-13`) | [Details](https://aiymao.com/free-ai-tools/math-ai/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
