@@ -2,13 +2,13 @@
 
 > **English** | **[简体中文 (README_zh.md)](./README_zh.md)** · Live searchable directory & filter engine: **[aiymao.com](https://aiymao.com/?utm_source=github&utm_medium=referral&utm_campaign=awesome_readme_en)** · Agent-readable index: **[llms.txt](https://aiymao.com/llms.txt)**
 
-A strictly verified, continuously audited catalog of **1415 active free AI plans, LLM API tiers, coding assistants, student developer packs, and startup credit programs**—plus a **[Graveyard of 297 retired/false-free offers](./docs/expired-graveyard.md)** so developers stop wasting time on dead trials.
+A strictly verified, continuously audited catalog of **1417 active free AI plans, LLM API tiers, coding assistants, student developer packs, and startup credit programs**—plus a **[Graveyard of 298 retired/false-free offers](./docs/expired-graveyard.md)** so developers stop wasting time on dead trials.
 
 Unlike scraped directories that mix 7-day credit-card trials, expired 2023 promos, and non-AI tools, every single entry in this repository is checked directly against its provider's official pricing, documentation, or program page:
 
-- **1250 Official Terms Checked**: Exact free quota, rate limits, or credit amount verified on the official pricing/docs page.
+- **1252 Official Terms Checked**: Exact free quota, rate limits, or credit amount verified on the official pricing/docs page.
 - **165 Official Tier Confirmed**: Official free or student/startup tier verified, where exact token/point caps are dynamic or assigned inside the developer console.
-- **580 No-Credit-Card Offers**: Explicitly verified to require **no payment card** at signup.
+- **581 No-Credit-Card Offers**: Explicitly verified to require **no payment card** at signup.
 - **Zero Affiliate / Paid Placement**: Ordered strictly by card requirement, verification tier, and name.
 
 ---
@@ -67,10 +67,10 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 - [AI Coding IDEs, CLI Agents & Cloud Sandboxes](#coding) (223)
 - [AI Search, Web Scraping, Vector DBs & Evals](#infra) (266)
 - [AI Image, Video & Creative Tools](#creative) (345)
-- [Voice, Speech (STT/TTS) & Audio AI](#voice) (108)
+- [Voice, Speech (STT/TTS) & Audio AI](#voice) (110)
 - [Student & Academic Free AI / Developer Packs](#student) (88)
 - [Startup AI & Cloud Credit Programs](#startup) (172)
-- [Expired & Discontinued Graveyard](./docs/expired-graveyard.md) (297)
+- [Expired & Discontinued Graveyard](./docs/expired-graveyard.md) (298)
 - [Contributing & Verification Rules](./CONTRIBUTING.md)
 
 ---
@@ -869,6 +869,7 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 | **[PixAI](https://pixai.art/en/sign-up)** | Free accounts receive 10,000 credits daily without a card. The number of images depends on the model and… | No | Terms checked (`2026-12-02`) | [Details](https://aiymao.com/free-ai-tools/pixai-free-ai-image/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[PixelSniff Free AI Image Detector](https://pixelsniff.com/)** | 5 free AI-image checks/day without an account (+15 signup credits) · no card | No | Terms checked (`2026-11-15`) | [Details](https://aiymao.com/free-ai-tools/pixelsniff-free-ai-image-detector/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Pixo](https://pixo.video/pricing)** | Get 200 credits on the $0 Free plan with no credit card required to start. | No | Terms checked (`2026-12-02`) | [Details](https://aiymao.com/free-ai-tools/pixo-free-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
+| **[PSL Rating](https://pslrating.info/)** | Free local-browser 478-point facial geometry analysis with 12 calibrated ratios on a 0–8 PSL scale and n… | No | Terms checked (`2026-12-18`) | [Details](https://aiymao.com/free-ai-tools/psl-rating/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[reap](https://reap.video/pricing)** | Free is $0 a month, free forever and needs no card, with 60 credits monthly. | No | Terms checked (`2026-12-03`) | [Details](https://aiymao.com/free-ai-tools/reap-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Recraft](https://www.recraft.ai/docs/plans-and-billing/free-plan)** | $0 Free plan with limited credits resetting every 24h at sign-up time, max 3 image uploads/day, max 2 im… | No | Terms checked (`2026-11-22`) | [Details](https://aiymao.com/free-ai-tools/recraft-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Reelfo](https://reelfo.com/en/products/free/free-ai-image-generator)** | Google signup gives 100 credits once, and email-link signup gives 25. No card is required. At the listed… | No | Terms checked (`2026-12-02`) | [Details](https://aiymao.com/free-ai-tools/reelfo-free-ai-image/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
@@ -944,7 +945,6 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 | **[BareFilm](https://barefilm.com/pricing)** | 20 free credits to try the AI photo workflow. | Check console | Terms checked (`2026-12-03`) | [Details](https://aiymao.com/free-ai-tools/barefilm-free-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Beerolls](https://www.beerolls.com/pricing)** | Free gives 300 credits a month for the first reels. | Check console | Terms checked (`2026-12-03`) | [Details](https://aiymao.com/free-ai-tools/beerolls-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Beyond Presence](https://www.beyondpresence.ai/pricing)** | The Free plan grants 2K credits per month, about 40 API minutes or 20 agent minutes of avatar video. | Check console | Terms checked (`2026-12-11`) | [Details](https://aiymao.com/free-ai-tools/beyond-presence-free-ai-avatar/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
-| **[Black Forest Labs FLUX](https://bfl.ai/pricing)** | FLUX 3.1 Image is 50% off at $0.0075 per 1K image; FLUX 3.1 Video Quality is 50% off from $0.06/s at HD. | Check console | Terms checked (`2026-12-10`) | [Details](https://aiymao.com/free-ai-tools/bfl-flux-50-off-december-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Bricks](https://thebricks.com/pricing)** | Save 30% with an annual plan. | Check console | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/free-ai-tools/bricks-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Brilliant Design](https://brilliant.design/pricing)** | Brilliant Design publishes a $0 Free plan on its official pricing page. | Check console | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/free-ai-tools/brilliant-design-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Bylo.ai](https://bylo.ai/pricing)** | The free plan includes five credits daily for text-to-image and image-to-image. Image count depends on t… | Check console | Terms checked (`2026-12-02`) | [Details](https://aiymao.com/free-ai-tools/bylo-ai-free-ai-image/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
@@ -1186,6 +1186,7 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 | **[Gladia Free Credits](https://gladia.io/pricing)** | Free credits: official tier confirmed (audio & voice tools) · no card, Nov 2026 | No | Tier confirmed (`2026-11-15`) | [Details](https://aiymao.com/free-ai-tools/gladia-free-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[TokScript Free Transcription](https://tokscript.org/pricing)** | Free tier: official tier confirmed (audio & voice tools) · no card, Nov 2026 | No | Tier confirmed (`2026-11-15`) | [Details](https://aiymao.com/free-ai-tools/tokscript-free-transcription/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[AI Song Maker](https://aisongmaker.io/pricing)** | AI Song Maker offers 30% off on annual billing as listed on its official pricing page. | Yes | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/free-ai-tools/ai-song-maker-deal-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
+| **[AIRAP](https://airap.io/pricing)** | Verified accounts receive 1 free dual-take rap song per UTC day; daily check-in adds +4 song credits (so… | Check console | Terms checked (`2026-12-18`) | [Details](https://aiymao.com/free-ai-tools/airap/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Airvoz](https://airvoz.com/zh/ai-voice-generator)** | Free online TTS spanning 500+ voices and 100+ languages, up to 3,000 characters of MP3 speech per genera… | Check console | Terms checked (`2026-11-26`) | [Details](https://aiymao.com/free-ai-tools/airvoz-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[AIVA](https://aiva.ai/pricing)** | Standard plan billed annually at €11/month + VAT (26% off). | Check console | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/free-ai-tools/aiva-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Amical](https://amical.ai/pricing)** | Free is $0 a month with unlimited local dictation and 2,000 cloud words weekly. | Check console | Terms checked (`2026-12-03`) | [Details](https://aiymao.com/free-ai-tools/amical-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
@@ -1228,6 +1229,7 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 | **[Retell AI](https://www.retellai.com/pricing)** | Retell AI offers $10 in free credits on its official pricing page. | Check console | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/free-ai-tools/retell-ai-free-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Rosie](https://heyrosie.com/pricing)** | Rosie offers a 7-day free trial on its official pricing page. | Check console | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/free-ai-tools/rosie-free-trial/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Sakura AI Engine](https://ai.sakura.ad.jp/sakura-ai/ai-engine/)** | Separate 0 JPY/month free plan with 3,000 Chat Completions (Kimi-K2.7-Code, GLM-5.3-Flash, DeepSeek-V4.1… | Yes | Terms checked (`2026-11-26`) | [Details](https://aiymao.com/free-ai-tools/sakura-ai-engine-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
+| **[SeedAudio](https://seedaudio.now/pricing)** | 10 free credits on signup for approximately 8-second audio previews. | Check console | Terms checked (`2026-12-18`) | [Details](https://aiymao.com/free-ai-tools/seedaudio/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Sheet Music to MIDI](https://sheetmusictomidi.net/pricing)** | The first three pages are free. | Check console | Terms checked (`2026-12-03`) | [Details](https://aiymao.com/free-ai-tools/sheet-music-to-midi-free-pages/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[SOUNDRAW](https://soundraw.io/)** | Save up to 65% on SOUNDRAW’s AI music generator during its Black Friday sale. | Check console | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/free-ai-tools/soundraw-black-friday-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Speechactors](https://speechactors.com/pricing)** | Signup includes 125 credits, about 1,000 characters of standard speech. | Check console | Terms checked (`2026-12-03`) | [Details](https://aiymao.com/free-ai-tools/speechactors-free-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |

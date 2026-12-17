@@ -8396,6 +8396,30 @@
     "has_setup_steps": false
   },
   {
+    "slug": "psl-rating",
+    "name": "PSL Rating",
+    "name_zh": "PSL Rating",
+    "provider": "PSL Rating",
+    "section": "creative",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "image"
+    ],
+    "audiences": [],
+    "benefit_en": "Free local-browser 478-point facial geometry analysis with 12 calibrated ratios on a 0–8 PSL scale and no stated daily scan limit.",
+    "benefit_zh": "在浏览器本地免费进行 478 点人脸几何分析，测量 12 项校准比例并给出 0–8 PSL 分数，官方称无每日扫描次数限制。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-18",
+    "official_url": "https://pslrating.info/",
+    "details_url_en": "https://aiymao.com/free-ai-tools/psl-rating/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/psl-rating/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "qiniu-conatus-free",
     "name": "Qiniu Cloud Conatus Free",
     "name_zh": "Qiniu Cloud Conatus Free",
@@ -15744,6 +15768,30 @@
     "has_setup_steps": false
   },
   {
+    "slug": "airap",
+    "name": "AIRAP",
+    "name_zh": "AIRAP",
+    "provider": "AIRAP",
+    "section": "voice",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "voice"
+    ],
+    "audiences": [],
+    "benefit_en": "Verified accounts receive 1 free dual-take rap song per UTC day; daily check-in adds +4 song credits (songs only); lyrics, BPM tapping and rap-name generation cost 0 credits.",
+    "benefit_zh": "已验证账号每个 UTC 日可免费获得 1 首双轨说唱歌曲；每日签到可领 +4 歌曲积分（仅限歌曲）；歌词、BPM 测速和说唱名生成工具消耗 0 积分。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-18",
+    "official_url": "https://airap.io/pricing",
+    "details_url_en": "https://aiymao.com/free-ai-tools/airap/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/airap/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "airmusic-free-credits",
     "name": "AirMusic",
     "name_zh": "AirMusic",
@@ -17475,32 +17523,6 @@
     "details_url_en": "https://aiymao.com/free-ai-tools/biyond-free-tier/",
     "details_url_zh": "https://aiymao.com/zh/free-ai-tools/biyond-free-tier/",
     "models_count": 0,
-    "has_setup_steps": false
-  },
-  {
-    "slug": "bfl-flux-50-off-december-2026",
-    "name": "Black Forest Labs FLUX",
-    "name_zh": "Black Forest Labs FLUX",
-    "provider": "Black Forest Labs",
-    "section": "creative",
-    "plan_type": "paid_discount",
-    "use_cases": [
-      "image",
-      "video",
-      "api"
-    ],
-    "audiences": [],
-    "benefit_en": "FLUX 3.1 Image is 50% off at $0.0075 per 1K image; FLUX 3.1 Video Quality is 50% off from $0.06/s at HD.",
-    "benefit_zh": "FLUX 3.1 Image 1K 限时 5 折 $0.0075/张；FLUX 3.1 Video Quality 限时 5 折，HD $0.06/s 起。",
-    "card_required": "unknown",
-    "payment_required": "yes",
-    "reset_bucket": "none",
-    "verification": "official_checked",
-    "checked_at": "2026-12-10",
-    "official_url": "https://bfl.ai/pricing",
-    "details_url_en": "https://aiymao.com/free-ai-tools/bfl-flux-50-off-december-2026/",
-    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/bfl-flux-50-off-december-2026/",
-    "models_count": 5,
     "has_setup_steps": false
   },
   {
@@ -30488,6 +30510,30 @@
     "official_url": "https://www.seaart.ai/mall?dotFrom=on_navigation_bar",
     "details_url_en": "https://aiymao.com/free-ai-tools/seaart-free-ai-image/",
     "details_url_zh": "https://aiymao.com/zh/free-ai-tools/seaart-free-ai-image/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "seedaudio",
+    "name": "SeedAudio",
+    "name_zh": "SeedAudio",
+    "provider": "SeedAudio",
+    "section": "voice",
+    "plan_type": "free_credits",
+    "use_cases": [
+      "voice"
+    ],
+    "audiences": [],
+    "benefit_en": "10 free credits on signup for approximately 8-second audio previews.",
+    "benefit_zh": "注册赠送 10 个免费积分，可用于生成约 8 秒音频预览。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-18",
+    "official_url": "https://seedaudio.now/pricing",
+    "details_url_en": "https://aiymao.com/free-ai-tools/seedaudio/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/seedaudio/",
     "models_count": 0,
     "has_setup_steps": false
   },
