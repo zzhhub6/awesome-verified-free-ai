@@ -3084,6 +3084,30 @@
     "has_setup_steps": false
   },
   {
+    "slug": "dropjingle-free-dj-drop-tools",
+    "name": "DropJingle",
+    "name_zh": "DropJingle",
+    "provider": "DropJingle",
+    "section": "voice",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "voice"
+    ],
+    "audiences": [],
+    "benefit_en": "Preview custom AI DJ drops in the browser without signup, use 36 downloadable WAV SFX pads and a local Beat Watermarker; studio-voice MP3 exports use one-time credits.",
+    "benefit_zh": "无需注册即可在浏览器预览自定义 AI DJ Drop，使用 36 个可下载 WAV 音效垫和本地 Beat Watermarker；录音室语音 MP3 导出需一次性积分。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-19",
+    "official_url": "https://dropjingle.com/",
+    "details_url_en": "https://aiymao.com/free-ai-tools/dropjingle-free-dj-drop-tools/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/dropjingle-free-dj-drop-tools/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "dubbingmate-free-trial",
     "name": "DubbingMate",
     "name_zh": "DubbingMate",
@@ -3477,6 +3501,30 @@
     "official_url": "https://fabbo.ai/",
     "details_url_en": "https://aiymao.com/free-ai-tools/fabbo-free-ai-video/",
     "details_url_zh": "https://aiymao.com/zh/free-ai-tools/fabbo-free-ai-video/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "facerating-free-face-analysis",
+    "name": "FaceRating",
+    "name_zh": "FaceRating",
+    "provider": "FaceRating",
+    "section": "creative",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "image"
+    ],
+    "audiences": [],
+    "benefit_en": "Free access to 478-point landmark browser-based facial proportion, face shape, symmetry and seasonal color undertone analysis with no photo upload or account.",
+    "benefit_zh": "免费使用 478 点标志的浏览器端面部比例、脸型、对称性和季节肤色分析，无需上传照片或账号。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-19",
+    "official_url": "https://facerating.co/pricing",
+    "details_url_en": "https://aiymao.com/free-ai-tools/facerating-free-face-analysis/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/facerating-free-face-analysis/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -15712,6 +15760,30 @@
     "has_setup_steps": false
   },
   {
+    "slug": "ai-tattoo-free-design",
+    "name": "AI Tattoo",
+    "name_zh": "AI Tattoo",
+    "provider": "AI Tattoo",
+    "section": "creative",
+    "plan_type": "free_credits",
+    "use_cases": [
+      "image"
+    ],
+    "audiences": [],
+    "benefit_en": "First text-based tattoo design is free with no account, within a daily limit; new accounts get 40 credits valid for 7 days.",
+    "benefit_zh": "首款文字生成纹身设计免费且无需账号（每日限额）；新账号获 40 积分，7 天内有效。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-19",
+    "official_url": "https://ai-tattoo.org/",
+    "details_url_en": "https://aiymao.com/free-ai-tools/ai-tattoo-free-design/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/ai-tattoo-free-design/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "ai-flow-free-plan",
     "name": "AI-Flow",
     "name_zh": "AI-Flow",
@@ -23691,34 +23763,6 @@
     "has_setup_steps": false
   },
   {
-    "slug": "kdan-pdf-black-friday-2026",
-    "name": "KDAN PDF",
-    "name_zh": "KDAN PDF",
-    "provider": "KDAN",
-    "section": "infra",
-    "plan_type": "paid_discount",
-    "use_cases": [
-      "research",
-      "chat"
-    ],
-    "audiences": [
-      "general",
-      "teams"
-    ],
-    "benefit_en": "Document 365 AI+ $49.99/yr (50% off $99.99), Document 365 AI+ eSign $69.99/yr (36% off $109.99), and Document 365 $39.99/yr (33% off $59.99) for year one, with a 14-day refund guarantee.",
-    "benefit_zh": "Document 365 AI+ 首年 $49.99/年（原价 $99.99，减 50%）；Document 365 AI+ eSign 首年 $69.99/年（原价 $109.99，减 36%）；Document 365 首年 $39.99/年（原价 $59.99，减 33%）；均享 14 天退款保证。",
-    "card_required": "unknown",
-    "payment_required": "yes",
-    "reset_bucket": "one_time",
-    "verification": "official_checked",
-    "checked_at": "2026-11-26",
-    "official_url": "https://pdf-reader.kdandoc.com/campaign/blackfriday-2026",
-    "details_url_en": "https://aiymao.com/free-ai-tools/kdan-pdf-black-friday-2026/",
-    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/kdan-pdf-black-friday-2026/",
-    "models_count": 0,
-    "has_setup_steps": false
-  },
-  {
     "slug": "kerlig-black-friday-2026",
     "name": "Kerlig Black Friday",
     "name_zh": "Kerlig 黑五特惠",
@@ -29281,6 +29325,30 @@
     "official_url": "https://www.rask.ai/pricing",
     "details_url_en": "https://aiymao.com/free-ai-tools/rask-ai-black-friday-2026/",
     "details_url_zh": "https://aiymao.com/zh/free-ai-tools/rask-ai-black-friday-2026/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "ratemyessay-free-essay-grading",
+    "name": "Rate My Essay",
+    "name_zh": "Rate My Essay",
+    "provider": "Rate My Essay",
+    "section": "infra",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "study"
+    ],
+    "audiences": [],
+    "benefit_en": "One free essay grade every day without sign-up, plus 1 free credit daily after signing in and 1 extra credit at first signup.",
+    "benefit_zh": "One free essay grade every day without sign-up, plus 1 free credit daily after signing in and 1 extra credit at first signup.",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-19",
+    "official_url": "https://ratemyessay.org/pricing",
+    "details_url_en": "https://aiymao.com/free-ai-tools/ratemyessay-free-essay-grading/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/ratemyessay-free-essay-grading/",
     "models_count": 0,
     "has_setup_steps": false
   },
