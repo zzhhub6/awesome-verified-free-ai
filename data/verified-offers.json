@@ -7404,6 +7404,31 @@
     "has_setup_steps": false
   },
   {
+    "slug": "objectremover-free-credits",
+    "name": "Object Remover",
+    "name_zh": "Object Remover",
+    "provider": "Object Remover",
+    "section": "creative",
+    "plan_type": "free_credits",
+    "use_cases": [
+      "video",
+      "image"
+    ],
+    "audiences": [],
+    "benefit_en": "Use 10 free signup credits for AI object removal; image removal costs 5 credits per photo, while video is billed per second with a 20-credit minimum per run.",
+    "benefit_zh": "使用注册赠送的 10 积分进行 AI 去物；图片去物 5 积分/张，视频按秒计费且每次最低 20 积分。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-18",
+    "official_url": "https://objectremover.online/",
+    "details_url_en": "https://aiymao.com/free-ai-tools/objectremover-free-credits/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/objectremover-free-credits/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "omophub-free-plan",
     "name": "OMOPHub Free Plan",
     "name_zh": "OMOPHub Free Plan",
@@ -13034,6 +13059,31 @@
     "has_setup_steps": false
   },
   {
+    "slug": "zentor-free-trial-credits",
+    "name": "Zentor",
+    "name_zh": "Zentor",
+    "provider": "Zentor",
+    "section": "infra",
+    "plan_type": "free_trial",
+    "use_cases": [
+      "research",
+      "chat"
+    ],
+    "audiences": [],
+    "benefit_en": "New accounts get a one-time 3-day free trial with 300 credits and no card required.",
+    "benefit_zh": "新账号可一次性获得 3 天免费试用和 300 credits，无需信用卡。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-18",
+    "official_url": "https://zentor.ai/",
+    "details_url_en": "https://aiymao.com/free-ai-tools/zentor-free-trial-credits/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/zentor-free-trial-credits/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "zerogpt-free-ai-detector",
     "name": "ZeroGPT",
     "name_zh": "ZeroGPT",
@@ -15562,6 +15612,30 @@
     "has_setup_steps": false
   },
   {
+    "slug": "ai-music-mastering-free-preview",
+    "name": "AI Music Mastering",
+    "name_zh": "AI Music Mastering",
+    "provider": "AI Music Mastering",
+    "section": "voice",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "voice"
+    ],
+    "audiences": [],
+    "benefit_en": "Free upload and original-vs-mastered previews with eight sound profiles, intensity, EQ and reference mastering; downloads require song credits.",
+    "benefit_zh": "免费上传并预览原曲与母带，可使用八种音色配置、强度、EQ 和参考母带匹配；下载需购买歌曲积分。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-18",
+    "official_url": "https://aimusicmastering.app/",
+    "details_url_en": "https://aiymao.com/free-ai-tools/ai-music-mastering-free-preview/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/ai-music-mastering-free-preview/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "aiornot-free-ai-detector",
     "name": "AI or Not",
     "name_zh": "AI or Not",
@@ -17094,6 +17168,31 @@
     "official_url": "https://autorouter.com/pricing",
     "details_url_en": "https://aiymao.com/free-ai-tools/autorouter-free-trial/",
     "details_url_zh": "https://aiymao.com/zh/free-ai-tools/autorouter-free-trial/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "avatiko-free-character-image",
+    "name": "Avatiko",
+    "name_zh": "Avatiko",
+    "provider": "Avatiko",
+    "section": "creative",
+    "plan_type": "free_trial",
+    "use_cases": [
+      "video",
+      "image"
+    ],
+    "audiences": [],
+    "benefit_en": "Get the first AI character image free for use in AI character videos.",
+    "benefit_zh": "免费获得首个 AI 角色图像，用于后续 AI 角色视频制作。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-18",
+    "official_url": "https://avatiko.com/",
+    "details_url_en": "https://aiymao.com/free-ai-tools/avatiko-free-character-image/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/avatiko-free-character-image/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -20799,6 +20898,31 @@
     "official_url": "https://www.embercloud.ai/startups",
     "details_url_en": "https://aiymao.com/free-ai-tools/embercloud-for-startups/",
     "details_url_zh": "https://aiymao.com/zh/free-ai-tools/embercloud-for-startups/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "eqtotex-free-math-ocr",
+    "name": "EqToTeX",
+    "name_zh": "EqToTeX",
+    "provider": "EqToTeX",
+    "section": "infra",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "study",
+      "research"
+    ],
+    "audiences": [],
+    "benefit_en": "Free browser-local math OCR, LaTeX equation editing and export without an account; the optional cloud AI assistant is paid by credits.",
+    "benefit_zh": "免费使用浏览器本地数学 OCR、LaTeX 公式编辑与导出，无需账号；可选云端 AI 助手按积分收费。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-18",
+    "official_url": "https://eqtotex.com/",
+    "details_url_en": "https://aiymao.com/free-ai-tools/eqtotex-free-math-ocr/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/eqtotex-free-math-ocr/",
     "models_count": 0,
     "has_setup_steps": false
   },
