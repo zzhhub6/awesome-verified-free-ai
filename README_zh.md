@@ -2,13 +2,13 @@
 
 > **[English (README.md)](./README.md)** | **简体中文** · 在线多维筛选与实时目录：**[aiymao.com/zh/](https://aiymao.com/zh/?utm_source=github&utm_medium=referral&utm_campaign=awesome_readme_zh)**（[全部产品目录](https://aiymao.com/zh/free-ai-tools/?utm_source=github&utm_medium=referral&utm_campaign=awesome_readme_zh) · [条件筛选器](https://aiymao.com/zh/offers/?utm_source=github&utm_medium=referral&utm_campaign=awesome_readme_zh) · [免费 API 额度](https://aiymao.com/zh/free-ai-api/?utm_source=github&utm_medium=referral&utm_campaign=awesome_readme_zh)）
 
-一份**只收录经官方定价页/开发者文档实测核验**的免费 AI 资源开源清单，当前涵盖 **1426 项在架免费大模型 API、AI 编程 IDE、Agent 云沙盒、学生教育包与初创扶持计划**，并附带 **[已失效 / 伪免费避坑墓碑榜（299 项）](./docs/expired-graveyard.md)**。
+一份**只收录经官方定价页/开发者文档实测核验**的免费 AI 资源开源清单，当前涵盖 **1426 项在架免费大模型 API、AI 编程 IDE、Agent 云沙盒、学生教育包与初创扶持计划**，并附带 **[已失效 / 伪免费避坑墓碑榜（300 项）](./docs/expired-graveyard.md)**。
 
 区别于市面上把“7 天绑卡自动扣费试用”、早已下线的历史活动甚至非 AI 软件混为一谈的采集站，本仓库所有条目均直接对照服务商官网原文核验：
 
 - **1261 项「官方条款已核验」**：官网定价或文档页明确载明具体免费额度、Token 数量或 RPM/RPD 速率上限。
 - **165 项「官方套餐已确认」**：已确认存在官方免费档或学生/创业计划，具体额度由控制台动态分配。
-- **585 项明确免绑卡**：确认注册与开通免费层无需绑定信用卡。
+- **586 项明确免绑卡**：确认注册与开通免费层无需绑定信用卡。
 - **零商业推广排名**：按免卡优先、核验等级与名称排序，无任何付费排位。
 
 ---
@@ -65,12 +65,12 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 
 - [大模型与多模态推理 API](#llm-api) (213)
 - [AI 编程 IDE、CLI 智能体与云端沙盒](#coding) (223)
-- [AI 搜索、网页抓取、向量数据库与评测设施](#infra) (269)
-- [AI 图像、视频与视觉创作工具](#creative) (349)
+- [AI 搜索、网页抓取、向量数据库与评测设施](#infra) (268)
+- [AI 图像、视频与视觉创作工具](#creative) (350)
 - [AI 语音合成（TTS）、转写（ASR）与音频工具](#voice) (112)
 - [学生与高校教师免费 AI 及开发者权益](#student) (88)
 - [初创企业 AI 与云算力扶持计划](#startup) (172)
-- [已失效 / 改付费避坑墓碑榜](./docs/expired-graveyard.md) (299)
+- [已失效 / 改付费避坑墓碑榜](./docs/expired-graveyard.md) (300)
 
 ---
 
@@ -758,7 +758,6 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 | **[Taplio](https://taplio.com/pricing)** | 提供免费试用 | 见官网 | 条款已核验 (`2026-11-29`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/taplio-free-trial/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[Textero](https://textero.io/pricing)** | 免费方案每天 5 个 AI credits，1 页论文 = 1 credit。 | 见官网 | 条款已核验 (`2026-12-03`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/textero-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[ThreadVault](https://threadvault.app/)** | 免费档可导出最多 25 个对话。 | 见官网 | 条款已核验 (`2026-12-03`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/threadvault-free-tier/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
-| **[Together AI](https://www.together.ai/pricing)** | 31–90 天 H100 预留按 $3.28/GPU-小时计价（页面标注原价 $3.45/GPU-小时），促销价适用于整个预留周期。 | 见官网 | 条款已核验 (`2026-12-12`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/together-ai-gpu-reservation-discount/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[Undetectable AI](https://undetectable.ai/pricing)** | 年付全档享 5 折：10K 词/月 $5/月（年付 $60）、20K $9.50/月（年付 $114）、35K $15.75/月、50K $21.25/月；另附 250 词免费试… | 见官网 | 条款已核验 (`2026-11-26`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/undetectable-ai-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[VellumUp](https://vellumup.com/en/pricing)** | Grow 套餐前 3 个月 $29/月（原价 $79/月），含每月最多 35 篇 SEO 文章、350 积分与 1 个站点；另享 5 天免卡试用（50 积分）与首付 14 天全额… | 见官网 | 条款已核验 (`2026-11-26`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/vellumup-free-trial/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[Venice](https://venice.ai/)** | 黑五期间，可使用全部 AI 模型和功能的年度方案五折，原价 180 美元，优惠价 90 美元。 | 见官网 | 条款已核验 (`2026-11-29`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/venice-black-friday-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
@@ -833,6 +832,7 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 | **[Hydrilla](https://www.hydrilla.ai/)** | Free 方案 $0/月，含 100 credits 与商业使用权。 | 免绑卡 | 条款已核验 (`2026-12-03`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/hydrilla-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[Ideogram](https://docs.ideogram.ai/quick-start-guide)** | 通过 Google 或 Apple 登录的 Ideogram 免费账号每周可获 30 积分。注意快速入门文档已说明 Microsoft 与邮箱登录不再获赠积分（FAQ 仍有旧文案… | 免绑卡 | 条款已核验 (`2026-11-22`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/ideogram-free/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[Image to Video](https://imagetovideo.io/)** | 新账号起始 credits，无需信用卡。 | 免绑卡 | 条款已核验 (`2026-12-03`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/imagetovideo-free-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
+| **[image2ai](https://image2ai.cloud/)** | 注册获 10 个欢迎积分（约 2 张图），每天 3 张免费图，并可凭验证邮箱免费试用 1 张 1K Nano Banana 3（每日数量有限）；当前免费图片可无水印下载。 | 免绑卡 | 条款已核验 (`2026-12-20`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/image2ai-free-tier/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[Image2Img Free Daily Image](https://image2img.net/)** | 免费套餐 · 1 张图像（周期发放） | 免绑卡 | 条款已核验 (`2026-11-15`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/image2img-free-daily-image/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[ImageUpscale](https://www.imageupscale.com/)** | 新账户一次性获得 30 免费积分，可用于 2× 或 4× AI 图片放大；免费积分无需信用卡。 | 免绑卡 | 条款已核验 (`2026-12-09`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/imageupscale/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[ImagineArt](https://www.imagine.art/ai-image-generator)** | 官方生图页列出每日 100 积分、免绑卡，可覆盖多个模型。 | 免绑卡 | 条款已核验 (`2026-12-02`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/imagineart-free-ai-image/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |

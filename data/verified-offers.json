@@ -4967,6 +4967,30 @@
     "has_setup_steps": false
   },
   {
+    "slug": "image2ai-free-tier",
+    "name": "image2ai",
+    "name_zh": "image2ai",
+    "provider": "image2ai",
+    "section": "creative",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "image"
+    ],
+    "audiences": [],
+    "benefit_en": "New accounts get 10 welcome credits (about 2 images), 3 free images a day, and one free 1K Nano Banana 3 trial with a verified email (daily limits apply); current free images download without a watermark.",
+    "benefit_zh": "注册获 10 个欢迎积分（约 2 张图），每天 3 张免费图，并可凭验证邮箱免费试用 1 张 1K Nano Banana 3（每日数量有限）；当前免费图片可无水印下载。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-20",
+    "official_url": "https://image2ai.cloud/",
+    "details_url_en": "https://aiymao.com/free-ai-tools/image2ai-free-tier/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/image2ai-free-tier/",
+    "models_count": 7,
+    "has_setup_steps": false
+  },
+  {
     "slug": "image2img-free-daily-image",
     "name": "Image2Img Free Daily Image",
     "name_zh": "Image2Img Free Daily Image",
@@ -32323,30 +32347,6 @@
     "details_url_en": "https://aiymao.com/free-ai-tools/together-ai-free-credits/",
     "details_url_zh": "https://aiymao.com/zh/free-ai-tools/together-ai-free-credits/",
     "models_count": 1,
-    "has_setup_steps": false
-  },
-  {
-    "slug": "together-ai-gpu-reservation-discount",
-    "name": "Together AI",
-    "name_zh": "Together AI",
-    "provider": "Together AI",
-    "section": "infra",
-    "plan_type": "paid_discount",
-    "use_cases": [
-      "cloud"
-    ],
-    "audiences": [],
-    "benefit_en": "31–90 day H100 reservations at $3.28 per GPU-hour (listed at $3.45), with the promo rate applied for the full reservation term.",
-    "benefit_zh": "31–90 天 H100 预留按 $3.28/GPU-小时计价（页面标注原价 $3.45/GPU-小时），促销价适用于整个预留周期。",
-    "card_required": "unknown",
-    "payment_required": "yes",
-    "reset_bucket": "none",
-    "verification": "official_checked",
-    "checked_at": "2026-12-12",
-    "official_url": "https://www.together.ai/pricing",
-    "details_url_en": "https://aiymao.com/free-ai-tools/together-ai-gpu-reservation-discount/",
-    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/together-ai-gpu-reservation-discount/",
-    "models_count": 0,
     "has_setup_steps": false
   },
   {
