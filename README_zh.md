@@ -2,11 +2,11 @@
 
 > **[English (README.md)](./README.md)** | **简体中文** · 在线多维筛选与实时目录：**[aiymao.com/zh/](https://aiymao.com/zh/?utm_source=github&utm_medium=referral&utm_campaign=awesome_readme_zh)**（[全部产品目录](https://aiymao.com/zh/free-ai-tools/?utm_source=github&utm_medium=referral&utm_campaign=awesome_readme_zh) · [条件筛选器](https://aiymao.com/zh/offers/?utm_source=github&utm_medium=referral&utm_campaign=awesome_readme_zh) · [免费 API 额度](https://aiymao.com/zh/free-ai-api/?utm_source=github&utm_medium=referral&utm_campaign=awesome_readme_zh)）
 
-一份**只收录经官方定价页/开发者文档实测核验**的免费 AI 资源开源清单，当前涵盖 **1425 项在架免费大模型 API、AI 编程 IDE、Agent 云沙盒、学生教育包与初创扶持计划**，并附带 **[已失效 / 伪免费避坑墓碑榜（299 项）](./docs/expired-graveyard.md)**。
+一份**只收录经官方定价页/开发者文档实测核验**的免费 AI 资源开源清单，当前涵盖 **1426 项在架免费大模型 API、AI 编程 IDE、Agent 云沙盒、学生教育包与初创扶持计划**，并附带 **[已失效 / 伪免费避坑墓碑榜（299 项）](./docs/expired-graveyard.md)**。
 
 区别于市面上把“7 天绑卡自动扣费试用”、早已下线的历史活动甚至非 AI 软件混为一谈的采集站，本仓库所有条目均直接对照服务商官网原文核验：
 
-- **1260 项「官方条款已核验」**：官网定价或文档页明确载明具体免费额度、Token 数量或 RPM/RPD 速率上限。
+- **1261 项「官方条款已核验」**：官网定价或文档页明确载明具体免费额度、Token 数量或 RPM/RPD 速率上限。
 - **165 项「官方套餐已确认」**：已确认存在官方免费档或学生/创业计划，具体额度由控制台动态分配。
 - **585 项明确免绑卡**：确认注册与开通免费层无需绑定信用卡。
 - **零商业推广排名**：按免卡优先、核验等级与名称排序，无任何付费排位。
@@ -65,7 +65,7 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 
 - [大模型与多模态推理 API](#llm-api) (213)
 - [AI 编程 IDE、CLI 智能体与云端沙盒](#coding) (223)
-- [AI 搜索、网页抓取、向量数据库与评测设施](#infra) (268)
+- [AI 搜索、网页抓取、向量数据库与评测设施](#infra) (269)
 - [AI 图像、视频与视觉创作工具](#creative) (349)
 - [AI 语音合成（TTS）、转写（ASR）与音频工具](#voice) (112)
 - [学生与高校教师免费 AI 及开发者权益](#student) (88)
@@ -721,6 +721,7 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 | **[Paperguide](https://paperguide.ai/pricing/)** | Free 方案含每月 1,500 个 AI credits 与文献管理功能。 | 见官网 | 条款已核验 (`2026-12-03`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/paperguide-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[PDF Guru](https://pdfguru.com/pdf-summarizer)** | 首份 PDF 摘要免费，并可在对话中免费提问三次。 | 见官网 | 条款已核验 (`2026-12-03`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/pdf-guru-free-summary/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[PhanthyWork](https://code.phanthy.com/work/activities)** | 新用户完成中国大陆手机号注册和短信验证后可获得 3,000 体验积分。登录桌面端每日签到另获 300 积分，签到积分有效 30 天。 | 见官网 | 条款已核验 (`2026-11-23`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/phanthywork-free-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
+| **[Ponder](https://ponder.ing/pricing)** | 以 $0/月 使用 Lite 模型，每天获得刷新后的 40 credits，并享有有限文件上传和外部来源抓取保存。 | 见官网 | 条款已核验 (`2026-12-19`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/ponder/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[PostGrowly](https://postgrowly.com/pricing)** | Free 方案 $0/月，含 30 个 AI credits 与 10 条帖子。 | 见官网 | 条款已核验 (`2026-12-03`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/postgrowly-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[Prompt Architects](https://prompt-architects.com/pricing)** | Free 方案 $0 forever，含结构化提示生成与浏览器扩展。 | 见官网 | 条款已核验 (`2026-12-03`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/prompt-architects-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[Prompt Collections](https://promptcollections.com/)** | 注册送 10 个 credits，可站内运行提示词。 | 见官网 | 条款已核验 (`2026-12-03`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/prompt-collections-free-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |

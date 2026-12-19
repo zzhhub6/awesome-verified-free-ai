@@ -28438,6 +28438,30 @@
     "has_setup_steps": false
   },
   {
+    "slug": "ponder",
+    "name": "Ponder",
+    "name_zh": "Ponder",
+    "provider": "Ponder",
+    "section": "infra",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "research"
+    ],
+    "audiences": [],
+    "benefit_en": "Use Lite models at $0/month with 40 credits refreshed daily, plus limited file uploads and AI fetch-and-save for external sources.",
+    "benefit_zh": "以 $0/月 使用 Lite 模型，每天获得刷新后的 40 credits，并享有有限文件上传和外部来源抓取保存。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-19",
+    "official_url": "https://ponder.ing/pricing",
+    "details_url_en": "https://aiymao.com/free-ai-tools/ponder/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/ponder/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "poseloop-15-free-credits",
     "name": "PoseLoop",
     "name_zh": "PoseLoop",

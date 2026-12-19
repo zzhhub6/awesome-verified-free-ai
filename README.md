@@ -2,11 +2,11 @@
 
 > **English** | **[简体中文 (README_zh.md)](./README_zh.md)** · Live searchable directory & filter engine: **[aiymao.com](https://aiymao.com/?utm_source=github&utm_medium=referral&utm_campaign=awesome_readme_en)** · Agent-readable index: **[llms.txt](https://aiymao.com/llms.txt)**
 
-A strictly verified, continuously audited catalog of **1425 active free AI plans, LLM API tiers, coding assistants, student developer packs, and startup credit programs**—plus a **[Graveyard of 299 retired/false-free offers](./docs/expired-graveyard.md)** so developers stop wasting time on dead trials.
+A strictly verified, continuously audited catalog of **1426 active free AI plans, LLM API tiers, coding assistants, student developer packs, and startup credit programs**—plus a **[Graveyard of 299 retired/false-free offers](./docs/expired-graveyard.md)** so developers stop wasting time on dead trials.
 
 Unlike scraped directories that mix 7-day credit-card trials, expired 2023 promos, and non-AI tools, every single entry in this repository is checked directly against its provider's official pricing, documentation, or program page:
 
-- **1260 Official Terms Checked**: Exact free quota, rate limits, or credit amount verified on the official pricing/docs page.
+- **1261 Official Terms Checked**: Exact free quota, rate limits, or credit amount verified on the official pricing/docs page.
 - **165 Official Tier Confirmed**: Official free or student/startup tier verified, where exact token/point caps are dynamic or assigned inside the developer console.
 - **585 No-Credit-Card Offers**: Explicitly verified to require **no payment card** at signup.
 - **Zero Affiliate / Paid Placement**: Ordered strictly by card requirement, verification tier, and name.
@@ -65,7 +65,7 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 
 - [LLM & Multimodal Inference APIs](#llm-api) (213)
 - [AI Coding IDEs, CLI Agents & Cloud Sandboxes](#coding) (223)
-- [AI Search, Web Scraping, Vector DBs & Evals](#infra) (268)
+- [AI Search, Web Scraping, Vector DBs & Evals](#infra) (269)
 - [AI Image, Video & Creative Tools](#creative) (349)
 - [Voice, Speech (STT/TTS) & Audio AI](#voice) (112)
 - [Student & Academic Free AI / Developer Packs](#student) (88)
@@ -722,6 +722,7 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 | **[Paperguide](https://paperguide.ai/pricing/)** | Free includes 1,500 AI credits a month and reference management. | Check console | Terms checked (`2026-12-03`) | [Details](https://aiymao.com/free-ai-tools/paperguide-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[PDF Guru](https://pdfguru.com/pdf-summarizer)** | The first PDF summary is free and includes three chat questions. | Check console | Terms checked (`2026-12-03`) | [Details](https://aiymao.com/free-ai-tools/pdf-guru-free-summary/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[PhanthyWork](https://code.phanthy.com/work/activities)** | New users with a mainland China mobile number can receive 3,000 welcome credits after SMS verification.… | Check console | Terms checked (`2026-11-23`) | [Details](https://aiymao.com/free-ai-tools/phanthywork-free-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
+| **[Ponder](https://ponder.ing/pricing)** | Use Lite models at $0/month with 40 credits refreshed daily, plus limited file uploads and AI fetch-and-… | Check console | Terms checked (`2026-12-19`) | [Details](https://aiymao.com/free-ai-tools/ponder/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[PostGrowly](https://postgrowly.com/pricing)** | Free is $0 a month with 30 AI credits and 10 posts. | Check console | Terms checked (`2026-12-03`) | [Details](https://aiymao.com/free-ai-tools/postgrowly-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Prompt Architects](https://prompt-architects.com/pricing)** | Free is $0 forever with structured prompt generation and a browser extension. | Check console | Terms checked (`2026-12-03`) | [Details](https://aiymao.com/free-ai-tools/prompt-architects-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Prompt Collections](https://promptcollections.com/)** | 10 free credits to run prompts in place. | Check console | Terms checked (`2026-12-03`) | [Details](https://aiymao.com/free-ai-tools/prompt-collections-free-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
