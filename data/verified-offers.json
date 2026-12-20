@@ -20664,6 +20664,30 @@
     "has_setup_steps": false
   },
   {
+    "slug": "drawn-free-ai-image-generator",
+    "name": "Drawn",
+    "name_zh": "Drawn",
+    "provider": "Drawn",
+    "section": "creative",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "image"
+    ],
+    "audiences": [],
+    "benefit_en": "2 free AI image generations per day with free sign-in and watermark-free output.",
+    "benefit_zh": "每日 2 次免费生成 AI 图像，免费登录，输出不带水印。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-21",
+    "official_url": "https://drawn.now/",
+    "details_url_en": "https://aiymao.com/free-ai-tools/drawn-free-ai-image-generator/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/drawn-free-ai-image-generator/",
+    "models_count": 7,
+    "has_setup_steps": false
+  },
+  {
     "slug": "durable-free-plan",
     "name": "Durable",
     "name_zh": "Durable",

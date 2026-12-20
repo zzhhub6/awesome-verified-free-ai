@@ -2,11 +2,11 @@
 
 > **English** | **[简体中文 (README_zh.md)](./README_zh.md)** · Live searchable directory & filter engine: **[aiymao.com](https://aiymao.com/?utm_source=github&utm_medium=referral&utm_campaign=awesome_readme_en)** · Agent-readable index: **[llms.txt](https://aiymao.com/llms.txt)**
 
-A strictly verified, continuously audited catalog of **1428 active free AI plans, LLM API tiers, coding assistants, student developer packs, and startup credit programs**—plus a **[Graveyard of 300 retired/false-free offers](./docs/expired-graveyard.md)** so developers stop wasting time on dead trials.
+A strictly verified, continuously audited catalog of **1429 active free AI plans, LLM API tiers, coding assistants, student developer packs, and startup credit programs**—plus a **[Graveyard of 300 retired/false-free offers](./docs/expired-graveyard.md)** so developers stop wasting time on dead trials.
 
 Unlike scraped directories that mix 7-day credit-card trials, expired 2023 promos, and non-AI tools, every single entry in this repository is checked directly against its provider's official pricing, documentation, or program page:
 
-- **1263 Official Terms Checked**: Exact free quota, rate limits, or credit amount verified on the official pricing/docs page.
+- **1264 Official Terms Checked**: Exact free quota, rate limits, or credit amount verified on the official pricing/docs page.
 - **165 Official Tier Confirmed**: Official free or student/startup tier verified, where exact token/point caps are dynamic or assigned inside the developer console.
 - **586 No-Credit-Card Offers**: Explicitly verified to require **no payment card** at signup.
 - **Zero Affiliate / Paid Placement**: Ordered strictly by card requirement, verification tier, and name.
@@ -66,7 +66,7 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 - [LLM & Multimodal Inference APIs](#llm-api) (213)
 - [AI Coding IDEs, CLI Agents & Cloud Sandboxes](#coding) (224)
 - [AI Search, Web Scraping, Vector DBs & Evals](#infra) (268)
-- [AI Image, Video & Creative Tools](#creative) (351)
+- [AI Image, Video & Creative Tools](#creative) (352)
 - [Voice, Speech (STT/TTS) & Audio AI](#voice) (112)
 - [Student & Academic Free AI / Developer Packs](#student) (88)
 - [Startup AI & Cloud Credit Programs](#startup) (172)
@@ -970,6 +970,7 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 | **[DeeVid](https://deevid.ai/pricing)** | The pricing FAQ lists 20 credits for new accounts, usable for text-to-video or image-to-video. The vendo… | Check console | Terms checked (`2026-12-02`) | [Details](https://aiymao.com/free-ai-tools/deevid-free-ai-video/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Dezgo](https://dezgo.com/info/faq)** | The free mode works without an account. The FAQ lists limits on rate, resolution and sampling steps. | Check console | Terms checked (`2026-12-02`) | [Details](https://aiymao.com/free-ai-tools/dezgo-free-ai-image/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[DnD Map Maker](https://dndmapmaker.com/)** | 2 free credits after sign-in for 1 AI map and 1 region edit on one project; layout and exports are free. | Check console | Terms checked (`2026-12-11`) | [Details](https://aiymao.com/free-ai-tools/dnd-map-maker/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
+| **[Drawn](https://drawn.now/)** | 2 free AI image generations per day with free sign-in and watermark-free output. | Check console | Terms checked (`2026-12-21`) | [Details](https://aiymao.com/free-ai-tools/drawn-free-ai-image-generator/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Dzine](https://www.dzine.ai/black-friday-2026/)** | 40% off first year on individual annual plans with code BF40: Beginner $50.40/yr, Creator $144/yr, Maste… | Check console | Terms checked (`2026-11-26`) | [Details](https://aiymao.com/free-ai-tools/dzine-black-friday-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Elai](https://elai.io/pricing/)** | The free plan includes one minute of avatar video and one seat. The pricing card gives no reset schedule. | Check console | Terms checked (`2026-12-02`) | [Details](https://aiymao.com/free-ai-tools/elai-free-ai-video/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Expose AI](https://expose.chinesepowered.com/)** | Unlimited free Standard scans for images, videos, and GIFs, plus 3 initial Deep Scans and 1 per optional… | Check console | Terms checked (`2026-11-30`) | [Details](https://aiymao.com/free-ai-tools/expose-ai-free-standard-scans/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
