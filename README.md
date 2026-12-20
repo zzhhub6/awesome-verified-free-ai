@@ -2,11 +2,11 @@
 
 > **English** | **[简体中文 (README_zh.md)](./README_zh.md)** · Live searchable directory & filter engine: **[aiymao.com](https://aiymao.com/?utm_source=github&utm_medium=referral&utm_campaign=awesome_readme_en)** · Agent-readable index: **[llms.txt](https://aiymao.com/llms.txt)**
 
-A strictly verified, continuously audited catalog of **1426 active free AI plans, LLM API tiers, coding assistants, student developer packs, and startup credit programs**—plus a **[Graveyard of 300 retired/false-free offers](./docs/expired-graveyard.md)** so developers stop wasting time on dead trials.
+A strictly verified, continuously audited catalog of **1428 active free AI plans, LLM API tiers, coding assistants, student developer packs, and startup credit programs**—plus a **[Graveyard of 300 retired/false-free offers](./docs/expired-graveyard.md)** so developers stop wasting time on dead trials.
 
 Unlike scraped directories that mix 7-day credit-card trials, expired 2023 promos, and non-AI tools, every single entry in this repository is checked directly against its provider's official pricing, documentation, or program page:
 
-- **1261 Official Terms Checked**: Exact free quota, rate limits, or credit amount verified on the official pricing/docs page.
+- **1263 Official Terms Checked**: Exact free quota, rate limits, or credit amount verified on the official pricing/docs page.
 - **165 Official Tier Confirmed**: Official free or student/startup tier verified, where exact token/point caps are dynamic or assigned inside the developer console.
 - **586 No-Credit-Card Offers**: Explicitly verified to require **no payment card** at signup.
 - **Zero Affiliate / Paid Placement**: Ordered strictly by card requirement, verification tier, and name.
@@ -64,9 +64,9 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 ## Contents
 
 - [LLM & Multimodal Inference APIs](#llm-api) (213)
-- [AI Coding IDEs, CLI Agents & Cloud Sandboxes](#coding) (223)
+- [AI Coding IDEs, CLI Agents & Cloud Sandboxes](#coding) (224)
 - [AI Search, Web Scraping, Vector DBs & Evals](#infra) (268)
-- [AI Image, Video & Creative Tools](#creative) (350)
+- [AI Image, Video & Creative Tools](#creative) (351)
 - [Voice, Speech (STT/TTS) & Audio AI](#voice) (112)
 - [Student & Academic Free AI / Developer Packs](#student) (88)
 - [Startup AI & Cloud Credit Programs](#startup) (172)
@@ -486,6 +486,7 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 | **[SessionWatcher](https://sessionwatcher.com/)** | Pro Lifetime drops $20 from $59 to $39 one-time with no code needed, plus a 7-day free trial and lower-t… | Check console | Terms checked (`2026-11-28`) | [Details](https://aiymao.com/free-ai-tools/sessionwatcher-black-friday-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Shopify](https://www.shopify.com/pricing)** | Shopify offers a 3-day free trial followed by 3 discounted intro months (JPY 150/mo in Japan; localized… | Yes | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/free-ai-tools/shopify-deal-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Sourcegraph](https://sourcegraph.com/blog/credit-pricing-update)** | Deep Search drops from 70 to 50 credits per search, and Code Finder via MCP drops from 11 to 3 credits p… | Check console | Terms checked (`2026-12-01`) | [Details](https://aiymao.com/free-ai-tools/sourcegraph-credit-pricing-update/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
+| **[Super Agent](https://super-agent.team/)** | Manage AI worker agents on your own computers at $0; Pro adds the always-on Super Agent assistant for $1… | Check console | Terms checked (`2026-12-20`) | [Details](https://aiymao.com/free-ai-tools/super-agent-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Supermaven](https://supermaven.com/pricing)** | Supermaven offers a 30-day free trial on its official pricing page. | Check console | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/free-ai-tools/supermaven-free-trial/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Taskade](https://taskade.com/pricing)** | Taskade publishes a $0 Free plan on its official pricing page. | Check console | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/free-ai-tools/taskade-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Tomosu AI](https://tomosu.ai/pricing)** | Tomosu's pricing page says Community is the full engine, free forever with unlimited repositories and se… | Check console | Terms checked (`2026-12-03`) | [Details](https://aiymao.com/free-ai-tools/tomosu-community-free/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
@@ -1006,6 +1007,7 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 | **[Kie.ai](https://kie.ai/nano-banana-3)** | Nano Banana 3 API is 40% below official at 1K/2K, 60% at 4K, and 73% at 8K, with free test credits for n… | Check console | Terms checked (`2026-12-10`) | [Details](https://aiymao.com/free-ai-tools/kie-nano-banana-3-api-discount/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Kie.ai](https://kie.ai/seedance-2-5)** | New users get 80 free credits to test Seedance 2.5, plus 10% bonus credits on high-tier top-ups. | Check console | Terms checked (`2026-12-10`) | [Details](https://aiymao.com/free-ai-tools/kie-seedance-2-5-free-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Kie.ai](https://kie.ai/wan3.0-video)** | Wan 3.0 is 20% below official at $0.04/s (480P), $0.08/s (720P), and $0.16/s (1080P), with 80 new-user c… | Check console | Terms checked (`2026-12-10`) | [Details](https://aiymao.com/free-ai-tools/kie-wan-3-0-20-off/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
+| **[KingAI](https://kingai.pro/)** | One free AI video per day for the first 100 users sitewide each day who sign in with Google, shared with… | Check console | Terms checked (`2026-12-20`) | [Details](https://aiymao.com/free-ai-tools/kingai-video-studio/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[KinLab](https://kinlab.ai/pricing)** | KinLab offers 15% off on annual billing as listed on its official pricing page. | Yes | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/free-ai-tools/kinlab-deal-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Kive](https://kive.ai/pricing)** | Email verification gives 40 credits once. The vendor shows a product image costing about 10 credits. Aft… | Check console | Terms checked (`2026-12-02`) | [Details](https://aiymao.com/free-ai-tools/kive-free-ai-image/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Klaket](https://klaket.io/en/ai/free-ai-image-generator)** | New accounts receive 50 credits. The vendor shows a Qwen Image 3 run that used 38 credits for three imag… | Check console | Terms checked (`2026-12-02`) | [Details](https://aiymao.com/free-ai-tools/klaket-free-ai-image/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |

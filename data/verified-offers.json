@@ -24158,6 +24158,30 @@
     "has_setup_steps": false
   },
   {
+    "slug": "kingai-video-studio",
+    "name": "KingAI",
+    "name_zh": "KingAI",
+    "provider": "KingAI",
+    "section": "creative",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "video"
+    ],
+    "audiences": [],
+    "benefit_en": "One free AI video per day for the first 100 users sitewide each day who sign in with Google, shared with AI Image Studio and not carried over.",
+    "benefit_zh": "每天面向全站前 100 名使用 Google 登录的用户提供 1 条免费 AI 视频，与 AI Image Studio 共用且不结转。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-20",
+    "official_url": "https://kingai.pro/",
+    "details_url_en": "https://aiymao.com/free-ai-tools/kingai-video-studio/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/kingai-video-studio/",
+    "models_count": 5,
+    "has_setup_steps": false
+  },
+  {
     "slug": "kinlab-deal-2026",
     "name": "KinLab",
     "name_zh": "KinLab",
@@ -31685,6 +31709,31 @@
     "official_url": "https://studyx.ai/",
     "details_url_en": "https://aiymao.com/free-ai-tools/studyx-free-study-tools/",
     "details_url_zh": "https://aiymao.com/zh/free-ai-tools/studyx-free-study-tools/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "super-agent-free-plan",
+    "name": "Super Agent",
+    "name_zh": "Super Agent",
+    "provider": "Super Agent",
+    "section": "coding",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "coding",
+      "research"
+    ],
+    "audiences": [],
+    "benefit_en": "Manage AI worker agents on your own computers at $0; Pro adds the always-on Super Agent assistant for $14.90/month.",
+    "benefit_zh": "以 $0 在自己电脑上管理 AI worker 代理；Pro 版每月 $14.90 增加全天候在线的 Super Agent 助手。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-20",
+    "official_url": "https://super-agent.team/",
+    "details_url_en": "https://aiymao.com/free-ai-tools/super-agent-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/super-agent-free-plan/",
     "models_count": 0,
     "has_setup_steps": false
   },
