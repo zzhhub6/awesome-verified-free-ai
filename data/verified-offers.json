@@ -2521,6 +2521,31 @@
     "has_setup_steps": false
   },
   {
+    "slug": "cotton-sales-ai-assistant",
+    "name": "Cotton",
+    "name_zh": "Cotton",
+    "provider": "Cotton",
+    "section": "infra",
+    "plan_type": "free_trial",
+    "use_cases": [
+      "research",
+      "chat"
+    ],
+    "audiences": [],
+    "benefit_en": "New users get a one-time 1,000-credit allowance to try the Cotton sales AI assistant without a credit card.",
+    "benefit_zh": "新用户一次性获得 1,000 免费额度，可在无需绑卡的情况下试用 Cotton 销售 AI 助手。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-23",
+    "official_url": "https://www.heycotton.app/for/sales",
+    "details_url_en": "https://aiymao.com/free-ai-tools/cotton-sales-ai-assistant/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/cotton-sales-ai-assistant/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "coverdesignai-free-credits",
     "name": "CoverDesignAI",
     "name_zh": "CoverDesignAI",
@@ -5015,6 +5040,30 @@
     "details_url_en": "https://aiymao.com/free-ai-tools/image2img-free-daily-image/",
     "details_url_zh": "https://aiymao.com/zh/free-ai-tools/image2img-free-daily-image/",
     "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "imagesart-ai-video-generator",
+    "name": "ImagesArt AI",
+    "name_zh": "ImagesArt AI",
+    "provider": "ImagesArt",
+    "section": "creative",
+    "plan_type": "free_credits",
+    "use_cases": [
+      "video"
+    ],
+    "audiences": [],
+    "benefit_en": "15 free credits on sign-up for a new account, described as enough for a 5-second 480p test clip.",
+    "benefit_zh": "新账号注册获 15 免费积分，官方称足够生成 5 秒 480p 测试片段。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-23",
+    "official_url": "https://imagesart.ai/",
+    "details_url_en": "https://aiymao.com/free-ai-tools/imagesart-ai-video-generator/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/imagesart-ai-video-generator/",
+    "models_count": 1,
     "has_setup_steps": false
   },
   {
