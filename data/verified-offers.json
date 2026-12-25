@@ -11168,6 +11168,30 @@
     "has_setup_steps": false
   },
   {
+    "slug": "to3dmodel",
+    "name": "To3DModel",
+    "name_zh": "To3DModel",
+    "provider": "To3DModel",
+    "section": "creative",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "image"
+    ],
+    "audiences": [],
+    "benefit_en": "One free image-to-3D draft per day as a guest, plus five more after sign-up; downloads in STL, GLB, OBJ and USDZ with commercial use.",
+    "benefit_zh": "访客每日可免注册生成 1 次免费 3D 草稿，注册后再得 5 次；支持 STL、GLB、OBJ、USDZ 下载并可商用。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-25",
+    "official_url": "https://to3dmodel.com/",
+    "details_url_en": "https://aiymao.com/free-ai-tools/to3dmodel/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/to3dmodel/",
+    "models_count": 1,
+    "has_setup_steps": false
+  },
+  {
     "slug": "together-ai-startup-accelerator",
     "name": "Together AI Startup Accelerator",
     "name_zh": "Together AI Startup Accelerator",
@@ -15783,6 +15807,33 @@
     "has_setup_steps": false
   },
   {
+    "slug": "ai-short-drama-maker",
+    "name": "AI Short Drama Maker",
+    "name_zh": "AI Short Drama Maker",
+    "provider": "AI Short Drama Maker",
+    "section": "creative",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "video",
+      "research",
+      "image",
+      "voice"
+    ],
+    "audiences": [],
+    "benefit_en": "Write 1 script free without an account, write more scripts each day after signing in, and get the first character sheet free.",
+    "benefit_zh": "Write 1 script free without an account, write more scripts each day after signing in, and get the first character sheet free.",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-25",
+    "official_url": "https://aishortdramamaker.com/",
+    "details_url_en": "https://aiymao.com/free-ai-tools/ai-short-drama-maker/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/ai-short-drama-maker/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "ai-song-maker-deal-2026",
     "name": "AI Song Maker",
     "name_zh": "AI Song Maker",
@@ -17714,33 +17765,6 @@
     "details_url_en": "https://aiymao.com/free-ai-tools/beyond-presence-free-ai-avatar/",
     "details_url_zh": "https://aiymao.com/zh/free-ai-tools/beyond-presence-free-ai-avatar/",
     "models_count": 0,
-    "has_setup_steps": false
-  },
-  {
-    "slug": "bigmodel-glm-5-3-flash-half-off",
-    "name": "BigModel GLM-5.3-Flash Promo",
-    "name_zh": "智谱 GLM-5.3-Flash 促销",
-    "provider": "Zhipu AI",
-    "section": "llm_api",
-    "plan_type": "paid_discount",
-    "use_cases": [
-      "api",
-      "coding"
-    ],
-    "audiences": [
-      "developers"
-    ],
-    "benefit_en": "50% credit deduction rate for GLM-5.3-Flash inside GLM Coding Plan from Nov 24 to Dec 24, 2026, plus 50% off-peak usage rates.",
-    "benefit_zh": "2026 年 11 月 24 日至 12 月 24 日，GLM Coding Plan 调用 GLM-5.3-Flash 按原抵扣系数 50% 结算，且非高峰含周末全天仅扣 50% 标准积分。",
-    "card_required": "unknown",
-    "payment_required": "yes",
-    "reset_bucket": "weekly",
-    "verification": "official_checked",
-    "checked_at": "2026-11-25",
-    "official_url": "https://docs.bigmodel.cn/cn/guide/models/vlm/glm-5.3-flash",
-    "details_url_en": "https://aiymao.com/free-ai-tools/bigmodel-glm-5-3-flash-half-off/",
-    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/bigmodel-glm-5-3-flash-half-off/",
-    "models_count": 1,
     "has_setup_steps": false
   },
   {
@@ -21987,6 +22011,30 @@
     "official_url": "https://genei.io/pricing",
     "details_url_en": "https://aiymao.com/free-ai-tools/genei-deal-2026/",
     "details_url_zh": "https://aiymao.com/zh/free-ai-tools/genei-deal-2026/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "geoask",
+    "name": "GeoAsk",
+    "name_zh": "GeoAsk",
+    "provider": "GeoAsk",
+    "section": "infra",
+    "plan_type": "free_trial",
+    "use_cases": [
+      "research"
+    ],
+    "audiences": [],
+    "benefit_en": "Free website analysis and a one-time ChatGPT visibility report with one answer per test question.",
+    "benefit_zh": "免费获得网站分析和一次 ChatGPT 可见性报告，每个测试问题一个回答。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-25",
+    "official_url": "https://geoask.ai/",
+    "details_url_en": "https://aiymao.com/free-ai-tools/geoask/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/geoask/",
     "models_count": 0,
     "has_setup_steps": false
   },

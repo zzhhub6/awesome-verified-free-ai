@@ -2,13 +2,13 @@
 
 > **English** | **[简体中文 (README_zh.md)](./README_zh.md)** · Live searchable directory & filter engine: **[aiymao.com](https://aiymao.com/?utm_source=github&utm_medium=referral&utm_campaign=awesome_readme_en)** · Agent-readable index: **[llms.txt](https://aiymao.com/llms.txt)**
 
-A strictly verified, continuously audited catalog of **1431 active free AI plans, LLM API tiers, coding assistants, student developer packs, and startup credit programs**—plus a **[Graveyard of 300 retired/false-free offers](./docs/expired-graveyard.md)** so developers stop wasting time on dead trials.
+A strictly verified, continuously audited catalog of **1433 active free AI plans, LLM API tiers, coding assistants, student developer packs, and startup credit programs**—plus a **[Graveyard of 301 retired/false-free offers](./docs/expired-graveyard.md)** so developers stop wasting time on dead trials.
 
 Unlike scraped directories that mix 7-day credit-card trials, expired 2023 promos, and non-AI tools, every single entry in this repository is checked directly against its provider's official pricing, documentation, or program page:
 
-- **1266 Official Terms Checked**: Exact free quota, rate limits, or credit amount verified on the official pricing/docs page.
+- **1268 Official Terms Checked**: Exact free quota, rate limits, or credit amount verified on the official pricing/docs page.
 - **165 Official Tier Confirmed**: Official free or student/startup tier verified, where exact token/point caps are dynamic or assigned inside the developer console.
-- **588 No-Credit-Card Offers**: Explicitly verified to require **no payment card** at signup.
+- **589 No-Credit-Card Offers**: Explicitly verified to require **no payment card** at signup.
 - **Zero Affiliate / Paid Placement**: Ordered strictly by card requirement, verification tier, and name.
 
 ---
@@ -63,14 +63,14 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 
 ## Contents
 
-- [LLM & Multimodal Inference APIs](#llm-api) (213)
+- [LLM & Multimodal Inference APIs](#llm-api) (212)
 - [AI Coding IDEs, CLI Agents & Cloud Sandboxes](#coding) (224)
-- [AI Search, Web Scraping, Vector DBs & Evals](#infra) (269)
-- [AI Image, Video & Creative Tools](#creative) (353)
+- [AI Search, Web Scraping, Vector DBs & Evals](#infra) (270)
+- [AI Image, Video & Creative Tools](#creative) (355)
 - [Voice, Speech (STT/TTS) & Audio AI](#voice) (112)
 - [Student & Academic Free AI / Developer Packs](#student) (88)
 - [Startup AI & Cloud Credit Programs](#startup) (172)
-- [Expired & Discontinued Graveyard](./docs/expired-graveyard.md) (300)
+- [Expired & Discontinued Graveyard](./docs/expired-graveyard.md) (301)
 - [Contributing & Verification Rules](./CONTRIBUTING.md)
 
 ---
@@ -177,7 +177,6 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 | **[Baidu Qianfan 11.11](https://cloud.baidu.com/campaign/event/qianfan/index.html)** | Enterprise Token Plans (1-99 seats, 1 month) up to 50% off through Nov 30, 2026; personal points-plan re… | Check console | Terms checked (`2026-11-26`) | [Details](https://aiymao.com/free-ai-tools/baidu-qianfan-double-11-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Baidu Qianfan Token Plan](https://cloud.baidu.com/product/qianfan_home/token_plan_personal.html)** | 50% off initial Personal plan purchase from RMB 4.9/mo plus 80% off off-peak usage (22:00-08:00) on sele… | Check console | Terms checked (`2026-11-25`) | [Details](https://aiymao.com/free-ai-tools/baidu-qianfan-token-plan-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Baseten](https://www.baseten.co/pricing/)** | Baseten offers a limited-time 20% discount on DeepSeek V4.1 Flash 1017 and GLM-5.3 series model APIs. | Yes | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/free-ai-tools/baseten-deal-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
-| **[BigModel GLM-5.3-Flash Promo](https://docs.bigmodel.cn/cn/guide/models/vlm/glm-5.3-flash)** | 50% credit deduction rate for GLM-5.3-Flash inside GLM Coding Plan from Nov 24 to Dec 24, 2026, plus 50%… | Check console | Terms checked (`2026-11-25`) | [Details](https://aiymao.com/free-ai-tools/bigmodel-glm-5-3-flash-half-off/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Botpress](https://botpress.com/pricing)** | Free $0 plan includes 100 conversations/month, 3 seats, and 3 AI agents; annual billing saves 20% on Plu… | Check console | Terms checked (`2026-11-26`) | [Details](https://aiymao.com/free-ai-tools/botpress-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Browserbase](https://www.browserbase.com/pricing)** | Browserbase Free includes $5 in model tokens, 100 browser hours, 1,000 searches, 1,000 fetches, and 1GB… | Check console | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/free-ai-tools/browserbase-deal-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Bytez](https://docs.bytez.com/model-api/docs/billing)** | $0/month Free plan includes $1 in credits refreshing every 4 weeks, open models up to 7B (1 concurrent),… | Check console | Terms checked (`2026-11-21`) | [Details](https://aiymao.com/free-ai-tools/bytez-free-api-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
@@ -687,6 +686,7 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 | **[FuseBase](https://thefusebase.com/pricing)** | Free includes one client portal and 20 AI prompts. | Check console | Terms checked (`2026-12-03`) | [Details](https://aiymao.com/free-ai-tools/fusebase-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[GaliChat](https://galichat.com/pricing)** | Save 20% with yearly billing; Pro ($19/month) includes 10 AI Agents, 50 training links, and 4,000 messag… | Check console | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/free-ai-tools/galichat-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Genei](https://genei.io/pricing)** | Genei offers 40% off on annual billing as listed on its official pricing page. | Yes | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/free-ai-tools/genei-deal-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
+| **[GeoAsk](https://geoask.ai/)** | Free website analysis and a one-time ChatGPT visibility report with one answer per test question. | Check console | Terms checked (`2026-12-25`) | [Details](https://aiymao.com/free-ai-tools/geoask/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[GlobalGPT](https://www.glbgpt.com:443/order)** | Get up to 50% off GlobalGPT AI subscriptions in the Black Friday sale. | Check console | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/free-ai-tools/globalgpt-black-friday-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[GPTHelp](https://gpthelp.ai/pricing)** | GPTHelp publishes a $0 Free plan on its official pricing page. | Check console | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/free-ai-tools/gpthelp-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[GPTZero](https://gptzero.me/pricing)** | The free plan covers 10,000 words per month with sentence-level highlighting for ChatGPT, GPT-6 and Gemi… | Check console | Terms checked (`2026-12-11`) | [Details](https://aiymao.com/free-ai-tools/gptzero-free-ai-detector/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
@@ -903,6 +903,7 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 | **[Synthesys](https://synthesys.io/pricing)** | Synthesys saves 30% on annual subscriptions and offers 50% off credit top-up packs for active subscriber… | No | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/free-ai-tools/synthesys-deal-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Tatany](https://tatany.app/)** | One free standard AI tattoo generation per day across eight tools, plus 15 welcome credits after email v… | No | Terms checked (`2026-12-05`) | [Details](https://aiymao.com/free-ai-tools/tatany/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Thumbnail AI](https://thumbnail-ai.app/pricing)** | Free at $0 with 10 runs a day, and a Guest tier with 3 a day and no account. | No | Terms checked (`2026-12-02`) | [Details](https://aiymao.com/free-ai-tools/thumbnail-ai-free-tier/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
+| **[To3DModel](https://to3dmodel.com/)** | One free image-to-3D draft per day as a guest, plus five more after sign-up; downloads in STL, GLB, OBJ… | No | Terms checked (`2026-12-25`) | [Details](https://aiymao.com/free-ai-tools/to3dmodel/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Trebble](https://trebble.fm/pricing)** | Free is $0 a month with 30 minutes of transcription and no card. | No | Terms checked (`2026-12-03`) | [Details](https://aiymao.com/free-ai-tools/trebble-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Tripo AI](https://www.tripo3d.ai/blog/tripo-game-hub-developer-api-credits-program-english)** | Tripo Studio Free ($0/mo) includes 200 monthly credits (~13 models, non-commercial). Game developers joi… | No | Terms checked (`2026-11-22`) | [Details](https://aiymao.com/free-ai-tools/tripo-ai-free-api-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Twistavo](https://twistavo.com/pricing)** | Sign up without a card for one video up to five seconds at 720p or one image. The video option is subjec… | No | Terms checked (`2026-12-02`) | [Details](https://aiymao.com/free-ai-tools/twistavo-free-ai-video/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
@@ -938,6 +939,7 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 | **[2short.ai](https://2short.ai/pricing)** | The free Starter plan includes 30 minutes of AI video analysis per month and export of the generated ver… | Check console | Terms checked (`2026-12-11`) | [Details](https://aiymao.com/free-ai-tools/2short-free-ai-clips/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[AI Generator Hub](https://www.aigeneratorhub.ai/pricing)** | Access the $0 Free plan with 20 trial credits for basic AI video, image, music and voice creation, cappe… | Check console | Terms checked (`2026-12-05`) | [Details](https://aiymao.com/free-ai-tools/ai-generator-hub-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[AI Image](https://aiimage.com/)** | Black Friday: 50% off all plans and credit packs. The subscription discount applies to the first term on… | Check console | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/free-ai-tools/ai-image-black-friday-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
+| **[AI Short Drama Maker](https://aishortdramamaker.com/)** | Write 1 script free without an account, write more scripts each day after signing in, and get the first… | Check console | Terms checked (`2026-12-25`) | [Details](https://aiymao.com/free-ai-tools/ai-short-drama-maker/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[AI Studios (DeepBrain AI)](https://www.aistudios.com/pricing)** | The pricing FAQ lists a one-time grant of 12 credits for new users. The free plan also lists up to three… | Check console | Terms checked (`2026-12-02`) | [Details](https://aiymao.com/free-ai-tools/ai-studios-free-ai-video/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[AI Tattoo](https://ai-tattoo.org/)** | First text-based tattoo design is free with no account, within a daily limit; new accounts get 40 credit… | Check console | Terms checked (`2026-12-19`) | [Details](https://aiymao.com/free-ai-tools/ai-tattoo-free-design/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[AIFree Video](https://aifree.video/)** | Use Wan 2.2 5B Fast for a text-to-video clip of about five seconds at 480p without an account. See the v… | Check console | Terms checked (`2026-12-02`) | [Details](https://aiymao.com/free-ai-tools/aifree-video-free-ai-video/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
