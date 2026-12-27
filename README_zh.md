@@ -2,13 +2,13 @@
 
 > **[English (README.md)](./README.md)** | **简体中文** · 在线多维筛选与实时目录：**[aiymao.com/zh/](https://aiymao.com/zh/?utm_source=github&utm_medium=referral&utm_campaign=awesome_readme_zh)**（[全部产品目录](https://aiymao.com/zh/free-ai-tools/?utm_source=github&utm_medium=referral&utm_campaign=awesome_readme_zh) · [条件筛选器](https://aiymao.com/zh/offers/?utm_source=github&utm_medium=referral&utm_campaign=awesome_readme_zh) · [免费 API 额度](https://aiymao.com/zh/free-ai-api/?utm_source=github&utm_medium=referral&utm_campaign=awesome_readme_zh)）
 
-一份**只收录经官方定价页/开发者文档实测核验**的免费 AI 资源开源清单，当前涵盖 **1433 项在架免费大模型 API、AI 编程 IDE、Agent 云沙盒、学生教育包与初创扶持计划**，并附带 **[已失效 / 伪免费避坑墓碑榜（301 项）](./docs/expired-graveyard.md)**。
+一份**只收录经官方定价页/开发者文档实测核验**的免费 AI 资源开源清单，当前涵盖 **1432 项在架免费大模型 API、AI 编程 IDE、Agent 云沙盒、学生教育包与初创扶持计划**，并附带 **[已失效 / 伪免费避坑墓碑榜（302 项）](./docs/expired-graveyard.md)**。
 
 区别于市面上把“7 天绑卡自动扣费试用”、早已下线的历史活动甚至非 AI 软件混为一谈的采集站，本仓库所有条目均直接对照服务商官网原文核验：
 
-- **1268 项「官方条款已核验」**：官网定价或文档页明确载明具体免费额度、Token 数量或 RPM/RPD 速率上限。
+- **1267 项「官方条款已核验」**：官网定价或文档页明确载明具体免费额度、Token 数量或 RPM/RPD 速率上限。
 - **165 项「官方套餐已确认」**：已确认存在官方免费档或学生/创业计划，具体额度由控制台动态分配。
-- **589 项明确免绑卡**：确认注册与开通免费层无需绑定信用卡。
+- **588 项明确免绑卡**：确认注册与开通免费层无需绑定信用卡。
 - **零商业推广排名**：按免卡优先、核验等级与名称排序，无任何付费排位。
 
 ---
@@ -65,12 +65,12 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 
 - [大模型与多模态推理 API](#llm-api) (212)
 - [AI 编程 IDE、CLI 智能体与云端沙盒](#coding) (224)
-- [AI 搜索、网页抓取、向量数据库与评测设施](#infra) (270)
+- [AI 搜索、网页抓取、向量数据库与评测设施](#infra) (269)
 - [AI 图像、视频与视觉创作工具](#creative) (355)
 - [AI 语音合成（TTS）、转写（ASR）与音频工具](#voice) (112)
 - [学生与高校教师免费 AI 及开发者权益](#student) (88)
 - [初创企业 AI 与云算力扶持计划](#startup) (172)
-- [已失效 / 改付费避坑墓碑榜](./docs/expired-graveyard.md) (301)
+- [已失效 / 改付费避坑墓碑榜](./docs/expired-graveyard.md) (302)
 
 ---
 
@@ -620,7 +620,6 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 | **[Tiny Talk](https://tinytalk.ai/)** | Free 方案 $0/月，含 25 个 AI credits 与 25 条消息。 | 免绑卡 | 条款已核验 (`2026-12-03`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/tiny-talk-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[Turnstone](https://turnstone.app/pricing)** | Free 档含 7 次项目筛选，无需信用卡。 | 免绑卡 | 条款已核验 (`2026-12-03`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/turnstone-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[TwexAPI](https://twexapi.io/get-started)** | 注册即送 20,000 免费 Credits（约 4,000 次数据读取），无需信用卡，支持 llms.txt 与 mcp.json 供 AI Agent 调用。 | 免绑卡 | 条款已核验 (`2026-11-26`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/twexapi-free-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
-| **[TwitterAPI.io](https://twitterapi.io/pricing)** | 新用户通过安全校验最高获赠 $1 体验金（折合 100,000 积分，无需信用卡），约合 6,600 条推文读取额度。 | 免绑卡 | 条款已核验 (`2026-11-21`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/twitterapi-io-free-signup-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[Uplup](https://uplup.com/)** | 每月可发送 10 条 Ask Uplup 消息并收集 10 份答卷，另可免费使用 AI 生成 1 次测验初稿。 | 免绑卡 | 条款已核验 (`2026-12-02`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/uplup-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[Userforge](https://userforge.com/)** | Free（$0）永久免费免卡：3 个带肖像与场景的用户画像、3 个页面、每月 5 次画像反馈评审、10 个上下文来源与协作分享。 | 免绑卡 | 条款已核验 (`2026-11-26`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/userforge-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[Venbit](https://venbit.com/products/ai-visibility)** | 每天免费检查 1 次业务在 ChatGPT、Claude、Grok 和 Gemini 中的可见度；无需注册或绑卡。 | 免绑卡 | 条款已核验 (`2026-12-13`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/venbit-ai-visibility/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |

@@ -11625,33 +11625,6 @@
     "has_setup_steps": false
   },
   {
-    "slug": "twitterapi-io-free-signup-credits",
-    "name": "TwitterAPI.io",
-    "name_zh": "TwitterAPI.io",
-    "provider": "TwitterAPI.io",
-    "section": "infra",
-    "plan_type": "free_credits",
-    "use_cases": [
-      "research",
-      "api"
-    ],
-    "audiences": [
-      "developers"
-    ],
-    "benefit_en": "New accounts receive up to $1 in free credits (up to 100,000 credits, no card) after passing invisible bot verification.",
-    "benefit_zh": "新用户通过安全校验最高获赠 $1 体验金（折合 100,000 积分，无需信用卡），约合 6,600 条推文读取额度。",
-    "card_required": "no",
-    "payment_required": "no",
-    "reset_bucket": "one_time",
-    "verification": "official_checked",
-    "checked_at": "2026-11-21",
-    "official_url": "https://twitterapi.io/pricing",
-    "details_url_en": "https://aiymao.com/free-ai-tools/twitterapi-io-free-signup-credits/",
-    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/twitterapi-io-free-signup-credits/",
-    "models_count": 0,
-    "has_setup_steps": false
-  },
-  {
     "slug": "ui-verify-open-source-grant",
     "name": "UI Verify",
     "name_zh": "UI Verify",

@@ -2,13 +2,13 @@
 
 > **English** | **[简体中文 (README_zh.md)](./README_zh.md)** · Live searchable directory & filter engine: **[aiymao.com](https://aiymao.com/?utm_source=github&utm_medium=referral&utm_campaign=awesome_readme_en)** · Agent-readable index: **[llms.txt](https://aiymao.com/llms.txt)**
 
-A strictly verified, continuously audited catalog of **1433 active free AI plans, LLM API tiers, coding assistants, student developer packs, and startup credit programs**—plus a **[Graveyard of 301 retired/false-free offers](./docs/expired-graveyard.md)** so developers stop wasting time on dead trials.
+A strictly verified, continuously audited catalog of **1432 active free AI plans, LLM API tiers, coding assistants, student developer packs, and startup credit programs**—plus a **[Graveyard of 302 retired/false-free offers](./docs/expired-graveyard.md)** so developers stop wasting time on dead trials.
 
 Unlike scraped directories that mix 7-day credit-card trials, expired 2023 promos, and non-AI tools, every single entry in this repository is checked directly against its provider's official pricing, documentation, or program page:
 
-- **1268 Official Terms Checked**: Exact free quota, rate limits, or credit amount verified on the official pricing/docs page.
+- **1267 Official Terms Checked**: Exact free quota, rate limits, or credit amount verified on the official pricing/docs page.
 - **165 Official Tier Confirmed**: Official free or student/startup tier verified, where exact token/point caps are dynamic or assigned inside the developer console.
-- **589 No-Credit-Card Offers**: Explicitly verified to require **no payment card** at signup.
+- **588 No-Credit-Card Offers**: Explicitly verified to require **no payment card** at signup.
 - **Zero Affiliate / Paid Placement**: Ordered strictly by card requirement, verification tier, and name.
 
 ---
@@ -65,12 +65,12 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 
 - [LLM & Multimodal Inference APIs](#llm-api) (212)
 - [AI Coding IDEs, CLI Agents & Cloud Sandboxes](#coding) (224)
-- [AI Search, Web Scraping, Vector DBs & Evals](#infra) (270)
+- [AI Search, Web Scraping, Vector DBs & Evals](#infra) (269)
 - [AI Image, Video & Creative Tools](#creative) (355)
 - [Voice, Speech (STT/TTS) & Audio AI](#voice) (112)
 - [Student & Academic Free AI / Developer Packs](#student) (88)
 - [Startup AI & Cloud Credit Programs](#startup) (172)
-- [Expired & Discontinued Graveyard](./docs/expired-graveyard.md) (301)
+- [Expired & Discontinued Graveyard](./docs/expired-graveyard.md) (302)
 - [Contributing & Verification Rules](./CONTRIBUTING.md)
 
 ---
@@ -621,7 +621,6 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 | **[Tiny Talk](https://tinytalk.ai/)** | Free costs $0 a month with 25 AI credits and 25 messages. | No | Terms checked (`2026-12-03`) | [Details](https://aiymao.com/free-ai-tools/tiny-talk-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Turnstone](https://turnstone.app/pricing)** | Free includes 7 deal screens and needs no card. | No | Terms checked (`2026-12-03`) | [Details](https://aiymao.com/free-ai-tools/turnstone-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[TwexAPI](https://twexapi.io/get-started)** | 20,000 free credits on signup (about 4,000 reads) with no credit card required, including llms.txt and m… | No | Terms checked (`2026-11-26`) | [Details](https://aiymao.com/free-ai-tools/twexapi-free-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
-| **[TwitterAPI.io](https://twitterapi.io/pricing)** | New accounts receive up to $1 in free credits (up to 100,000 credits, no card) after passing invisible b… | No | Terms checked (`2026-11-21`) | [Details](https://aiymao.com/free-ai-tools/twitterapi-io-free-signup-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Uplup](https://uplup.com/)** | Send 10 Ask Uplup messages and collect 10 responses per month, plus use one free AI build to draft a qui… | No | Terms checked (`2026-12-02`) | [Details](https://aiymao.com/free-ai-tools/uplup-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Userforge](https://userforge.com/)** | Free $0 forever with no card: 3 personas with portraits and scenes, 3 pages, 5 persona reviews/month, 10… | No | Terms checked (`2026-11-26`) | [Details](https://aiymao.com/free-ai-tools/userforge-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Venbit](https://venbit.com/products/ai-visibility)** | One free daily check of how a business appears in ChatGPT, Claude, Grok and Gemini, with no sign-up or c… | No | Terms checked (`2026-12-13`) | [Details](https://aiymao.com/free-ai-tools/venbit-ai-visibility/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
