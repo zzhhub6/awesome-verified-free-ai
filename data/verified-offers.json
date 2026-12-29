@@ -2973,6 +2973,31 @@
     "has_setup_steps": false
   },
   {
+    "slug": "diffbot-free-tier",
+    "name": "Diffbot",
+    "name_zh": "Diffbot",
+    "provider": "Diffbot",
+    "section": "llm_api",
+    "plan_type": "free_api_limits",
+    "use_cases": [
+      "api",
+      "research"
+    ],
+    "audiences": [],
+    "benefit_en": "Access to all four Diffbot APIs with 10,000 free credits per month; exceeding the quota or rate limit returns 429.",
+    "benefit_zh": "免费使用 Diffbot 全部四类 API，每月 10,000 积分；达到额度或限流时返回 429。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-29",
+    "official_url": "https://www.diffbot.com/pricing",
+    "details_url_en": "https://aiymao.com/free-ai-tools/diffbot-free-tier/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/diffbot-free-tier/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "dify-education",
     "name": "Dify for Education",
     "name_zh": "Dify for Education",
@@ -5137,33 +5162,6 @@
     "official_url": "https://www.imgcutout.com/",
     "details_url_en": "https://aiymao.com/free-ai-tools/imgcutout-free-background-remover/",
     "details_url_zh": "https://aiymao.com/zh/free-ai-tools/imgcutout-free-background-remover/",
-    "models_count": 0,
-    "has_setup_steps": false
-  },
-  {
-    "slug": "inception-100m-free-tokens-mercury-2",
-    "name": "Inception",
-    "name_zh": "Inception",
-    "provider": "Inception",
-    "section": "llm_api",
-    "plan_type": "free_api_limits",
-    "use_cases": [
-      "api",
-      "coding"
-    ],
-    "audiences": [
-      "developers"
-    ],
-    "benefit_en": "Inception grants new accounts 100 million free tokens with no payment details required. Note: Inception announced the Mercury API will wind down after December 28, 2026.",
-    "benefit_zh": "Inception 为新注册开发者提供 1 亿免费 Tokens（免绑卡）调用 Mercury 3 等模型。注意官方已宣布 Mercury API 将于 2026 年 12 月 28 日正式关闭。",
-    "card_required": "no",
-    "payment_required": "no",
-    "reset_bucket": "none",
-    "verification": "official_checked",
-    "checked_at": "2026-11-22",
-    "official_url": "https://docs.inceptionlabs.ai/get-started",
-    "details_url_en": "https://aiymao.com/free-ai-tools/inception-100m-free-tokens-mercury-2/",
-    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/inception-100m-free-tokens-mercury-2/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -13894,6 +13892,31 @@
     "has_setup_steps": false
   },
   {
+    "slug": "dusk-bot",
+    "name": "dusk bot",
+    "name_zh": "dusk bot",
+    "provider": "dusk bot",
+    "section": "infra",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "research",
+      "chat"
+    ],
+    "audiences": [],
+    "benefit_en": "Use every dusk bot feature on your own computer for free forever, including built-in free AI models, with no account or card required.",
+    "benefit_zh": "在个人电脑上永久免费使用 dusk bot 的全部功能，并可使用内置免费 AI 模型，无需账号或信用卡。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_tier_checked",
+    "checked_at": "2026-12-29",
+    "official_url": "https://dusk.bot/",
+    "details_url_en": "https://aiymao.com/free-ai-tools/dusk-bot/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/dusk-bot/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "enhancewizard-free-standard",
     "name": "EnhanceWizard Free Browser AI",
     "name_zh": "EnhanceWizard Free Browser AI",
@@ -14204,6 +14227,31 @@
     "official_url": "https://github.com/hetzneronline/community-content/blob/master/contributing.md",
     "details_url_en": "https://aiymao.com/free-ai-tools/hetzner-community-tutorial-credits/",
     "details_url_zh": "https://aiymao.com/zh/free-ai-tools/hetzner-community-tutorial-credits/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "honeyhive-developer-free-plan",
+    "name": "HoneyHive",
+    "name_zh": "HoneyHive",
+    "provider": "HoneyHive",
+    "section": "llm_api",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "coding",
+      "api"
+    ],
+    "audiences": [],
+    "benefit_en": "Start using HoneyHive's AI agent observability platform with the free Developer plan, which the official page says requires no credit card.",
+    "benefit_zh": "使用 HoneyHive 免费 Developer 计划开始体验 AI agent 可观测性，官方页面注明无需信用卡。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_tier_checked",
+    "checked_at": "2026-12-29",
+    "official_url": "https://www.honeyhive.ai/pricing",
+    "details_url_en": "https://aiymao.com/free-ai-tools/honeyhive-developer-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/honeyhive-developer-free-plan/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -20090,6 +20138,31 @@
     "has_setup_steps": false
   },
   {
+    "slug": "daytona-free-credits",
+    "name": "Daytona",
+    "name_zh": "Daytona",
+    "provider": "Daytona",
+    "section": "coding",
+    "plan_type": "free_credits",
+    "use_cases": [
+      "cloud",
+      "coding"
+    ],
+    "audiences": [],
+    "benefit_en": "Receive $100 in free compute for adding a card and another $100 for verifying email, up to $200 in one-time credits for personal organizations.",
+    "benefit_zh": "添加银行卡获 100 美元免费算力，验证邮箱再获 100 美元；个人组织合计最高 200 美元一次性额度。",
+    "card_required": "yes",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-29",
+    "official_url": "https://www.daytona.com/pricing",
+    "details_url_en": "https://aiymao.com/free-ai-tools/daytona-free-credits/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/daytona-free-credits/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "deapi-free-signup-credits",
     "name": "deAPI Free Signup Credits",
     "name_zh": "deAPI Free Signup Credits",
@@ -23198,6 +23271,30 @@
     "official_url": "https://www.xfyun.cn/doc/spark/HTTP%E8%B0%83%E7%94%A8%E6%96%87%E6%A1%A3.html",
     "details_url_en": "https://aiymao.com/free-ai-tools/xfyun-free-credits/",
     "details_url_zh": "https://aiymao.com/zh/free-ai-tools/xfyun-free-credits/",
+    "models_count": 1,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "image-editor-ai",
+    "name": "Image Editor AI",
+    "name_zh": "Image Editor AI",
+    "provider": "Image Editor AI",
+    "section": "creative",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "image"
+    ],
+    "audiences": [],
+    "benefit_en": "Use the browser-based AI image editor: guests get 3 credits, and signed-in users get 5 free credits daily.",
+    "benefit_zh": "在浏览器内使用 AI 图片编辑器：游客获 3 个积分，登录后每日获 5 个免费积分。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-29",
+    "official_url": "https://imageeditorai.co/",
+    "details_url_en": "https://aiymao.com/free-ai-tools/image-editor-ai/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/image-editor-ai/",
     "models_count": 1,
     "has_setup_steps": false
   },
@@ -27400,6 +27497,31 @@
     "has_setup_steps": false
   },
   {
+    "slug": "neulume-ocr",
+    "name": "NeuLume OCR",
+    "name_zh": "NeuLume OCR",
+    "provider": "NeuLume",
+    "section": "creative",
+    "plan_type": "free_trial",
+    "use_cases": [
+      "image",
+      "video"
+    ],
+    "audiences": [],
+    "benefit_en": "Try OCR without signup: up to 5 files or about 300 seconds of video at 1 fps, once per network every 24 hours.",
+    "benefit_zh": "免注册体验 OCR：最多 5 个文件或约 300 秒视频（1 fps），同一网络每 24 小时一次。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-29",
+    "official_url": "https://ocr.neulume.ai/pricing/",
+    "details_url_en": "https://aiymao.com/free-ai-tools/neulume-ocr/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/neulume-ocr/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "new-relic-students",
     "name": "New Relic for Students",
     "name_zh": "New Relic 学生版",
@@ -30820,6 +30942,31 @@
     "details_url_en": "https://aiymao.com/free-ai-tools/scnet-double-11-2026/",
     "details_url_zh": "https://aiymao.com/zh/free-ai-tools/scnet-double-11-2026/",
     "models_count": 1,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "scrapegraphai-free-plan",
+    "name": "ScrapeGraphAI",
+    "name_zh": "ScrapeGraphAI",
+    "provider": "ScrapeGraphAI",
+    "section": "llm_api",
+    "plan_type": "free_credits",
+    "use_cases": [
+      "api",
+      "research"
+    ],
+    "audiences": [],
+    "benefit_en": "Free Plan with 500 one-time API credits, 10 requests per minute and 1 concurrent crawl.",
+    "benefit_zh": "免费套餐含一次性 500 API 积分、每分钟 10 次请求和 1 个并发抓取任务。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-29",
+    "official_url": "https://scrapegraphai.com/",
+    "details_url_en": "https://aiymao.com/free-ai-tools/scrapegraphai-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/scrapegraphai-free-plan/",
+    "models_count": 0,
     "has_setup_steps": false
   },
   {
@@ -35166,6 +35313,30 @@
     "details_url_en": "https://aiymao.com/free-ai-tools/zxclip-black-friday-2026/",
     "details_url_zh": "https://aiymao.com/zh/free-ai-tools/zxclip-black-friday-2026/",
     "models_count": 3,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "aggiii-ai-video-generator",
+    "name": "Aggiii",
+    "name_zh": "Aggiii",
+    "provider": "Aggiii",
+    "section": "creative",
+    "plan_type": "free_credits",
+    "use_cases": [
+      "video"
+    ],
+    "audiences": [],
+    "benefit_en": "New users receive starter credits after signing in to generate AI videos online.",
+    "benefit_zh": "新用户登录后可获得初始积分，用于在线生成 AI 视频。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_tier_checked",
+    "checked_at": "2026-12-29",
+    "official_url": "https://aggiii.com/ai-video-generator",
+    "details_url_en": "https://aiymao.com/free-ai-tools/aggiii-ai-video-generator/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/aggiii-ai-video-generator/",
+    "models_count": 0,
     "has_setup_steps": false
   },
   {
