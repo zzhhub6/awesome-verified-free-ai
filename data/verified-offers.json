@@ -4913,6 +4913,33 @@
     "has_setup_steps": false
   },
   {
+    "slug": "hypeviz",
+    "name": "HypeViz",
+    "name_zh": "HypeViz",
+    "provider": "HypeViz",
+    "section": "creative",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "video"
+    ],
+    "audiences": [
+      "everyone",
+      "creators"
+    ],
+    "benefit_en": "Turn one photo into watermark-free 9:16 720p TikTok AI videos with Kling 4.0 Flash and 137+ viral templates; free preview, no card required, one-time $3.99+ packs never expire.",
+    "benefit_zh": "单图生成无水印 9:16 720p TikTok 爆款 AI 视频（Kling 4.0 Flash · 137+ 模板）；免费预览动画免绑卡，一次性积分包 $3.99 起永不过期。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "one_time",
+    "verification": "official_checked",
+    "checked_at": "2026-12-29",
+    "official_url": "https://hypeviz.com/",
+    "details_url_en": "https://aiymao.com/free-ai-tools/hypeviz/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/hypeviz/",
+    "models_count": 1,
+    "has_setup_steps": false
+  },
+  {
     "slug": "ibm-watsonx-ai-lite-plan",
     "name": "IBM",
     "name_zh": "IBM",
@@ -5575,6 +5602,31 @@
     "has_setup_steps": false
   },
   {
+    "slug": "kdpbook-free-plan-credits",
+    "name": "kdpbook.io",
+    "name_zh": "kdpbook.io",
+    "provider": "kdpbook.io",
+    "section": "creative",
+    "plan_type": "free_credits",
+    "use_cases": [
+      "image",
+      "research"
+    ],
+    "audiences": [],
+    "benefit_en": "A one-time 2,000 credits for new accounts with no card; the official page says this covers a 32-page picture book costing about 1,614 credits.",
+    "benefit_zh": "新账号一次性获得 2,000 积分，无需信用卡；官方称足以制作一本约 1,614 积分的 32 页绘本。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-30",
+    "official_url": "https://kdpbook.io/pricing",
+    "details_url_en": "https://aiymao.com/free-ai-tools/kdpbook-free-plan-credits/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/kdpbook-free-plan-credits/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "keywords-am-free-plan",
     "name": "Keywords.am",
     "name_zh": "Keywords.am",
@@ -5778,6 +5830,30 @@
     "details_url_en": "https://aiymao.com/free-ai-tools/kreatorflow-free-ai-image/",
     "details_url_zh": "https://aiymao.com/zh/free-ai-tools/kreatorflow-free-ai-image/",
     "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "landing-ai-explore-plan",
+    "name": "LandingAI",
+    "name_zh": "LandingAI",
+    "provider": "LandingAI",
+    "section": "llm_api",
+    "plan_type": "free_credits",
+    "use_cases": [
+      "api"
+    ],
+    "audiences": [],
+    "benefit_en": "Start with 1,000 free credits for Agentic Document Extraction APIs, with no credit card required.",
+    "benefit_zh": "以 1,000 免费积分起步使用 Agentic Document Extraction APIs，无需信用卡。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-30",
+    "official_url": "https://landing.ai/pricing-agentic-apis",
+    "details_url_en": "https://aiymao.com/free-ai-tools/landing-ai-explore-plan/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/landing-ai-explore-plan/",
+    "models_count": 3,
     "has_setup_steps": false
   },
   {
@@ -11008,6 +11084,31 @@
     "has_setup_steps": true
   },
   {
+    "slug": "the-engine-free-trial",
+    "name": "The Engine",
+    "name_zh": "The Engine",
+    "provider": "The Engine",
+    "section": "creative",
+    "plan_type": "free_trial",
+    "use_cases": [
+      "voice",
+      "video"
+    ],
+    "audiences": [],
+    "benefit_en": "A 7-day free trial with 700 credits usable across the Content Engine, Marketing Engine and Sales Engine, with no card required.",
+    "benefit_zh": "7 天免费试用，含 700 credits，可在 Content Engine、Marketing Engine 和 Sales Engine 中使用，且无需绑卡。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-30",
+    "official_url": "https://theengine.dev/pricing",
+    "details_url_en": "https://aiymao.com/free-ai-tools/the-engine-free-trial/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/the-engine-free-trial/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "marketing-vault-free-trial",
     "name": "The Marketing Vault",
     "name_zh": "The Marketing Vault",
@@ -11517,6 +11618,31 @@
     "official_url": "https://tuvio.dev/pricing",
     "details_url_en": "https://aiymao.com/free-ai-tools/tuvio-free-plan/",
     "details_url_zh": "https://aiymao.com/zh/free-ai-tools/tuvio-free-plan/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "twelve-labs-free-plan",
+    "name": "Twelve Labs",
+    "name_zh": "Twelve Labs",
+    "provider": "Twelve Labs",
+    "section": "creative",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "video",
+      "api"
+    ],
+    "audiences": [],
+    "benefit_en": "Get 3GB of storage and test the same APIs used in production, with no credit card required.",
+    "benefit_zh": "获得 3GB 存储，并可测试与生产环境相同的 API，且无需信用卡。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-30",
+    "official_url": "https://auth.twelvelabs.io/u/login/identifier?state=hKFo2SBtTW5pSndMRE8yMVVrcjY1MlBENGZkZE50cUF2d3NQUaFur3VuaXZlcnNhbC1sb2dpbqN0aWTZIGNrZWtNazhacHR5Qko5S0JrSDNJeEplcGI1OWkxUnRJo2NpZNkgTHNNZWRibzJGREhTRVdiYkx3aWdpR3d6ckRndTQwcUk",
+    "details_url_en": "https://aiymao.com/free-ai-tools/twelve-labs-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/twelve-labs-free-plan/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -12880,6 +13006,31 @@
     "official_url": "https://www.xfluxapi.com/",
     "details_url_en": "https://aiymao.com/free-ai-tools/xflux-free-credits/",
     "details_url_zh": "https://aiymao.com/zh/free-ai-tools/xflux-free-credits/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "ximilar-free-plan",
+    "name": "Ximilar",
+    "name_zh": "Ximilar",
+    "provider": "Ximilar",
+    "section": "creative",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "image",
+      "api"
+    ],
+    "audiences": [],
+    "benefit_en": "The Free plan includes 1,000 API credits per month for Ximilar visual AI services.",
+    "benefit_zh": "免费方案每月提供 1,000 API 积分，可用于 Ximilar 视觉 AI 服务。",
+    "card_required": "no",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-30",
+    "official_url": "https://www.ximilar.com/pricing/",
+    "details_url_en": "https://aiymao.com/free-ai-tools/ximilar-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/ximilar-free-plan/",
     "models_count": 0,
     "has_setup_steps": false
   },
@@ -31903,6 +32054,31 @@
     "has_setup_steps": false
   },
   {
+    "slug": "stability-ai-community-license",
+    "name": "Stability AI",
+    "name_zh": "Stability AI",
+    "provider": "Stability AI",
+    "section": "creative",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "image",
+      "research"
+    ],
+    "audiences": [],
+    "benefit_en": "Eligible users can use Core Models and derivative works free for research, non-commercial and commercial purposes; research-only use is not capped by revenue.",
+    "benefit_zh": "符合年收入门槛的用户可免费使用 Core Models 及衍生作品进行研究、非商业和商业用途；仅研究用途不受收入上限限制。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-30",
+    "official_url": "https://stability.ai/license",
+    "details_url_en": "https://aiymao.com/free-ai-tools/stability-ai-community-license/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/stability-ai-community-license/",
+    "models_count": 1,
+    "has_setup_steps": false
+  },
+  {
     "slug": "starryai-free-ai-image",
     "name": "StarryAI",
     "name_zh": "StarryAI",
@@ -36159,6 +36335,32 @@
     "has_setup_steps": false
   },
   {
+    "slug": "graphlit-free-tier",
+    "name": "Graphlit",
+    "name_zh": "Graphlit",
+    "provider": "Graphlit",
+    "section": "llm_api",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "api",
+      "research",
+      "chat"
+    ],
+    "audiences": [],
+    "benefit_en": "Access limited free usage on Graphlit's $0 Free tier, with a usage-based credit wallet for existing projects.",
+    "benefit_zh": "以 $0 使用 Graphlit Free 档的有限免费用量，并可使用面向现有项目的用量积分钱包。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_tier_checked",
+    "checked_at": "2026-12-30",
+    "official_url": "https://www.graphlit.com/",
+    "details_url_en": "https://aiymao.com/free-ai-tools/graphlit-free-tier/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/graphlit-free-tier/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "grok-free-plan",
     "name": "Grok",
     "name_zh": "Grok",
@@ -37028,6 +37230,30 @@
     "has_setup_steps": false
   },
   {
+    "slug": "pokecut-free-ai-photo-editor",
+    "name": "Pokecut",
+    "name_zh": "Pokecut",
+    "provider": "Pokecut",
+    "section": "creative",
+    "plan_type": "free_credits",
+    "use_cases": [
+      "image"
+    ],
+    "audiences": [],
+    "benefit_en": "Free credits to try basic features including photo enhancement and background removal; usage is limited, and more edits, higher resolution and full feature access require purchases in the online store.",
+    "benefit_zh": "可获免费积分试用照片增强、背景移除等基础功能；用量有限，更多编辑、高分辨率和完整功能需在在线商店购买。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_tier_checked",
+    "checked_at": "2026-12-30",
+    "official_url": "https://www.pokecut.com/",
+    "details_url_en": "https://aiymao.com/free-ai-tools/pokecut-free-ai-photo-editor/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/pokecut-free-ai-photo-editor/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "powabase-free-plan",
     "name": "Powabase",
     "name_zh": "Powabase",
@@ -37210,6 +37436,30 @@
     "has_setup_steps": false
   },
   {
+    "slug": "songmaker-free-credits",
+    "name": "SongMaker",
+    "name_zh": "SongMaker",
+    "provider": "SongMaker",
+    "section": "voice",
+    "plan_type": "free_credits",
+    "use_cases": [
+      "voice"
+    ],
+    "audiences": [],
+    "benefit_en": "Free credits after signup; each song generation costs 5 credits.",
+    "benefit_zh": "注册后可获得免费积分，每次歌曲生成消耗 5 积分。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_tier_checked",
+    "checked_at": "2026-12-30",
+    "official_url": "https://songmaker.art/",
+    "details_url_en": "https://aiymao.com/free-ai-tools/songmaker-free-credits/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/songmaker-free-credits/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "stockimg-ai-free-account",
     "name": "Stockimg AI",
     "name_zh": "Stockimg AI",
@@ -37290,6 +37540,32 @@
     "has_setup_steps": false
   },
   {
+    "slug": "tokenrouter-free-deepseek-flash",
+    "name": "TokenRouter",
+    "name_zh": "TokenRouter",
+    "provider": "TokenRouter",
+    "section": "llm_api",
+    "plan_type": "free_api_limits",
+    "use_cases": [
+      "api",
+      "coding",
+      "chat"
+    ],
+    "audiences": [],
+    "benefit_en": "Access the deepseek/deepseek-v4.1-flash-1214-free model via the TokenRouter API at $0.0000 input and free output.",
+    "benefit_zh": "通过 TokenRouter API 以 $0.0000 输入价和免费输出访问 deepseek/deepseek-v4.1-flash-1214-free 模型。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_tier_checked",
+    "checked_at": "2026-12-30",
+    "official_url": "https://www.tokenrouter.com/pricing",
+    "details_url_en": "https://aiymao.com/free-ai-tools/tokenrouter-free-deepseek-flash/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/tokenrouter-free-deepseek-flash/",
+    "models_count": 1,
+    "has_setup_steps": false
+  },
+  {
     "slug": "trae-free",
     "name": "Trae",
     "name_zh": "Trae",
@@ -37336,6 +37612,31 @@
     "official_url": "https://www.uberduck.ai/pricing",
     "details_url_en": "https://aiymao.com/free-ai-tools/uberduck-free-tier/",
     "details_url_zh": "https://aiymao.com/zh/free-ai-tools/uberduck-free-tier/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "ultralytics-platform-free-plan",
+    "name": "Ultralytics Platform",
+    "name_zh": "Ultralytics Platform",
+    "provider": "Ultralytics",
+    "section": "creative",
+    "plan_type": "permanent_free_tier",
+    "use_cases": [
+      "cloud",
+      "image"
+    ],
+    "audiences": [],
+    "benefit_en": "Free plan with no subscription fee; cloud training and deployments use credits.",
+    "benefit_zh": "免费计划无订阅费；云端训练与部署使用额度。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_tier_checked",
+    "checked_at": "2026-12-30",
+    "official_url": "https://www.ultralytics.com/",
+    "details_url_en": "https://aiymao.com/free-ai-tools/ultralytics-platform-free-plan/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/ultralytics-platform-free-plan/",
     "models_count": 0,
     "has_setup_steps": false
   },
