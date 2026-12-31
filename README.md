@@ -2,7 +2,7 @@
 
 > **English** | **[简体中文 (README_zh.md)](./README_zh.md)** · Live searchable directory & filter engine: **[aiymao.com](https://aiymao.com/?utm_source=github&utm_medium=referral&utm_campaign=awesome_readme_en)** · Agent-readable index: **[llms.txt](https://aiymao.com/llms.txt)**
 
-A strictly verified, continuously audited catalog of **1452 active free AI plans, LLM API tiers, coding assistants, student developer packs, and startup credit programs**—plus a **[Graveyard of 302 retired/false-free offers](./docs/expired-graveyard.md)** so developers stop wasting time on dead trials.
+A strictly verified, continuously audited catalog of **1452 active free AI plans, LLM API tiers, coding assistants, student developer packs, and startup credit programs**—plus a **[Graveyard of 303 retired/false-free offers](./docs/expired-graveyard.md)** so developers stop wasting time on dead trials.
 
 Unlike scraped directories that mix 7-day credit-card trials, expired 2023 promos, and non-AI tools, every single entry in this repository is checked directly against its provider's official pricing, documentation, or program page:
 
@@ -63,14 +63,14 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 
 ## Contents
 
-- [LLM & Multimodal Inference APIs](#llm-api) (217)
+- [LLM & Multimodal Inference APIs](#llm-api) (216)
 - [AI Coding IDEs, CLI Agents & Cloud Sandboxes](#coding) (225)
 - [AI Search, Web Scraping, Vector DBs & Evals](#infra) (271)
-- [AI Image, Video & Creative Tools](#creative) (366)
+- [AI Image, Video & Creative Tools](#creative) (367)
 - [Voice, Speech (STT/TTS) & Audio AI](#voice) (113)
 - [Student & Academic Free AI / Developer Packs](#student) (88)
 - [Startup AI & Cloud Credit Programs](#startup) (172)
-- [Expired & Discontinued Graveyard](./docs/expired-graveyard.md) (302)
+- [Expired & Discontinued Graveyard](./docs/expired-graveyard.md) (303)
 - [Contributing & Verification Rules](./CONTRIBUTING.md)
 
 ---
@@ -269,7 +269,6 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 | **[Unstructured](https://unstructured.io/)** | 15,000 free pages per month on the self-serve tier to parse PDFs, tables, and scans into RAG/agent-ready… | Check console | Terms checked (`2026-11-26`) | [Details](https://aiymao.com/free-ai-tools/unstructured-free-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Vast.ai](https://vast.ai/pricing)** | Vast.ai discounts reserved GPU instances by up to 50% on 1-, 3-, or 6-month commitments. | Yes | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/free-ai-tools/vast-ai-deal-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Volcengine Ark 11.11](https://www.volcengine.com/activity/ai618)** | Doubao flagship ~4.4M tokens for 19 CNY, flagship first order from 50% off (16.8 CNY+), Agent Plan 75% o… | Check console | Terms checked (`2026-11-26`) | [Details](https://aiymao.com/free-ai-tools/volcengine-ark-double-11-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
-| **[Volcengine Ark Coding Plan](https://www.volcengine.com/activity/codingplan)** | Agent Plan from CNY 9.9, 50% off deepseek-v4.1-flash-economy through Dec 30, 2026, promotional Kimi-K3.1… | Check console | Terms checked (`2026-11-25`) | [Details](https://aiymao.com/free-ai-tools/volcengine-ark-coding-plan-discounts/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Volcengine Ark DeepSeek V4.1 Flash Pack](https://www.volcengine.com/activity/ark)** | 50% off pay-as-you-go DeepSeek V4.1 Flash inference for 1 month after recharge, open to new and existing… | Check console | Terms checked (`2026-11-26`) | [Details](https://aiymao.com/free-ai-tools/volcengine-ark-deal-2026-5/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Volcengine Ark Low-Priority Inference](https://www.volcengine.com/docs/82379/1099320)** | Volcengine Ark low-priority online inference cuts input and output token rates to roughly 50% of standar… | Yes | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/free-ai-tools/volcengine-ark-low-priority-inference-deal-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Volcengine Ark Managed Agents](https://www.volcengine.com/docs/82379/1099320)** | First-time Volcengine Ark Managed Agents activation grants 30 free Agent runtime hours and 500 web_searc… | Check console | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/free-ai-tools/volcengine-ark-managed-agents-free-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
@@ -979,6 +978,7 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 | **[Cicadas](https://cicadas.ai/pricing)** | New accounts get one watermarked five-second 480p trial, valid for seven days, on participating pages wi… | Check console | Terms checked (`2026-12-02`) | [Details](https://aiymao.com/free-ai-tools/cicadas-free-ai-video/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Cinel AI](https://cinel.ai/free-ai-text-to-image-generator?model=GPT+Image+2.6)** | FLUX.2 Klein 4B and Kolors are available through a zero-credit queue. The free FLUX route has an hourly… | Check console | Terms checked (`2026-12-02`) | [Details](https://aiymao.com/free-ai-tools/cinel-ai-free-ai-image/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Clipdrop](https://clipdrop.co/pricing)** | The pricing table includes text-to-image on the free plan. It gives no fixed free generation count. | Check console | Terms checked (`2026-12-02`) | [Details](https://aiymao.com/free-ai-tools/clipdrop-free-ai-image/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
+| **[CLōD](https://clod.io/)** | Use 50 text requests, 5 images and 3 videos per day for free, with pay-as-you-go top-ups from $5 after t… | Check console | Terms checked (`2026-12-31`) | [Details](https://aiymao.com/free-ai-tools/clod-ai-free-api-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Craiyon](https://www.craiyon.com/en)** | Try limited text-to-image generation without an account. Free images are watermarked and can be viewed b… | Check console | Terms checked (`2026-12-02`) | [Details](https://aiymao.com/free-ai-tools/craiyon-free-ai-image/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[CutBay](https://www.cutbay.ai/)** | 30% off during the Black Friday sale with promo code CUTBAY30 at checkout. | Check console | Terms checked (`2026-11-26`) | [Details](https://aiymao.com/free-ai-tools/cutbay-black-friday-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[CVY.AI](https://cvy.ai/free-ai-image-generator)** | The first guest image is free and watermarked. Sign up free to download that same image without a waterm… | Check console | Terms checked (`2026-12-02`) | [Details](https://aiymao.com/free-ai-tools/cvy-ai-free-ai-image/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |

@@ -19529,6 +19529,33 @@
     "has_setup_steps": false
   },
   {
+    "slug": "clod-ai-free-api-credits",
+    "name": "CLōD",
+    "name_zh": "CLōD",
+    "provider": "CLōD",
+    "section": "creative",
+    "plan_type": "free_api_limits",
+    "use_cases": [
+      "api",
+      "chat",
+      "image",
+      "video"
+    ],
+    "audiences": [],
+    "benefit_en": "Use 50 text requests, 5 images and 3 videos per day for free, with pay-as-you-go top-ups from $5 after the allowance.",
+    "benefit_zh": "每日可免费使用 50 次文本请求、5 张图片和 3 段视频，超出后从 5 美元起按量充值。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2026-12-31",
+    "official_url": "https://clod.io/",
+    "details_url_en": "https://aiymao.com/free-ai-tools/clod-ai-free-api-credits/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/clod-ai-free-api-credits/",
+    "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
     "slug": "coconote-free-study-notes",
     "name": "Coconote",
     "name_zh": "Coconote",
@@ -34192,33 +34219,6 @@
     "details_url_en": "https://aiymao.com/free-ai-tools/volcengine-ark-double-11-2026/",
     "details_url_zh": "https://aiymao.com/zh/free-ai-tools/volcengine-ark-double-11-2026/",
     "models_count": 1,
-    "has_setup_steps": false
-  },
-  {
-    "slug": "volcengine-ark-coding-plan-discounts",
-    "name": "Volcengine Ark Coding Plan",
-    "name_zh": "火山方舟 Coding / Agent Plan",
-    "provider": "ByteDance",
-    "section": "llm_api",
-    "plan_type": "paid_discount",
-    "use_cases": [
-      "api",
-      "coding"
-    ],
-    "audiences": [
-      "developers"
-    ],
-    "benefit_en": "Agent Plan from CNY 9.9, 50% off deepseek-v4.1-flash-economy through Dec 30, 2026, promotional Kimi-K3.1-Pro rates, and 5% referral discount.",
-    "benefit_zh": "方舟 Agent Plan 限时 ¥9.9 起，DeepSeek-V4.1-Flash-Economy 抵扣系数 5 折至 12 月 30 日，Kimi-K3.1-Pro 活动期享 5 折等价用量，好友首单另有 9.5 折。",
-    "card_required": "unknown",
-    "payment_required": "yes",
-    "reset_bucket": "monthly",
-    "verification": "official_checked",
-    "checked_at": "2026-11-25",
-    "official_url": "https://www.volcengine.com/activity/codingplan",
-    "details_url_en": "https://aiymao.com/free-ai-tools/volcengine-ark-coding-plan-discounts/",
-    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/volcengine-ark-coding-plan-discounts/",
-    "models_count": 4,
     "has_setup_steps": false
   },
   {

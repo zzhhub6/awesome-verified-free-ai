@@ -2,7 +2,7 @@
 
 > **[English (README.md)](./README.md)** | **简体中文** · 在线多维筛选与实时目录：**[aiymao.com/zh/](https://aiymao.com/zh/?utm_source=github&utm_medium=referral&utm_campaign=awesome_readme_zh)**（[全部产品目录](https://aiymao.com/zh/free-ai-tools/?utm_source=github&utm_medium=referral&utm_campaign=awesome_readme_zh) · [条件筛选器](https://aiymao.com/zh/offers/?utm_source=github&utm_medium=referral&utm_campaign=awesome_readme_zh) · [免费 API 额度](https://aiymao.com/zh/free-ai-api/?utm_source=github&utm_medium=referral&utm_campaign=awesome_readme_zh)）
 
-一份**只收录经官方定价页/开发者文档实测核验**的免费 AI 资源开源清单，当前涵盖 **1452 项在架免费大模型 API、AI 编程 IDE、Agent 云沙盒、学生教育包与初创扶持计划**，并附带 **[已失效 / 伪免费避坑墓碑榜（302 项）](./docs/expired-graveyard.md)**。
+一份**只收录经官方定价页/开发者文档实测核验**的免费 AI 资源开源清单，当前涵盖 **1452 项在架免费大模型 API、AI 编程 IDE、Agent 云沙盒、学生教育包与初创扶持计划**，并附带 **[已失效 / 伪免费避坑墓碑榜（303 项）](./docs/expired-graveyard.md)**。
 
 区别于市面上把“7 天绑卡自动扣费试用”、早已下线的历史活动甚至非 AI 软件混为一谈的采集站，本仓库所有条目均直接对照服务商官网原文核验：
 
@@ -63,14 +63,14 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 
 ## 目录导航
 
-- [大模型与多模态推理 API](#llm-api) (217)
+- [大模型与多模态推理 API](#llm-api) (216)
 - [AI 编程 IDE、CLI 智能体与云端沙盒](#coding) (225)
 - [AI 搜索、网页抓取、向量数据库与评测设施](#infra) (271)
-- [AI 图像、视频与视觉创作工具](#creative) (366)
+- [AI 图像、视频与视觉创作工具](#creative) (367)
 - [AI 语音合成（TTS）、转写（ASR）与音频工具](#voice) (113)
 - [学生与高校教师免费 AI 及开发者权益](#student) (88)
 - [初创企业 AI 与云算力扶持计划](#startup) (172)
-- [已失效 / 改付费避坑墓碑榜](./docs/expired-graveyard.md) (302)
+- [已失效 / 改付费避坑墓碑榜](./docs/expired-graveyard.md) (303)
 
 ---
 
@@ -268,7 +268,6 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 | **[Unstructured](https://unstructured.io/)** | 自助注册即可享每月 15,000 页免费文档解析，支持 PDF、表格与扫描件转结构化 RAG/Agent 数据及 API/MCP 接入。 | 见官网 | 条款已核验 (`2026-11-26`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/unstructured-free-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[Vast.ai](https://vast.ai/pricing)** | 预留实例（Reserved）最高 50% off | 需绑卡 | 条款已核验 (`2026-11-29`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/vast-ai-deal-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[火山方舟双十一活动](https://www.volcengine.com/activity/ai618)** | 豆包旗舰模型 19 元享约 440 万 Tokens，新客首单 5 折起（16.8 元起），方舟 Agent Plan 首单 2.5 折；登录开通可免费领单模型 50 万、累计超… | 见官网 | 条款已核验 (`2026-11-26`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/volcengine-ark-double-11-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
-| **[火山方舟 Coding / Agent Plan](https://www.volcengine.com/activity/codingplan)** | 方舟 Agent Plan 限时 ¥9.9 起，DeepSeek-V4.1-Flash-Economy 抵扣系数 5 折至 12 月 30 日，Kimi-K3.1-Pro 活动期… | 见官网 | 条款已核验 (`2026-11-25`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/volcengine-ark-coding-plan-discounts/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[火山方舟 · DeepSeek V4.1 Flash 月包](https://www.volcengine.com/activity/ark)** | 购买后在 1 个月内享 DeepSeek V4.1 Flash 按量调用 5 折抵扣，新老用户均可参与，限购 1 次。 | 见官网 | 条款已核验 (`2026-11-26`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/volcengine-ark-deal-2026-5/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[火山方舟 低优推理](https://www.volcengine.com/docs/82379/1099320)** | 低优在线推理单价约为常规的 50% | 需绑卡 | 条款已核验 (`2026-11-29`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/volcengine-ark-low-priority-inference-deal-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[火山方舟 Managed Agents](https://www.volcengine.com/docs/82379/1099320)** | 首开送 30 小时 Agent 运行时 + 500 次 web_search 调用，有效期 2 年 | 见官网 | 条款已核验 (`2026-11-29`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/volcengine-ark-managed-agents-free-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
@@ -978,6 +977,7 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 | **[Cicadas](https://cicadas.ai/pricing)** | 新账号领 1 次 5 秒、480p、带水印试用，有效 7 天，限参与页面和当日剩余名额。 | 见官网 | 条款已核验 (`2026-12-02`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/cicadas-free-ai-video/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[Cinel AI](https://cinel.ai/free-ai-text-to-image-generator?model=GPT+Image+2.6)** | FLUX.2 Klein 4B 和 Kolors 可走 0 积分队列，FLUX 免费入口有小时公平使用限制。登录后的每日赠送额度在官方页面上口径有差异，以账号余额为准。 | 见官网 | 条款已核验 (`2026-12-02`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/cinel-ai-free-ai-image/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[Clipdrop](https://clipdrop.co/pricing)** | 定价表将文生图列入免费档，未列固定免费次数。 | 见官网 | 条款已核验 (`2026-12-02`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/clipdrop-free-ai-image/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
+| **[CLōD](https://clod.io/)** | 每日可免费使用 50 次文本请求、5 张图片和 3 段视频，超出后从 5 美元起按量充值。 | 见官网 | 条款已核验 (`2026-12-31`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/clod-ai-free-api-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[Craiyon](https://www.craiyon.com/en)** | 官网确认免注册可免费文生图，数量有限。免费图带水印，有链接即可查看。 | 见官网 | 条款已核验 (`2026-12-02`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/craiyon-free-ai-image/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[CutBay](https://www.cutbay.ai/)** | 黑五活动期间结账使用优惠码 CUTBAY30 立享 30% Off（7 折）。 | 见官网 | 条款已核验 (`2026-11-26`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/cutbay-black-friday-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[CVY.AI](https://cvy.ai/free-ai-image-generator)** | 游客首图免费并带水印。免费注册后可下载同一张无水印图，另得 5 积分，最低 2 积分一张。 | 见官网 | 条款已核验 (`2026-12-02`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/cvy-ai-free-ai-image/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
