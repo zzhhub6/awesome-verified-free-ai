@@ -2,7 +2,7 @@
 
 > **English** | **[简体中文 (README_zh.md)](./README_zh.md)** · Live searchable directory & filter engine: **[aiymao.com](https://aiymao.com/?utm_source=github&utm_medium=referral&utm_campaign=awesome_readme_en)** · Agent-readable index: **[llms.txt](https://aiymao.com/llms.txt)**
 
-A strictly verified, continuously audited catalog of **1436 active free AI plans, LLM API tiers, coding assistants, student developer packs, and startup credit programs**—plus a **[Graveyard of 320 retired/false-free offers](./docs/expired-graveyard.md)** so developers stop wasting time on dead trials.
+A strictly verified, continuously audited catalog of **1436 active free AI plans, LLM API tiers, coding assistants, student developer packs, and startup credit programs**—plus a **[Graveyard of 321 retired/false-free offers](./docs/expired-graveyard.md)** so developers stop wasting time on dead trials.
 
 Unlike scraped directories that mix 7-day credit-card trials, expired 2023 promos, and non-AI tools, every single entry in this repository is checked directly against its provider's official pricing, documentation, or program page:
 
@@ -64,13 +64,13 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 ## Contents
 
 - [LLM & Multimodal Inference APIs](#llm-api) (210)
-- [AI Coding IDEs, CLI Agents & Cloud Sandboxes](#coding) (224)
-- [AI Search, Web Scraping, Vector DBs & Evals](#infra) (269)
+- [AI Coding IDEs, CLI Agents & Cloud Sandboxes](#coding) (223)
+- [AI Search, Web Scraping, Vector DBs & Evals](#infra) (270)
 - [AI Image, Video & Creative Tools](#creative) (364)
 - [Voice, Speech (STT/TTS) & Audio AI](#voice) (112)
 - [Student & Academic Free AI / Developer Packs](#student) (87)
 - [Startup AI & Cloud Credit Programs](#startup) (170)
-- [Expired & Discontinued Graveyard](./docs/expired-graveyard.md) (320)
+- [Expired & Discontinued Graveyard](./docs/expired-graveyard.md) (321)
 - [Contributing & Verification Rules](./CONTRIBUTING.md)
 
 ---
@@ -433,7 +433,6 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 | **[HTML Pub](https://htmlpub.com/pricing)** | Free is $0 forever with 5,000 AI credits and five pages. | Check console | Terms checked (`2026-12-03`) | [Details](https://aiymao.com/free-ai-tools/htmlpub-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[InstaBox](https://instabox.sh/docs/account/limits.md)** | Free plan includes 1 Linux machine (up to 4 vCPU / 8 GiB RAM, 20 GiB fixed disk), 5 snapshots, and 100 G… | Check console | Terms checked (`2026-11-21`) | [Details](https://aiymao.com/free-ai-tools/instabox-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[JetBrains](https://www.jetbrains.com/shop/eform/startup/)** | Eligible companies can get 50% off all JetBrains Tools; the page does not state a subscription cap or re… | Check console | Terms checked (`2026-12-13`) | [Details](https://aiymao.com/free-ai-tools/jetbrains-startup-program/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
-| **[KanbanMCP](https://kanbanmcp.com/pricing)** | Up to 59% off launch prices on every plan while spots last or until January 1, 2027. | Check console | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/free-ai-tools/kanbanmcp-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Kilo](https://kilo.ai/oss)** | Premier (25 Enterprise seats + up to $200/mo credits), Growth (15 seats + $20–$100/mo credits), or Seed… | Check console | Terms checked (`2026-11-26`) | [Details](https://aiymao.com/free-ai-tools/kilo-open-source-grant/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Kilo AI Gateway](https://kilo.ai/docs/getting-started/using-kilo-for-free)** | $0 personal Free plan with Auto Free (kilo-auto/free) and partner `(free)` models on Kilo Gateway. | Check console | Terms checked (`2026-11-21`) | [Details](https://aiymao.com/free-ai-tools/kilo-ai-gateway-free-models/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Kilo Code](https://kilocode.ai/pricing)** | Kilo Code offers a 14-day free trial on its official pricing page. | Check console | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/free-ai-tools/kilo-code-free-trial/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
@@ -715,6 +714,7 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 | **[ModelFold](https://geo.modelfold.ai/)** | See which brands AI recommends and which pages it cites for $0. Leave an email address for the full repo… | Check console | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/free-ai-tools/modelfold-free-ai-brand-check/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Mutiny](https://mutinyhq.com/pricing)** | Mutiny provides 200 free credits according to its official pricing page. | Check console | Terms checked (`2026-11-29`) | [Details](https://aiymao.com/free-ai-tools/mutiny-free-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[nayld.ai](https://nayld.ai/)** | First month of Essentials monthly billing for $10 instead of the regular $20/month rate. | Check console | Terms checked (`2026-11-26`) | [Details](https://aiymao.com/free-ai-tools/nayld-ai-deal-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
+| **[NexCloud by Physion Labs](https://physionlabs.ai/nexcloud/icml)** | Eligible ICML 2027 researchers receive $5,000 in free NexCloud compute credits. | Check console | Terms checked (`2027-01-02`) | [Details](https://aiymao.com/free-ai-tools/physionlabs-nexcloud-icml-training-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[NoteitHub](https://noteithub.com/pricing)** | A $0 plan with 7 credits and 1 reminder a month. | Check console | Terms checked (`2026-12-02`) | [Details](https://aiymao.com/free-ai-tools/noteithub-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Notion for Nonprofits](https://www.notion.com/nonprofits)** | 50% discount on the Notion Business Plan, applicable to up to 3 workspaces per approved organization. | Check console | Terms checked (`2026-11-26`) | [Details](https://aiymao.com/free-ai-tools/notion-nonprofit-grant/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |
 | **[Originality.ai](https://originality.ai/pricing)** | $0 plan with 100 one-time credits (10K words, no subscription required); annual billing saves up to 23%:… | Check console | Terms checked (`2026-11-26`) | [Details](https://aiymao.com/free-ai-tools/originality-ai-free-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_en) |

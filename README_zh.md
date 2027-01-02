@@ -2,7 +2,7 @@
 
 > **[English (README.md)](./README.md)** | **简体中文** · 在线多维筛选与实时目录：**[aiymao.com/zh/](https://aiymao.com/zh/?utm_source=github&utm_medium=referral&utm_campaign=awesome_readme_zh)**（[全部产品目录](https://aiymao.com/zh/free-ai-tools/?utm_source=github&utm_medium=referral&utm_campaign=awesome_readme_zh) · [条件筛选器](https://aiymao.com/zh/offers/?utm_source=github&utm_medium=referral&utm_campaign=awesome_readme_zh) · [免费 API 额度](https://aiymao.com/zh/free-ai-api/?utm_source=github&utm_medium=referral&utm_campaign=awesome_readme_zh)）
 
-一份**只收录经官方定价页/开发者文档实测核验**的免费 AI 资源开源清单，当前涵盖 **1436 项在架免费大模型 API、AI 编程 IDE、Agent 云沙盒、学生教育包与初创扶持计划**，并附带 **[已失效 / 伪免费避坑墓碑榜（320 项）](./docs/expired-graveyard.md)**。
+一份**只收录经官方定价页/开发者文档实测核验**的免费 AI 资源开源清单，当前涵盖 **1436 项在架免费大模型 API、AI 编程 IDE、Agent 云沙盒、学生教育包与初创扶持计划**，并附带 **[已失效 / 伪免费避坑墓碑榜（321 项）](./docs/expired-graveyard.md)**。
 
 区别于市面上把“7 天绑卡自动扣费试用”、早已下线的历史活动甚至非 AI 软件混为一谈的采集站，本仓库所有条目均直接对照服务商官网原文核验：
 
@@ -64,13 +64,13 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 ## 目录导航
 
 - [大模型与多模态推理 API](#llm-api) (210)
-- [AI 编程 IDE、CLI 智能体与云端沙盒](#coding) (224)
-- [AI 搜索、网页抓取、向量数据库与评测设施](#infra) (269)
+- [AI 编程 IDE、CLI 智能体与云端沙盒](#coding) (223)
+- [AI 搜索、网页抓取、向量数据库与评测设施](#infra) (270)
 - [AI 图像、视频与视觉创作工具](#creative) (364)
 - [AI 语音合成（TTS）、转写（ASR）与音频工具](#voice) (112)
 - [学生与高校教师免费 AI 及开发者权益](#student) (87)
 - [初创企业 AI 与云算力扶持计划](#startup) (170)
-- [已失效 / 改付费避坑墓碑榜](./docs/expired-graveyard.md) (320)
+- [已失效 / 改付费避坑墓碑榜](./docs/expired-graveyard.md) (321)
 
 ---
 
@@ -432,7 +432,6 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 | **[HTML Pub](https://htmlpub.com/pricing)** | Free 方案 $0 forever，含 5,000 AI credits 与 5 个页面。 | 见官网 | 条款已核验 (`2026-12-03`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/htmlpub-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[InstaBox](https://instabox.sh/docs/account/limits.md)** | Free 套餐含 1 台独立 Linux 虚拟机（最大 4 vCPU / 8 GiB 内存、20 GiB 固定磁盘）、5 个快照与 100 GiB/月出站流量。 | 见官网 | 条款已核验 (`2026-11-21`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/instabox-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[JetBrains](https://www.jetbrains.com/shop/eform/startup/)** | 符合条件的公司可以 50% 折扣获取全部 JetBrains Tools；具体可购数量和续费价格未说明。 | 见官网 | 条款已核验 (`2026-12-13`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/jetbrains-startup-program/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
-| **[KanbanMCP](https://kanbanmcp.com/pricing)** | 早鸟上线价全档位最高 59% OFF（名额有限，或截至 2027 年 1 月 1 日）。 | 见官网 | 条款已核验 (`2026-11-29`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/kanbanmcp-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[Kilo](https://kilo.ai/oss)** | Premier（25 Enterprise 席位 + 最高 $200/月额度）、Growth（15 席位 + $20–$100/月额度）、Seed（5 席位），均含 Code R… | 见官网 | 条款已核验 (`2026-11-26`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/kilo-open-source-grant/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[Kilo AI Gateway](https://kilo.ai/docs/getting-started/using-kilo-for-free)** | 个人 Free 方案 0 美元起步，可通过 Auto Free（kilo-auto/free）及标记 `(free)` 的网关模型免积分调用。 | 见官网 | 条款已核验 (`2026-11-21`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/kilo-ai-gateway-free-models/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[Kilo Code](https://kilocode.ai/pricing)** | 14 天企业版试用 | 见官网 | 条款已核验 (`2026-11-29`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/kilo-code-free-trial/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
@@ -714,6 +713,7 @@ claude mcp add --transport http aiymao https://aiymao.com/mcp
 | **[ModelFold](https://geo.modelfold.ai/)** | 以 0 美元查看 AI 推荐了哪些品牌、引用了哪些网页。留下邮箱可获取完整报告和基础优化包。 | 见官网 | 条款已核验 (`2026-11-29`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/modelfold-free-ai-brand-check/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[Mutiny](https://mutinyhq.com/pricing)** | 注册送 200 credits（Sales Assistant 早鸟） | 见官网 | 条款已核验 (`2026-11-29`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/mutiny-free-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[nayld.ai](https://nayld.ai/)** | Essentials 月付首月 US$10（较常规价 US$20/月享 5 折）。 | 见官网 | 条款已核验 (`2026-11-26`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/nayld-ai-deal-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
+| **[NexCloud by Physion Labs](https://physionlabs.ai/nexcloud/icml)** | 符合条件的 ICML 2027 研究者可获 $5,000 免费 NexCloud 计算额度。 | 见官网 | 条款已核验 (`2027-01-02`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/physionlabs-nexcloud-icml-training-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[NoteitHub](https://noteithub.com/pricing)** | Free 方案 $0，每月 7 个 credits 与 1 条提醒。 | 见官网 | 条款已核验 (`2026-12-02`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/noteithub-free-plan/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[Notion for Nonprofits](https://www.notion.com/nonprofits)** | Notion Business 套餐享 50% 折扣，每家通过审核的机构最多可覆盖 3 个工作区。 | 见官网 | 条款已核验 (`2026-11-26`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/notion-nonprofit-grant/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |
 | **[Originality.ai](https://originality.ai/pricing)** | 免费档 0 美元含一次性 100 积分（可检测 1 万词，无需订阅）；年付最高省 23%：Pro 12.95 美元/月（年付 155.40 美元，月含 2,000 积分/20 万… | 见官网 | 条款已核验 (`2026-11-26`) | [详情与步骤](https://aiymao.com/zh/free-ai-tools/originality-ai-free-credits/?utm_source=github&utm_medium=referral&utm_campaign=awesome_table_zh) |

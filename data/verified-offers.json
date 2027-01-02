@@ -23920,30 +23920,6 @@
     "has_setup_steps": false
   },
   {
-    "slug": "kanbanmcp-free-plan",
-    "name": "KanbanMCP",
-    "name_zh": "KanbanMCP",
-    "provider": "KanbanMCP",
-    "section": "coding",
-    "plan_type": "paid_discount",
-    "use_cases": [
-      "coding"
-    ],
-    "audiences": [],
-    "benefit_en": "Up to 59% off launch prices on every plan while spots last or until January 1, 2027.",
-    "benefit_zh": "早鸟上线价全档位最高 59% OFF（名额有限，或截至 2027 年 1 月 1 日）。",
-    "card_required": "unknown",
-    "payment_required": "yes",
-    "reset_bucket": "none",
-    "verification": "official_checked",
-    "checked_at": "2026-11-29",
-    "official_url": "https://kanbanmcp.com/pricing",
-    "details_url_en": "https://aiymao.com/free-ai-tools/kanbanmcp-free-plan/",
-    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/kanbanmcp-free-plan/",
-    "models_count": 0,
-    "has_setup_steps": false
-  },
-  {
     "slug": "kapwing-free-plan",
     "name": "Kapwing",
     "name_zh": "Kapwing",
@@ -27535,6 +27511,31 @@
     "details_url_en": "https://aiymao.com/free-ai-tools/new-relic-students/",
     "details_url_zh": "https://aiymao.com/zh/free-ai-tools/new-relic-students/",
     "models_count": 0,
+    "has_setup_steps": false
+  },
+  {
+    "slug": "physionlabs-nexcloud-icml-training-credits",
+    "name": "NexCloud by Physion Labs",
+    "name_zh": "NexCloud by Physion Labs",
+    "provider": "Physion Labs",
+    "section": "infra",
+    "plan_type": "free_credits",
+    "use_cases": [
+      "cloud",
+      "research"
+    ],
+    "audiences": [],
+    "benefit_en": "Eligible ICML 2027 researchers receive $5,000 in free NexCloud compute credits.",
+    "benefit_zh": "符合条件的 ICML 2027 研究者可获 $5,000 免费 NexCloud 计算额度。",
+    "card_required": "unknown",
+    "payment_required": "no",
+    "reset_bucket": "none",
+    "verification": "official_checked",
+    "checked_at": "2027-01-02",
+    "official_url": "https://physionlabs.ai/nexcloud/icml",
+    "details_url_en": "https://aiymao.com/free-ai-tools/physionlabs-nexcloud-icml-training-credits/",
+    "details_url_zh": "https://aiymao.com/zh/free-ai-tools/physionlabs-nexcloud-icml-training-credits/",
+    "models_count": 2,
     "has_setup_steps": false
   },
   {
